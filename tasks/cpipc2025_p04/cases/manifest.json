@@ -1,0 +1,626 @@
+{
+  "schema_version": 1,
+  "task_id": "cpipc2025_p04",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/cpipc2025_p04/v1/public",
+      "manifest_sha256": "5dec6545d597092003390746bf6d3b7c4cb625a46d54fae8246cc3ee29d25f47",
+      "members": 16,
+      "uncompressed_bytes": 213268578,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 17689379,
+        "sha256": "dd01e911453e4425caeeddcaddc0dd4d80d2ebe976d9b6b789b6599747a2e923"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/cpipc2025_p04/v1/hidden",
+      "manifest_sha256": "16f74d113c5bc749d193f35042a3ba31778ee68b497ed399abbaf5c372b02edc",
+      "members": 17,
+      "uncompressed_bytes": 656904542,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 55294965,
+        "sha256": "140cf229a8fa104565518e7dd748887b85a86b540242d3fcdd4cfa18242867dc"
+      }
+    },
+    "judge": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/cpipc2025_p04/v1/judge",
+      "manifest_sha256": "3afdbcbefa547bd700d17b7cf2db051d036d6cdf5be480a05138c747704c77e3",
+      "members": 17,
+      "uncompressed_bytes": 1759,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 854,
+        "sha256": "247a1b53999299070d818cd00eb4e96c52a9a7cc446999d89bf40c9ca66acc3a"
+      }
+    }
+  },
+  "public": [
+    "design_9",
+    "design_18",
+    "design_20",
+    "design_3",
+    "design_1",
+    "design_15",
+    "design_201",
+    "design_207"
+  ],
+  "hidden": [
+    "design_2",
+    "design_4",
+    "design_6",
+    "design_13",
+    "design_14",
+    "design_17",
+    "design_19",
+    "design_21",
+    "design_24",
+    "design_202",
+    "design_204",
+    "design_205",
+    "design_208",
+    "design_210",
+    "design_230",
+    "design_231",
+    "design_301"
+  ],
+  "scored_cases": [
+    "design_2",
+    "design_4",
+    "design_6",
+    "design_13",
+    "design_14",
+    "design_17",
+    "design_19",
+    "design_21",
+    "design_24",
+    "design_202",
+    "design_204",
+    "design_205",
+    "design_208",
+    "design_210",
+    "design_230",
+    "design_231",
+    "design_301"
+  ],
+  "case_assets": {
+    "design_9": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/public/design_9.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/public/design_9_base.txt"
+      ]
+    },
+    "design_18": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/public/design_18.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/public/design_18_base.txt"
+      ]
+    },
+    "design_20": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/public/design_20.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/public/design_20_base.txt"
+      ]
+    },
+    "design_3": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/public/design_3.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/public/design_3_base.txt"
+      ]
+    },
+    "design_1": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/public/design_1.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/public/design_1_base.txt"
+      ]
+    },
+    "design_15": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/public/design_15.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/public/design_15_base.txt"
+      ]
+    },
+    "design_201": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/public/design_201.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/public/design_201_base.txt"
+      ]
+    },
+    "design_207": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/public/design_207.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/public/design_207_base.txt"
+      ]
+    },
+    "design_2": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_2.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_2_base.txt"
+      ]
+    },
+    "design_4": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_4.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_4_base.txt"
+      ]
+    },
+    "design_6": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_6.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_6_base.txt"
+      ]
+    },
+    "design_13": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_13.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_13_base.txt"
+      ]
+    },
+    "design_14": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_14.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_14_base.txt"
+      ]
+    },
+    "design_17": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_17.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_17_base.txt"
+      ]
+    },
+    "design_19": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_19.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_19_base.txt"
+      ]
+    },
+    "design_21": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_21.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_21_base.txt"
+      ]
+    },
+    "design_24": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_24.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_24_base.txt"
+      ]
+    },
+    "design_202": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_202.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_202_base.txt"
+      ]
+    },
+    "design_204": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_204.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_204_base.txt"
+      ]
+    },
+    "design_205": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_205.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_205_base.txt"
+      ]
+    },
+    "design_208": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_208.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_208_base.txt"
+      ]
+    },
+    "design_210": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_210.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_210_base.txt"
+      ]
+    },
+    "design_230": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_230.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_230_base.txt"
+      ]
+    },
+    "design_231": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_231.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_231_base.txt"
+      ]
+    },
+    "design_301": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_301.v"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p04/hidden/design_301_base.txt"
+      ]
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_13.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_13.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_13_base.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_13_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_14.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_14.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_14_base.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_14_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_17.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_17.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_17_base.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_17_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_19.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_19.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_19_base.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_19_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_2.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_202.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_202.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_202_base.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_202_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_204.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_204.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_204_base.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_204_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_205.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_205.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_205_base.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_205_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_208.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_208.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_208_base.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_208_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_21.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_21.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_210.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_210.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_210_base.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_210_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_21_base.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_21_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_230.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_230.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_230_base.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_230_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_231.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_231.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_231_base.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_231_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_24.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_24.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_24_base.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_24_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_2_base.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_2_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_301.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_301.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_301_base.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_301_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_4.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_4.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_4_base.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_4_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_6.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_6.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/hidden/design_6_base.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p04/hidden/design_6_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/public/design_1.v": {
+      "group": "public",
+      "member": "dev/design_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/public/design_15.v": {
+      "group": "public",
+      "member": "dev/design_15.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/public/design_15_base.txt": {
+      "group": "public",
+      "member": "dev/design_15_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/public/design_18.v": {
+      "group": "public",
+      "member": "dev/design_18.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/public/design_18_base.txt": {
+      "group": "public",
+      "member": "dev/design_18_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/public/design_1_base.txt": {
+      "group": "public",
+      "member": "dev/design_1_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/public/design_20.v": {
+      "group": "public",
+      "member": "dev/design_20.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/public/design_201.v": {
+      "group": "public",
+      "member": "dev/design_201.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/public/design_201_base.txt": {
+      "group": "public",
+      "member": "dev/design_201_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/public/design_207.v": {
+      "group": "public",
+      "member": "dev/design_207.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/public/design_207_base.txt": {
+      "group": "public",
+      "member": "dev/design_207_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/public/design_20_base.txt": {
+      "group": "public",
+      "member": "dev/design_20_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/public/design_3.v": {
+      "group": "public",
+      "member": "dev/design_3.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/public/design_3_base.txt": {
+      "group": "public",
+      "member": "dev/design_3_base.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/public/design_9.v": {
+      "group": "public",
+      "member": "dev/design_9.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p04/public/design_9_base.txt": {
+      "group": "public",
+      "member": "dev/design_9_base.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p04/dev/design_1.v": {
+      "group": "public",
+      "member": "dev/design_1.v",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p04/dev/design_15.v": {
+      "group": "public",
+      "member": "dev/design_15.v",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p04/dev/design_15_base.txt": {
+      "group": "public",
+      "member": "dev/design_15_base.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p04/dev/design_18.v": {
+      "group": "public",
+      "member": "dev/design_18.v",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p04/dev/design_18_base.txt": {
+      "group": "public",
+      "member": "dev/design_18_base.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p04/dev/design_1_base.txt": {
+      "group": "public",
+      "member": "dev/design_1_base.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p04/dev/design_20.v": {
+      "group": "public",
+      "member": "dev/design_20.v",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p04/dev/design_201.v": {
+      "group": "public",
+      "member": "dev/design_201.v",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p04/dev/design_201_base.txt": {
+      "group": "public",
+      "member": "dev/design_201_base.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p04/dev/design_207.v": {
+      "group": "public",
+      "member": "dev/design_207.v",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p04/dev/design_207_base.txt": {
+      "group": "public",
+      "member": "dev/design_207_base.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p04/dev/design_20_base.txt": {
+      "group": "public",
+      "member": "dev/design_20_base.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p04/dev/design_3.v": {
+      "group": "public",
+      "member": "dev/design_3.v",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p04/dev/design_3_base.txt": {
+      "group": "public",
+      "member": "dev/design_3_base.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p04/dev/design_9.v": {
+      "group": "public",
+      "member": "dev/design_9.v",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p04/dev/design_9_base.txt": {
+      "group": "public",
+      "member": "dev/design_9_base.txt",
+      "executable": false
+    }
+  }
+}

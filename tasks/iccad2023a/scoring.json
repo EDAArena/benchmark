@@ -1,0 +1,70 @@
+{
+  "method": "points",
+  "unit": "已验证匹配率",
+  "rule": "逐例计算已验证匹配率的百分点差，10 例等权。等价于原题总积分差除以 1,000 后乘 100。",
+  "denominator": 1000,
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "case11",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "NP3"
+    },
+    {
+      "name": "case12",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "NP3"
+    },
+    {
+      "name": "case13",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "NP3"
+    },
+    {
+      "name": "case14",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "NP3"
+    },
+    {
+      "name": "case15",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "NP3"
+    },
+    {
+      "name": "case16",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "NP3"
+    },
+    {
+      "name": "case17",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "NP3"
+    },
+    {
+      "name": "case18",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "NP3"
+    },
+    {
+      "name": "case19",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "NP3"
+    },
+    {
+      "name": "case20",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "NP3"
+    }
+  ],
+  "reference": 259.4413552232317
+}

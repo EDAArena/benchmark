@@ -1,0 +1,541 @@
+task_id: iccad2026c
+name: SoC 布局规划
+name_en: SoC Floorplanning
+domain: placement
+task_family: soc_floorplanning
+source:
+  org: ICCAD
+  year: 2026
+  contest_task: Problem C (FloorSet Challenge)
+language:
+- c
+- cpp
+- python
+objective:
+  name: floorset_native_metrics
+  direction: minimize
+  unit: vector
+limits:
+  time_s: 43200
+  memory_gb: 250
+  threads: 48
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: floorplan.txt
+cases:
+- id: n021
+  input: work/bench/iccad2026c/cases/n021.json
+- id: n026
+  input: work/bench/iccad2026c/cases/n026.json
+- id: n031
+  input: work/bench/iccad2026c/cases/n031.json
+- id: n036
+  input: work/bench/iccad2026c/cases/n036.json
+- id: n041
+  input: work/bench/iccad2026c/cases/n041.json
+- id: n046
+  input: work/bench/iccad2026c/cases/n046.json
+- id: n051
+  input: work/bench/iccad2026c/cases/n051.json
+- id: n056
+  input: work/bench/iccad2026c/cases/n056.json
+- id: n061
+  input: work/bench/iccad2026c/cases/n061.json
+- id: n066
+  input: work/bench/iccad2026c/cases/n066.json
+- id: n071
+  input: work/bench/iccad2026c/cases/n071.json
+- id: n076
+  input: work/bench/iccad2026c/cases/n076.json
+- id: n081
+  input: work/bench/iccad2026c/cases/n081.json
+- id: n086
+  input: work/bench/iccad2026c/cases/n086.json
+- id: n091
+  input: work/bench/iccad2026c/cases/n091.json
+- id: n096
+  input: work/bench/iccad2026c/cases/n096.json
+- id: n101
+  input: work/bench/iccad2026c/cases/n101.json
+- id: n106
+  input: work/bench/iccad2026c/cases/n106.json
+- id: n111
+  input: work/bench/iccad2026c/cases/n111.json
+- id: n116
+  input: work/bench/iccad2026c/cases/n116.json
+- id: n022
+  input: work/bench/iccad2026c/cases/n022.json
+- id: n023
+  input: work/bench/iccad2026c/cases/n023.json
+- id: n024
+  input: work/bench/iccad2026c/cases/n024.json
+- id: n025
+  input: work/bench/iccad2026c/cases/n025.json
+- id: n027
+  input: work/bench/iccad2026c/cases/n027.json
+- id: n028
+  input: work/bench/iccad2026c/cases/n028.json
+- id: n029
+  input: work/bench/iccad2026c/cases/n029.json
+- id: n030
+  input: work/bench/iccad2026c/cases/n030.json
+- id: n032
+  input: work/bench/iccad2026c/cases/n032.json
+- id: n033
+  input: work/bench/iccad2026c/cases/n033.json
+- id: n034
+  input: work/bench/iccad2026c/cases/n034.json
+- id: n035
+  input: work/bench/iccad2026c/cases/n035.json
+- id: n037
+  input: work/bench/iccad2026c/cases/n037.json
+- id: n038
+  input: work/bench/iccad2026c/cases/n038.json
+- id: n039
+  input: work/bench/iccad2026c/cases/n039.json
+- id: n040
+  input: work/bench/iccad2026c/cases/n040.json
+- id: n042
+  input: work/bench/iccad2026c/cases/n042.json
+- id: n043
+  input: work/bench/iccad2026c/cases/n043.json
+- id: n044
+  input: work/bench/iccad2026c/cases/n044.json
+- id: n045
+  input: work/bench/iccad2026c/cases/n045.json
+- id: n047
+  input: work/bench/iccad2026c/cases/n047.json
+- id: n048
+  input: work/bench/iccad2026c/cases/n048.json
+- id: n049
+  input: work/bench/iccad2026c/cases/n049.json
+- id: n050
+  input: work/bench/iccad2026c/cases/n050.json
+- id: n052
+  input: work/bench/iccad2026c/cases/n052.json
+- id: n053
+  input: work/bench/iccad2026c/cases/n053.json
+- id: n054
+  input: work/bench/iccad2026c/cases/n054.json
+- id: n055
+  input: work/bench/iccad2026c/cases/n055.json
+- id: n057
+  input: work/bench/iccad2026c/cases/n057.json
+- id: n058
+  input: work/bench/iccad2026c/cases/n058.json
+- id: n059
+  input: work/bench/iccad2026c/cases/n059.json
+- id: n060
+  input: work/bench/iccad2026c/cases/n060.json
+- id: n062
+  input: work/bench/iccad2026c/cases/n062.json
+- id: n063
+  input: work/bench/iccad2026c/cases/n063.json
+- id: n064
+  input: work/bench/iccad2026c/cases/n064.json
+- id: n065
+  input: work/bench/iccad2026c/cases/n065.json
+- id: n067
+  input: work/bench/iccad2026c/cases/n067.json
+- id: n068
+  input: work/bench/iccad2026c/cases/n068.json
+- id: n069
+  input: work/bench/iccad2026c/cases/n069.json
+- id: n070
+  input: work/bench/iccad2026c/cases/n070.json
+- id: n072
+  input: work/bench/iccad2026c/cases/n072.json
+- id: n073
+  input: work/bench/iccad2026c/cases/n073.json
+- id: n074
+  input: work/bench/iccad2026c/cases/n074.json
+- id: n075
+  input: work/bench/iccad2026c/cases/n075.json
+- id: n077
+  input: work/bench/iccad2026c/cases/n077.json
+- id: n078
+  input: work/bench/iccad2026c/cases/n078.json
+- id: n079
+  input: work/bench/iccad2026c/cases/n079.json
+- id: n080
+  input: work/bench/iccad2026c/cases/n080.json
+- id: n082
+  input: work/bench/iccad2026c/cases/n082.json
+- id: n083
+  input: work/bench/iccad2026c/cases/n083.json
+- id: n084
+  input: work/bench/iccad2026c/cases/n084.json
+- id: n085
+  input: work/bench/iccad2026c/cases/n085.json
+- id: n087
+  input: work/bench/iccad2026c/cases/n087.json
+- id: n088
+  input: work/bench/iccad2026c/cases/n088.json
+- id: n089
+  input: work/bench/iccad2026c/cases/n089.json
+- id: n090
+  input: work/bench/iccad2026c/cases/n090.json
+- id: n092
+  input: work/bench/iccad2026c/cases/n092.json
+- id: n093
+  input: work/bench/iccad2026c/cases/n093.json
+- id: n094
+  input: work/bench/iccad2026c/cases/n094.json
+- id: n095
+  input: work/bench/iccad2026c/cases/n095.json
+- id: n097
+  input: work/bench/iccad2026c/cases/n097.json
+- id: n098
+  input: work/bench/iccad2026c/cases/n098.json
+- id: n099
+  input: work/bench/iccad2026c/cases/n099.json
+- id: n100
+  input: work/bench/iccad2026c/cases/n100.json
+- id: n102
+  input: work/bench/iccad2026c/cases/n102.json
+- id: n103
+  input: work/bench/iccad2026c/cases/n103.json
+- id: n104
+  input: work/bench/iccad2026c/cases/n104.json
+- id: n105
+  input: work/bench/iccad2026c/cases/n105.json
+- id: n107
+  input: work/bench/iccad2026c/cases/n107.json
+- id: n108
+  input: work/bench/iccad2026c/cases/n108.json
+- id: n109
+  input: work/bench/iccad2026c/cases/n109.json
+- id: n110
+  input: work/bench/iccad2026c/cases/n110.json
+- id: n112
+  input: work/bench/iccad2026c/cases/n112.json
+- id: n113
+  input: work/bench/iccad2026c/cases/n113.json
+- id: n114
+  input: work/bench/iccad2026c/cases/n114.json
+- id: n115
+  input: work/bench/iccad2026c/cases/n115.json
+- id: n117
+  input: work/bench/iccad2026c/cases/n117.json
+- id: n118
+  input: work/bench/iccad2026c/cases/n118.json
+- id: n119
+  input: work/bench/iccad2026c/cases/n119.json
+- id: n120
+  input: work/bench/iccad2026c/cases/n120.json
+dev_cases:
+- n021
+- n026
+- n031
+- n036
+- n041
+- n046
+- n051
+- n056
+- n061
+- n066
+- n071
+- n076
+- n081
+- n086
+- n091
+- n096
+- n101
+- n106
+- n111
+- n116
+held_cases:
+- n022
+- n023
+- n024
+- n025
+- n027
+- n028
+- n029
+- n030
+- n032
+- n033
+- n034
+- n035
+- n037
+- n038
+- n039
+- n040
+- n042
+- n043
+- n044
+- n045
+- n047
+- n048
+- n049
+- n050
+- n052
+- n053
+- n054
+- n055
+- n057
+- n058
+- n059
+- n060
+- n062
+- n063
+- n064
+- n065
+- n067
+- n068
+- n069
+- n070
+- n072
+- n073
+- n074
+- n075
+- n077
+- n078
+- n079
+- n080
+- n082
+- n083
+- n084
+- n085
+- n087
+- n088
+- n089
+- n090
+- n092
+- n093
+- n094
+- n095
+- n097
+- n098
+- n099
+- n100
+- n102
+- n103
+- n104
+- n105
+- n107
+- n108
+- n109
+- n110
+- n112
+- n113
+- n114
+- n115
+- n117
+- n118
+- n119
+- n120
+scoring:
+  adapter: adapters.iccad2026c
+  evaluator:
+    binary: work/bench/iccad2026c/iccad2026_evaluate.py
+    invocation:
+    - evaluate_solution
+  evaluator_redistributable: true
+  type: multi_objective
+  objectives:
+    hpwl:
+      direction: minimize
+      unit: length
+    bbox_area:
+      direction: minimize
+      unit: area
+    soft_violation_ratio:
+      direction: minimize
+      unit: ratio
+contest_protocol:
+  case_weights:
+    n022: 6.254700951936329
+    n023: 6.798259793203881
+    n024: 7.38905609893065
+    n025: 8.031194996067258
+    n027: 9.487735836358526
+    n028: 10.312258501325767
+    n029: 11.208435524800691
+    n030: 12.182493960703473
+    n032: 14.391916095149892
+    n033: 15.642631884188171
+    n034: 17.00203994009402
+    n035: 18.479586061009854
+    n037: 21.831051418620845
+    n038: 23.728258192205157
+    n039: 25.790339917193062
+    n040: 28.03162489452614
+    n042: 33.11545195869231
+    n043: 35.99331883562839
+    n044: 39.12128399815321
+    n045: 42.52108200006278
+    n047: 50.23272298708815
+    n048: 54.598150033144236
+    n049: 59.34295036739207
+    n050: 64.50009306485578
+    n052: 76.19785657297057
+    n053: 82.81975887399955
+    n054: 90.01713130052181
+    n055: 97.83998453682129
+    n057: 115.58428452718766
+    n058: 125.62902691361414
+    n059: 136.54669808981876
+    n060: 148.4131591025766
+    n062: 175.32943091211476
+    n063: 190.56626845863
+    n064: 207.1272488898345
+    n065: 225.12744558455273
+    n067: 265.9566520631553
+    n068: 289.0693621245522
+    n069: 314.1906602856942
+    n070: 341.4951009862697
+    n072: 403.4287934927351
+    n073: 438.4883893407173
+    n074: 476.59480604246716
+    n075: 518.012824668342
+    n077: 611.9598444198922
+    n078: 665.1416330443618
+    n079: 722.9451344610799
+    n080: 785.7719942274175
+    n082: 928.2799275187634
+    n083: 1008.9512123094174
+    n084: 1096.6331584284585
+    n085: 1191.9350207351467
+    n087: 1408.1048482046956
+    n088: 1530.4748616641584
+    n089: 1663.4793248332173
+    n090: 1808.0424144560632
+    n092: 2135.949733220415
+    n093: 2321.572414611057
+    n094: 2523.3264586975342
+    n095: 2742.6137462224133
+    n097: 3240.0153075683074
+    n098: 3521.585758306759
+    n099: 3827.6258214399063
+    n100: 4160.262005375057
+    n102: 4914.768840299134
+    n103: 5341.882154981886
+    n104: 5806.1133463149945
+    n105: 6310.688108089024
+    n107: 7455.197108838367
+    n108: 8103.083927575384
+    n109: 8807.274734492074
+    n110: 9572.66257416543
+    n112: 11308.764610839604
+    n113: 12291.542050603914
+    n114: 13359.726829661873
+    n115: 14520.741191656907
+    n117: 17154.228809290984
+    n118: 18645.000759232113
+    n119: 20265.326828535744
+    n120: 22026.465794806718
+  groups:
+    public_validation:
+    - n021
+    - n022
+    - n023
+    - n024
+    - n025
+    - n026
+    - n027
+    - n028
+    - n029
+    - n030
+    - n031
+    - n032
+    - n033
+    - n034
+    - n035
+    - n036
+    - n037
+    - n038
+    - n039
+    - n040
+    - n041
+    - n042
+    - n043
+    - n044
+    - n045
+    - n046
+    - n047
+    - n048
+    - n049
+    - n050
+    - n051
+    - n052
+    - n053
+    - n054
+    - n055
+    - n056
+    - n057
+    - n058
+    - n059
+    - n060
+    - n061
+    - n062
+    - n063
+    - n064
+    - n065
+    - n066
+    - n067
+    - n068
+    - n069
+    - n070
+    - n071
+    - n072
+    - n073
+    - n074
+    - n075
+    - n076
+    - n077
+    - n078
+    - n079
+    - n080
+    - n081
+    - n082
+    - n083
+    - n084
+    - n085
+    - n086
+    - n087
+    - n088
+    - n089
+    - n090
+    - n091
+    - n092
+    - n093
+    - n094
+    - n095
+    - n096
+    - n097
+    - n098
+    - n099
+    - n100
+    - n101
+    - n102
+    - n103
+    - n104
+    - n105
+    - n106
+    - n107
+    - n108
+    - n109
+    - n110
+    - n111
+    - n112
+    - n113
+    - n114
+    - n115
+    - n116
+    - n117
+    - n118
+    - n119
+    - n120
+    hidden: []
+  official_final_groups:
+  - hidden
+  official_final_count: 100
+  scoring_status: missing_official_hidden_suite
+  rule: Normalize weights proportional to exp(block_count / 12) over the 80 held-out validation designs. The original
+    contest used a separate 100-design final test suite.
+scoring_method: public_validation_subset
+timed_cost: iccad26c

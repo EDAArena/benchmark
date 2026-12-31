@@ -1,0 +1,81 @@
+#!/usr/bin/env bash
+# Development feedback for iwls2025_synth (IWLS 2025 AIG track).
+#   ./devscore <submission> [--case ex100..ex199]
+set -u
+LIMIT=43200
+unset CDPATH
+
+if [[ $# -ne 1 && ( $# -ne 3 || ${2:-} != --case ) ]]; then
+  echo "usage: devscore <submission> [--case ex100..ex199]" >&2
+  exit 2
+fi
+
+case_id="${3:-ex100}"
+if [[ ! $case_id =~ ^ex1[0-9][0-9]$ ]]; then
+  echo "Choose a case in the public suite, ex100 through ex199" >&2
+  exit 2
+fi
+
+submission="$1"
+if [[ -d "$submission" ]]; then
+  executable="$(cd "$submission" && pwd)/submit"
+else
+  executable="$(cd "$(dirname "$submission")" && pwd)/$(basename "$submission")"
+fi
+if [[ ! -x "$executable" ]]; then
+  echo "no executable submission at $executable" >&2
+  exit 2
+fi
+
+here="$(cd "$(dirname "$0")" && pwd)"
+dev="${DEVTOOL_DEV:-/devtask}"
+truth="$dev/$case_id.truth"
+if [[ ! -r "$truth" ]]; then
+  echo "JUDGE_ERROR  truth table not staged for $case_id" >&2
+  exit 2
+fi
+client="${EDA_FEEDBACK_CLIENT:-/feedback-client/client.py}"
+
+run=$(mktemp -d) || exit 2
+if [[ "$run" != /* ]]; then
+  run="$PWD/$run"
+fi
+trap 'rm -rf "$run"' EXIT
+(cd -- "$(dirname -- "$executable")" && LC_ALL=C timeout --verbose --signal=KILL "${LIMIT}s" \
+  bash -c 'log="$1"; shift; exec "$@" > "$log" 2>&1' bash \
+  "$run/sub.log" "$executable" "$truth" "$run/mapped.aig") 2>"$run/timeout.log"
+status=$?
+if grep -q '^timeout: sending signal ' "$run/timeout.log"; then
+  echo "TIMEOUT: solver exceeded $LIMIT seconds, the case fails."
+  exit 1
+fi
+if [[ $status -ne 0 ]]; then
+  printf 'CRASH\n  exit %s\n' "$status"
+  tail -5 "$run/sub.log" | sed 's/^/    /'
+  exit 1
+fi
+
+echo "=== development case $case_id ==="
+if [[ -f "$client" ]]; then
+  mkdir "$run/out" || exit 2
+  if [[ -L "$run/mapped.aig" || ( -e "$run/mapped.aig" && ! -f "$run/mapped.aig" ) ]]; then
+    echo "INVALID  mapped.aig must be a regular file"
+    exit 1
+  fi
+  if [[ -f "$run/mapped.aig" ]]; then
+    mv "$run/mapped.aig" "$run/out/" || exit 2
+  fi
+  python3 "$client" --case "$case_id" --output-dir "$run/out" > "$run/result.json" || exit 2
+  python3 - "$run/result.json" <<'PY'
+import json
+import sys
+with open(sys.argv[1]) as source:
+    result = json.load(source)
+print(json.dumps(result, indent=2))
+status = result["status"]
+raise SystemExit(0 if status == "VALID" else 1 if status in ("INVALID", "NO_OUTPUT") else 2)
+PY
+else
+  echo 'Development feedback is unavailable' >&2
+  exit 2
+fi

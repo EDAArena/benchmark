@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "task_id": "cpipc2025_p03",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/cpipc2025_p03/v1/public",
+      "manifest_sha256": "e2497362678f322b5d01b0de826cf15c97954a82d941be4ec73ba321dee811b7",
+      "members": 14,
+      "uncompressed_bytes": 8428955146,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 1055717315,
+        "sha256": "28339d989f7decf757dbd9c9355fe48f738afae61d2a4ee70cedb197af1073fd"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/cpipc2025_p03/v1/hidden",
+      "manifest_sha256": "ad816fc98a5bf1854600786abb19e9bd804f4ab8a8b8d0b288a139530b26fb7d",
+      "members": 4,
+      "uncompressed_bytes": 2365175736,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 273072763,
+        "sha256": "a8b8fa022f297473bc2506aca50d34844cf36a9a43bd771925ae135269ccd350"
+      }
+    },
+    "judge": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/cpipc2025_p03/v1/judge",
+      "manifest_sha256": "a99728935630b5aaf3dabd3eb1126df8dac8ac625491f3671dbffecd43a88c26",
+      "members": 3,
+      "uncompressed_bytes": 3573178858,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 454641720,
+        "sha256": "cea2aff4ee1e20ecc668028b4a728c8ecabdfecd305dee84488a146c677e402f"
+      }
+    }
+  },
+  "public": [
+    "small_q1",
+    "small_q2",
+    "small_q3",
+    "large_q1",
+    "large_q2",
+    "large_q3"
+  ],
+  "hidden": [
+    "hidden_q1",
+    "hidden_q2",
+    "hidden_q3"
+  ],
+  "scored_cases": [
+    "hidden_q1",
+    "hidden_q2",
+    "hidden_q3"
+  ],
+  "case_assets": {
+    "small_q1": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p03/public/small/layout.txt",
+        "contest-assets/work/bench/cpipc2025_p03/public/small/rule_q1.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p03/public/small/answer_q1.txt"
+      ]
+    },
+    "small_q2": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p03/public/small/layout.txt",
+        "contest-assets/work/bench/cpipc2025_p03/public/small/rule_q2.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p03/public/small/answer_q2.txt"
+      ]
+    },
+    "small_q3": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p03/public/small/layout.txt",
+        "contest-assets/work/bench/cpipc2025_p03/public/small/rule_q3.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p03/public/small/answer_q3.txt"
+      ]
+    },
+    "large_q1": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p03/public/large/layout.txt",
+        "contest-assets/work/bench/cpipc2025_p03/public/large/rule_q1.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p03/public/large/answer_q1.txt"
+      ]
+    },
+    "large_q2": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p03/public/large/layout.txt",
+        "contest-assets/work/bench/cpipc2025_p03/public/large/rule_q2.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p03/public/large/answer_q2.txt"
+      ]
+    },
+    "large_q3": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p03/public/large/layout.txt",
+        "contest-assets/work/bench/cpipc2025_p03/public/large/rule_q3.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p03/public/large/answer_q3.txt"
+      ]
+    },
+    "hidden_q1": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p03/hidden/layout.txt",
+        "contest-assets/work/bench/cpipc2025_p03/hidden/rule_q1.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p03/hidden/answer_q1.txt"
+      ]
+    },
+    "hidden_q2": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p03/hidden/layout.txt",
+        "contest-assets/work/bench/cpipc2025_p03/hidden/rule_q2.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p03/hidden/answer_q2.txt"
+      ]
+    },
+    "hidden_q3": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2025_p03/hidden/layout.txt",
+        "contest-assets/work/bench/cpipc2025_p03/hidden/rule_q3.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2025_p03/hidden/answer_q3.txt"
+      ]
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/cpipc2025_p03/hidden/answer_q1.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p03/hidden/answer_q1.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/hidden/answer_q2.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p03/hidden/answer_q2.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/hidden/answer_q3.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2025_p03/hidden/answer_q3.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/hidden/layout.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p03/hidden/layout.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/hidden/rule_q1.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p03/hidden/rule_q1.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/hidden/rule_q2.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p03/hidden/rule_q2.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/hidden/rule_q3.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2025_p03/hidden/rule_q3.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/public/large/answer_q1.txt": {
+      "group": "public",
+      "member": "dev/large/answer_q1.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/public/large/answer_q2.txt": {
+      "group": "public",
+      "member": "dev/large/answer_q2.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/public/large/answer_q3.txt": {
+      "group": "public",
+      "member": "dev/large/answer_q3.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/public/large/layout.txt": {
+      "group": "public",
+      "member": "dev/large/layout.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/public/large/rule_q1.txt": {
+      "group": "public",
+      "member": "dev/large/rule_q1.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/public/large/rule_q2.txt": {
+      "group": "public",
+      "member": "dev/large/rule_q2.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/public/large/rule_q3.txt": {
+      "group": "public",
+      "member": "dev/large/rule_q3.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/public/small/answer_q1.txt": {
+      "group": "public",
+      "member": "dev/small/answer_q1.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/public/small/answer_q2.txt": {
+      "group": "public",
+      "member": "dev/small/answer_q2.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/public/small/answer_q3.txt": {
+      "group": "public",
+      "member": "dev/small/answer_q3.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/public/small/layout.txt": {
+      "group": "public",
+      "member": "dev/small/layout.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/public/small/rule_q1.txt": {
+      "group": "public",
+      "member": "dev/small/rule_q1.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/public/small/rule_q2.txt": {
+      "group": "public",
+      "member": "dev/small/rule_q2.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2025_p03/public/small/rule_q3.txt": {
+      "group": "public",
+      "member": "dev/small/rule_q3.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p03/dev/large/answer_q1.txt": {
+      "group": "public",
+      "member": "dev/large/answer_q1.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p03/dev/large/answer_q2.txt": {
+      "group": "public",
+      "member": "dev/large/answer_q2.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p03/dev/large/answer_q3.txt": {
+      "group": "public",
+      "member": "dev/large/answer_q3.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p03/dev/large/layout.txt": {
+      "group": "public",
+      "member": "dev/large/layout.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p03/dev/large/rule_q1.txt": {
+      "group": "public",
+      "member": "dev/large/rule_q1.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p03/dev/large/rule_q2.txt": {
+      "group": "public",
+      "member": "dev/large/rule_q2.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p03/dev/large/rule_q3.txt": {
+      "group": "public",
+      "member": "dev/large/rule_q3.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p03/dev/small/answer_q1.txt": {
+      "group": "public",
+      "member": "dev/small/answer_q1.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p03/dev/small/answer_q2.txt": {
+      "group": "public",
+      "member": "dev/small/answer_q2.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p03/dev/small/answer_q3.txt": {
+      "group": "public",
+      "member": "dev/small/answer_q3.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p03/dev/small/layout.txt": {
+      "group": "public",
+      "member": "dev/small/layout.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p03/dev/small/rule_q1.txt": {
+      "group": "public",
+      "member": "dev/small/rule_q1.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p03/dev/small/rule_q2.txt": {
+      "group": "public",
+      "member": "dev/small/rule_q2.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2025_p03/dev/small/rule_q3.txt": {
+      "group": "public",
+      "member": "dev/small/rule_q3.txt",
+      "executable": false
+    }
+  }
+}

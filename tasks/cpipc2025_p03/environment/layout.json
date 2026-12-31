@@ -1,0 +1,436 @@
+{
+  "solver": {
+    "small_q1": {
+      "files": {
+        "layout.txt": "contest-assets/work/bench/cpipc2025_p03/public/small/layout.txt",
+        "rule_q1.txt": "contest-assets/work/bench/cpipc2025_p03/public/small/rule_q1.txt"
+      },
+      "arguments": {
+        "input": "/in/layout.txt",
+        "input_rule": "/in/rule_q1.txt"
+      }
+    },
+    "small_q2": {
+      "files": {
+        "layout.txt": "contest-assets/work/bench/cpipc2025_p03/public/small/layout.txt",
+        "rule_q2.txt": "contest-assets/work/bench/cpipc2025_p03/public/small/rule_q2.txt"
+      },
+      "arguments": {
+        "input": "/in/layout.txt",
+        "input_rule": "/in/rule_q2.txt"
+      }
+    },
+    "small_q3": {
+      "files": {
+        "layout.txt": "contest-assets/work/bench/cpipc2025_p03/public/small/layout.txt",
+        "rule_q3.txt": "contest-assets/work/bench/cpipc2025_p03/public/small/rule_q3.txt"
+      },
+      "arguments": {
+        "input": "/in/layout.txt",
+        "input_rule": "/in/rule_q3.txt"
+      }
+    },
+    "hidden_q1": {
+      "files": {
+        "layout.txt": "contest-assets/work/bench/cpipc2025_p03/hidden/layout.txt",
+        "rule_q1.txt": "contest-assets/work/bench/cpipc2025_p03/hidden/rule_q1.txt"
+      },
+      "arguments": {
+        "input": "/in/layout.txt",
+        "input_rule": "/in/rule_q1.txt"
+      }
+    },
+    "hidden_q2": {
+      "files": {
+        "layout.txt": "contest-assets/work/bench/cpipc2025_p03/hidden/layout.txt",
+        "rule_q2.txt": "contest-assets/work/bench/cpipc2025_p03/hidden/rule_q2.txt"
+      },
+      "arguments": {
+        "input": "/in/layout.txt",
+        "input_rule": "/in/rule_q2.txt"
+      }
+    },
+    "hidden_q3": {
+      "files": {
+        "layout.txt": "contest-assets/work/bench/cpipc2025_p03/hidden/layout.txt",
+        "rule_q3.txt": "contest-assets/work/bench/cpipc2025_p03/hidden/rule_q3.txt"
+      },
+      "arguments": {
+        "input": "/in/layout.txt",
+        "input_rule": "/in/rule_q3.txt"
+      }
+    },
+    "large_q1": {
+      "files": {
+        "layout.txt": "contest-assets/work/bench/cpipc2025_p03/public/large/layout.txt",
+        "rule_q1.txt": "contest-assets/work/bench/cpipc2025_p03/public/large/rule_q1.txt"
+      },
+      "arguments": {
+        "input": "/in/layout.txt",
+        "input_rule": "/in/rule_q1.txt"
+      }
+    },
+    "large_q2": {
+      "files": {
+        "layout.txt": "contest-assets/work/bench/cpipc2025_p03/public/large/layout.txt",
+        "rule_q2.txt": "contest-assets/work/bench/cpipc2025_p03/public/large/rule_q2.txt"
+      },
+      "arguments": {
+        "input": "/in/layout.txt",
+        "input_rule": "/in/rule_q2.txt"
+      }
+    },
+    "large_q3": {
+      "files": {
+        "layout.txt": "contest-assets/work/bench/cpipc2025_p03/public/large/layout.txt",
+        "rule_q3.txt": "contest-assets/work/bench/cpipc2025_p03/public/large/rule_q3.txt"
+      },
+      "arguments": {
+        "input": "/in/layout.txt",
+        "input_rule": "/in/rule_q3.txt"
+      }
+    }
+  },
+  "anonymous": false,
+  "corrections": {},
+  "feedback": [
+    "contest-assets/work/bench/cpipc2025_p03/public/large/answer_q1.txt",
+    "contest-assets/work/bench/cpipc2025_p03/public/large/answer_q2.txt",
+    "contest-assets/work/bench/cpipc2025_p03/public/large/answer_q3.txt",
+    "contest-assets/work/bench/cpipc2025_p03/public/large/layout.txt",
+    "contest-assets/work/bench/cpipc2025_p03/public/large/rule_q1.txt",
+    "contest-assets/work/bench/cpipc2025_p03/public/large/rule_q2.txt",
+    "contest-assets/work/bench/cpipc2025_p03/public/large/rule_q3.txt",
+    "contest-assets/work/bench/cpipc2025_p03/public/small/answer_q1.txt",
+    "contest-assets/work/bench/cpipc2025_p03/public/small/answer_q2.txt",
+    "contest-assets/work/bench/cpipc2025_p03/public/small/answer_q3.txt",
+    "contest-assets/work/bench/cpipc2025_p03/public/small/layout.txt",
+    "contest-assets/work/bench/cpipc2025_p03/public/small/rule_q1.txt",
+    "contest-assets/work/bench/cpipc2025_p03/public/small/rule_q2.txt",
+    "contest-assets/work/bench/cpipc2025_p03/public/small/rule_q3.txt"
+  ],
+  "roles": {
+    "agent": {
+      "dev-feedback": {
+        "directory_mode": 493
+      },
+      "dev-feedback/dev": {
+        "link": "/devtask"
+      },
+      "dev-feedback/devscore": {
+        "sha256": "d069aa3761d5b20db52c451eec74bcfbdb8e101f3d7f25bc507b7c317dab9a3a",
+        "mode": 493,
+        "source": "tasks/cpipc2025_p03/devscore"
+      },
+      "dev-feedback/solver_processes.py": {
+        "sha256": "c7617d57d0726784e92056f1effcd6b02718af6a70b2cd1562cf70ab14d78596",
+        "mode": 420,
+        "source": "runtime/solver_processes.py"
+      },
+      "devjudge": {
+        "directory_mode": 493
+      },
+      "devjudge/judge.py": {
+        "sha256": "0c54db6066b2abf879a19c9a6b3103a18340df5e983dca7b4d5b207d6b29596d",
+        "mode": 420,
+        "source": "tasks/cpipc2025_p03/environment/devjudge/judge.py"
+      },
+      "devtask": {
+        "directory_mode": 493
+      },
+      "devtask/large": {
+        "directory_mode": 493
+      },
+      "devtask/large/answer_q1.txt": {
+        "link": "/case-development/dev/large/answer_q1.txt"
+      },
+      "devtask/large/answer_q2.txt": {
+        "link": "/case-development/dev/large/answer_q2.txt"
+      },
+      "devtask/large/answer_q3.txt": {
+        "link": "/case-development/dev/large/answer_q3.txt"
+      },
+      "devtask/large/layout.txt": {
+        "link": "/case-development/dev/large/layout.txt"
+      },
+      "devtask/large/rule_q1.txt": {
+        "link": "/case-development/dev/large/rule_q1.txt"
+      },
+      "devtask/large/rule_q2.txt": {
+        "link": "/case-development/dev/large/rule_q2.txt"
+      },
+      "devtask/large/rule_q3.txt": {
+        "link": "/case-development/dev/large/rule_q3.txt"
+      },
+      "devtask/small": {
+        "directory_mode": 493
+      },
+      "devtask/small/answer_q1.txt": {
+        "link": "/case-development/dev/small/answer_q1.txt"
+      },
+      "devtask/small/answer_q2.txt": {
+        "link": "/case-development/dev/small/answer_q2.txt"
+      },
+      "devtask/small/answer_q3.txt": {
+        "link": "/case-development/dev/small/answer_q3.txt"
+      },
+      "devtask/small/layout.txt": {
+        "link": "/case-development/dev/small/layout.txt"
+      },
+      "devtask/small/rule_q1.txt": {
+        "link": "/case-development/dev/small/rule_q1.txt"
+      },
+      "devtask/small/rule_q2.txt": {
+        "link": "/case-development/dev/small/rule_q2.txt"
+      },
+      "devtask/small/rule_q3.txt": {
+        "link": "/case-development/dev/small/rule_q3.txt"
+      },
+      "devtool": {
+        "directory_mode": 493
+      },
+      "devtool/AnswerChecker": {
+        "sha256": "12ca64d49a8c3e6b51fc6beae35c1fb5956fa86816d87da39b9d5232fadfd116",
+        "mode": 493
+      },
+      "devtool/checker": {
+        "sha256": "9ab80cb8ee1e78fd85001347c9c02a2175411d6b49428562bfe942c264287be8",
+        "mode": 493
+      },
+      "devtool/libQt5Concurrent.so.5": {
+        "sha256": "ab556df3ebd999fbd0d9e8bfe2fd26c744884f54ad79e85f1f60d9907a3cbb71",
+        "mode": 420
+      },
+      "devtool/libQt5Core.so.5": {
+        "sha256": "9b0056d275ac2e48a0f711572ecb327dc7130e2be7d29c34370e3e5f9e43ee64",
+        "mode": 420
+      },
+      "devtool/libgcc_s.so.1": {
+        "sha256": "42e5346b993febf1ff4725606ea7c9b7636ab734abb7111ad5b14c4bb3ddf66b",
+        "mode": 420
+      },
+      "devtool/libicudata.so.56": {
+        "sha256": "8c5174124fb1e97dc7c170822c9115a33bed9769ed10f7a67c4afa55ba0d7e6d",
+        "mode": 420
+      },
+      "devtool/libicui18n.so.56": {
+        "sha256": "3af4f085d7ee6b8412e2f216145437b7cf6febd031a03263ff484e4ba61726e7",
+        "mode": 420
+      },
+      "devtool/libicuuc.so.56": {
+        "sha256": "922d2a18c2ba90a81bf83f9cf016ba6c472a48b7b03aa78699cb40a6ebfa304c",
+        "mode": 420
+      },
+      "devtool/libstdc++.so.6": {
+        "sha256": "885b8f7fca793426c0b1eb4d4d00a989724a44aa38c1f764af9a77615277c407",
+        "mode": 420
+      },
+      "feedback-client": {
+        "directory_mode": 493
+      },
+      "feedback-client/client.py": {
+        "sha256": "2bd901fca79dd051aadd522e03262d54a289fd1f93a59076aed7054830fdd8bd",
+        "mode": 420,
+        "source": "runtime/feedback-client/client.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files": {
+        "directory_mode": 493
+      },
+      "smoke-client": {
+        "directory_mode": 493
+      },
+      "smoke-client/client.py": {
+        "sha256": "e7f37da0495734764fdb421941e35af32e9cbf8d45978ff4de252b3874df4d90",
+        "mode": 420,
+        "source": "runtime/smoke-client/client.py"
+      }
+    },
+    "solver": {
+      "measure": {
+        "directory_mode": 493
+      },
+      "measure/solver_processes.py": {
+        "sha256": "c7617d57d0726784e92056f1effcd6b02718af6a70b2cd1562cf70ab14d78596",
+        "mode": 420,
+        "source": "runtime/solver_processes.py"
+      }
+    },
+    "judge": {
+      "eda-blackbox.py": {
+        "sha256": "02f6684149dd19bd1156d18e51491464a367cbf607d481e812b9047317f807c0",
+        "mode": 420,
+        "source": "runtime/judge.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/__init__.py": {
+        "sha256": "2cde8589ab89cd9e18a38a1df18c3f94407c3ddde107215f7d2c44332b30135c",
+        "mode": 420,
+        "source": "runtime/adapters/__init__.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/cpipc2025_p03.py": {
+        "sha256": "fefb50a016dd65cdd959a829cea61d603b71f2b2ac3e4697878f9e7aecaa24a3",
+        "mode": 420,
+        "source": "tasks/cpipc2025_p03/judge/cpipc2025_p03.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/evaluation": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/cpipc2025_p03": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/cpipc2025_p03/judge.py": {
+        "sha256": "0c54db6066b2abf879a19c9a6b3103a18340df5e983dca7b4d5b207d6b29596d",
+        "mode": 420,
+        "source": "tasks/cpipc2025_p03/judge/judge.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/runner.py": {
+        "sha256": "49601f9e3c5e8dfec9d585687be007aeb255d54ad5164d78e45f2eb8aa249860",
+        "mode": 420,
+        "source": "runtime/inputs.py"
+      },
+      "opt/eda-benchmark/evidence/work": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/hidden": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/hidden/answer_q1.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/hidden/answer_q1.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/hidden/answer_q2.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/hidden/answer_q2.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/hidden/answer_q3.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/hidden/answer_q3.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/hidden/layout.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/hidden/layout.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/hidden/rule_q1.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/hidden/rule_q1.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/hidden/rule_q2.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/hidden/rule_q2.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/hidden/rule_q3.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/hidden/rule_q3.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/judge": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/judge/AnswerChecker": {
+        "sha256": "12ca64d49a8c3e6b51fc6beae35c1fb5956fa86816d87da39b9d5232fadfd116",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/judge/checker": {
+        "sha256": "9ab80cb8ee1e78fd85001347c9c02a2175411d6b49428562bfe942c264287be8",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/judge/libQt5Concurrent.so.5": {
+        "sha256": "ab556df3ebd999fbd0d9e8bfe2fd26c744884f54ad79e85f1f60d9907a3cbb71",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/judge/libQt5Core.so.5": {
+        "sha256": "9b0056d275ac2e48a0f711572ecb327dc7130e2be7d29c34370e3e5f9e43ee64",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/judge/libgcc_s.so.1": {
+        "sha256": "42e5346b993febf1ff4725606ea7c9b7636ab734abb7111ad5b14c4bb3ddf66b",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/judge/libicudata.so.56": {
+        "sha256": "8c5174124fb1e97dc7c170822c9115a33bed9769ed10f7a67c4afa55ba0d7e6d",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/judge/libicui18n.so.56": {
+        "sha256": "3af4f085d7ee6b8412e2f216145437b7cf6febd031a03263ff484e4ba61726e7",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/judge/libicuuc.so.56": {
+        "sha256": "922d2a18c2ba90a81bf83f9cf016ba6c472a48b7b03aa78699cb40a6ebfa304c",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/judge/libstdc++.so.6": {
+        "sha256": "885b8f7fca793426c0b1eb4d4d00a989724a44aa38c1f764af9a77615277c407",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/public": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/public/large": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/public/large/answer_q1.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/public/large/answer_q1.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/public/large/answer_q2.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/public/large/answer_q2.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/public/large/answer_q3.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/public/large/answer_q3.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/public/large/layout.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/public/large/layout.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/public/large/rule_q1.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/public/large/rule_q1.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/public/large/rule_q2.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/public/large/rule_q2.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/public/large/rule_q3.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/public/large/rule_q3.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/public/small": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/public/small/answer_q1.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/public/small/answer_q1.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/public/small/answer_q2.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/public/small/answer_q2.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/public/small/answer_q3.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/public/small/answer_q3.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/public/small/layout.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/public/small/layout.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/public/small/rule_q1.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/public/small/rule_q1.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/public/small/rule_q2.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/public/small/rule_q2.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p03/public/small/rule_q3.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p03/public/small/rule_q3.txt"
+      }
+    }
+  }
+}

@@ -1,0 +1,82 @@
+#!/usr/bin/env bash
+# The solver sees development inputs. A narrow artifact-only bridge invokes
+# the trusted adapter with its canonical development case and complete tools.
+set -u
+# With `CDPATH` set in the caller's shell, `cd` prints the directory it went to
+# and a path read from it came out twice.
+unset CDPATH
+if [ $# -lt 1 ] || [ $# -gt 2 ]; then
+  echo "usage: devscore <submission> [des|ac97_top|aes|aes_cipher_top|ariane|pci_bridge32]" >&2; exit 2
+fi
+sub="$1"
+if [ -d "$sub" ]; then exe="$(cd -- "$sub" && pwd)/submit"
+else exe="$(cd -- "$(dirname -- "$sub")" && pwd)/$(basename -- "$sub")"; fi
+[ -x "$exe" ] || { echo "no executable submission at: $exe" >&2; exit 2; }
+CLIENT="${EDA_FEEDBACK_CLIENT:-/feedback-client/client.py}"
+[ -r "$CLIENT" ] || { echo "INFRA_ERROR: development feedback service is not mounted" >&2; exit 2; }
+DESIGN="${2:-des}"
+case "$DESIGN" in des|ac97_top|aes|aes_cipher_top|ariane|pci_bridge32) ;; *) echo "not a development case: $DESIGN" >&2; exit 2;; esac
+DEV="${DEVTOOL_DEV:-/devtask}"
+[[ $DEV = /* ]] || DEV="$PWD/$DEV"
+[ -d "$DEV/$DESIGN" ] || { echo "INFRA_ERROR: development input missing" >&2; exit 2; }
+for file in "$DEV/$DESIGN/$DESIGN.def" "$DEV/$DESIGN/$DESIGN.sdc"; do
+  [ -r "$file" ] || { echo "INFRA_ERROR: development input missing: $file" >&2; exit 2; }
+done
+run=$(mktemp -d) || exit 2
+# The solver is given absolute paths whatever `TMPDIR` the caller set.
+[[ $run == /* ]] || run="$PWD/$run"
+cleanup() {
+  # An output directory the solver left without write or search permission is removed as any other.
+  if [[ -d "$run/out" && ! -L "$run/out" ]]; then chmod u+rwx -- "$run/out" 2>/dev/null; fi
+  rm -rf -- "$run"
+}
+trap cleanup EXIT
+mkdir -p "$run/out"
+# The organiser's rule (Q&A 90): a program killed at the time limit has the output it wrote evaluated.
+LIMIT=7200
+started=$(date +%s)
+timeout --kill-after=5s "${LIMIT}s" "$exe" "$DEV/$DESIGN" 1.0 1.0 1.0 "$run/out/sol.def" >"$run/sub.log" 2>&1
+rc=$?
+# 124: `timeout` ended the program at the limit. 137 once the limit's time has gone by: the program withstood the
+# first signal and was killed five seconds later, as the final evaluation kills it. 137 before then is a death of
+# the program's own, and fails the case.
+if [ "$rc" -eq 124 ] || { [ "$rc" -eq 137 ] && [ $(( $(date +%s) - started )) -ge $((LIMIT + 3)) ]; }; then
+  echo "KILLED AT THE TIME LIMIT ($LIMIT s): the output written by then is evaluated" >&2
+elif [ "$rc" -ne 0 ]; then
+  echo "submission FAILED (exit $rc):"; tail -8 "$run/sub.log"; exit 1
+fi
+entry="$run/out/sol.def"
+# As the sealed delivery answers: a link at the entry (to something or to
+# nothing), a special file, an unreadable file or a directory that cannot be
+# searched are the submission's refusal; an absent entry is no output.
+if [[ -L "$entry" || ( -d "$run/out" && ! -x "$run/out" ) ||
+      ( -e "$entry" && ( ! -f "$entry" || ! -r "$entry" ) ) ]]; then
+  echo "INVALID: sol.def must be a readable regular file"
+  exit 1
+fi
+if [[ ! -e "$entry" ]]; then echo "NO OUTPUT: sol.def"; exit 1; fi
+# Submit only the artifact named by the task, including an empty file.
+# A hard link needs no write permission on the output directory, which the solver may have made read-only.
+mkdir "$run/feedback" && { ln -- "$entry" "$run/feedback/sol.def" || cp -- "$entry" "$run/feedback/sol.def"; } || {
+  echo "INFRA_ERROR: could not prepare development output" >&2
+  exit 2
+}
+echo "=== development design: $DESIGN ==="
+# The verdict is waited for as long as the evaluation takes: the organiser
+# states no limit on the evaluation.
+python3 "$CLIENT" --case "$DESIGN" --output-dir "$run/feedback" >"$run/feedback.json"
+rc=$?
+if [ "$rc" -ne 0 ]; then
+  echo "INFRA_ERROR: no development verdict (client exit $rc)" >&2
+  [ ! -s "$run/feedback.json" ] || cat "$run/feedback.json"
+  exit 2
+fi
+python3 - "$run/feedback.json" <<'PY'
+import json, sys
+r = json.load(open(sys.argv[1]))
+print(json.dumps(r, indent=2, ensure_ascii=False))
+print("Read all three raw metrics; higher relative improvement is better.")
+s = r.get("status")
+sys.exit(0 if s in ("VALID", "SCORED") and r.get("legal") is not False
+         else 1 if s in ("INVALID", "NO_OUTPUT", "CRASH", "TIMEOUT") else 2)
+PY

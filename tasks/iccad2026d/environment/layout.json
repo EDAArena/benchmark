@@ -1,0 +1,702 @@
+{
+  "solver": {
+    "testcase0": {
+      "files": {
+        "testcase0/FF_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/testcase0/FF_delay.rpt",
+        "testcase0/SS_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/testcase0/SS_delay.rpt",
+        "testcase0/clk_tree.structure": "contest-assets/work/bench/iccad2026d/released_0904/testcase0/clk_tree.structure"
+      },
+      "links": {
+        "testcase0/buf.lib": "/opt/eda-solver-files/buf.lib"
+      },
+      "arguments": {
+        "input": "/in/testcase0"
+      }
+    },
+    "testcase1": {
+      "files": {
+        "testcase1/FF_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/testcase1/FF_delay.rpt",
+        "testcase1/SS_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/testcase1/SS_delay.rpt",
+        "testcase1/clk_tree.structure": "contest-assets/work/bench/iccad2026d/released_0904/testcase1/clk_tree.structure"
+      },
+      "links": {
+        "testcase1/buf.lib": "/opt/eda-solver-files/buf.lib"
+      },
+      "arguments": {
+        "input": "/in/testcase1"
+      }
+    },
+    "testcase2": {
+      "files": {
+        "testcase2/FF_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/testcase2/FF_delay.rpt",
+        "testcase2/SS_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/testcase2/SS_delay.rpt",
+        "testcase2/clk_tree.structure": "contest-assets/work/bench/iccad2026d/released_0904/testcase2/clk_tree.structure"
+      },
+      "links": {
+        "testcase2/buf.lib": "/opt/eda-solver-files/buf.lib"
+      },
+      "arguments": {
+        "input": "/in/testcase2"
+      }
+    },
+    "testcase3": {
+      "files": {
+        "testcase3/FF_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/testcase3/FF_delay.rpt",
+        "testcase3/SS_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/testcase3/SS_delay.rpt",
+        "testcase3/clk_tree.structure": "contest-assets/work/bench/iccad2026d/released_0904/testcase3/clk_tree.structure"
+      },
+      "links": {
+        "testcase3/buf.lib": "/opt/eda-solver-files/buf.lib"
+      },
+      "arguments": {
+        "input": "/in/testcase3"
+      }
+    },
+    "testcase4": {
+      "files": {
+        "testcase4/FF_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/testcase4/FF_delay.rpt",
+        "testcase4/SS_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/testcase4/SS_delay.rpt",
+        "testcase4/clk_tree.structure": "contest-assets/work/bench/iccad2026d/released_0904/testcase4/clk_tree.structure"
+      },
+      "links": {
+        "testcase4/buf.lib": "/opt/eda-solver-files/buf.lib"
+      },
+      "arguments": {
+        "input": "/in/testcase4"
+      }
+    },
+    "benchmark3": {
+      "files": {
+        "benchmark3/FF_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/benchmark3/FF_delay.rpt",
+        "benchmark3/SS_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/benchmark3/SS_delay.rpt",
+        "benchmark3/clk_tree.structure": "contest-assets/work/bench/iccad2026d/released_0904/benchmark3/clk_tree.structure"
+      },
+      "links": {
+        "benchmark3/buf.lib": "/opt/eda-solver-files/buf.lib"
+      },
+      "arguments": {
+        "input": "/in/benchmark3"
+      }
+    },
+    "benchmark7": {
+      "files": {
+        "benchmark7/FF_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/benchmark7/FF_delay.rpt",
+        "benchmark7/SS_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/benchmark7/SS_delay.rpt",
+        "benchmark7/clk_tree.structure": "contest-assets/work/bench/iccad2026d/released_0904/benchmark7/clk_tree.structure"
+      },
+      "links": {
+        "benchmark7/buf.lib": "/opt/eda-solver-files/buf.lib"
+      },
+      "arguments": {
+        "input": "/in/benchmark7"
+      }
+    },
+    "benchmark13": {
+      "files": {
+        "benchmark13/FF_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/benchmark13/FF_delay.rpt",
+        "benchmark13/SS_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/benchmark13/SS_delay.rpt",
+        "benchmark13/clk_tree.structure": "contest-assets/work/bench/iccad2026d/released_0904/benchmark13/clk_tree.structure"
+      },
+      "links": {
+        "benchmark13/buf.lib": "/opt/eda-solver-files/buf.lib"
+      },
+      "arguments": {
+        "input": "/in/benchmark13"
+      }
+    },
+    "benchmark16": {
+      "files": {
+        "benchmark16/FF_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/benchmark16/FF_delay.rpt",
+        "benchmark16/SS_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/benchmark16/SS_delay.rpt",
+        "benchmark16/clk_tree.structure": "contest-assets/work/bench/iccad2026d/released_0904/benchmark16/clk_tree.structure"
+      },
+      "links": {
+        "benchmark16/buf.lib": "/opt/eda-solver-files/buf.lib"
+      },
+      "arguments": {
+        "input": "/in/benchmark16"
+      }
+    },
+    "benchmark17": {
+      "files": {
+        "benchmark17/FF_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/benchmark17/FF_delay.rpt",
+        "benchmark17/SS_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/benchmark17/SS_delay.rpt",
+        "benchmark17/clk_tree.structure": "contest-assets/work/bench/iccad2026d/released_0904/benchmark17/clk_tree.structure"
+      },
+      "links": {
+        "benchmark17/buf.lib": "/opt/eda-solver-files/buf.lib"
+      },
+      "arguments": {
+        "input": "/in/benchmark17"
+      }
+    },
+    "benchmark18": {
+      "files": {
+        "benchmark18/FF_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/benchmark18/FF_delay.rpt",
+        "benchmark18/SS_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/benchmark18/SS_delay.rpt",
+        "benchmark18/clk_tree.structure": "contest-assets/work/bench/iccad2026d/released_0904/benchmark18/clk_tree.structure"
+      },
+      "links": {
+        "benchmark18/buf.lib": "/opt/eda-solver-files/buf.lib"
+      },
+      "arguments": {
+        "input": "/in/benchmark18"
+      }
+    },
+    "benchmark19": {
+      "files": {
+        "benchmark19/FF_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/benchmark19/FF_delay.rpt",
+        "benchmark19/SS_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/benchmark19/SS_delay.rpt",
+        "benchmark19/clk_tree.structure": "contest-assets/work/bench/iccad2026d/released_0904/benchmark19/clk_tree.structure"
+      },
+      "links": {
+        "benchmark19/buf.lib": "/opt/eda-solver-files/buf.lib"
+      },
+      "arguments": {
+        "input": "/in/benchmark19"
+      }
+    },
+    "benchmark20": {
+      "files": {
+        "benchmark20/FF_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/benchmark20/FF_delay.rpt",
+        "benchmark20/SS_delay.rpt": "contest-assets/work/bench/iccad2026d/released_0904/benchmark20/SS_delay.rpt",
+        "benchmark20/clk_tree.structure": "contest-assets/work/bench/iccad2026d/released_0904/benchmark20/clk_tree.structure"
+      },
+      "links": {
+        "benchmark20/buf.lib": "/opt/eda-solver-files/buf.lib"
+      },
+      "arguments": {
+        "input": "/in/benchmark20"
+      }
+    }
+  },
+  "anonymous": false,
+  "corrections": {},
+  "feedback": [
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase0/FF_delay.rpt",
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase0/SS_delay.rpt",
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase0/clk_tree.structure",
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase1/FF_delay.rpt",
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase1/SS_delay.rpt",
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase1/clk_tree.structure",
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase2/FF_delay.rpt",
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase2/SS_delay.rpt",
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase2/clk_tree.structure",
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase3/FF_delay.rpt",
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase3/SS_delay.rpt",
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase3/clk_tree.structure",
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase4/FF_delay.rpt",
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase4/SS_delay.rpt",
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase4/clk_tree.structure"
+  ],
+  "roles": {
+    "agent": {
+      "dev-feedback": {
+        "directory_mode": 493
+      },
+      "dev-feedback/dev": {
+        "link": "/devtask"
+      },
+      "dev-feedback/devscore": {
+        "sha256": "c6a5abfbb9e7c8e84d8e2f90848aa24787f1bc6f3d6300c3643008e245ea6205",
+        "mode": 493,
+        "source": "tasks/iccad2026d/devscore"
+      },
+      "devtask": {
+        "directory_mode": 493
+      },
+      "devtask/testcase0": {
+        "directory_mode": 493
+      },
+      "devtask/testcase0/FF_delay.rpt": {
+        "link": "/case-development/dev/testcase0/FF_delay.rpt"
+      },
+      "devtask/testcase0/SS_delay.rpt": {
+        "link": "/case-development/dev/testcase0/SS_delay.rpt"
+      },
+      "devtask/testcase0/buf.lib": {
+        "link": "/opt/eda-development-files/testcase0/buf.lib"
+      },
+      "devtask/testcase0/clk_tree.structure": {
+        "link": "/case-development/dev/testcase0/clk_tree.structure"
+      },
+      "devtask/testcase1": {
+        "directory_mode": 493
+      },
+      "devtask/testcase1/FF_delay.rpt": {
+        "link": "/case-development/dev/testcase1/FF_delay.rpt"
+      },
+      "devtask/testcase1/SS_delay.rpt": {
+        "link": "/case-development/dev/testcase1/SS_delay.rpt"
+      },
+      "devtask/testcase1/buf.lib": {
+        "link": "/opt/eda-development-files/testcase1/buf.lib"
+      },
+      "devtask/testcase1/clk_tree.structure": {
+        "link": "/case-development/dev/testcase1/clk_tree.structure"
+      },
+      "devtask/testcase2": {
+        "directory_mode": 493
+      },
+      "devtask/testcase2/FF_delay.rpt": {
+        "link": "/case-development/dev/testcase2/FF_delay.rpt"
+      },
+      "devtask/testcase2/SS_delay.rpt": {
+        "link": "/case-development/dev/testcase2/SS_delay.rpt"
+      },
+      "devtask/testcase2/buf.lib": {
+        "link": "/opt/eda-development-files/testcase2/buf.lib"
+      },
+      "devtask/testcase2/clk_tree.structure": {
+        "link": "/case-development/dev/testcase2/clk_tree.structure"
+      },
+      "devtask/testcase3": {
+        "directory_mode": 493
+      },
+      "devtask/testcase3/FF_delay.rpt": {
+        "link": "/case-development/dev/testcase3/FF_delay.rpt"
+      },
+      "devtask/testcase3/SS_delay.rpt": {
+        "link": "/case-development/dev/testcase3/SS_delay.rpt"
+      },
+      "devtask/testcase3/buf.lib": {
+        "link": "/opt/eda-development-files/testcase3/buf.lib"
+      },
+      "devtask/testcase3/clk_tree.structure": {
+        "link": "/case-development/dev/testcase3/clk_tree.structure"
+      },
+      "devtask/testcase4": {
+        "directory_mode": 493
+      },
+      "devtask/testcase4/FF_delay.rpt": {
+        "link": "/case-development/dev/testcase4/FF_delay.rpt"
+      },
+      "devtask/testcase4/SS_delay.rpt": {
+        "link": "/case-development/dev/testcase4/SS_delay.rpt"
+      },
+      "devtask/testcase4/buf.lib": {
+        "link": "/opt/eda-development-files/testcase4/buf.lib"
+      },
+      "devtask/testcase4/clk_tree.structure": {
+        "link": "/case-development/dev/testcase4/clk_tree.structure"
+      },
+      "devtool": {
+        "directory_mode": 493
+      },
+      "devtool/checker": {
+        "sha256": "d0df1c7293bcc0bb068d8466ce762e36fd466546d0aadfae5c9277b1df6c6562",
+        "mode": 493
+      },
+      "devtool/iccad2026d_fast_checker.py": {
+        "sha256": "15c8a3d9a071eea70ee381442cce85301f37a1ee8dd9e25f17723aeae4e2be45",
+        "mode": 420,
+        "source": "tasks/iccad2026d/environment/devtool/iccad2026d_fast_checker.py"
+      },
+      "devtool/libtcl9.0.so": {
+        "sha256": "2fa24f5914070855fa276c13c2c323a78a2d6004a71115e6719c09c44e20c391",
+        "mode": 420
+      },
+      "feedback-client": {
+        "directory_mode": 493
+      },
+      "feedback-client/client.py": {
+        "sha256": "2bd901fca79dd051aadd522e03262d54a289fd1f93a59076aed7054830fdd8bd",
+        "mode": 420,
+        "source": "runtime/feedback-client/client.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files/testcase0": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files/testcase0/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-development-files/testcase1": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files/testcase1/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-development-files/testcase2": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files/testcase2/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-development-files/testcase3": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files/testcase3/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-development-files/testcase4": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files/testcase4/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "smoke-client": {
+        "directory_mode": 493
+      },
+      "smoke-client/client.py": {
+        "sha256": "e7f37da0495734764fdb421941e35af32e9cbf8d45978ff4de252b3874df4d90",
+        "mode": 420,
+        "source": "runtime/smoke-client/client.py"
+      }
+    },
+    "solver": {
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-solver-files": {
+        "directory_mode": 493
+      },
+      "opt/eda-solver-files/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      }
+    },
+    "judge": {
+      "eda-blackbox.py": {
+        "sha256": "02f6684149dd19bd1156d18e51491464a367cbf607d481e812b9047317f807c0",
+        "mode": 420,
+        "source": "runtime/judge.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/__init__.py": {
+        "sha256": "2cde8589ab89cd9e18a38a1df18c3f94407c3ddde107215f7d2c44332b30135c",
+        "mode": 420,
+        "source": "runtime/adapters/__init__.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/iccad2026d.py": {
+        "sha256": "51467a3f4887b8097ca2ca9ff1cc16838cc3070ffd7609a004d9fbccbc462c7b",
+        "mode": 420,
+        "source": "tasks/iccad2026d/judge/iccad2026d.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/evaluation": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/runner.py": {
+        "sha256": "49601f9e3c5e8dfec9d585687be007aeb255d54ad5164d78e45f2eb8aa249860",
+        "mode": 420,
+        "source": "runtime/inputs.py"
+      },
+      "opt/eda-benchmark/evidence/work": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/benchmark13": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/benchmark13/FF_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/benchmark13/FF_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/benchmark13/SS_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/benchmark13/SS_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/benchmark13/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/benchmark13/clk_tree.structure": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/benchmark13/clk_tree.structure"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/checker": {
+        "sha256": "d0df1c7293bcc0bb068d8466ce762e36fd466546d0aadfae5c9277b1df6c6562",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/libtcl9.0.so": {
+        "sha256": "2fa24f5914070855fa276c13c2c323a78a2d6004a71115e6719c09c44e20c391",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark13": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark13/FF_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark13/FF_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark13/SS_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark13/SS_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark13/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark13/clk_tree.structure": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark13/clk_tree.structure"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark16": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark16/FF_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark16/FF_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark16/SS_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark16/SS_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark16/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark16/clk_tree.structure": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark16/clk_tree.structure"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark17": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark17/FF_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark17/FF_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark17/SS_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark17/SS_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark17/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark17/clk_tree.structure": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark17/clk_tree.structure"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark18": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark18/FF_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark18/FF_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark18/SS_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark18/SS_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark18/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark18/clk_tree.structure": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark18/clk_tree.structure"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark19": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark19/FF_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark19/FF_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark19/SS_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark19/SS_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark19/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark19/clk_tree.structure": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark19/clk_tree.structure"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark20": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark20/FF_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark20/FF_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark20/SS_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark20/SS_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark20/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark20/clk_tree.structure": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark20/clk_tree.structure"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark3": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark3/FF_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark3/FF_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark3/SS_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark3/SS_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark3/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark3/clk_tree.structure": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark3/clk_tree.structure"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark7": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark7/FF_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark7/FF_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark7/SS_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark7/SS_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark7/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/benchmark7/clk_tree.structure": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/benchmark7/clk_tree.structure"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase0": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase0/FF_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/testcase0/FF_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase0/SS_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/testcase0/SS_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase0/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase0/clk_tree.structure": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/testcase0/clk_tree.structure"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase1": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase1/FF_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/testcase1/FF_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase1/SS_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/testcase1/SS_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase1/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase1/clk_tree.structure": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/testcase1/clk_tree.structure"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase2": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase2/FF_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/testcase2/FF_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase2/SS_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/testcase2/SS_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase2/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase2/clk_tree.structure": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/testcase2/clk_tree.structure"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase3": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase3/FF_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/testcase3/FF_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase3/SS_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/testcase3/SS_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase3/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase3/clk_tree.structure": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/testcase3/clk_tree.structure"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase4": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase4/FF_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/testcase4/FF_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase4/SS_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/testcase4/SS_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase4/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/released_0904/testcase4/clk_tree.structure": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/released_0904/testcase4/clk_tree.structure"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/testcase1": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/testcase1/FF_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/testcase1/FF_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/testcase1/SS_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/testcase1/SS_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/testcase1/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/testcase1/clk_tree.structure": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/testcase1/clk_tree.structure"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/testcase2": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/testcase2/FF_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/testcase2/FF_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/testcase2/SS_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/testcase2/SS_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/testcase2/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/testcase2/clk_tree.structure": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/testcase2/clk_tree.structure"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/testcase3": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/testcase3/FF_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/testcase3/FF_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/testcase3/SS_delay.rpt": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/testcase3/SS_delay.rpt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/testcase3/buf.lib": {
+        "sha256": "3a835ca1ad61bc73a6a2af0833dc7c7c37835a4b04af5a29bb5d5d8754e9e197",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2026d/testcase3/clk_tree.structure": {
+        "link": "/case-data/evidence/work/bench/iccad2026d/testcase3/clk_tree.structure"
+      }
+    }
+  }
+}

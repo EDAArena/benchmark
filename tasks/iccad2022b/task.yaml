@@ -1,0 +1,94 @@
+task_id: iccad2022b
+name: 3D 集成电路标准单元与混合键合布局
+name_en: 3D Placement with D2D Vertical Connections
+domain: placement
+task_family: 3d_placement_d2d
+source:
+  org: ICCAD
+  year: 2022
+  contest_task: Problem B
+language:
+- c
+- cpp
+- python
+objective:
+  name: total_hpwl
+  direction: minimize
+  unit: half-perimeter wirelength
+  contest_score_formula: null
+limits:
+  time_s: 3600
+  threads: 8
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: placement.txt
+cases:
+- id: case1
+  basename: case1.txt
+  input: work/bench/iccad2022b/case1.txt
+- id: case2
+  basename: case2.txt
+  input: work/bench/iccad2022b/case2.txt
+- id: case3
+  basename: case3.txt
+  input: work/bench/iccad2022b/case3.txt
+- id: case4
+  basename: case4.txt
+  input: work/bench/iccad2022b/case4.txt
+- id: case2_hidden
+  basename: case2_hidden.txt
+  input: work/bench/iccad2022b/case2_hidden.txt
+- id: case3_hidden
+  basename: case3_hidden.txt
+  input: work/bench/iccad2022b/case3_hidden.txt
+- id: case4_hidden
+  basename: case4_hidden.txt
+  input: work/bench/iccad2022b/case4_hidden.txt
+dev_cases:
+- case1
+- case2
+- case3
+- case4
+held_cases:
+- case2_hidden
+- case3_hidden
+- case4_hidden
+scoring:
+  adapter: adapters.iccad2022b
+  evaluator:
+    binary: work/bench/iccad2022b/ProblemB_evaluator_0719
+    invocation:
+    - '{input}'
+    - '{output}'
+  evaluator_redistributable: false
+contest_protocol:
+  groups:
+    public:
+    - case1
+    - case2
+    - case3
+    - case4
+    hidden:
+    - case2_hidden
+    - case3_hidden
+    - case4_hidden
+  official_final_groups:
+  - public
+  - hidden
+  official_final_count: 7
+  scoring_status: full_scope_verified_hpwl_sum
+  rule: Organizer Q&A A36, A38 and A49 sum the seven final case HPWL scores (four public and three hidden) with
+    no runtime factor and no group weighting. Lower totals are better. Any invalid or timed-out case makes the seven-case
+    total unavailable.
+evaluation_cases:
+- case1
+- case2
+- case3
+- case4
+- case2_hidden
+- case3_hidden
+- case4_hidden
+scoring_method: iccad22b_hpwl_sum

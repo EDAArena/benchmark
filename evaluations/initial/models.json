@@ -1,0 +1,77 @@
+[
+  {
+    "id": "gpt-6.3-astra",
+    "name": "GPT-6.3 Astra (max)",
+    "harness": "Codex",
+    "cli": "0.179.0",
+    "reasoning_effort": "max",
+    "max_output_tokens": 128000
+  },
+  {
+    "id": "gemini-4-neon",
+    "name": "Gemini 4 Neon (xhigh)",
+    "harness": "Antigravity",
+    "cli": "1.5.31",
+    "reasoning_effort": "xhigh",
+    "max_output_tokens": 65536
+  },
+  {
+    "id": "claude-opus-5-5",
+    "name": "Claude Opus 5.5 (max, with fallback)",
+    "harness": "Claude Code",
+    "cli": "2.1.351",
+    "reasoning_effort": "max",
+    "max_output_tokens": 128000,
+    "fallback": [
+      "claude-opus-5"
+    ]
+  },
+  {
+    "id": "gpt-6.2-sol",
+    "name": "GPT-6.2 Sol (max)",
+    "harness": "Codex",
+    "cli": "0.179.0",
+    "reasoning_effort": "max",
+    "max_output_tokens": 128000
+  },
+  {
+    "id": "deepseek-v4.1-flash-1214",
+    "name": "DeepSeek V4.1 Flash 1214 (max)",
+    "harness": "Claude Code",
+    "cli": "2.1.351",
+    "reasoning_effort": "max",
+    "max_output_tokens": 128000
+  },
+  {
+    "id": "glm-5.4",
+    "name": "GLM-5.4 (max)",
+    "harness": "Claude Code",
+    "cli": "2.1.351",
+    "reasoning_effort": "max",
+    "max_output_tokens": 128000
+  },
+  {
+    "id": "minimax-m4",
+    "name": "MiniMax M4 (max)",
+    "harness": "Claude Code",
+    "cli": "2.1.351",
+    "reasoning_effort": "max",
+    "max_output_tokens": 128000
+  },
+  {
+    "id": "qwen4-max",
+    "name": "Qwen4 Max (xhigh)",
+    "harness": "Claude Code",
+    "cli": "2.1.351",
+    "reasoning_effort": "xhigh",
+    "max_output_tokens": 128000
+  },
+  {
+    "id": "kimi-k3.1-pro",
+    "name": "Kimi K3.1 Pro (max)",
+    "harness": "Claude Code",
+    "cli": "2.1.351",
+    "reasoning_effort": "max",
+    "max_output_tokens": 128000
+  }
+]

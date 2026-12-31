@@ -1,0 +1,142 @@
+#!/usr/bin/env bash
+# Development feedback for layout net tracing.
+#
+#   ./devscore <submission> [q1|q2|q3] [small|large] [--threads 1|8]
+#
+# Runs your program on the development layout with the chosen rule (default:
+# small layout, all three rules, eight threads) with the selected command line, and
+# compares your result file with the official answer using the same judge the
+# final scoring uses: the organiser's AnswerChecker.
+#
+# It prints, per layer, pass/fail and the number of differing pieces, then the
+# total. The total is the case's score: 0 is exact.
+#
+# The comparison is geometric, so this script cannot tell you *which* polygon
+# is wrong, only how many pieces differ. To locate them, compare your output
+# with the answer on the layer that failed.
+#
+# REJECTED means the result file itself is at fault (a layer of the answer
+# missing, or a layer line with no polygon under it) and scores zero, as in the
+# final scoring. NO VERDICT means the checker did not finish: that is not a
+# verdict on your file.
+set -u
+LIMIT=43200
+# With `CDPATH` set in the caller's shell, `cd` prints the directory it went to
+# and a path read from it came out twice.
+unset CDPATH
+
+threads=8
+if [[ $# -ge 3 && "${@: -2:1}" == --threads ]]; then
+  threads="${!#}"
+  set -- "${@:1:$#-2}"
+fi
+if [[ $# -lt 1 || $# -gt 3 || ( "$threads" != 1 && "$threads" != 8 ) ]]; then
+  echo "usage: devscore <submission> [q1|q2|q3] [small|large] [--threads 1|8]" >&2
+  exit 2
+fi
+thread_args=()
+if [[ "$threads" == 8 ]]; then
+  thread_args=(-thread 8)
+fi
+sub="$1"
+if [ -d "$sub" ]; then exe="$(cd -- "$sub" && pwd)/submit"
+else exe="$(cd -- "$(dirname -- "$sub")" && pwd)/$(basename -- "$sub")"; fi
+if [ ! -x "$exe" ]; then
+  echo "no executable submission at: $exe" >&2
+  exit 2
+fi
+JUDGE=/devjudge/judge.py
+if [ ! -f "$JUDGE" ]; then JUDGE="$(cd -- "$(dirname -- "$0")" && pwd)/devjudge/judge.py"; fi
+if [ ! -f "$JUDGE" ]; then
+  echo "  JUDGE UNAVAILABLE: $JUDGE" >&2
+  exit 2
+fi
+case "${3:-small}" in
+  small|large) data="/devtask/${3:-small}" ;;
+  *) echo "layout must be small or large" >&2; exit 2 ;;
+esac
+if [ ! -f "$data/layout.txt" ]; then
+  echo "No development layout at $data/layout.txt" >&2
+  exit 2
+fi
+case "${2:-}" in
+  q1|q2|q3) rules="$2" ;;
+  "") rules="q1 q2 q3" ;;
+  *) echo "rule must be q1, q2 or q3" >&2; exit 2 ;;
+esac
+# A directory of the wrapper's own under `TMPDIR`, not among the caller's files; absolute whatever `TMPDIR` is.
+run=$(mktemp -d "${TMPDIR:-/tmp}/.trace-devscore.XXXXXXXX") || exit 2
+[[ $run == /* ]] || run="$PWD/$run"
+cleanup() { chmod u+rwx -- "$run" 2>/dev/null; rm -rf -- "$run"; }
+trap cleanup EXIT
+rc_all=0
+for q in $rules; do
+  net="$data/rule_$q.txt"
+  out="$run/res_$q.txt"
+  observation="$run/execution_$q.json"
+  (cd -- "$(dirname -- "$exe")" &&
+    python3 -IB -c 'import sys
+sys.path.insert(0, "/dev-feedback")
+from solver_processes import development_trace
+raise SystemExit(development_trace(sys.argv[2:], limit=float(sys.argv[1])))' \
+      "$LIMIT" "$threads" "$observation" "$exe" "${thread_args[@]}" -layout "$data/layout.txt" -rule "$net" -output "$out") \
+      >"$run/sub_$q.log" 2>&1
+  rc=$?
+  if [ ! -f "$observation" ]; then
+    echo "rule $q: NO VERDICT -- solver process observation failed"
+    tail -5 "$run/sub_$q.log" | sed 's/^/    /'
+    exit 2
+  fi
+  echo "rule $q ($threads-thread mode) execution"
+  cat "$observation"
+  if grep -q '"timed_out": true' "$observation"; then
+    echo "rule $q: TIMEOUT: solver exceeded $LIMIT seconds, the case fails."
+    rc_all=1
+    continue
+  fi
+  if [ $rc -ne 0 ]; then
+    echo "rule $q: submission failed (exit $rc)"
+    tail -5 "$run/sub_$q.log" | sed 's/^/    /'
+    rc_all=1; continue
+  fi
+  python3 -I "$JUDGE" --answer "$data/answer_$q.txt" --result "$out" \
+      --out "$run/r_$q.json" >"$run/judge_$q.log" 2>&1
+  python3 -I - "$run/r_$q.json" "$q" "$observation" <<'PY'
+import json, sys
+p, q, observation = sys.argv[1:4]
+solver_s = f"{json.load(open(observation))['seconds']:.3f}"
+try:
+    r = json.load(open(p))
+except Exception:
+    print(f"rule {q}: NO VERDICT -- the judge did not produce one"); sys.exit(2)
+v = r.get("verdict")
+if v == "NO_OUTPUT":
+    print(f"rule {q}: NO OUTPUT -- your program wrote nothing to the -output path")
+    sys.exit(1)
+if v == "ACCEPTED":
+    layers = r.get("layers") or {}
+    print(f"rule {q}: {'EXACT' if r['diffs'] == 0 else 'DIFFERENCES'}   {r['diffs']} differing piece(s)   solver {solver_s}s")
+    for name in sorted(layers, key=lambda s: (len(s), s)):
+        l = layers[name]
+        extra = "   (+ a layer the answer does not have)" if l.get("no_answer") else ""
+        print(f"    {name:6s} {'pass' if l['verdict'] == 'pass' else 'fail'}   {l['diffs']} diffs{extra}")
+    sys.exit(0 if r["diffs"] == 0 else 1)
+if v == "REJECTED":
+    print(f"rule {q}: REJECTED -- {r.get('reason')}")
+    miss = r.get("layers") or []
+    if miss: print(f"    layers missing from the result: {' '.join(miss)}")
+    empty = r.get("empty_layers") or []
+    if empty: print(f"    {' '.join(empty)}: a layer line with no polygon under it counts as a missing layer")
+    tail = (r.get("checker_output") or "").strip()
+    if tail: print("    " + tail[-300:].replace("\n", "\n    "))
+    sys.exit(1)
+if v in ("JUDGE_ERROR", "JUDGE_TIMEOUT"):
+    print(f"rule {q}: NO VERDICT -- the checker could not finish ({v}: {r.get('reason')}); "
+          "this is not a verdict on your file")
+    sys.exit(2)
+print(f"rule {q}: NO VERDICT -- {v}: {r.get('reason')}")
+sys.exit(2)
+PY
+  j=$?; [ $j -ne 0 ] && rc_all=1
+done
+exit $rc_all

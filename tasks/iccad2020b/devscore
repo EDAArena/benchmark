@@ -1,0 +1,73 @@
+#!/usr/bin/env bash
+set -u
+if [[ $# -ne 1 && ( $# -ne 3 || ${2:-} != --case ) ]]; then
+    echo "usage: devscore <submission> [--case case1|case2|case3|case4|case5|case6]" >&2
+    exit 2
+fi
+if [[ -d $1 ]]; then
+    solver_dir="$(CDPATH= cd -- "$1" && pwd)" || exit 2
+    exe="$solver_dir/submit"
+else
+    solver_dir="$(CDPATH= cd -- "$(dirname -- "$1")" && pwd)" || exit 2
+    exe="$solver_dir/$(basename -- "$1")"
+fi
+case_id=${3:-case1}
+if [[ $case_id != case[1-6] ]]; then
+    echo "Only public cases case1 through case6 are available" >&2
+    exit 2
+fi
+[ -x "$exe" ] || exit 1
+run=$(mktemp -d) || exit 2
+[[ $run == /* ]] || run="$PWD/$run"
+cleanup() {
+    if [[ -d $run/out && ! -L $run/out ]]; then
+        chmod u+rwx -- "$run/out"
+    fi
+    rm -rf -- "$run"
+}
+trap cleanup EXIT
+mkdir "$run/out" || exit 2
+dev=${DEVTOOL_DEV:-/devtask}
+[[ $dev == /* ]] || dev="$PWD/$dev"
+output="$run/out/cell_move_router.out"
+# The solver limit of the final scoring (`limits.time_s` of task.yaml): a program still running at it is killed and
+# its case fails there, and so it does here. A program that withstood the first signal is killed five seconds on.
+LIMIT=3600
+started=$(date +%s)
+(cd -- "$solver_dir" && timeout --kill-after=5s "${LIMIT}s" "$exe" "$dev/$case_id.txt" "$output") >"$run/solver.log" 2>&1
+rc=$?
+if [[ $rc -eq 124 || ( $rc -eq 137 && $(( $(date +%s) - started )) -ge $((LIMIT + 3)) ) ]]; then
+    echo "TIMEOUT: the program was killed at the time limit of $LIMIT seconds: the case fails, as in the final evaluation"
+    exit 1
+fi
+if [[ $rc -ne 0 ]]; then
+    echo "CRASH: submission exited with status $rc"
+    tail -8 "$run/solver.log"
+    exit 1
+fi
+mkdir "$run/feedback" || exit 2
+if [[ -L $output || ( -d $run/out && ! -x $run/out )
+      || ( -e $output && ( ! -f $output || ! -r $output ) ) ]]; then
+    echo "INVALID: submitted routing must be a readable regular file"
+    exit 1
+elif [[ -e $output ]]; then
+    ln -s ../out/cell_move_router.out "$run/feedback/cell_move_router.out" || exit 2
+fi
+# The judge worker can use 1958 seconds including its allowances. Leave time
+# for the feedback service to dispatch the request and return the verdict.
+python3 /feedback-client/client.py --case "$case_id" --output-dir "$run/feedback" >"$run/verdict.json" || {
+    cat "$run/verdict.json"
+    exit 2
+}
+python3 - "$run/verdict.json" <<'PYCODE'
+import json
+import sys
+
+with open(sys.argv[1]) as stream:
+    result = json.load(stream)
+print(json.dumps(result, indent=2))
+status = result['status']
+if status == 'VALID':
+    raise SystemExit(0)
+raise SystemExit(1 if status in ('INVALID', 'NO_OUTPUT') else 2)
+PYCODE

@@ -1,0 +1,83 @@
+#!/usr/bin/env bash
+# Equivalence runs through a dev-only trusted service; no mapper is exposed.
+set -u
+# With `CDPATH` set in the caller's shell, `cd` prints the directory it went to
+# and a path read from it came out twice.
+unset CDPATH
+if [[ $# -ne 1 && ( $# -ne 3 || ${2:-} != --case ) ]]; then
+  echo "usage: devscore <submission> [--case <public-design>]" >&2
+  exit 2
+fi
+sub="$1"
+case_id="${3:-s298_comb}"
+dev="${DEVTOOL_DEV:-/devtask}"
+[[ $dev = /* ]] || dev="$PWD/$dev"
+if [[ ! $case_id =~ ^[A-Za-z0-9][A-Za-z0-9_.-]{0,95}$ || ! -f "$dev/$case_id.aig" ]]; then
+  echo "Choose a development design from $dev" >&2
+  exit 2
+fi
+# The agent image contains only the public part of the time table.
+LIMIT=$(python3 -IB - "$case_id" "$0" <<'PY'
+import json
+from pathlib import Path
+import sys
+
+case, script = sys.argv[1:]
+table = Path("/dev-feedback/solver-limits.json")
+limits = json.loads(table.read_text())
+print(limits[case])
+PY
+) || exit 2
+if [ -d "$sub" ]; then exe="$(cd -- "$sub" && pwd)/submit"
+else exe="$(cd -- "$(dirname -- "$sub")" && pwd)/$(basename -- "$sub")"; fi
+[ -x "$exe" ] || { echo "submission is not executable"; exit 1; }
+run=$(mktemp -d) || exit 2
+# The solver is given absolute paths whatever `TMPDIR` the caller set.
+[[ $run == /* ]] || run="$PWD/$run"
+cleanup() {
+  # An output directory the solver left without write or search permission is removed as any other.
+  if [[ -d "$run/output" && ! -L "$run/output" ]]; then chmod u+rwx -- "$run/output" 2>/dev/null; fi
+  rm -rf -- "$run"
+}
+trap cleanup EXIT
+mkdir "$run/output" "$run/feedback" || exit 2
+entry="$run/output/mapped.v"
+started=$EPOCHREALTIME
+LC_ALL=C timeout --verbose --signal=KILL "${LIMIT}s" \
+  bash -c 'log="$1"; shift; exec "$@" > "$log" 2>&1' bash \
+  "$run/solver.log" "$exe" "$dev/$case_id.aig" "$entry" 2>"$run/timeout.log"
+rc=$?
+finished=$EPOCHREALTIME
+if grep -q '^timeout: sending signal ' "$run/timeout.log"; then
+  echo "TIMEOUT: solver exceeded $LIMIT seconds, the case fails."
+  exit 1
+fi
+if [[ $rc -ne 0 ]]; then
+  cat "$run/solver.log"
+  echo "CRASH: submission failed (exit $rc)" >&2
+  exit 1
+fi
+# As the sealed delivery answers: a link at the entry (to something or to
+# nothing) or a special file is the submission's refusal, and so are an unreadable
+# file and a directory that cannot be searched; an absent entry goes on to the
+# service, which answers `NO_OUTPUT`.
+if [[ -L "$entry" || ( -e "$entry" && ! -f "$entry" ) ]]; then
+  printf '%s\n' '{"status":"INVALID","objective":null,"detail":"mapped.v must be a regular file"}'
+  exit 1
+fi
+if [[ ( -d "$run/output" && ! -x "$run/output" ) || ( -f "$entry" && ! -r "$entry" ) ]]; then
+  printf '%s\n' '{"status":"INVALID","objective":null,"detail":"cannot read mapped.v: Permission denied"}'
+  exit 1
+fi
+if [[ -f "$entry" ]]; then
+  # A hard link needs no write permission on the output directory, which the solver may have made read-only.
+  ln -- "$entry" "$run/feedback/mapped.v" || cp -- "$entry" "$run/feedback/mapped.v" || exit 2
+fi
+python3 /feedback-client/client.py --case "$case_id" --output-dir "$run/feedback" > "$run/verdict.json" || { cat "$run/verdict.json"; exit 2; }
+python3 - "$run/verdict.json" "$started" "$finished" <<'PYCODE'
+import json,sys
+r = json.load(open(sys.argv[1]))
+r["solver_runtime_s"] = round(float(sys.argv[3]) - float(sys.argv[2]), 6)
+print(json.dumps(r, indent=2))
+raise SystemExit(0 if r['status']=='VALID' else 2 if r['status'] in ('JUDGE_ERROR','JUDGE_TIMEOUT','SCORE_FAILED') else 1)
+PYCODE

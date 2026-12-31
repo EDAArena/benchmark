@@ -1,0 +1,91 @@
+#!/usr/bin/env bash
+# Run the solver locally; send only its declared artifact to the trusted,
+# development-case-only scorer. OpenROAD and its Python bindings stay outside
+# the agent container, so no host installation path or mapper is exposed.
+set -u
+# With `CDPATH` set in the caller's shell, `cd` prints the directory it went to
+# and a path read from it came out twice.
+unset CDPATH
+if [[ $# -ne 1 && ( $# -ne 3 || ${2:-} != --case ) ]]; then
+  echo "usage: devscore <submission> [--case <public-design>]" >&2; exit 2
+fi
+sub="$1"
+if [ -d "$sub" ]; then exe="$(cd -- "$sub" && pwd)/submit"
+else exe="$(cd -- "$(dirname -- "$sub")" && pwd)/$(basename -- "$sub")"; fi
+[ -x "$exe" ] || { echo "no executable submission at: $exe" >&2; exit 2; }
+CLIENT="${EDA_FEEDBACK_CLIENT:-/feedback-client/client.py}"
+[ -r "$CLIENT" ] || { echo "INFRA_ERROR: development feedback service is not mounted" >&2; exit 2; }
+HERE="$(cd -- "$(dirname -- "$0")" && pwd)"
+DEV="${DEVTOOL_DEV:-$HERE/dev}"
+[[ $DEV = /* ]] || DEV="$PWD/$DEV"
+D="${3:-NV_NVDLA_partition_m}"
+case "$D" in
+  NV_NVDLA_partition_m|NV_NVDLA_partition_p|ariane136|mempool_tile_wrap|aes_256) ;;
+  *) echo "Choose an official public design" >&2; exit 2;;
+esac
+for file in "$DEV/$D.def" "$DEV/$D.sdc"; do
+  [ -r "$file" ] || { echo "INFRA_ERROR: development input missing: $file" >&2; exit 2; }
+done
+run=$(mktemp -d) || exit 2
+# The solver is given absolute paths whatever `TMPDIR` the caller set.
+[[ $run == /* ]] || run="$PWD/$run"
+work=""
+cleanup() {
+  # The solver works in the run directory itself and may have left it without write or search permission.
+  if [[ -d "$run" && ! -L "$run" ]]; then chmod u+rwx -- "$run" 2>/dev/null; fi
+  rm -rf -- "$run" ${work:+"$work"}
+}
+trap cleanup EXIT
+# The organiser's rule (Q&A 45): a sizer killed at two hours has the `.size` it wrote evaluated.
+LIMIT=7200
+started=$(date +%s)
+( cd -- "$run" && timeout --kill-after=5s "${LIMIT}s" "$exe" "$DEV/$D.def" "$DEV/$D.sdc" "$DEV/$D.def" "$run/sized.size" ) >"$run/sub.log" 2>&1
+rc=$?
+# 124: `timeout` ended the program at the limit. 137 once the limit's time has gone by: the program withstood the
+# first signal and was killed five seconds later, as the final evaluation kills it. 137 before then is a death of
+# the program's own, and fails the case.
+if [ "$rc" -eq 124 ] || { [ "$rc" -eq 137 ] && [ $(( $(date +%s) - started )) -ge $((LIMIT + 3)) ]; }; then
+  echo "KILLED AT THE TIME LIMIT ($LIMIT s): the output written by then is evaluated" >&2
+elif [ "$rc" -ne 0 ]; then
+  echo "submission FAILED (exit $rc):"; tail -8 "$run/sub.log"; exit 1
+fi
+entry="$run/sized.size"
+# As the sealed delivery answers: a link at the entry (to something or to
+# nothing), a special file, an unreadable file or a directory that cannot be
+# searched are the submission's refusal; an absent entry is no output.
+if [[ -L "$entry" || ( -d "$run" && ! -x "$run" ) ||
+      ( -e "$entry" && ( ! -f "$entry" || ! -r "$entry" ) ) ]]; then
+  echo "INVALID: sized.size must be a readable regular file"; exit 1
+fi
+if [[ ! -e "$entry" ]]; then echo "NO OUTPUT: sized.size"; exit 1; fi
+# Only the declared entry is sent. An empty file reaches the same evaluator as
+# in sealed scoring, and solver logs and unrelated files stay local.
+# A directory of its own: the run directory may be read-only by now, and the verdict is written beside it.
+work=$(mktemp -d) || exit 2
+[[ $work == /* ]] || work="$PWD/$work"
+artifacts="$work/artifacts"
+mkdir -- "$artifacts" || exit 2
+# A hard link needs no write permission on the directory, which the solver may have made read-only.
+ln -- "$entry" "$artifacts/sized.size" || cp -- "$entry" "$artifacts/sized.size" || exit 2
+echo "=== development design: $D ==="
+# 7,340 s is the judge window of this task: the contest's two-hour limit on
+# evaluating an answer, the 16 s of its control and the 120 s the judge
+# container gets on top. The evaluation is stopped at two hours and then counts
+# as a failed case; a shorter wait here would report a deadline instead.
+python3 "$CLIENT" --case "$D" --output-dir "$artifacts" --timeout 7340 >"$work/feedback.json"
+rc=$?
+if [ "$rc" -ne 0 ]; then
+  echo "NO SCORE: no development verdict (client exit $rc)" >&2
+  [ ! -s "$work/feedback.json" ] || cat "$work/feedback.json"
+  exit 2
+fi
+python3 - "$work/feedback.json" <<'PY'
+import json, sys
+r = json.load(open(sys.argv[1]))
+print(json.dumps(r, indent=2, ensure_ascii=False))
+if r.get("status") in ("VALID", "SCORED"):
+    print("Lower cost is better.")
+s = r.get("status")
+sys.exit(0 if s in ("VALID", "SCORED") and r.get("legal") is not False
+         else 1 if s in ("INVALID", "NO_OUTPUT", "CRASH", "TIMEOUT") else 2)
+PY

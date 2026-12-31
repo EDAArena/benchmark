@@ -1,0 +1,283 @@
+{
+  "metric": "判别与定位总分 / 160",
+  "direction": "max",
+  "fields": {
+    "objective": "检测与定位得分 ↑"
+  },
+  "reference": {
+    "value": 129.3941,
+    "rank": 7
+  },
+  "results": [
+    {
+      "task": "iccad2025a",
+      "model": "glm-5.4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 9.798490569164606,
+      "valid": 60,
+      "cases": 60,
+      "measurements": {
+        "values": 145.07168491066338
+      },
+      "solver_seconds": 113.138341,
+      "development": {
+        "seconds": 6156.362514793873,
+        "usage": {
+          "requests": 155,
+          "input_tokens": 42866712,
+          "cached_input_tokens": 42406208,
+          "cache_write_tokens": 0,
+          "output_tokens": 304820,
+          "cost_usd": 13.01152768
+        }
+      },
+      "rank": 1,
+      "contest": {
+        "value": 145.07168491066338,
+        "rank": 1
+      }
+    },
+    {
+      "task": "iccad2025a",
+      "model": "gpt-6.2-sol",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 4.974335514032795,
+      "valid": 60,
+      "cases": 60,
+      "measurements": {
+        "values": 137.35303682245248
+      },
+      "solver_seconds": 24.152501,
+      "development": {
+        "seconds": 902.8201374262571,
+        "usage": {
+          "requests": 37,
+          "input_tokens": 4255544,
+          "cached_input_tokens": 4094859,
+          "cache_write_tokens": 160427,
+          "output_tokens": 52414,
+          "cost_usd": 1.3352094
+        }
+      },
+      "rank": 2,
+      "contest": {
+        "value": 137.35303682245248,
+        "rank": 2
+      }
+    },
+    {
+      "task": "iccad2025a",
+      "model": "claude-opus-5-5",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 4.295642803630368,
+      "valid": 60,
+      "cases": 60,
+      "measurements": {
+        "values": 136.2671284858086
+      },
+      "solver_seconds": 15.411143,
+      "development": {
+        "seconds": 4309.3357177600265,
+        "usage": {
+          "requests": 159,
+          "input_tokens": 29030794,
+          "cached_input_tokens": 28590745,
+          "cache_write_tokens": 432478,
+          "output_tokens": 245384,
+          "cost_usd": 12.818503
+        }
+      },
+      "rank": 3,
+      "contest": {
+        "value": 136.2671284858086,
+        "rank": 3
+      }
+    },
+    {
+      "task": "iccad2025a",
+      "model": "gpt-6.3-astra",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 3.9915014236733803,
+      "valid": 60,
+      "cases": 60,
+      "measurements": {
+        "values": 135.78050227787742
+      },
+      "solver_seconds": 7.827284,
+      "development": {
+        "seconds": 1933.6891243681312,
+        "usage": {
+          "requests": 97,
+          "input_tokens": 13355095,
+          "cached_input_tokens": 13006770,
+          "cache_write_tokens": 347595,
+          "output_tokens": 49784,
+          "cost_usd": 10.675858
+        }
+      },
+      "rank": 4,
+      "contest": {
+        "value": 135.78050227787742,
+        "rank": 4
+      }
+    },
+    {
+      "task": "iccad2025a",
+      "model": "gemini-4-neon",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 2.866353248803364,
+      "valid": 60,
+      "cases": 60,
+      "measurements": {
+        "values": 133.9802651980854
+      },
+      "solver_seconds": 0.915003,
+      "development": {
+        "seconds": 3544.164289087057,
+        "usage": {
+          "requests": 115,
+          "input_tokens": 25049116,
+          "cached_input_tokens": 24517232,
+          "cache_write_tokens": 0,
+          "output_tokens": 295836,
+          "cost_usd": 9.7107768
+        }
+      },
+      "rank": 5,
+      "contest": {
+        "value": 133.9802651980854,
+        "rank": 5
+      }
+    },
+    {
+      "task": "iccad2025a",
+      "model": "deepseek-v4.1-flash-1214",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 0.8600886243326399,
+      "valid": 60,
+      "cases": 60,
+      "measurements": {
+        "values": 130.77024179893223
+      },
+      "solver_seconds": 107.351937,
+      "development": {
+        "seconds": 3039.590852431953,
+        "usage": {
+          "requests": 145,
+          "input_tokens": 35722168,
+          "cached_input_tokens": 35551360,
+          "cache_write_tokens": 0,
+          "output_tokens": 296854,
+          "cost_usd": 0.31038768
+        }
+      },
+      "rank": 6,
+      "contest": {
+        "value": 130.77024179893223,
+        "rank": 6
+      }
+    },
+    {
+      "task": "iccad2025a",
+      "model": "minimax-m4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -3.1605277576582673,
+      "valid": 60,
+      "cases": 60,
+      "measurements": {
+        "values": 124.33725558774678
+      },
+      "solver_seconds": 9.338702,
+      "development": {
+        "seconds": 9029.280147843063,
+        "usage": {
+          "requests": 153,
+          "input_tokens": 50813293,
+          "cached_input_tokens": 27046393,
+          "cache_write_tokens": 0,
+          "output_tokens": 391308,
+          "cost_usd": 21.57889445
+        }
+      },
+      "rank": 8,
+      "contest": {
+        "value": 124.33725558774678,
+        "rank": 8
+      }
+    },
+    {
+      "task": "iccad2025a",
+      "model": "qwen4-max",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -5.947740782635247,
+      "valid": 60,
+      "cases": 60,
+      "measurements": {
+        "values": 119.87771474778361
+      },
+      "solver_seconds": 9.530273,
+      "development": {
+        "seconds": 2604.1990848630667,
+        "usage": {
+          "requests": 94,
+          "input_tokens": 14134452,
+          "cached_input_tokens": 13894635,
+          "cache_write_tokens": 235251,
+          "output_tokens": 158871,
+          "cost_usd": 2.20496175
+        }
+      },
+      "rank": 9,
+      "contest": {
+        "value": 119.87771474778361,
+        "rank": 9
+      }
+    },
+    {
+      "task": "iccad2025a",
+      "model": "kimi-k3.1-pro",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -15.44813929105099,
+      "valid": 60,
+      "cases": 60,
+      "measurements": {
+        "values": 104.67707713431842
+      },
+      "solver_seconds": 68.677019,
+      "development": {
+        "seconds": 3869.546205788851,
+        "usage": {
+          "requests": 148,
+          "input_tokens": 17078741,
+          "cached_input_tokens": 15818560,
+          "cache_write_tokens": 152576,
+          "output_tokens": 78322,
+          "cost_usd": 6.467294
+        }
+      },
+      "rank": 10,
+      "contest": {
+        "value": 104.67707713431842,
+        "rank": 10
+      }
+    }
+  ]
+}

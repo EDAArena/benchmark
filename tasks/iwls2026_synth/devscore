@@ -1,0 +1,62 @@
+#!/usr/bin/env bash
+# Development feedback for IWLS 2026.
+#   ./devscore <submission> [--case ex200..ex299]
+set -u
+LIMIT=43200
+# With `CDPATH` set in the caller's shell, `cd` prints the directory it went to and
+# the paths read from it below came out twice.
+unset CDPATH
+
+if [[ $# -ne 1 && ( $# -ne 3 || ${2:-} != --case ) ]]; then
+  echo "usage: devscore <submission> [--case ex200..ex299]" >&2
+  exit 2
+fi
+
+case_id="${3:-ex265}"
+if [[ $case_id != ex2[0-9][0-9] ]]; then
+  echo "Choose a case in the public suite, ex200 through ex299" >&2
+  exit 2
+fi
+
+submission="$1"
+if [[ -d "$submission" ]]; then
+  executable="$(cd "$submission" && pwd)/submit"
+else
+  executable="$(cd "$(dirname "$submission")" && pwd)/$(basename "$submission")"
+fi
+if [[ ! -x "$executable" ]]; then
+  echo "no executable submission at $executable" >&2
+  exit 2
+fi
+
+scorer=/devjudge/score.py
+if [[ ! -f "$scorer" || ! -f "$(dirname "$scorer")/judge.py" ]]; then
+  echo "JUDGE_ERROR  judge.py is unavailable" >&2
+  exit 2
+fi
+
+dev=/devtask
+truth="$dev/$case_id.truth"
+python3 -IB "$scorer" --truth "$truth" --design "$case_id" --check-input || exit "$?"
+
+run=$(mktemp -d) || exit 2
+if [[ "$run" != /* ]]; then
+  run="$PWD/$run"
+fi
+trap 'rm -rf "$run"' EXIT
+(cd -- "$(dirname -- "$executable")" && LC_ALL=C timeout --verbose --signal=KILL "${LIMIT}s" \
+  bash -c 'log="$1"; shift; exec "$@" > "$log" 2>&1' bash \
+  "$run/sub.log" "$executable" "$truth" "$run/mapped") 2>"$run/timeout.log"
+status=$?
+if grep -q '^timeout: sending signal ' "$run/timeout.log"; then
+  echo "TIMEOUT: solver exceeded $LIMIT seconds, the case fails."
+  exit 1
+fi
+if [[ $status -ne 0 ]]; then
+  printf 'CRASH\n  exit %s\n' "$status"
+  tail -5 "$run/sub.log" | sed 's/^/    /'
+  exit 1
+fi
+
+echo "=== development case $case_id ==="
+python3 -IB "$scorer" --truth "$truth" --mapped "$run/mapped" --design "$case_id"

@@ -1,0 +1,10 @@
+{
+  "method": "points",
+  "unit": "检测与定位积分",
+  "rule": "按识别和定位总积分与决赛最高总分比较，差值除以原题满分 160 后乘 100。历史资料仅公布整队成绩。",
+  "denominator": 160,
+  "requireAll": false,
+  "cases": [],
+  "reference": 129.3941,
+  "aggregate_only": true
+}

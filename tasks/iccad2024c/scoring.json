@@ -1,0 +1,116 @@
+{
+  "method": "cost",
+  "unit": "门尺寸优化计时成本",
+  "rule": "基础成本包含漏电变化、时序和电气违规罚项。正成本乘以 6 + max(−5, log₂(求解用时 / 本例历史用时中位数))，零和负成本取原值。基准成本为正，降幅可超过 100%。",
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "NV_NVDLA_partition_m",
+      "weight": 0.1,
+      "visible": true,
+      "solution": "cadc1021"
+    },
+    {
+      "name": "NV_NVDLA_partition_p",
+      "weight": 0.1,
+      "visible": true,
+      "solution": "cadc1021"
+    },
+    {
+      "name": "ariane136",
+      "weight": 0.1,
+      "visible": true,
+      "solution": "cadc1026"
+    },
+    {
+      "name": "mempool_tile_wrap",
+      "weight": 0.1,
+      "visible": true,
+      "solution": "cadc1026"
+    },
+    {
+      "name": "aes_256",
+      "weight": 0.1,
+      "visible": true,
+      "solution": "cadc1026"
+    },
+    {
+      "name": "hidden1",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "cadc1026"
+    },
+    {
+      "name": "hidden2",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "cadc1015"
+    },
+    {
+      "name": "hidden3",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "cadc1015"
+    },
+    {
+      "name": "hidden4",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "cadc1015"
+    },
+    {
+      "name": "hidden5",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "cadc1015"
+    }
+  ],
+  "tieBreak": [
+    "valid",
+    "validGain"
+  ],
+  "resources": {
+    "NV_NVDLA_partition_m": {
+      "medianSeconds": 7.65
+    },
+    "NV_NVDLA_partition_p": {
+      "medianSeconds": 19.57
+    },
+    "ariane136": {
+      "medianSeconds": 31.84
+    },
+    "mempool_tile_wrap": {
+      "medianSeconds": 34.47
+    },
+    "aes_256": {
+      "medianSeconds": 34.89
+    },
+    "hidden1": {
+      "medianSeconds": 14.06
+    },
+    "hidden2": {
+      "medianSeconds": 26.12
+    },
+    "hidden3": {
+      "medianSeconds": 29.15
+    },
+    "hidden4": {
+      "medianSeconds": 32.65
+    },
+    "hidden5": {
+      "medianSeconds": 35.79
+    }
+  },
+  "reference": [
+    599.0384693289782,
+    1005.8509806946737,
+    2750.5353041549015,
+    2603.7660699299836,
+    0.4158975041162927,
+    17.708451262831446,
+    19267.260000000002,
+    74595.59999999999,
+    53397.83934075479,
+    42.87823018820486
+  ]
+}

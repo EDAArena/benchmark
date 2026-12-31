@@ -1,0 +1,63 @@
+{
+  "method": "cost",
+  "unit": "时钟到达时间差",
+  "rule": "通过波形、电容和结构检查后，逐例比较时钟到达时间差（CLR）。总电容和 CPU 时间仅用于原题破平。",
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "ispd09f11",
+      "weight": 0.14285714285714285,
+      "visible": false,
+      "solution": "DMSTSS"
+    },
+    {
+      "name": "ispd09f12",
+      "weight": 0.14285714285714285,
+      "visible": false,
+      "solution": "DMSTSS"
+    },
+    {
+      "name": "ispd09f21",
+      "weight": 0.14285714285714285,
+      "visible": false,
+      "solution": "DMSTSS"
+    },
+    {
+      "name": "ispd09f22",
+      "weight": 0.14285714285714285,
+      "visible": false,
+      "solution": "DMSTSS"
+    },
+    {
+      "name": "ispd09f31",
+      "weight": 0.14285714285714285,
+      "visible": false,
+      "solution": "Contango"
+    },
+    {
+      "name": "ispd09f32",
+      "weight": 0.14285714285714285,
+      "visible": false,
+      "solution": "DMSTSS"
+    },
+    {
+      "name": "ispd09fnb1",
+      "weight": 0.14285714285714285,
+      "visible": false,
+      "solution": "Contango"
+    }
+  ],
+  "tieBreak": [
+    "valid",
+    "validGain"
+  ],
+  "reference": [
+    12.2,
+    10.9,
+    12.1,
+    9.9,
+    12.81,
+    11.5,
+    13.4
+  ]
+}

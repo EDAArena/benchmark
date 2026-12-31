@@ -1,0 +1,84 @@
+{
+  "method": "cost",
+  "unit": "计时最大路径延迟",
+  "rule": "最大路径延迟按原题求解时间修正，逐例计算降幅，再按设计权重汇总。",
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "case01",
+      "weight": 0.07142857142857142,
+      "visible": true,
+      "solution": "Multi-FPGA-Router"
+    },
+    {
+      "name": "case02",
+      "weight": 0.07142857142857142,
+      "visible": true,
+      "solution": "Multi-FPGA-Router"
+    },
+    {
+      "name": "case03",
+      "weight": 0.07142857142857142,
+      "visible": true,
+      "solution": "Multi-FPGA-Router"
+    },
+    {
+      "name": "case04",
+      "weight": 0.07142857142857142,
+      "visible": true,
+      "solution": "Multi-FPGA-Router"
+    },
+    {
+      "name": "case05",
+      "weight": 0.11904761904761904,
+      "visible": false,
+      "solution": "Multi-FPGA-Router"
+    },
+    {
+      "name": "case06",
+      "weight": 0.11904761904761904,
+      "visible": false,
+      "solution": "Multi-FPGA-Router"
+    },
+    {
+      "name": "case07",
+      "weight": 0.11904761904761904,
+      "visible": false,
+      "solution": "Multi-FPGA-Router"
+    },
+    {
+      "name": "case08",
+      "weight": 0.11904761904761904,
+      "visible": false,
+      "solution": "Multi-FPGA-Router"
+    },
+    {
+      "name": "case09",
+      "weight": 0.11904761904761904,
+      "visible": false,
+      "solution": "Multi-FPGA-Router"
+    },
+    {
+      "name": "case10",
+      "weight": 0.11904761904761904,
+      "visible": false,
+      "solution": "Multi-FPGA-Router"
+    }
+  ],
+  "tieBreak": [
+    "valid",
+    "validGain"
+  ],
+  "reference": [
+    71.20002929484446,
+    418.40160670248883,
+    246.91538586926666,
+    225.09141841706665,
+    172.00064823933334,
+    162.80061220940001,
+    205.6851700627111,
+    188.9278349171556,
+    336.3819933543333,
+    211.14585080024446
+  ]
+}

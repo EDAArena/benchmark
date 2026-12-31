@@ -1,0 +1,70 @@
+{
+  "method": "cost",
+  "unit": "估价器成本",
+  "rule": "通过等价验证后，分别计算 8 个电路与估价器组合的成本降幅，再取平均。",
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "design2_e1",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "swear01"
+    },
+    {
+      "name": "design3_e2",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "swear01"
+    },
+    {
+      "name": "design4_e3",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "iahks"
+    },
+    {
+      "name": "design5_e4",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "swear01"
+    },
+    {
+      "name": "design6_e5",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "iahks"
+    },
+    {
+      "name": "design2_e6",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "swear01"
+    },
+    {
+      "name": "design3_e7",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "swear01"
+    },
+    {
+      "name": "design4_e8",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "iahks"
+    }
+  ],
+  "tieBreak": [
+    "valid",
+    "validGain"
+  ],
+  "reference": [
+    70.302068,
+    2.0,
+    1.0,
+    132.01821,
+    4.043053,
+    45.0,
+    20590068.254446,
+    6.442959
+  ]
+}

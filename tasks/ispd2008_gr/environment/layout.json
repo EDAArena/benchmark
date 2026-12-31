@@ -1,0 +1,334 @@
+{
+  "solver": {
+    "adaptec1": {
+      "files": {
+        "adaptec1.3d.gr": "contest-assets/work/bench/ispd2008_gr/adaptec1.3d.gr"
+      },
+      "arguments": {
+        "input": "/in/adaptec1.3d.gr"
+      }
+    },
+    "adaptec2": {
+      "files": {
+        "adaptec2.3d.gr": "contest-assets/work/bench/ispd2008_gr/adaptec2.3d.gr"
+      },
+      "arguments": {
+        "input": "/in/adaptec2.3d.gr"
+      }
+    },
+    "adaptec3": {
+      "files": {
+        "adaptec3.3d.gr": "contest-assets/work/bench/ispd2008_gr/adaptec3.3d.gr"
+      },
+      "arguments": {
+        "input": "/in/adaptec3.3d.gr"
+      }
+    },
+    "adaptec4": {
+      "files": {
+        "adaptec4.3d.gr": "contest-assets/work/bench/ispd2008_gr/adaptec4.3d.gr"
+      },
+      "arguments": {
+        "input": "/in/adaptec4.3d.gr"
+      }
+    },
+    "adaptec5": {
+      "files": {
+        "adaptec5.3d.gr": "contest-assets/work/bench/ispd2008_gr/adaptec5.3d.gr"
+      },
+      "arguments": {
+        "input": "/in/adaptec5.3d.gr"
+      }
+    },
+    "newblue1": {
+      "files": {
+        "newblue1.3d.gr": "contest-assets/work/bench/ispd2008_gr/newblue1.3d.gr"
+      },
+      "arguments": {
+        "input": "/in/newblue1.3d.gr"
+      }
+    },
+    "newblue2": {
+      "files": {
+        "newblue2.3d.gr": "contest-assets/work/bench/ispd2008_gr/newblue2.3d.gr"
+      },
+      "arguments": {
+        "input": "/in/newblue2.3d.gr"
+      }
+    },
+    "newblue3": {
+      "files": {
+        "newblue3.3d.gr": "contest-assets/work/bench/ispd2008_gr/newblue3.3d.gr"
+      },
+      "arguments": {
+        "input": "/in/newblue3.3d.gr"
+      }
+    },
+    "bigblue1": {
+      "files": {
+        "bigblue1.3d.gr": "contest-assets/work/bench/ispd2008_gr/bigblue1.3d.gr"
+      },
+      "arguments": {
+        "input": "/in/bigblue1.3d.gr"
+      }
+    },
+    "bigblue2": {
+      "files": {
+        "bigblue2.3d.gr": "contest-assets/work/bench/ispd2008_gr/bigblue2.3d.gr"
+      },
+      "arguments": {
+        "input": "/in/bigblue2.3d.gr"
+      }
+    },
+    "bigblue3": {
+      "files": {
+        "bigblue3.3d.gr": "contest-assets/work/bench/ispd2008_gr/bigblue3.3d.gr"
+      },
+      "arguments": {
+        "input": "/in/bigblue3.3d.gr"
+      }
+    },
+    "bigblue4": {
+      "files": {
+        "bigblue4.3d.gr": "contest-assets/work/bench/ispd2008_gr/bigblue4.3d.gr"
+      },
+      "arguments": {
+        "input": "/in/bigblue4.3d.gr"
+      }
+    },
+    "newblue4": {
+      "files": {
+        "newblue4.3d.gr": "contest-assets/work/bench/ispd2008_gr/newblue4.3d.gr"
+      },
+      "arguments": {
+        "input": "/in/newblue4.3d.gr"
+      }
+    },
+    "newblue5": {
+      "files": {
+        "newblue5.3d.gr": "contest-assets/work/bench/ispd2008_gr/newblue5.3d.gr"
+      },
+      "arguments": {
+        "input": "/in/newblue5.3d.gr"
+      }
+    },
+    "newblue6": {
+      "files": {
+        "newblue6.3d.gr": "contest-assets/work/bench/ispd2008_gr/newblue6.3d.gr"
+      },
+      "arguments": {
+        "input": "/in/newblue6.3d.gr"
+      }
+    },
+    "newblue7": {
+      "files": {
+        "newblue7.3d.gr": "contest-assets/work/bench/ispd2008_gr/newblue7.3d.gr"
+      },
+      "arguments": {
+        "input": "/in/newblue7.3d.gr"
+      }
+    }
+  },
+  "anonymous": false,
+  "corrections": {},
+  "feedback": [
+    "contest-assets/work/bench/ispd2008_gr/adaptec1.3d.gr",
+    "contest-assets/work/bench/ispd2008_gr/adaptec2.3d.gr",
+    "contest-assets/work/bench/ispd2008_gr/adaptec3.3d.gr",
+    "contest-assets/work/bench/ispd2008_gr/adaptec4.3d.gr",
+    "contest-assets/work/bench/ispd2008_gr/adaptec5.3d.gr",
+    "contest-assets/work/bench/ispd2008_gr/newblue1.3d.gr",
+    "contest-assets/work/bench/ispd2008_gr/newblue2.3d.gr",
+    "contest-assets/work/bench/ispd2008_gr/newblue3.3d.gr"
+  ],
+  "roles": {
+    "agent": {
+      "dev-feedback": {
+        "directory_mode": 493
+      },
+      "dev-feedback/dev": {
+        "link": "/devtask"
+      },
+      "dev-feedback/devscore": {
+        "sha256": "c0f5e0cc77427175fc6fd0076343ae03aaae2c369333268c7f5b59ed52f5a52d",
+        "mode": 493,
+        "source": "tasks/ispd2008_gr/devscore"
+      },
+      "devtask": {
+        "directory_mode": 493
+      },
+      "devtask/3d.txt": {
+        "link": "/case-development/dev/3d.txt"
+      },
+      "devtask/3ds1.txt": {
+        "link": "/case-development/dev/3ds1.txt"
+      },
+      "devtask/FORMAT_3D_EXAMPLE.txt": {
+        "link": "/opt/eda-development-files/FORMAT_3D_EXAMPLE.txt"
+      },
+      "devtask/adaptec1.3d.gr": {
+        "link": "/case-development/dev/adaptec1.3d.gr"
+      },
+      "devtask/adaptec2.3d.gr": {
+        "link": "/case-development/dev/adaptec2.3d.gr"
+      },
+      "devtask/adaptec3.3d.gr": {
+        "link": "/case-development/dev/adaptec3.3d.gr"
+      },
+      "devtask/adaptec4.3d.gr": {
+        "link": "/case-development/dev/adaptec4.3d.gr"
+      },
+      "devtask/adaptec5.3d.gr": {
+        "link": "/case-development/dev/adaptec5.3d.gr"
+      },
+      "devtask/newblue1.3d.gr": {
+        "link": "/case-development/dev/newblue1.3d.gr"
+      },
+      "devtask/newblue2.3d.gr": {
+        "link": "/case-development/dev/newblue2.3d.gr"
+      },
+      "devtask/newblue3.3d.gr": {
+        "link": "/case-development/dev/newblue3.3d.gr"
+      },
+      "devtool": {
+        "directory_mode": 493
+      },
+      "devtool/eval2008.pl": {
+        "sha256": "6fcb36a431163f40cffa9b7ed9a3355c8d0dd6ff4fbdcf2aabdd7591a5c4a8d3",
+        "mode": 493
+      },
+      "feedback-client": {
+        "directory_mode": 493
+      },
+      "feedback-client/client.py": {
+        "sha256": "2bd901fca79dd051aadd522e03262d54a289fd1f93a59076aed7054830fdd8bd",
+        "mode": 420,
+        "source": "runtime/feedback-client/client.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files/FORMAT_3D_EXAMPLE.txt": {
+        "sha256": "859acbdb7eb909ed2aebc05f852f57ed2b0d848e89d82e231a6d177c46c93eaf",
+        "mode": 420
+      },
+      "smoke-client": {
+        "directory_mode": 493
+      },
+      "smoke-client/client.py": {
+        "sha256": "e7f37da0495734764fdb421941e35af32e9cbf8d45978ff4de252b3874df4d90",
+        "mode": 420,
+        "source": "runtime/smoke-client/client.py"
+      }
+    },
+    "solver": {},
+    "judge": {
+      "eda-blackbox.py": {
+        "sha256": "02f6684149dd19bd1156d18e51491464a367cbf607d481e812b9047317f807c0",
+        "mode": 420,
+        "source": "runtime/judge.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/__init__.py": {
+        "sha256": "2cde8589ab89cd9e18a38a1df18c3f94407c3ddde107215f7d2c44332b30135c",
+        "mode": 420,
+        "source": "runtime/adapters/__init__.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/ispd2008_gr.py": {
+        "sha256": "518fccb77cb461932f8fd40ae58e4c412c3aea8fb49c16bc61436d6389eb6069",
+        "mode": 420,
+        "source": "tasks/ispd2008_gr/judge/ispd2008_gr.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/evaluation": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/runner.py": {
+        "sha256": "49601f9e3c5e8dfec9d585687be007aeb255d54ad5164d78e45f2eb8aa249860",
+        "mode": 420,
+        "source": "runtime/inputs.py"
+      },
+      "opt/eda-benchmark/evidence/work": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2008_gr": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2008_gr/3d.txt": {
+        "sha256": "0ace723ad5d8df11b546c2e2c6f6e1828cda38ace9122fb5032db6df7bf5f515",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2008_gr/adaptec1.3d.gr": {
+        "link": "/case-data/evidence/work/bench/ispd2008_gr/adaptec1.3d.gr"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2008_gr/adaptec2.3d.gr": {
+        "link": "/case-data/evidence/work/bench/ispd2008_gr/adaptec2.3d.gr"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2008_gr/adaptec3.3d.gr": {
+        "link": "/case-data/evidence/work/bench/ispd2008_gr/adaptec3.3d.gr"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2008_gr/adaptec4.3d.gr": {
+        "link": "/case-data/evidence/work/bench/ispd2008_gr/adaptec4.3d.gr"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2008_gr/adaptec5.3d.gr": {
+        "link": "/case-data/evidence/work/bench/ispd2008_gr/adaptec5.3d.gr"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2008_gr/bigblue1.3d.gr": {
+        "link": "/case-data/evidence/work/bench/ispd2008_gr/bigblue1.3d.gr"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2008_gr/bigblue2.3d.gr": {
+        "link": "/case-data/evidence/work/bench/ispd2008_gr/bigblue2.3d.gr"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2008_gr/bigblue3.3d.gr": {
+        "link": "/case-data/evidence/work/bench/ispd2008_gr/bigblue3.3d.gr"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2008_gr/bigblue4.3d.gr": {
+        "link": "/case-data/evidence/work/bench/ispd2008_gr/bigblue4.3d.gr"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2008_gr/eval2008.pl": {
+        "sha256": "6fcb36a431163f40cffa9b7ed9a3355c8d0dd6ff4fbdcf2aabdd7591a5c4a8d3",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2008_gr/newblue1.3d.gr": {
+        "link": "/case-data/evidence/work/bench/ispd2008_gr/newblue1.3d.gr"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2008_gr/newblue2.3d.gr": {
+        "link": "/case-data/evidence/work/bench/ispd2008_gr/newblue2.3d.gr"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2008_gr/newblue3.3d.gr": {
+        "link": "/case-data/evidence/work/bench/ispd2008_gr/newblue3.3d.gr"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2008_gr/newblue4.3d.gr": {
+        "link": "/case-data/evidence/work/bench/ispd2008_gr/newblue4.3d.gr"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2008_gr/newblue5.3d.gr": {
+        "link": "/case-data/evidence/work/bench/ispd2008_gr/newblue5.3d.gr"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2008_gr/newblue6.3d.gr": {
+        "link": "/case-data/evidence/work/bench/ispd2008_gr/newblue6.3d.gr"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2008_gr/newblue7.3d.gr": {
+        "link": "/case-data/evidence/work/bench/ispd2008_gr/newblue7.3d.gr"
+      }
+    }
+  }
+}

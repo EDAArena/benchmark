@@ -1,0 +1,592 @@
+{
+  "solver": {
+    "design_9": {
+      "files": {
+        "design_9.v": "contest-assets/work/bench/cpipc2025_p04/public/design_9.v"
+      },
+      "arguments": {
+        "input": "/in/design_9.v"
+      }
+    },
+    "design_18": {
+      "files": {
+        "design_18.v": "contest-assets/work/bench/cpipc2025_p04/public/design_18.v"
+      },
+      "arguments": {
+        "input": "/in/design_18.v"
+      }
+    },
+    "design_20": {
+      "files": {
+        "design_20.v": "contest-assets/work/bench/cpipc2025_p04/public/design_20.v"
+      },
+      "arguments": {
+        "input": "/in/design_20.v"
+      }
+    },
+    "design_3": {
+      "files": {
+        "design_3.v": "contest-assets/work/bench/cpipc2025_p04/public/design_3.v"
+      },
+      "arguments": {
+        "input": "/in/design_3.v"
+      }
+    },
+    "design_1": {
+      "files": {
+        "design_1.v": "contest-assets/work/bench/cpipc2025_p04/public/design_1.v"
+      },
+      "arguments": {
+        "input": "/in/design_1.v"
+      }
+    },
+    "design_15": {
+      "files": {
+        "design_15.v": "contest-assets/work/bench/cpipc2025_p04/public/design_15.v"
+      },
+      "arguments": {
+        "input": "/in/design_15.v"
+      }
+    },
+    "design_201": {
+      "files": {
+        "design_201.v": "contest-assets/work/bench/cpipc2025_p04/public/design_201.v"
+      },
+      "arguments": {
+        "input": "/in/design_201.v"
+      }
+    },
+    "design_207": {
+      "files": {
+        "design_207.v": "contest-assets/work/bench/cpipc2025_p04/public/design_207.v"
+      },
+      "arguments": {
+        "input": "/in/design_207.v"
+      }
+    },
+    "design_2": {
+      "files": {
+        "design_2.v": "contest-assets/work/bench/cpipc2025_p04/hidden/design_2.v"
+      },
+      "arguments": {
+        "input": "/in/design_2.v"
+      }
+    },
+    "design_4": {
+      "files": {
+        "design_4.v": "contest-assets/work/bench/cpipc2025_p04/hidden/design_4.v"
+      },
+      "arguments": {
+        "input": "/in/design_4.v"
+      }
+    },
+    "design_6": {
+      "files": {
+        "design_6.v": "contest-assets/work/bench/cpipc2025_p04/hidden/design_6.v"
+      },
+      "arguments": {
+        "input": "/in/design_6.v"
+      }
+    },
+    "design_13": {
+      "files": {
+        "design_13.v": "contest-assets/work/bench/cpipc2025_p04/hidden/design_13.v"
+      },
+      "arguments": {
+        "input": "/in/design_13.v"
+      }
+    },
+    "design_14": {
+      "files": {
+        "design_14.v": "contest-assets/work/bench/cpipc2025_p04/hidden/design_14.v"
+      },
+      "arguments": {
+        "input": "/in/design_14.v"
+      }
+    },
+    "design_17": {
+      "files": {
+        "design_17.v": "contest-assets/work/bench/cpipc2025_p04/hidden/design_17.v"
+      },
+      "arguments": {
+        "input": "/in/design_17.v"
+      }
+    },
+    "design_19": {
+      "files": {
+        "design_19.v": "contest-assets/work/bench/cpipc2025_p04/hidden/design_19.v"
+      },
+      "arguments": {
+        "input": "/in/design_19.v"
+      }
+    },
+    "design_21": {
+      "files": {
+        "design_21.v": "contest-assets/work/bench/cpipc2025_p04/hidden/design_21.v"
+      },
+      "arguments": {
+        "input": "/in/design_21.v"
+      }
+    },
+    "design_24": {
+      "files": {
+        "design_24.v": "contest-assets/work/bench/cpipc2025_p04/hidden/design_24.v"
+      },
+      "arguments": {
+        "input": "/in/design_24.v"
+      }
+    },
+    "design_202": {
+      "files": {
+        "design_202.v": "contest-assets/work/bench/cpipc2025_p04/hidden/design_202.v"
+      },
+      "arguments": {
+        "input": "/in/design_202.v"
+      }
+    },
+    "design_204": {
+      "files": {
+        "design_204.v": "contest-assets/work/bench/cpipc2025_p04/hidden/design_204.v"
+      },
+      "arguments": {
+        "input": "/in/design_204.v"
+      }
+    },
+    "design_205": {
+      "files": {
+        "design_205.v": "contest-assets/work/bench/cpipc2025_p04/hidden/design_205.v"
+      },
+      "arguments": {
+        "input": "/in/design_205.v"
+      }
+    },
+    "design_208": {
+      "files": {
+        "design_208.v": "contest-assets/work/bench/cpipc2025_p04/hidden/design_208.v"
+      },
+      "arguments": {
+        "input": "/in/design_208.v"
+      }
+    },
+    "design_210": {
+      "files": {
+        "design_210.v": "contest-assets/work/bench/cpipc2025_p04/hidden/design_210.v"
+      },
+      "arguments": {
+        "input": "/in/design_210.v"
+      }
+    },
+    "design_230": {
+      "files": {
+        "design_230.v": "contest-assets/work/bench/cpipc2025_p04/hidden/design_230.v"
+      },
+      "arguments": {
+        "input": "/in/design_230.v"
+      }
+    },
+    "design_231": {
+      "files": {
+        "design_231.v": "contest-assets/work/bench/cpipc2025_p04/hidden/design_231.v"
+      },
+      "arguments": {
+        "input": "/in/design_231.v"
+      }
+    },
+    "design_301": {
+      "files": {
+        "design_301.v": "contest-assets/work/bench/cpipc2025_p04/hidden/design_301.v"
+      },
+      "arguments": {
+        "input": "/in/design_301.v"
+      }
+    }
+  },
+  "anonymous": false,
+  "corrections": {},
+  "feedback": [
+    "contest-assets/work/bench/cpipc2025_p04/public/design_1.v",
+    "contest-assets/work/bench/cpipc2025_p04/public/design_15.v",
+    "contest-assets/work/bench/cpipc2025_p04/public/design_15_base.txt",
+    "contest-assets/work/bench/cpipc2025_p04/public/design_18.v",
+    "contest-assets/work/bench/cpipc2025_p04/public/design_18_base.txt",
+    "contest-assets/work/bench/cpipc2025_p04/public/design_1_base.txt",
+    "contest-assets/work/bench/cpipc2025_p04/public/design_20.v",
+    "contest-assets/work/bench/cpipc2025_p04/public/design_201.v",
+    "contest-assets/work/bench/cpipc2025_p04/public/design_201_base.txt",
+    "contest-assets/work/bench/cpipc2025_p04/public/design_207.v",
+    "contest-assets/work/bench/cpipc2025_p04/public/design_207_base.txt",
+    "contest-assets/work/bench/cpipc2025_p04/public/design_20_base.txt",
+    "contest-assets/work/bench/cpipc2025_p04/public/design_3.v",
+    "contest-assets/work/bench/cpipc2025_p04/public/design_3_base.txt",
+    "contest-assets/work/bench/cpipc2025_p04/public/design_9.v",
+    "contest-assets/work/bench/cpipc2025_p04/public/design_9_base.txt"
+  ],
+  "roles": {
+    "agent": {
+      "dev-feedback": {
+        "directory_mode": 493
+      },
+      "dev-feedback/dev": {
+        "link": "/devtask"
+      },
+      "dev-feedback/devscore": {
+        "sha256": "9550f258ce500c40c831f2446ee6602c801e7149f1d5c3683a84b02126b1ee94",
+        "mode": 493,
+        "source": "tasks/cpipc2025_p04/devscore"
+      },
+      "devjudge": {
+        "directory_mode": 493
+      },
+      "devjudge/judge.py": {
+        "sha256": "bbc0bb11ade3ecdf5e8298863e5d72c1d0cb7b1e8ede682fc213d00e6b6898d9",
+        "mode": 420,
+        "source": "tasks/cpipc2025_p04/environment/devjudge/judge.py"
+      },
+      "devjudge/judgment.py": {
+        "sha256": "0ae12399d17c9966140991dca7979339b54852e53d2b22785fd475c91f0d04af",
+        "mode": 420,
+        "source": "tasks/cpipc2025_p04/environment/devjudge/judgment.py"
+      },
+      "devjudge/lut_equivalence.py": {
+        "sha256": "fdbf3be9fc01f6cbac095880dccb1dcd93a4c69f11c097c7c3fc46345f7d3070",
+        "mode": 420,
+        "source": "tasks/cpipc2025_p04/environment/devjudge/lut_equivalence.py"
+      },
+      "devjudge/netlist_rules.py": {
+        "sha256": "eed6488ebd9c793462e52ccc9ad0262896bfef08d3b5c6d1a5e13e915724a9a9",
+        "mode": 420,
+        "source": "tasks/cpipc2025_p04/environment/devjudge/netlist_rules.py"
+      },
+      "devtask": {
+        "directory_mode": 493
+      },
+      "devtask/design_1.v": {
+        "link": "/case-development/dev/design_1.v"
+      },
+      "devtask/design_15.v": {
+        "link": "/case-development/dev/design_15.v"
+      },
+      "devtask/design_15_base.txt": {
+        "link": "/case-development/dev/design_15_base.txt"
+      },
+      "devtask/design_18.v": {
+        "link": "/case-development/dev/design_18.v"
+      },
+      "devtask/design_18_base.txt": {
+        "link": "/case-development/dev/design_18_base.txt"
+      },
+      "devtask/design_1_base.txt": {
+        "link": "/case-development/dev/design_1_base.txt"
+      },
+      "devtask/design_20.v": {
+        "link": "/case-development/dev/design_20.v"
+      },
+      "devtask/design_201.v": {
+        "link": "/case-development/dev/design_201.v"
+      },
+      "devtask/design_201_base.txt": {
+        "link": "/case-development/dev/design_201_base.txt"
+      },
+      "devtask/design_207.v": {
+        "link": "/case-development/dev/design_207.v"
+      },
+      "devtask/design_207_base.txt": {
+        "link": "/case-development/dev/design_207_base.txt"
+      },
+      "devtask/design_20_base.txt": {
+        "link": "/case-development/dev/design_20_base.txt"
+      },
+      "devtask/design_3.v": {
+        "link": "/case-development/dev/design_3.v"
+      },
+      "devtask/design_3_base.txt": {
+        "link": "/case-development/dev/design_3_base.txt"
+      },
+      "devtask/design_9.v": {
+        "link": "/case-development/dev/design_9.v"
+      },
+      "devtask/design_9_base.txt": {
+        "link": "/case-development/dev/design_9_base.txt"
+      },
+      "devtool": {
+        "directory_mode": 493
+      },
+      "devtool/pango_lib.v": {
+        "sha256": "79108c6814609b3e37176549e8f032553571ba8537d4aeeac0aba0e57cb8130d",
+        "mode": 420
+      },
+      "devtool/pango_sim.v": {
+        "sha256": "57a4ed3e0044ffed702a561c17bc6bf3c859eae64cec5b523a62e59d44921f87",
+        "mode": 420
+      },
+      "devtool/yosys": {
+        "sha256": "f8c9af161bfc9d0aec670d51a70d11a2d4294d61c69c98c6caf746ac702acf06",
+        "mode": 493
+      },
+      "feedback-client": {
+        "directory_mode": 493
+      },
+      "feedback-client/client.py": {
+        "sha256": "2bd901fca79dd051aadd522e03262d54a289fd1f93a59076aed7054830fdd8bd",
+        "mode": 420,
+        "source": "runtime/feedback-client/client.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files": {
+        "directory_mode": 493
+      },
+      "smoke-client": {
+        "directory_mode": 493
+      },
+      "smoke-client/client.py": {
+        "sha256": "e7f37da0495734764fdb421941e35af32e9cbf8d45978ff4de252b3874df4d90",
+        "mode": 420,
+        "source": "runtime/smoke-client/client.py"
+      }
+    },
+    "solver": {},
+    "judge": {
+      "eda-blackbox.py": {
+        "sha256": "02f6684149dd19bd1156d18e51491464a367cbf607d481e812b9047317f807c0",
+        "mode": 420,
+        "source": "runtime/judge.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/__init__.py": {
+        "sha256": "2cde8589ab89cd9e18a38a1df18c3f94407c3ddde107215f7d2c44332b30135c",
+        "mode": 420,
+        "source": "runtime/adapters/__init__.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/cpipc2025_p04.py": {
+        "sha256": "523ceb5c4c1735666aba578c017451182663c3c68da692d013fdf736d9503f31",
+        "mode": 420,
+        "source": "tasks/cpipc2025_p04/judge/cpipc2025_p04.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/evaluation": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/cpipc2025_p04": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/cpipc2025_p04/judge.py": {
+        "sha256": "5e186c7c41d6a654abc9925d42d665325fae5cba1d6a46506a43d07d21560b61",
+        "mode": 420,
+        "source": "tasks/cpipc2025_p04/judge/judge.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/cpipc2025_p04/judgment.py": {
+        "sha256": "0b5e99b53e66557c038b2ceb7bb63b0adb076f6eb868fa8844f8fd03021acc12",
+        "mode": 420,
+        "source": "tasks/cpipc2025_p04/judge/judgment.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/cpipc2025_p04/netlist_rules.py": {
+        "sha256": "eed6488ebd9c793462e52ccc9ad0262896bfef08d3b5c6d1a5e13e915724a9a9",
+        "mode": 420,
+        "source": "tasks/cpipc2025_p04/judge/netlist_rules.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/runner.py": {
+        "sha256": "49601f9e3c5e8dfec9d585687be007aeb255d54ad5164d78e45f2eb8aa249860",
+        "mode": 420,
+        "source": "runtime/inputs.py"
+      },
+      "opt/eda-benchmark/evidence/work": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_13.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_13.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_13_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_13_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_14.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_14.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_14_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_14_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_17.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_17.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_17_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_17_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_19.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_19.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_19_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_19_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_2.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_2.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_202.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_202.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_202_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_202_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_204.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_204.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_204_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_204_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_205.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_205.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_205_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_205_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_208.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_208.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_208_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_208_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_21.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_21.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_210.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_210.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_210_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_210_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_21_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_21_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_230.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_230.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_230_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_230_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_231.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_231.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_231_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_231_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_24.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_24.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_24_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_24_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_2_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_2_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_301.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_301.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_301_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_301_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_4.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_4.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_4_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_4_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_6.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_6.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/hidden/design_6_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/hidden/design_6_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/judge": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/judge/pango_lib.v": {
+        "sha256": "79108c6814609b3e37176549e8f032553571ba8537d4aeeac0aba0e57cb8130d",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/judge/pango_sim.v": {
+        "sha256": "57a4ed3e0044ffed702a561c17bc6bf3c859eae64cec5b523a62e59d44921f87",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/judge/yosys": {
+        "sha256": "f8c9af161bfc9d0aec670d51a70d11a2d4294d61c69c98c6caf746ac702acf06",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/public": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/public/design_1.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/public/design_1.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/public/design_15.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/public/design_15.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/public/design_15_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/public/design_15_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/public/design_18.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/public/design_18.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/public/design_18_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/public/design_18_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/public/design_1_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/public/design_1_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/public/design_20.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/public/design_20.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/public/design_201.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/public/design_201.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/public/design_201_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/public/design_201_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/public/design_207.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/public/design_207.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/public/design_207_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/public/design_207_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/public/design_20_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/public/design_20_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/public/design_3.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/public/design_3.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/public/design_3_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/public/design_3_base.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/public/design_9.v": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/public/design_9.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025_p04/public/design_9_base.txt": {
+        "link": "/case-data/evidence/work/bench/cpipc2025_p04/public/design_9_base.txt"
+      }
+    }
+  }
+}

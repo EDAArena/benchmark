@@ -1,0 +1,151 @@
+task_id: iccad2021a
+name: 行为变更引导的功能ECO补丁综合
+name_en: Functional ECO with Behavioral Change Guidance
+domain: logic_synthesis
+task_family: functional_eco
+source:
+  org: ICCAD
+  year: 2021
+  contest_task: Problem A
+language:
+- c
+- cpp
+- python
+objective:
+  name: patch_cost
+  direction: minimize
+  unit: cost
+  comparable: relative_only
+  comparable_note: the contest awards min(patch_cost)/patch_cost across valid submissions per case
+  contest_score_formula: sum_i(min_cost_i / patch_cost_i)
+limits:
+  time_s: 3600
+  after_timeout: evaluate
+  threads: 1
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{input_r2}'
+  - '{input_g1}'
+  - '{output}'
+  entry_output: patch.v
+cases:
+- id: test01
+  input: work/bench/iccad2021a/test01/r1.v
+  input_r2: work/bench/iccad2021a/test01/r2.v
+  input_g1: work/bench/iccad2021a/test01/g1.v
+- id: test02
+  input: work/bench/iccad2021a/test02/r1.v
+  input_r2: work/bench/iccad2021a/test02/r2.v
+  input_g1: work/bench/iccad2021a/test02/g1.v
+- id: test03
+  input: work/bench/iccad2021a/test03/r1.v
+  input_r2: work/bench/iccad2021a/test03/r2.v
+  input_g1: work/bench/iccad2021a/test03/g1.v
+- id: test04
+  input: work/bench/iccad2021a/test04/r1.v
+  input_r2: work/bench/iccad2021a/test04/r2.v
+  input_g1: work/bench/iccad2021a/test04/g1.v
+- id: test05
+  input: work/bench/iccad2021a/test05/r1.v
+  input_r2: work/bench/iccad2021a/test05/r2.v
+  input_g1: work/bench/iccad2021a/test05/g1.v
+- id: test06
+  input: work/bench/iccad2021a/test06/r1.v
+  input_r2: work/bench/iccad2021a/test06/r2.v
+  input_g1: work/bench/iccad2021a/test06/g1.v
+- id: test07
+  input: work/bench/iccad2021a/test07/r1.v
+  input_r2: work/bench/iccad2021a/test07/r2.v
+  input_g1: work/bench/iccad2021a/test07/g1.v
+- id: test08
+  input: work/bench/iccad2021a/test08/r1.v
+  input_r2: work/bench/iccad2021a/test08/r2.v
+  input_g1: work/bench/iccad2021a/test08/g1.v
+- id: test09
+  input: work/bench/iccad2021a/test09/r1.v
+  input_r2: work/bench/iccad2021a/test09/r2.v
+  input_g1: work/bench/iccad2021a/test09/g1.v
+- id: test10
+  input: work/bench/iccad2021a/test10/r1.v
+  input_r2: work/bench/iccad2021a/test10/r2.v
+  input_g1: work/bench/iccad2021a/test10/g1.v
+- id: test11
+  input: work/bench/iccad2021a/test11/r1.v
+  input_r2: work/bench/iccad2021a/test11/r2.v
+  input_g1: work/bench/iccad2021a/test11/g1.v
+- id: test12
+  input: work/bench/iccad2021a/test12/r1.v
+  input_r2: work/bench/iccad2021a/test12/r2.v
+  input_g1: work/bench/iccad2021a/test12/g1.v
+- id: test13
+  input: work/bench/iccad2021a/test13/r1.v
+  input_r2: work/bench/iccad2021a/test13/r2.v
+  input_g1: work/bench/iccad2021a/test13/g1.v
+- id: test14
+  input: work/bench/iccad2021a/test14/r1.v
+  input_r2: work/bench/iccad2021a/test14/r2.v
+  input_g1: work/bench/iccad2021a/test14/g1.v
+dev_cases:
+- test01
+- test02
+- test03
+- test04
+- test05
+- test06
+- test07
+- test08
+held_cases:
+- test09
+- test10
+- test11
+- test12
+- test13
+- test14
+evaluation_cases:
+- test01
+- test02
+- test03
+- test04
+- test05
+- test06
+- test07
+- test08
+- test09
+- test10
+- test11
+- test12
+- test13
+- test14
+scoring:
+  adapter: adapters.iccad2021a
+  evaluator:
+    binary: benchmark/adapters/iccad2021a.py
+  evaluator_redistributable: true
+contest_protocol:
+  groups:
+    public:
+    - test01
+    - test02
+    - test03
+    - test04
+    - test05
+    - test06
+    - test07
+    - test08
+    hidden:
+    - test09
+    - test10
+    - test11
+    - test12
+    - test13
+    - test14
+  official_final_groups:
+  - public
+  - hidden
+  official_final_count: 14
+  scoring_status: rule_verified
+  rule: Apply top_eco from patch.v onto G1.v, verify combinational equivalence against R2.v via Yosys + ABC CEC,
+    compute patch_cost = num_wires + sum(num_inputs - 2) + num_constants per Section 5.3 and Q&A A10-A14, and award
+    min_cost / patch_cost summed across all 14 final cases (8 public + 6 hidden; ties broken by total runtime).

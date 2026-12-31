@@ -1,0 +1,170 @@
+task_id: iccad2023a
+name: 多比特大规模布尔匹配
+name_en: Multi-bit Large-scale Boolean Matching
+domain: formal_verification
+task_family: boolean_matching
+source:
+  org: ICCAD
+  year: 2023
+  contest_task: Problem A
+language:
+- c
+- cpp
+- python
+objective:
+  name: match_score_pct
+  direction: maximize
+  unit: '%'
+  contest_score_formula: sum_i(100 * matched_ports_i / max_pts_i)
+limits:
+  time_s: 3600
+  after_timeout: evaluate
+  after_exit: evaluate
+  threads: 1
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: match.out
+cases:
+- id: case01
+  basename: case01
+  input: work/bench/iccad2023a/case01
+  max_pts: 8
+- id: case02
+  basename: case02
+  input: work/bench/iccad2023a/case02
+  max_pts: 8
+- id: case03
+  basename: case03
+  input: work/bench/iccad2023a/case03
+  max_pts: 64
+- id: case04
+  basename: case04
+  input: work/bench/iccad2023a/case04
+  max_pts: 8
+- id: case05
+  basename: case05
+  input: work/bench/iccad2023a/case05
+  max_pts: 246
+- id: case06
+  basename: case06
+  input: work/bench/iccad2023a/case06
+  max_pts: 52
+- id: case07
+  basename: case07
+  input: work/bench/iccad2023a/case07
+  max_pts: 16
+- id: case08
+  basename: case08
+  input: work/bench/iccad2023a/case08
+  max_pts: 14
+- id: case09
+  basename: case09
+  input: work/bench/iccad2023a/case09
+  max_pts: 240
+- id: case10
+  basename: case10
+  input: work/bench/iccad2023a/case10
+  max_pts: 216
+- id: case11
+  basename: case11
+  input: work/bench/iccad2023a/case11
+  max_pts: 258
+- id: case12
+  basename: case12
+  input: work/bench/iccad2023a/case12
+  max_pts: 64
+- id: case13
+  basename: case13
+  input: work/bench/iccad2023a/case13
+  max_pts: 50
+- id: case14
+  basename: case14
+  input: work/bench/iccad2023a/case14
+  max_pts: 280
+- id: case15
+  basename: case15
+  input: work/bench/iccad2023a/case15
+  max_pts: 256
+- id: case16
+  basename: case16
+  input: work/bench/iccad2023a/case16
+  max_pts: 260
+- id: case17
+  basename: case17
+  input: work/bench/iccad2023a/case17
+  max_pts: 364
+- id: case18
+  basename: case18
+  input: work/bench/iccad2023a/case18
+  max_pts: 3016
+- id: case19
+  basename: case19
+  input: work/bench/iccad2023a/case19
+  max_pts: 34
+- id: case20
+  basename: case20
+  input: work/bench/iccad2023a/case20
+  max_pts: 94
+dev_cases:
+- case01
+- case02
+- case03
+- case04
+- case05
+- case06
+- case07
+- case08
+- case09
+- case10
+held_cases:
+- case11
+- case12
+- case13
+- case14
+- case15
+- case16
+- case17
+- case18
+- case19
+- case20
+scoring:
+  adapter: adapters.iccad2023a
+  evaluator:
+    binary: benchmark/adapters/iccad2023a.py
+  evaluator_redistributable: true
+contest_protocol:
+  groups:
+    public:
+    - case01
+    - case02
+    - case03
+    - case04
+    - case05
+    - case06
+    - case07
+    - case08
+    - case09
+    - case10
+    hidden:
+    - case11
+    - case12
+    - case13
+    - case14
+    - case15
+    - case16
+    - case17
+    - case18
+    - case19
+    - case20
+  official_final_groups:
+  - hidden
+  official_final_count: 10
+  scoring_status: rule_verified
+  scope_note: The benchmark scores the 10 released hidden cases. Q&A A17 and A25 leave the historical public subset
+    unconfirmed.
+  rule: Validate INGROUP/OUTGROUP/CONSTGROUP port uniqueness and 1-from-Circuit-1 group rules, verify each OUTGROUP's
+    combinational equivalence under the input and constant bindings via Yosys + ABC FRAIG/iprove, award 1 + |C2_ports|
+    points per verified OUTGROUP, and score 100 * points / (#out(C1) +

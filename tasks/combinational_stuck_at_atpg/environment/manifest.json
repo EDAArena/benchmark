@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "task_id": "combinational_stuck_at_atpg",
+  "roles": {
+    "agent": {
+      "image": "cpu",
+      "packages": [],
+      "mounts": [
+        "/dev-feedback",
+        "/devjudge",
+        "/devtask",
+        "/feedback-client",
+        "/opt/eda-development-files",
+        "/smoke-client"
+      ],
+      "environment": {}
+    },
+    "solver": {
+      "image": "cpu",
+      "packages": [],
+      "mounts": [],
+      "environment": {}
+    },
+    "judge": {
+      "image": "judge",
+      "packages": [
+        "tasks/combinational_stuck_at_atpg/judge"
+      ],
+      "mounts": [
+        "/eda-blackbox.py",
+        "/opt/eda-benchmark"
+      ],
+      "environment": {
+        "PATH": "/eda-judge-tools/bin:/opt/eda-judge/venv/bin:/opt/openroad:/opt/ngspice:/usr/local/bin:/usr/bin:/bin"
+      }
+    }
+  },
+  "layout_sha256": "49063c6ff0823a225984a735e6de0894d080d389d3f13591eb47212be983b8bb",
+  "development": {
+    "cpus": 32,
+    "memory_mib": 8192
+  },
+  "judging": {
+    "memory_gib": 128
+  }
+}

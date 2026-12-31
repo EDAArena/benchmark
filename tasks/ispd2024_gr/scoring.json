@@ -1,0 +1,86 @@
+{
+  "method": "cost",
+  "unit": "全局布线计时成本",
+  "rule": "按提交的布线边和过孔检查连通性，沿用赛方 v3 的线长、过孔和溢出成本。每例以历史用时中位数为基准，用时每翻倍，成本增加 2%，修正限于 ±20%。逐例计算降幅，再按原题权重汇总。",
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "ariane_68_rank",
+      "weight": 0.05,
+      "visible": false,
+      "solution": "InstantGR"
+    },
+    {
+      "name": "bsg_chip_rank",
+      "weight": 0.09,
+      "visible": false,
+      "solution": "InstantGR"
+    },
+    {
+      "name": "nvdla_rank",
+      "weight": 0.05,
+      "visible": false,
+      "solution": "InstantGR"
+    },
+    {
+      "name": "mempool_tile_rank",
+      "weight": 0.05,
+      "visible": false,
+      "solution": "InstantGR"
+    },
+    {
+      "name": "mempool_group_rank",
+      "weight": 0.15,
+      "visible": false,
+      "solution": "InstantGR"
+    },
+    {
+      "name": "mempool_cluster_ranking",
+      "weight": 0.22,
+      "visible": false,
+      "solution": "InstantGR"
+    },
+    {
+      "name": "tera_cluster_rank",
+      "weight": 0.39,
+      "visible": false,
+      "solution": "InstantGR"
+    }
+  ],
+  "tieBreak": [
+    "valid",
+    "validGain"
+  ],
+  "resources": {
+    "ariane_68_rank": {
+      "medianSeconds": 2.263774847467184
+    },
+    "bsg_chip_rank": {
+      "medianSeconds": 14.237617641718149
+    },
+    "nvdla_rank": {
+      "medianSeconds": 3.747622610932827
+    },
+    "mempool_tile_rank": {
+      "medianSeconds": 2.090352286287785
+    },
+    "mempool_group_rank": {
+      "medianSeconds": 48.462059904716966
+    },
+    "mempool_cluster_ranking": {
+      "medianSeconds": 151.44045232966374
+    },
+    "tera_cluster_rank": {
+      "medianSeconds": 1038.4217647170458
+    }
+  },
+  "reference": [
+    22949768.114328206,
+    111855786.28019454,
+    43845922.13881481,
+    14019235.116254136,
+    389569252.03890616,
+    1812862054.0000923,
+    12483609633.637436
+  ]
+}

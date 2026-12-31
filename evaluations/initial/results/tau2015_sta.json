@@ -1,0 +1,904 @@
+{
+  "metric": "准确度与资源积分",
+  "direction": "max",
+  "fields": {
+    "objective": "时序与路径准确率 (%) ↑",
+    "peak_mib": "峰值内存 (MiB) ↓"
+  },
+  "reference": {
+    "value": 95.63953764291877,
+    "rank": 4,
+    "samples": [
+      {
+        "case": "crc32d16N_eval",
+        "status": "VALID",
+        "values": [100.0, 90.15234375],
+        "seconds": 0.21115,
+        "primary": 91.84651973859697,
+        "gain": 0.0,
+        "gainValue": 90.68474591912421,
+        "metricRank": 5
+      },
+      {
+        "case": "cordic_core_eval",
+        "status": "VALID",
+        "values": [95.16501, 224.8203125],
+        "seconds": 1.092418,
+        "primary": 95.04278578574217,
+        "gain": 0.0,
+        "gainValue": 94.72148896551025,
+        "metricRank": 4
+      },
+      {
+        "case": "softusb_navre_eval",
+        "status": "VALID",
+        "values": [99.96726, 245.32421875],
+        "seconds": 1.898056,
+        "primary": 99.91690455945593,
+        "gain": 0.0,
+        "gainValue": 99.22527893604702,
+        "metricRank": 3
+      },
+      {
+        "case": "tip_master_eval",
+        "status": "VALID",
+        "values": [96.81997, 811.73046875],
+        "seconds": 4.806797,
+        "primary": 96.5684228589754,
+        "gain": 0.0,
+        "gainValue": 96.1927771236692,
+        "metricRank": 4
+      },
+      {
+        "case": "fft_ispd_eval",
+        "status": "VALID",
+        "values": [99.77, 1144.4091796875],
+        "seconds": 11.0,
+        "primary": 91.51577112005037,
+        "gain": 0.0,
+        "gainValue": 95.79852484939342,
+        "metricRank": 6
+      },
+      {
+        "case": "cordic_ispd_eval",
+        "status": "VALID",
+        "values": [99.8308, 894.6796875],
+        "seconds": 7.354395,
+        "primary": 98.9468217946918,
+        "gain": 0.0,
+        "gainValue": 99.75147646573681,
+        "metricRank": 5
+      }
+    ]
+  },
+  "results": [
+    {
+      "task": "tau2015_sta",
+      "model": "gpt-6.2-sol",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 2.6516398063636992,
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": [99.46569056525873, 93.2303524448419, 99.74333808756248, 99.96339, 99.98331, 99.89805]
+      },
+      "solver_seconds": 18.655771,
+      "development": {
+        "seconds": 1587.5595437213778,
+        "usage": {
+          "requests": 67,
+          "input_tokens": 8607219,
+          "cached_input_tokens": 8410267,
+          "cache_write_tokens": 196018,
+          "output_tokens": 99240,
+          "cost_usd": 2.3253397
+        }
+      },
+      "rank": 1,
+      "contest": {
+        "value": 98.7547192024328,
+        "rank": 1
+      },
+      "samples": [
+        {
+          "case": "crc32d16N_eval",
+          "status": "VALID",
+          "values": [100.0, 40.96875],
+          "seconds": 0.247621,
+          "primary": 98.74422844757657,
+          "gain": 8.780944646134515,
+          "gainValue": 99.46569056525873,
+          "metricRank": 2
+        },
+        {
+          "case": "cordic_core_eval",
+          "status": "VALID",
+          "values": [95.19816, 145.75390625],
+          "seconds": 3.723634,
+          "primary": 95.16330876961716,
+          "gain": -1.4911365206683485,
+          "gainValue": 93.2303524448419,
+          "metricRank": 3
+        },
+        {
+          "case": "softusb_navre_eval",
+          "status": "VALID",
+          "values": [100.0, 147.22265625],
+          "seconds": 1.236434,
+          "primary": 99.99027031789332,
+          "gain": 0.5180591515154589,
+          "gainValue": 99.74333808756248,
+          "metricRank": 1
+        },
+        {
+          "case": "tip_master_eval",
+          "status": "VALID",
+          "values": [99.96339, 354.05078125],
+          "seconds": 3.690611,
+          "primary": 99.89441585540635,
+          "gain": 3.770612876330801,
+          "gainValue": 99.96339,
+          "metricRank": 1
+        },
+        {
+          "case": "fft_ispd_eval",
+          "status": "VALID",
+          "values": [99.98331, 325.90234375],
+          "seconds": 4.726062,
+          "primary": 99.04655762054435,
+          "gain": 4.1847851506065865,
+          "gainValue": 99.98331,
+          "metricRank": 2
+        },
+        {
+          "case": "cordic_ispd_eval",
+          "status": "VALID",
+          "values": [99.89805, 445.99609375],
+          "seconds": 5.031409,
+          "primary": 99.68953420355905,
+          "gain": 0.1465735342631831,
+          "gainValue": 99.89805,
+          "metricRank": 4
+        }
+      ]
+    },
+    {
+      "task": "tau2015_sta",
+      "model": "gpt-6.3-astra",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 2.4945481341618247,
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": [99.81586482909692, 95.03044024079695, 99.82631599455799, 97.03517, 99.77216, 99.86163]
+      },
+      "solver_seconds": 5.74458,
+      "development": {
+        "seconds": 2798.2772345915437,
+        "usage": {
+          "requests": 144,
+          "input_tokens": 17441843,
+          "cached_input_tokens": 17259533,
+          "cache_write_tokens": 180853,
+          "output_tokens": 71433,
+          "cost_usd": 11.5813192
+        }
+      },
+      "rank": 2,
+      "contest": {
+        "value": 98.51852829419175,
+        "rank": 2
+      },
+      "samples": [
+        {
+          "case": "crc32d16N_eval",
+          "status": "VALID",
+          "values": [100.0, 37.75390625],
+          "seconds": 0.162129,
+          "primary": 99.32066683521572,
+          "gain": 9.131118909972713,
+          "gainValue": 99.81586482909692,
+          "metricRank": 1
+        },
+        {
+          "case": "cordic_core_eval",
+          "status": "VALID",
+          "values": [95.19001, 141.9296875],
+          "seconds": 0.473261,
+          "primary": 95.1666890643013,
+          "gain": 0.3089512752867023,
+          "gainValue": 95.03044024079695,
+          "metricRank": 2
+        },
+        {
+          "case": "softusb_navre_eval",
+          "status": "VALID",
+          "values": [99.96799, 124.0],
+          "seconds": 0.94158,
+          "primary": 99.96799000000001,
+          "gain": 0.6010370585109683,
+          "gainValue": 99.82631599455799,
+          "metricRank": 2
+        },
+        {
+          "case": "tip_master_eval",
+          "status": "VALID",
+          "values": [97.03517, 194.0],
+          "seconds": 1.22816,
+          "primary": 97.03466702004542,
+          "gain": 0.8423928763307912,
+          "gainValue": 97.03517,
+          "metricRank": 2
+        },
+        {
+          "case": "fft_ispd_eval",
+          "status": "VALID",
+          "values": [99.77216, 225.83203125],
+          "seconds": 1.695028,
+          "primary": 99.76265071788512,
+          "gain": 3.973635150606583,
+          "gainValue": 99.77216,
+          "metricRank": 1
+        },
+        {
+          "case": "cordic_ispd_eval",
+          "status": "VALID",
+          "values": [99.86163, 315.3515625],
+          "seconds": 1.244422,
+          "primary": 99.85850612770297,
+          "gain": 0.11015353426319054,
+          "gainValue": 99.86163,
+          "metricRank": 1
+        }
+      ]
+    },
+    {
+      "task": "tau2015_sta",
+      "model": "gemini-4-neon",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 2.386745763749407,
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": [100.0, 95.05578144364901, 98.96876539832836, 97.03504, 99.77287, 99.86231]
+      },
+      "solver_seconds": 4.850967,
+      "development": {
+        "seconds": 9130.526818871498,
+        "usage": {
+          "requests": 111,
+          "input_tokens": 27063556,
+          "cached_input_tokens": 25944949,
+          "cache_write_tokens": 0,
+          "output_tokens": 358442,
+          "cost_usd": 12.62419335
+        }
+      },
+      "rank": 3,
+      "contest": {
+        "value": 98.10189515072928,
+        "rank": 3
+      },
+      "samples": [
+        {
+          "case": "crc32d16N_eval",
+          "status": "VALID",
+          "values": [100.0, 44.09375],
+          "seconds": 0.094587,
+          "primary": 98.52134134121098,
+          "gain": 9.315254080875789,
+          "gainValue": 100.0,
+          "metricRank": 3
+        },
+        {
+          "case": "cordic_core_eval",
+          "status": "VALID",
+          "values": [95.19001, 134.53515625],
+          "seconds": 0.289105,
+          "primary": 95.1757935431467,
+          "gain": 0.3342924781387637,
+          "gainValue": 95.05578144364901,
+          "metricRank": 1
+        },
+        {
+          "case": "softusb_navre_eval",
+          "status": "VALID",
+          "values": [99.96799, 297.3125],
+          "seconds": 1.107366,
+          "primary": 99.89700121036542,
+          "gain": -0.2565135377186607,
+          "gainValue": 98.96876539832836,
+          "metricRank": 4
+        },
+        {
+          "case": "tip_master_eval",
+          "status": "VALID",
+          "values": [97.03504, 209.33203125],
+          "seconds": 0.744703,
+          "primary": 97.0287625255997,
+          "gain": 0.8422628763307927,
+          "gainValue": 97.03504,
+          "metricRank": 3
+        },
+        {
+          "case": "fft_ispd_eval",
+          "status": "VALID",
+          "values": [99.77287, 406.8359375],
+          "seconds": 1.179524,
+          "primary": 98.1702177779719,
+          "gain": 3.9743451506065814,
+          "gainValue": 99.77287,
+          "metricRank": 4
+        },
+        {
+          "case": "cordic_ispd_eval",
+          "status": "VALID",
+          "values": [99.86231, 342.43359375],
+          "seconds": 1.435682,
+          "primary": 99.81825450608105,
+          "gain": 0.11083353426317899,
+          "gainValue": 99.86231,
+          "metricRank": 3
+        }
+      ]
+    },
+    {
+      "task": "tau2015_sta",
+      "model": "minimax-m4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -2.7555517016884608,
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": [93.56254860908057, 87.89953388952529, 92.3530495507443, 91.29842, 99.75627, 94.97116]
+      },
+      "solver_seconds": 15.0085,
+      "development": {
+        "seconds": 13755.494485035539,
+        "usage": {
+          "requests": 338,
+          "input_tokens": 157693065,
+          "cached_input_tokens": 87856121,
+          "cache_write_tokens": 0,
+          "output_tokens": 651930,
+          "cost_usd": 62.28334425
+        }
+      },
+      "rank": 5,
+      "contest": {
+        "value": 92.93564633937184,
+        "rank": 5
+      },
+      "samples": [
+        {
+          "case": "crc32d16N_eval",
+          "status": "VALID",
+          "values": [94.9288, 53.0390625],
+          "seconds": 0.146774,
+          "primary": 92.2544273223282,
+          "gain": 2.8778026899563542,
+          "gainValue": 93.56254860908057,
+          "metricRank": 4
+        },
+        {
+          "case": "cordic_core_eval",
+          "status": "VALID",
+          "values": [88.15921, 177.18359375],
+          "seconds": 0.594348,
+          "primary": 88.09892632630897,
+          "gain": -6.821955075984959,
+          "gainValue": 87.89953388952529,
+          "metricRank": 5
+        },
+        {
+          "case": "softusb_navre_eval",
+          "status": "VALID",
+          "values": [92.68838, 168.4609375],
+          "seconds": 1.344624,
+          "primary": 92.6712318657144,
+          "gain": -6.872229385302717,
+          "gainValue": 92.3530495507443,
+          "metricRank": 5
+        },
+        {
+          "case": "tip_master_eval",
+          "status": "VALID",
+          "values": [91.29842, 366.08984375],
+          "seconds": 2.970672,
+          "primary": 91.23142155380711,
+          "gain": -4.894357123669209,
+          "gainValue": 91.29842,
+          "metricRank": 7
+        },
+        {
+          "case": "fft_ispd_eval",
+          "status": "VALID",
+          "values": [99.75627, 349.140625],
+          "seconds": 3.275701,
+          "primary": 98.63570692054844,
+          "gain": 3.957745150606584,
+          "gainValue": 99.75627,
+          "metricRank": 3
+        },
+        {
+          "case": "cordic_ispd_eval",
+          "status": "VALID",
+          "values": [94.97116, 478.74609375],
+          "seconds": 6.676381,
+          "primary": 94.72216404752399,
+          "gain": -4.780316465736817,
+          "gainValue": 94.97116,
+          "metricRank": 6
+        }
+      ]
+    },
+    {
+      "task": "tau2015_sta",
+      "model": "deepseek-v4.1-flash-1214",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -26.12872467636236,
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": [66.830946, 68.84476999882123, 64.808338, 76.0332048274568, 76.39620337502869, 66.68848200000001]
+      },
+      "solver_seconds": 2246.38146,
+      "development": {
+        "seconds": 4322.95711363852,
+        "usage": {
+          "requests": 264,
+          "input_tokens": 93702449,
+          "cached_input_tokens": 93508224,
+          "cache_write_tokens": 0,
+          "output_tokens": 557949,
+          "cost_usd": 0.644427822
+        }
+      },
+      "rank": 8,
+      "contest": {
+        "value": 82.73911399869745,
+        "rank": 6
+      },
+      "samples": [
+        {
+          "case": "crc32d16N_eval",
+          "status": "VALID",
+          "values": [95.47278, 104.76171875],
+          "seconds": 14.054413,
+          "primary": 66.830946,
+          "gain": -23.853799919124214,
+          "gainValue": 66.830946,
+          "metricRank": 7
+        },
+        {
+          "case": "cordic_core_eval",
+          "status": "VALID",
+          "values": [88.34483, 671.078125],
+          "seconds": 37.403392,
+          "primary": 87.67088468974626,
+          "gain": -25.876718966689012,
+          "gainValue": 68.84476999882123,
+          "metricRank": 6
+        },
+        {
+          "case": "softusb_navre_eval",
+          "status": "VALID",
+          "values": [92.58334, 2366.546875],
+          "seconds": 282.846315,
+          "primary": 91.52873800580286,
+          "gain": -34.41694093604701,
+          "gainValue": 64.808338,
+          "metricRank": 6
+        },
+        {
+          "case": "tip_master_eval",
+          "status": "VALID",
+          "values": [92.31394, 1311.40234375],
+          "seconds": 51.08737,
+          "primary": 91.84656635654406,
+          "gain": -20.159572296212403,
+          "gainValue": 76.0332048274568,
+          "metricRank": 6
+        },
+        {
+          "case": "fft_ispd_eval",
+          "status": "VALID",
+          "values": [99.75627, 1354.49609375],
+          "seconds": 1121.866945,
+          "primary": 74.7473881552216,
+          "gain": -19.402321474364726,
+          "gainValue": 76.39620337502869,
+          "metricRank": 8
+        },
+        {
+          "case": "cordic_ispd_eval",
+          "status": "VALID",
+          "values": [95.26926, 7006.40234375],
+          "seconds": 739.123025,
+          "primary": 83.81016078486991,
+          "gain": -33.06299446573681,
+          "gainValue": 66.68848200000001,
+          "metricRank": 8
+        }
+      ]
+    },
+    {
+      "task": "tau2015_sta",
+      "model": "claude-opus-5-5",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -22.636066968268448,
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": [35.69528, 46.81446178412837, 69.58859866574184, 96.41465, 92.21389, 99.83101]
+      },
+      "solver_seconds": 4.835583,
+      "development": {
+        "seconds": 10518.575748421252,
+        "usage": {
+          "requests": 409,
+          "input_tokens": 81726592,
+          "cached_input_tokens": 80675520,
+          "cache_write_tokens": 1039393,
+          "output_tokens": 731984,
+          "cost_usd": 36.018465
+        }
+      },
+      "rank": 6,
+      "contest": {
+        "value": 73.31286480327218,
+        "rank": 7
+      },
+      "samples": [
+        {
+          "case": "crc32d16N_eval",
+          "status": "VALID",
+          "values": [35.69528, 33.9921875],
+          "seconds": 0.058709,
+          "primary": 35.69528,
+          "gain": -54.989465919124214,
+          "gainValue": 35.69528,
+          "metricRank": 8
+        },
+        {
+          "case": "cordic_core_eval",
+          "status": "VALID",
+          "values": [46.86017, 122.4609375],
+          "seconds": 0.390063,
+          "primary": 46.8600625909205,
+          "gain": -47.90702718138188,
+          "gainValue": 46.81446178412837,
+          "metricRank": 8
+        },
+        {
+          "case": "softusb_navre_eval",
+          "status": "VALID",
+          "values": [69.94044, 197.00390625],
+          "seconds": 1.136225,
+          "primary": 69.91945071365342,
+          "gain": -29.636680270305177,
+          "gainValue": 69.58859866574184,
+          "metricRank": 8
+        },
+        {
+          "case": "tip_master_eval",
+          "status": "VALID",
+          "values": [96.41465, 272.00390625],
+          "seconds": 0.616082,
+          "primary": 96.38345094230822,
+          "gain": 0.22187287633079222,
+          "gainValue": 96.41465,
+          "metricRank": 5
+        },
+        {
+          "case": "fft_ispd_eval",
+          "status": "VALID",
+          "values": [92.21389, 351.26953125],
+          "seconds": 0.986128,
+          "primary": 91.18904299625525,
+          "gain": -3.58463484939341,
+          "gainValue": 92.21389,
+          "metricRank": 7
+        },
+        {
+          "case": "cordic_ispd_eval",
+          "status": "VALID",
+          "values": [99.83101, 313.2578125],
+          "seconds": 1.648376,
+          "primary": 99.82990157649564,
+          "gain": 0.07953353426319154,
+          "gainValue": 99.83101,
+          "metricRank": 2
+        }
+      ]
+    },
+    {
+      "task": "tau2015_sta",
+      "model": "glm-5.4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -24.46692145793845,
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": [35.09259143058734, 43.536601870545454, 65.44828964615292, 90.92275, 99.60137056456449, 94.97116]
+      },
+      "solver_seconds": 12.656988,
+      "development": {
+        "seconds": 7965.983871646225,
+        "usage": {
+          "requests": 325,
+          "input_tokens": 123042177,
+          "cached_input_tokens": 121807744,
+          "cache_write_tokens": 0,
+          "output_tokens": 455644,
+          "cost_usd": 35.40305324
+        }
+      },
+      "rank": 7,
+      "contest": {
+        "value": 71.07032226534906,
+        "rank": 8
+      },
+      "samples": [
+        {
+          "case": "crc32d16N_eval",
+          "status": "VALID",
+          "values": [35.45277, 51.56640625],
+          "seconds": 0.112837,
+          "primary": 34.544947785398975,
+          "gain": -55.59215448853687,
+          "gainValue": 35.09259143058734,
+          "metricRank": 9
+        },
+        {
+          "case": "cordic_core_eval",
+          "status": "VALID",
+          "values": [43.68326, 188.62109375],
+          "seconds": 0.671688,
+          "primary": 43.647132501573644,
+          "gain": -51.18488709496479,
+          "gainValue": 43.536601870545454,
+          "metricRank": 9
+        },
+        {
+          "case": "softusb_navre_eval",
+          "status": "VALID",
+          "values": [65.8109, 206.6875],
+          "seconds": 1.056184,
+          "primary": 65.78858510762261,
+          "gain": -33.776989289894104,
+          "gainValue": 65.44828964615292,
+          "metricRank": 9
+        },
+        {
+          "case": "tip_master_eval",
+          "status": "VALID",
+          "values": [90.92275, 520.265625],
+          "seconds": 3.189317,
+          "primary": 90.79770605523748,
+          "gain": -5.270027123669209,
+          "gainValue": 90.92275,
+          "metricRank": 8
+        },
+        {
+          "case": "fft_ispd_eval",
+          "status": "VALID",
+          "values": [99.75627, 516.71875],
+          "seconds": 3.196553,
+          "primary": 97.15563963601716,
+          "gain": 3.8028457151710744,
+          "gainValue": 99.60137056456449,
+          "metricRank": 5
+        },
+        {
+          "case": "cordic_ispd_eval",
+          "status": "VALID",
+          "values": [94.97116, 647.9609375],
+          "seconds": 4.430409,
+          "primary": 94.4879225062445,
+          "gain": -4.780316465736817,
+          "gainValue": 94.97116,
+          "metricRank": 7
+        }
+      ]
+    },
+    {
+      "task": "tau2015_sta",
+      "model": "kimi-k3.1-pro",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -49.74453536192461,
+      "valid": 4,
+      "cases": 6,
+      "measurements": {
+        "values": [73.62277608793322, 66.427046, 69.96563, 67.891628, 0, 0]
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 2665.486229851842,
+        "usage": {
+          "requests": 159,
+          "input_tokens": 30419540,
+          "cached_input_tokens": 29719040,
+          "cache_write_tokens": 232192,
+          "output_tokens": 103667,
+          "cost_usd": 8.381478
+        }
+      },
+      "rank": 9,
+      "contest": {
+        "value": 46.97709746968078,
+        "rank": 9
+      },
+      "samples": [
+        {
+          "case": "crc32d16N_eval",
+          "status": "VALID",
+          "values": [99.70762, 76.65234375],
+          "seconds": 11.37157,
+          "primary": 77.57828081808468,
+          "gain": -17.061969831190993,
+          "gainValue": 73.62277608793322,
+          "metricRank": 6
+        },
+        {
+          "case": "cordic_core_eval",
+          "status": "VALID",
+          "values": [94.89578, 8207.0703125],
+          "seconds": 8809.430874,
+          "primary": 66.427046,
+          "gain": -28.294442965510243,
+          "gainValue": 66.427046,
+          "metricRank": 7
+        },
+        {
+          "case": "softusb_navre_eval",
+          "status": "VALID",
+          "values": [99.9509, 24575.19140625],
+          "seconds": 25405.593594,
+          "primary": 69.96563,
+          "gain": -29.259648936047018,
+          "gainValue": 69.96563,
+          "metricRank": 7
+        },
+        {
+          "case": "tip_master_eval",
+          "status": "VALID",
+          "values": [96.98804, 24299.59765625],
+          "seconds": 23617.10109,
+          "primary": 67.891628,
+          "gain": -28.301149123669205,
+          "gainValue": 67.891628,
+          "metricRank": 9
+        },
+        {
+          "case": "fft_ispd_eval",
+          "status": "TIMEOUT",
+          "values": [null, null],
+          "seconds": null,
+          "primary": 0,
+          "gain": -95.79852484939342,
+          "gainValue": 0,
+          "metricRank": null
+        },
+        {
+          "case": "cordic_ispd_eval",
+          "status": "TIMEOUT",
+          "values": [null, null],
+          "seconds": null,
+          "primary": 0,
+          "gain": -99.75147646573681,
+          "gainValue": 0,
+          "metricRank": null
+        }
+      ]
+    },
+    {
+      "task": "tau2015_sta",
+      "model": "qwen4-max",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -73.17703526924792,
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": [31.247456000000003, 25.446156295671344, 18.824009474550536, 39.44305162391001, 12.343464041425754, 10.007943208435709]
+      },
+      "solver_seconds": 21220.637417,
+      "development": {
+        "seconds": 5100.696618437767,
+        "usage": {
+          "requests": 214,
+          "input_tokens": 45379645,
+          "cached_input_tokens": 45016467,
+          "cache_write_tokens": 357881,
+          "output_tokens": 268576,
+          "cost_usd": 5.2637994
+        }
+      },
+      "rank": 10,
+      "contest": {
+        "value": 25.501022795439642,
+        "rank": 10
+      },
+      "samples": [
+        {
+          "case": "crc32d16N_eval",
+          "status": "VALID",
+          "values": [39.05932, 46.36328125],
+          "seconds": 14.009912,
+          "primary": 30.58950583977512,
+          "gain": -59.43728991912421,
+          "gainValue": 31.247456000000003,
+          "metricRank": 10
+        },
+        {
+          "case": "cordic_core_eval",
+          "status": "VALID",
+          "values": [32.02495, 246.11328125],
+          "seconds": 1036.399271,
+          "primary": 31.222628944409017,
+          "gain": -69.2753326698389,
+          "gainValue": 25.446156295671344,
+          "metricRank": 10
+        },
+        {
+          "case": "softusb_navre_eval",
+          "status": "VALID",
+          "values": [23.87545, 329.21875],
+          "seconds": 1086.429219,
+          "primary": 23.651381737381442,
+          "gain": -80.40126946149648,
+          "gainValue": 18.824009474550536,
+          "metricRank": 10
+        },
+        {
+          "case": "tip_master_eval",
+          "status": "VALID",
+          "values": [50.44971, 1244.0859375],
+          "seconds": 10317.51605,
+          "primary": 45.82213380620204,
+          "gain": -56.749725499759194,
+          "gainValue": 39.44305162391001,
+          "metricRank": 10
+        },
+        {
+          "case": "fft_ispd_eval",
+          "status": "VALID",
+          "values": [15.6331, 744.66015625],
+          "seconds": 1488.553399,
+          "primary": 11.787852356007171,
+          "gain": -83.45506080796767,
+          "gainValue": 12.343464041425754,
+          "metricRank": 9
+        },
+        {
+          "case": "cordic_ispd_eval",
+          "status": "VALID",
+          "values": [12.61848, 1173.33984375],
+          "seconds": 7277.729566,
+          "primary": 9.932634088863079,
+          "gain": -89.74353325730111,
+          "gainValue": 10.007943208435709,
+          "metricRank": 9
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "method": "cost",
+  "unit": "计时总跳数",
+  "rule": "保留总跳数的求解时间修正，逐例计算降幅，再按设计权重汇总。",
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "case01",
+      "weight": 0.07142857142857142,
+      "visible": true,
+      "solution": "RePart"
+    },
+    {
+      "name": "case02",
+      "weight": 0.07142857142857142,
+      "visible": true,
+      "solution": "RePart"
+    },
+    {
+      "name": "case03",
+      "weight": 0.07142857142857142,
+      "visible": true,
+      "solution": "RePart"
+    },
+    {
+      "name": "case04",
+      "weight": 0.07142857142857142,
+      "visible": true,
+      "solution": "RePart"
+    },
+    {
+      "name": "case05",
+      "weight": 0.11904761904761904,
+      "visible": false,
+      "solution": "RePart"
+    },
+    {
+      "name": "case06",
+      "weight": 0.11904761904761904,
+      "visible": false,
+      "solution": "RePart"
+    },
+    {
+      "name": "case07",
+      "weight": 0.11904761904761904,
+      "visible": false,
+      "solution": "RePart"
+    },
+    {
+      "name": "case08",
+      "weight": 0.11904761904761904,
+      "visible": false,
+      "solution": "RePart"
+    },
+    {
+      "name": "case09",
+      "weight": 0.11904761904761904,
+      "visible": false,
+      "solution": "RePart"
+    },
+    {
+      "name": "case10",
+      "weight": 0.11904761904761904,
+      "visible": false,
+      "solution": "RePart"
+    }
+  ],
+  "tieBreak": [
+    "valid",
+    "validGain"
+  ],
+  "reference": [
+    11.00000948688889,
+    2394.095013471,
+    6944.522112426333,
+    20630.674636268886,
+    118.0020611191111,
+    304.84853522044443,
+    6854.511790219166,
+    4810.994578980333,
+    33374.561929965,
+    15796.428850130498
+  ]
+}

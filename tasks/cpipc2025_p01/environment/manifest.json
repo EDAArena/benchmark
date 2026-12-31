@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "task_id": "cpipc2025_p01",
+  "roles": {
+    "agent": {
+      "image": "cpu",
+      "packages": [],
+      "mounts": [
+        "/dev-feedback",
+        "/devtask",
+        "/feedback-client",
+        "/opt/eda-development-files",
+        "/smoke-client"
+      ],
+      "environment": {}
+    },
+    "solver": {
+      "image": "cpu",
+      "packages": [],
+      "mounts": [],
+      "environment": {}
+    },
+    "judge": {
+      "image": "judge",
+      "packages": [
+        "tasks/cpipc2025_p01/judge"
+      ],
+      "mounts": [
+        "/eda-blackbox.py",
+        "/opt/eda-benchmark"
+      ],
+      "environment": {
+        "PATH": "/eda-judge-tools/bin:/opt/eda-judge/venv/bin:/opt/openroad:/opt/ngspice:/usr/local/bin:/usr/bin:/bin"
+      }
+    }
+  },
+  "layout_sha256": "cfe1ad7e9b9fc4a28fdef573cf5388096530b1fc6bde6d6db2c701854f530de4",
+  "development": {
+    "cpus": 1,
+    "memory_mib": 30517
+  },
+  "judging": {
+    "memory_gib": 128
+  }
+}

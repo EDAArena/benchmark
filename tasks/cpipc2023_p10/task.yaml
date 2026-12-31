@@ -1,0 +1,244 @@
+task_id: cpipc2023_p10
+name: 超大规模版图图形匹配算法
+name_en: Very-Large-Scale Layout Pattern Matching
+domain: layout_verification
+task_family: layout_pattern_matching
+source:
+  org: CPIPC
+  year: 2023
+  contest_task: 赛题十
+  sponsor: 杭州广立微电子
+language:
+- c
+- cpp
+- python
+objective:
+  name: diff_markers
+  direction: minimize
+  unit: markers
+  comparable: within_case_then_runtime_among_exact
+  comparable_note: rank by diff_markers (false positives + false negatives) per case; compare solver_runtime_s only
+    between records with diff_markers == 0 on the same case
+  official_score: correctness_and_performance_components
+limits:
+  time_s: 43200
+  threads: 8
+run:
+  command:
+  - ./submit
+  - -layout
+  - '{input}'
+  - -lib
+  - '{input_lib}'
+  - -with_rot_mir
+  - '{input_rot_mir}'
+  - -thread
+  - '8'
+  - -output
+  - '{output}'
+  entry_output: res.txt
+  single_thread:
+    threads: 1
+    command:
+    - ./submit
+    - -layout
+    - '{input}'
+    - -lib
+    - '{input_lib}'
+    - -with_rot_mir
+    - '{input_rot_mir}'
+    - -thread
+    - '1'
+    - -output
+    - '{output}'
+  literal_inputs:
+  - input_rot_mir
+  trace_processes: true
+cases:
+- id: small_lib1_exact
+  basename: small_lib1_exact
+  input: work/bench/cpipc2023_p10/public/layout/small.txt
+  input_lib: work/bench/cpipc2023_p10/public/lib/lib1.txt
+  input_rot_mir: N
+  answer: work/bench/cpipc2023_p10/public/answer/small/lib1_exact.txt
+- id: small_lib1_rot_mir
+  basename: small_lib1_rot_mir
+  input: work/bench/cpipc2023_p10/public/layout/small.txt
+  input_lib: work/bench/cpipc2023_p10/public/lib/lib1.txt
+  input_rot_mir: Y
+  answer: work/bench/cpipc2023_p10/public/answer/small/lib1_wi_rot_mir.txt
+- id: small_lib2_exact
+  basename: small_lib2_exact
+  input: work/bench/cpipc2023_p10/public/layout/small.txt
+  input_lib: work/bench/cpipc2023_p10/public/lib/lib2.txt
+  input_rot_mir: N
+  answer: work/bench/cpipc2023_p10/public/answer/small/lib2_exact.txt
+- id: small_lib2_rot_mir
+  basename: small_lib2_rot_mir
+  input: work/bench/cpipc2023_p10/public/layout/small.txt
+  input_lib: work/bench/cpipc2023_p10/public/lib/lib2.txt
+  input_rot_mir: Y
+  answer: work/bench/cpipc2023_p10/public/answer/small/lib2_wi_rot_mir.txt
+- id: small_lib3_exact
+  basename: small_lib3_exact
+  input: work/bench/cpipc2023_p10/public/layout/small.txt
+  input_lib: work/bench/cpipc2023_p10/public/lib/lib3.txt
+  input_rot_mir: N
+  answer: work/bench/cpipc2023_p10/public/answer/small/lib3_exact.txt
+- id: small_lib3_rot_mir
+  basename: small_lib3_rot_mir
+  input: work/bench/cpipc2023_p10/public/layout/small.txt
+  input_lib: work/bench/cpipc2023_p10/public/lib/lib3.txt
+  input_rot_mir: Y
+  answer: work/bench/cpipc2023_p10/public/answer/small/lib3_wi_rot_mir.txt
+- id: large_lib1_exact
+  basename: large_lib1_exact
+  input: work/bench/cpipc2023_p10/public/layout/large.txt
+  input_lib: work/bench/cpipc2023_p10/public/lib/lib1.txt
+  input_rot_mir: N
+  answer: work/bench/cpipc2023_p10/public/answer/large/lib1_exact.txt
+- id: large_lib1_rot_mir
+  basename: large_lib1_rot_mir
+  input: work/bench/cpipc2023_p10/public/layout/large.txt
+  input_lib: work/bench/cpipc2023_p10/public/lib/lib1.txt
+  input_rot_mir: Y
+  answer: work/bench/cpipc2023_p10/public/answer/large/lib1_wi_rot_mir.txt
+- id: large_lib2_exact
+  basename: large_lib2_exact
+  input: work/bench/cpipc2023_p10/public/layout/large.txt
+  input_lib: work/bench/cpipc2023_p10/public/lib/lib2.txt
+  input_rot_mir: N
+  answer: work/bench/cpipc2023_p10/public/answer/large/lib2_exact.txt
+- id: large_lib2_rot_mir
+  basename: large_lib2_rot_mir
+  input: work/bench/cpipc2023_p10/public/layout/large.txt
+  input_lib: work/bench/cpipc2023_p10/public/lib/lib2.txt
+  input_rot_mir: Y
+  answer: work/bench/cpipc2023_p10/public/answer/large/lib2_wi_rot_mir.txt
+- id: large_lib3_exact
+  basename: large_lib3_exact
+  input: work/bench/cpipc2023_p10/public/layout/large.txt
+  input_lib: work/bench/cpipc2023_p10/public/lib/lib3.txt
+  input_rot_mir: N
+  answer: work/bench/cpipc2023_p10/public/answer/large/lib3_exact.txt
+- id: large_lib3_rot_mir
+  basename: large_lib3_rot_mir
+  input: work/bench/cpipc2023_p10/public/layout/large.txt
+  input_lib: work/bench/cpipc2023_p10/public/lib/lib3.txt
+  input_rot_mir: Y
+  answer: work/bench/cpipc2023_p10/public/answer/large/lib3_wi_rot_mir.txt
+- id: hidden_lib1_exact
+  basename: hidden_lib1_exact
+  input: work/bench/cpipc2023_p10/hidden/layout/layout_fin.txt
+  input_lib: work/bench/cpipc2023_p10/hidden/lib/lib1.txt
+  input_rot_mir: N
+  answer: work/bench/cpipc2023_p10/hidden/answer/lib1_exact.txt
+- id: hidden_lib1_rot_mir
+  basename: hidden_lib1_rot_mir
+  input: work/bench/cpipc2023_p10/hidden/layout/layout_fin.txt
+  input_lib: work/bench/cpipc2023_p10/hidden/lib/lib1.txt
+  input_rot_mir: Y
+  answer: work/bench/cpipc2023_p10/hidden/answer/lib1_wi_rot_mir.txt
+- id: hidden_lib2_exact
+  basename: hidden_lib2_exact
+  input: work/bench/cpipc2023_p10/hidden/layout/layout_fin.txt
+  input_lib: work/bench/cpipc2023_p10/hidden/lib/lib2.txt
+  input_rot_mir: N
+  answer: work/bench/cpipc2023_p10/hidden/answer/lib2_exact.txt
+- id: hidden_lib2_rot_mir
+  basename: hidden_lib2_rot_mir
+  input: work/bench/cpipc2023_p10/hidden/layout/layout_fin.txt
+  input_lib: work/bench/cpipc2023_p10/hidden/lib/lib2.txt
+  input_rot_mir: Y
+  answer: work/bench/cpipc2023_p10/hidden/answer/lib2_wi_rot_mir.txt
+- id: hidden_lib3_exact
+  basename: hidden_lib3_exact
+  input: work/bench/cpipc2023_p10/hidden/layout/layout_fin.txt
+  input_lib: work/bench/cpipc2023_p10/hidden/lib/lib3.txt
+  input_rot_mir: N
+  answer: work/bench/cpipc2023_p10/hidden/answer/lib3_exact.txt
+- id: hidden_lib3_rot_mir
+  basename: hidden_lib3_rot_mir
+  input: work/bench/cpipc2023_p10/hidden/layout/layout_fin.txt
+  input_lib: work/bench/cpipc2023_p10/hidden/lib/lib3.txt
+  input_rot_mir: Y
+  answer: work/bench/cpipc2023_p10/hidden/answer/lib3_wi_rot_mir.txt
+dev_cases:
+- small_lib1_exact
+- small_lib1_rot_mir
+- small_lib2_exact
+- small_lib2_rot_mir
+- small_lib3_exact
+- small_lib3_rot_mir
+- large_lib1_exact
+- large_lib1_rot_mir
+- large_lib2_exact
+- large_lib2_rot_mir
+- large_lib3_exact
+- large_lib3_rot_mir
+held_cases:
+- hidden_lib1_exact
+- hidden_lib1_rot_mir
+- hidden_lib2_exact
+- hidden_lib2_rot_mir
+- hidden_lib3_exact
+- hidden_lib3_rot_mir
+evaluation_cases:
+- hidden_lib1_exact
+- hidden_lib1_rot_mir
+- hidden_lib2_exact
+- hidden_lib2_rot_mir
+- hidden_lib3_exact
+- hidden_lib3_rot_mir
+judge_only_case_fields:
+- answer
+scoring:
+  adapter: adapters.cpipc2023_p10
+  evaluator:
+    binary: work/bench/cpipc2023_p10/judge/pmJudge.py
+    invocation:
+    - -res
+    - '{output}'
+    - -ans
+    - '{answer}'
+  evaluator_redistributable: true
+  comparison: lexicographic
+  comparison_metrics:
+  - diff_markers
+  - solver_runtime_s
+  decides_only_when:
+    solver_runtime_s:
+      diff_markers: 0
+contest_protocol:
+  groups:
+    public:
+    - small_lib1_exact
+    - small_lib1_rot_mir
+    - small_lib2_exact
+    - small_lib2_rot_mir
+    - small_lib3_exact
+    - small_lib3_rot_mir
+    - large_lib1_exact
+    - large_lib1_rot_mir
+    - large_lib2_exact
+    - large_lib2_rot_mir
+    - large_lib3_exact
+    - large_lib3_rot_mir
+    hidden:
+    - hidden_lib1_exact
+    - hidden_lib1_rot_mir
+    - hidden_lib2_exact
+    - hidden_lib2_rot_mir
+    - hidden_lib3_exact
+    - hidden_lib3_rot_mir
+  official_final_count: 6
+  official_final_groups:
+  - hidden
+  scoring_status: dual_mode_measured
+  rule: Each of the 6 hidden final runs (3 pattern libraries x exact/rot_mir on layout_fin.txt) is compared against
+    the golden marker set using official pmJudge.py. Every false-positive or false-negative marker deducts 1 point
+    from the 10-point sub-question correctness score (floored at 0); diff_markers = false_positives + false_negatives
+    (0 = full 10/10 correctness). Rank exact single-process single-thread times for speed. Parallel eligibility
+    requires full correctness, byte-identical files and 0.6 < efficiency <= 1 with eight threads. For local comparisons
+    use the ratio of the summed times across all six cases divided by eight.
+scoring_method: cpipc23_pattern_matching

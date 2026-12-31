@@ -1,0 +1,1086 @@
+{
+  "schema_version": 1,
+  "edition": "1.0",
+  "platform": "linux/amd64",
+  "images_sha256": "684ffc43f0a1baa51a02bb219b0d2fe727fe0482b4c0b59d829747b5ea4803e4",
+  "cases_sha256": "6090de18c9c2215c45abfda85360c05665dd3f63e478fbbb9d5aa21e8935c1ef",
+  "packages": {
+    "runtime/agent": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/runtime/agent/v1",
+      "manifest_sha256": "95c02ca471ccf2f836dcb4138d2481a84d8ffe1bbfc7bba21f75fa882da4f8ee",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 11926,
+        "sha256": "d450d4d489bfd480c07f66547eaf7031b936167d4e3c17baade5faa3feb8db27"
+      }
+    },
+    "runtime/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/runtime/common/v1",
+      "manifest_sha256": "323fc29de1b3a05515efb45f6e54308222923d06ea7cea9cf409dbfbe326ca7d",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 1860,
+        "sha256": "a32dc2bd1fc1719d5c8a692cb880cadb91d9cf02d77054f04407e7fff27870b3"
+      }
+    },
+    "tasks/combinational_stuck_at_atpg/judge": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/combinational_stuck_at_atpg/judge/v1",
+      "manifest_sha256": "5f23083a936eb716d54706bcdb7caf2a1fad06bbff5deff804e99c27f4d573d9",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 1421,
+        "sha256": "0d3026f6e2040d05703e70c3fa6354172c0b5025d1c3aa36ee86c0a915a57521"
+      }
+    },
+    "tasks/cpipc2023_p02/judge": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/cpipc2023_p02/judge/v1",
+      "manifest_sha256": "e9dc0ca7c0f752d5ba99f9f1384c10b750d433b513bb18d4fc6d637c598775c3",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 398,
+        "sha256": "4cd3d624ccf1a0ebe029b5e34d0459471455c72b22e035695dc9fe7d80384af9"
+      }
+    },
+    "tasks/cpipc2023_p10/judge": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/cpipc2023_p10/judge/v1",
+      "manifest_sha256": "0526fb1b12a89045bbd323d85d12511bacc2cefc53dab0827c1b6e0514a79c4d",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 1307,
+        "sha256": "c1ac59d420d8b163fc9d91a17d846b63b45e6910fcb01f5d972d3a282f5e046e"
+      }
+    },
+    "tasks/cpipc2024_p03/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/cpipc2024_p03/common/v1",
+      "manifest_sha256": "0054dfae8db84bbb9e552e318a92bd3c66f734f34784ceaf57f2813f7e79f6cc",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 21819,
+        "sha256": "5f3539f915d08e39133381eac72416eff16a1964e9fafe34937070ac8f466e41"
+      }
+    },
+    "tasks/cpipc2025_p01/judge": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/cpipc2025_p01/judge/v1",
+      "manifest_sha256": "f809ab9452294e76953164cb1e1cc73f186f969d08054f4840acc23728058b17",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 6536124,
+        "sha256": "0b027fea87f461c5d3293425ad35756149dc4a812329171b91c28e63be63488d"
+      }
+    },
+    "tasks/cpipc2025_p03/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/cpipc2025_p03/common/v1",
+      "manifest_sha256": "9236d8fc70a183b969c3bafd8025720a509ebe8259ed68e4382b47f9c0447414",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 18548661,
+        "sha256": "9b2295d7af4835736c2d1aec9e7f03113f72682fee16f97bc5cb3e1df98a7281"
+      }
+    },
+    "tasks/cpipc2025_p04/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/cpipc2025_p04/common/v1",
+      "manifest_sha256": "b310387ecfd2014150bcb4e2fde61dbe6716cb72ce7d1e51cb185f97bb6ff647",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 17775413,
+        "sha256": "3c83f1c25c00ddf25208fe40bfcc569edf4e907fd8c0f0ec78699f97c5b6863b"
+      }
+    },
+    "tasks/hwmcc24_safety/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/hwmcc24_safety/common/v1",
+      "manifest_sha256": "2cd27cf9334573a5948666266f258bc3ffdf465815f61cd4f2a444013999f17e",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 2508407,
+        "sha256": "27fd4a0b67b77bc231633bdcc21f611ea62b16d08d41a71ba2333778e4508d45"
+      }
+    },
+    "tasks/iccad2018b/agent": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad2018b/agent/v1",
+      "manifest_sha256": "1fabbf000f0e24ee96ad6d05df4dd25ba2a4a0b21bc1124129a98e5cfc8b650b",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 1497,
+        "sha256": "c14aa7334039756c5319491eabfeae6023ac93b5adf26d6fcd367df66750acda"
+      }
+    },
+    "tasks/iccad2018b/judge": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad2018b/judge/v1",
+      "manifest_sha256": "9c5d26fff70ebb251011874bce5c3a9fa2684baa8cc8a9b10ea51f9875582701",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 5959439,
+        "sha256": "ce41ef4a661a83f2802093dbe9bc85ee5a937a32291dc5562a245c6b5c5a19ca"
+      }
+    },
+    "tasks/iccad2019a/judge": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad2019a/judge/v1",
+      "manifest_sha256": "ed3188ac6d99a40ec69d1b77ffc4b8c7ad9670cd773bea819fbca2a606701db4",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 474,
+        "sha256": "953f3c0e13b484af01c1a13a5bc32669df3eaa07fdad6671bc06ceb816e81b80"
+      }
+    },
+    "tasks/iccad2019b/agent": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad2019b/agent/v1",
+      "manifest_sha256": "fcae2898ca4f5d92f29dacd3fa85541a23f9ccdb5b7c7355788ba933debfed47",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 484,
+        "sha256": "cd3fd904e669169c7a641dc2795253ff0acc82cb2b3e3beba4aea432f47ee149"
+      }
+    },
+    "tasks/iccad2019b/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad2019b/common/v1",
+      "manifest_sha256": "9cde207db6b85cab3e3fbe957067401697f6b1cff64eef983aa506b81b4b9404",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 1465789,
+        "sha256": "59fefbe41981a267b8b9487bb8054334430ca8ba94122baf2305886334876a76"
+      }
+    },
+    "tasks/iccad2019b/judge": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad2019b/judge/v1",
+      "manifest_sha256": "f611d8f7ed00ff1e811a70d158a5a88c4acb85ffba27a06616db5d0135a764dd",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 179,
+        "sha256": "a7c396348585067386e39cccdb98a3df157fe1a95bb9600ecfd24477ef3c90f5"
+      }
+    },
+    "tasks/iccad2020b/agent": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad2020b/agent/v1",
+      "manifest_sha256": "795e75530282aeb092774e50e625bf998ac94a136ee106b8d4f7fc9b1ea97449",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 841,
+        "sha256": "83af0e113d5bd4abd3e1691781d69ba0f25d58ab4a59ec3d6c8c8f9d7c9af1c9"
+      }
+    },
+    "tasks/iccad2020b/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad2020b/common/v1",
+      "manifest_sha256": "1bc85c87ba25daf912ce16c4c853f6309d64a6ea3bbb86fe3e68d0c246e78dac",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 220703,
+        "sha256": "21dca658502427320070612c894e9ded8929f62899b9c154ed79624aa247fee7"
+      }
+    },
+    "tasks/iccad2021b/agent": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad2021b/agent/v1",
+      "manifest_sha256": "0857ac9abcd5db9819ae85e2637dbf0791747059c9c0ed41db45be5a448b6fdf",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 894,
+        "sha256": "59b876d533eeec2ec52f18c9a9f96423365e620dcd3dd075fbd8e38fb7573d29"
+      }
+    },
+    "tasks/iccad2021b/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad2021b/common/v1",
+      "manifest_sha256": "1ff405b78673ddfecd4e2dad9f28698602d5dd2cb0bd5ffbfc9476682374c12d",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 231414,
+        "sha256": "d6964db63165625a7b8c30f6c91ede99f5a5bdc9597854d454d7969e5634b0bf"
+      }
+    },
+    "tasks/iccad2022b/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad2022b/common/v1",
+      "manifest_sha256": "a41460f5f730201d7014043bb07239ad63cd6a73f203aba88e6de06e7115d503",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 3182303,
+        "sha256": "6e337c5017ba1847fde9459e52d302e39ebb0971f5a1efa0ea081e0b79b651f1"
+      }
+    },
+    "tasks/iccad2023_pB/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad2023_pB/common/v1",
+      "manifest_sha256": "b283a868ee1161415ed05e23f63bd065f16267978fa255fb03982871c1683875",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 344670,
+        "sha256": "1724fe2efa7d66b9f5c5acd19b0ad284b51ef7b97d3261448a0998dd51f492e9"
+      }
+    },
+    "tasks/iccad2024b/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad2024b/common/v1",
+      "manifest_sha256": "d958f67b7c3a3bedc0cbb83199cfc7f567b4a580696dcabffbf910795bb5ff36",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 5363673,
+        "sha256": "77af17e809b2c35f8357cdfa2762c16f05e7a07ebcdb3b831697b0863dfeb68e"
+      }
+    },
+    "tasks/iccad2024b/judge": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad2024b/judge/v1",
+      "manifest_sha256": "1dee5d765e7ba30307f49665027f845d24910bd80f823a69354a58e974506d31",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 3204289,
+        "sha256": "981e884ab0d26b943f40255a0dfddb8f545f33fbc79e56202f65154979fe8524"
+      }
+    },
+    "tasks/iccad2024c/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad2024c/common/v1",
+      "manifest_sha256": "0391ed95101ffebee57e08e299538449a9dbde26916c9e12a01cab938c71a8d9",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 8837192,
+        "sha256": "cba149022861389e7c886eb49f4cbcfd297dbdb1ad2eb5f1c54dddfca1c3b1fb"
+      }
+    },
+    "tasks/iccad2024c/judge": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad2024c/judge/v1",
+      "manifest_sha256": "79b9ad633a71bee73afed1230682327b1d05085f9bf1953f75fc25b99375869f",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 27263801,
+        "sha256": "8cfb2b99d45c4bbf7ca8c9e6c4fb8dabab4d2417c67e5c6f2bdcf611649ac8be"
+      }
+    },
+    "tasks/iccad2025_pc/agent": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad2025_pc/agent/v1",
+      "manifest_sha256": "4fc4646b83553aa24dc25d31c2c3445a48f51a04cfa19ccd4463667a00e37383",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 898,
+        "sha256": "aa461ea17dbc4f8f68ccfad628633a4680fd67ab36e0fb0c4516866a989eca34"
+      }
+    },
+    "tasks/iccad2025_pc/judge": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad2025_pc/judge/v1",
+      "manifest_sha256": "f3e5b63122885809e7900f34bc5a417dca1a874cbe32caf827fa46b698cca3b8",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 368,
+        "sha256": "dcc9e41848c88db670d7347666a9bbd703b85ca8c40a7f56d13812c657a51c5f"
+      }
+    },
+    "tasks/iccad2026d/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad2026d/common/v1",
+      "manifest_sha256": "9469a1708ad8efdabe74b214d4bad3a5e9cdea37b0d0d5eb8d17ba6fa41c0d86",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 1990386,
+        "sha256": "27dccedb5a314da3d2cb8b85146adbc7c2e2360b914fb7a8e871660c60280b7d"
+      }
+    },
+    "tasks/iccad24a/agent": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad24a/agent/v1",
+      "manifest_sha256": "668bb4759886e2b08bff456df3232a04d7941dc764c3293c9dee66ccecd46d6b",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 2412,
+        "sha256": "33a5403a8badabaa00499c2094702bf9eb614ba1ce334f98cd148b1f7cd1a5b6"
+      }
+    },
+    "tasks/iccad24a/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/iccad24a/common/v1",
+      "manifest_sha256": "dc4dca02e4bf8922ab80c528f027053b5ccd78fae1ec1f7ec9bf1464aa44dfd0",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 813,
+        "sha256": "3c2b11c81b86b9343fc032132c576a02a075759d1ce58536d40955f7e3a08c6c"
+      }
+    },
+    "tasks/ispd2005/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/ispd2005/common/v1",
+      "manifest_sha256": "64d85cd1c2ac6c9d7784a788d76b3718f45f4be63ecbe5dd73ad4b9fb0ef194b",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 4798,
+        "sha256": "c75d785ccd81bb2bdf554671cffcdc9e9342df18904cad8f29bc384939192aec"
+      }
+    },
+    "tasks/ispd2006/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/ispd2006/common/v1",
+      "manifest_sha256": "fca8771f948e1e4baeb1177c629de19df472fc488bd056bf43ab24e978150ee7",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 8348,
+        "sha256": "bf567b0ef00464324468414952b7d1cacc8ccb4817129025332e9f043f170be9"
+      }
+    },
+    "tasks/ispd2008_gr/agent": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/ispd2008_gr/agent/v1",
+      "manifest_sha256": "6da193860ff36d2af1773c0d146035eb152254397e6d0ea47ec2d2e847072a9d",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 916,
+        "sha256": "1178b13119c646ead58fd3daaeb6d7730bd4bad012a6d4911cac7e0b2847aeb5"
+      }
+    },
+    "tasks/ispd2008_gr/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/ispd2008_gr/common/v1",
+      "manifest_sha256": "b15c85fe3fb6c900aeb67eac1ad76980082e0ec97d114ee7665c835d254b40e9",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 4565,
+        "sha256": "99e137455f35ca87ddb0c06996ea19907323fada5068b2c3f9129175a4e6d282"
+      }
+    },
+    "tasks/ispd2008_gr/judge": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/ispd2008_gr/judge/v1",
+      "manifest_sha256": "a9bd36b3dce2e822c592fc888d8bd50f3734caa549cb22dd7d4bb0e5823685bd",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 248,
+        "sha256": "a14de3cb0350219d25916b71f7338426cec6cc68ca31f934cc296adff35274b0"
+      }
+    },
+    "tasks/ispd2009_cts/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/ispd2009_cts/common/v1",
+      "manifest_sha256": "d654a746b5764562556606e1ddea990b81b0e54f21c1c610e01a7f73f6a2ae4e",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 7719,
+        "sha256": "bc33acd4be976d043882b2de363670e4139dafe2011ab84063f34e9d672b8fe2"
+      }
+    },
+    "tasks/ispd2010/agent": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/ispd2010/agent/v1",
+      "manifest_sha256": "5aa212743d79de1f43a25309b3dd7b1a665bc61d39ae3a9ef32c0ba7499f2173",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 1145,
+        "sha256": "74a128c118e74e363f6c059d9d3586f4b3645314de3e7d4b13bc181430174054"
+      }
+    },
+    "tasks/ispd2010/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/ispd2010/common/v1",
+      "manifest_sha256": "8f47346d7a43c17df3fbb091714f0bcaee902e891b241363f369e911ef47ad0f",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 8830,
+        "sha256": "b8a02b4ce5ceb0d71c7971a7ce32aba5b38354461582c3cd30ceefbf1d26237b"
+      }
+    },
+    "tasks/ispd2024_gr/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/ispd2024_gr/common/v2",
+      "manifest_sha256": "1f2447dab75058a50a8dbb8e0a4ce0407d8040cd6062050a0fdffbf698759596",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 26180,
+        "sha256": "bbdb653a434c9f152aa057a62c253e3dc71b4ea15846c85ee5a23b974d756090"
+      }
+    },
+    "tasks/ispd2026_bns/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/ispd2026_bns/common/v1",
+      "manifest_sha256": "245766cfddb4d29d79122cd059c79277b05350a64eb344d6863325925a162ca0",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 1816,
+        "sha256": "6c498fe4051c2ab5114bfdfb200c76d628952ef548ede04502d404207d842425"
+      }
+    },
+    "tasks/ispd2026_bns/judge": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/ispd2026_bns/judge/v1",
+      "manifest_sha256": "f2788701cdaaadbcab20e683c55274aaf1043448df9277f56c8a543da99b58a4",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 10687,
+        "sha256": "a756ca2647be266495c096888d011137a9530ad4f7edf45fd762d688ea896bde"
+      }
+    },
+    "tasks/tau2015_sta/agent": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/tau2015_sta/agent/v1",
+      "manifest_sha256": "e1b03b04c9b63f5ef03b3976c5882f5cf91f0f01dc9b68bf5007588e25292972",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 3280225,
+        "sha256": "0d128224e379b514f782a051107192f88d60f21d38d00df8c246f7f61fa71753"
+      }
+    },
+    "tasks/tau2015_sta/common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tasks/tau2015_sta/common/v1",
+      "manifest_sha256": "82757913b9250cee063eb95c6f4a706336a42d5da78a1fe12f8c7ecba4b7872a",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 5601,
+        "sha256": "3725bf2792659a87495b69f10180a282163e320da472903e024ec9df996f3424"
+      }
+    },
+    "tools/abc": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tools/abc/v1",
+      "manifest_sha256": "fa7d5664b8e01343d6dc5183f7df49bc342d63850bbcce6462a1bdb106337632",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 9380294,
+        "sha256": "684d311c26bdca48650ee281cbb496a2528d88e60f8475c9f1f9b62127d76465"
+      }
+    },
+    "tools/floorset": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tools/floorset/v1",
+      "manifest_sha256": "f8ca891e1eb323b2061c3e13457abf4914dfbab525abce8528f9aed523eb8b21",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 169954631,
+        "sha256": "1b1a6664ed5009ffd9ea58ccb37ae3641b4c501540a73683c4a9b3aa91d29d3c"
+      }
+    },
+    "tools/geometry": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tools/geometry/v1",
+      "manifest_sha256": "009e0e588f56265ce1250108329c070892b09041e9ffb41ae681e6d55e66ed8a",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 16047386,
+        "sha256": "27df7aeb69c0f031f878f51313ffadc6b5bde9905b10420fc816a5adbc88a038"
+      }
+    },
+    "tools/glib": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tools/glib/v1",
+      "manifest_sha256": "ab63ba6cb4a185f1f5b092cec1df78de1c2883c05aac7c4d177af17c026e051c",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 1523770,
+        "sha256": "64ebf6a2ac593716f098da7587f8e39575f79374b67a9b22aa2fa050ff3077d2"
+      }
+    },
+    "tools/native-common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tools/native-common/v1",
+      "manifest_sha256": "8326dbc55fad451e3d1bc080221c0f1c6bf2a424c078c36303cb49e72b086d9e",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 1131893,
+        "sha256": "63103575bbad08010403ba40c855e9bd4b8e87b36958bdb94c23f2141bed0b4c"
+      }
+    },
+    "tools/ngspice": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tools/ngspice/v1",
+      "manifest_sha256": "6c7b13febbc7c02f5c10f7932155845eb9a2e5b977068b8f87e4eea89d7acd40",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 4190452,
+        "sha256": "38ce9fe1f49108cf1a8c25f4097caba83ca615e0bf7e62cd6a5f7e356c7768b5"
+      }
+    },
+    "tools/openroad-common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tools/openroad-common/v1",
+      "manifest_sha256": "de045f93983d044f6c8a0fee7a6c91063098f9574843365d88dc6a9b9446c4c4",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 198943,
+        "sha256": "268f649f70503cb690e398717f0ce472e3bbd52db305bcbb5aebdc9c34526f5d"
+      }
+    },
+    "tools/openroad-iccad2024c": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tools/openroad-iccad2024c/v1",
+      "manifest_sha256": "05948c24a2175b68a17ba05639ede3d2ad34ef5b855098a63fff1f03c3dafd5c",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 40605485,
+        "sha256": "f53d615d98c723e52313d811da021b283b4e6d4760fc1d541b3b29af689dff6b"
+      }
+    },
+    "tools/openroad-iccad2025_pc": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tools/openroad-iccad2025_pc/v1",
+      "manifest_sha256": "2ed85f82505a06e14896a49ade026734eb4650c049b3dfea8c1f59ce8c0b0b14",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 39624291,
+        "sha256": "aced0ebd9998c0c72c0bc0586d9c269ccf43f6a1d0c6137e577d9be78e351018"
+      }
+    },
+    "tools/openroad-ispd2026_bns": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tools/openroad-ispd2026_bns/v1",
+      "manifest_sha256": "11756773f73e2f782db9fa8b1f4f9614337061b56897e0571040e1150a6ac5ee",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 80714740,
+        "sha256": "ffbae217420ba04e0f9db72468c9053b54aa2612354a937cdc54eb29eb16b329"
+      }
+    },
+    "tools/platform-common": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tools/platform-common/v1",
+      "manifest_sha256": "860cc4845d492a42ef2c4ab32d00a7fafe512f8368b4c4acbf3a7cc3e4b1d416",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 26639773,
+        "sha256": "757aeda7c11cdc738f90715cef360944d4f1b7f56245183237a89f833dd44375"
+      }
+    },
+    "tools/platform-iccad2025_pc": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tools/platform-iccad2025_pc/v1",
+      "manifest_sha256": "e3e72d6f05cf0e69bce438887a14d0c20b12a2ba6090b28f39d3f286c77dfa15",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 8649206,
+        "sha256": "823d462e248315140eafcdb384f3dfe6a869e2d759c8ba8b64642d41eed3fe8c"
+      }
+    },
+    "tools/platform-ispd2026_bns": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tools/platform-ispd2026_bns/v1",
+      "manifest_sha256": "1d97f000b2c33fe8f963afd0dd5fa9dbbee54f1299e61e867ccccd1356639777",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 60403,
+        "sha256": "aed33554979ae0d97546680e9eac9fc310c7a4f6fb7ce3819f3c08ccfc04079e"
+      }
+    },
+    "tools/yosys": {
+      "store": "edaarena-dependencies",
+      "prefix": "cpu/tools/yosys/v1",
+      "manifest_sha256": "0a49306707e8c9f57210a98b816bd6b7a147df4be9fa767b0123060c4137240e",
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 3710829,
+        "sha256": "24e34b02004ca031fddf9ac3bc5b637e3425fedd44371151c8227d1c441c2750"
+      }
+    }
+  },
+  "tasks": {
+    "combinational_stuck_at_atpg": {
+      "manifest": "tasks/combinational_stuck_at_atpg/environment/manifest.json",
+      "sha256": "e871068ad0af86328711babe15167f7bb5478301a05a7674a8577c1f4630e0ed",
+      "sources": {
+        "task.yaml": "922c49d983f5272525e41f57bc8ff60c5c73d1b6482a477bf111eff7da4f1a85",
+        "README.md": "df257133147b3b00c8c9d0f8142e7ef437d9c13f8822862351eba4f2823bdf20",
+        "scoring.json": "460a197b7dff99ceecc518a097c7c129d469ead9072b2a6f711afd380cf2e810"
+      }
+    },
+    "cpipc2023_p02": {
+      "manifest": "tasks/cpipc2023_p02/environment/manifest.json",
+      "sha256": "ff4d651038b923db902a936199e7037753539a7179d7ef148e0c90659690b353",
+      "sources": {
+        "task.yaml": "f7a3b7b29c670ad32344ed7428ada329c8a362e913468fa5471ba129988036cd",
+        "README.md": "e5c986febba1e6c04272295a56454c87b9db4d517a7d36f920e05bcd76e930aa",
+        "scoring.json": "54289bf3436c1027458e0e7e9fcc4e4761b072037d2e4731fa2b19749d8f74bc"
+      }
+    },
+    "cpipc2023_p10": {
+      "manifest": "tasks/cpipc2023_p10/environment/manifest.json",
+      "sha256": "31d73fbb9009700d7c010fc73798a963653c0a5b72f73330a6482130cc727fca",
+      "sources": {
+        "task.yaml": "f61f256eff832755829faabb550089e559ba378073c6e065cdead95f66076c50",
+        "README.md": "0887f6977ec9c072594aa8e5022a5b0a09bf9fd534a4be22b97fd14cd1548fdc",
+        "scoring.json": "05a3c6956a26ae1c3b6876851baed489e2e3dbb53a358a8c8b0d168be1ff309a"
+      }
+    },
+    "cpipc2024_p03": {
+      "manifest": "tasks/cpipc2024_p03/environment/manifest.json",
+      "sha256": "90779844a0aa5cae385abb67786467991f1898c961efcf96aa2d0c1ab68595c8",
+      "sources": {
+        "task.yaml": "4cfa9eee41eff3340e169d1579cc67b31614ccd7dcff3bcb1173ce3d1d1525b9",
+        "README.md": "6f79b5b4ce7e19542a2e59e3cce4b68082d6914d02ab7d459122da60c6917915",
+        "scoring.json": "8122f5123f54d6549e2c0258492ee03dcc56ded1efaba64a5caa0a9a7b4e31b5"
+      }
+    },
+    "cpipc2025_p01": {
+      "manifest": "tasks/cpipc2025_p01/environment/manifest.json",
+      "sha256": "d66176ba8d43a824e9fdd9dd7a4fc8ba9602ebe46449f15793eb080c2bf76277",
+      "sources": {
+        "task.yaml": "e4af1af08bef732c9bb764905fce59e292ddc8307d1b5e01a45851a19e96bdf2",
+        "README.md": "3588605c85b1b2ec4f8bfce1274536ba71f1e8729b16d7b3b81e96911124e37d",
+        "scoring.json": "ac925dfc9f04621642ae9d686c5384d4c32177101670daa21acf590e862b5182"
+      }
+    },
+    "cpipc2025_p03": {
+      "manifest": "tasks/cpipc2025_p03/environment/manifest.json",
+      "sha256": "f70e47739180b11da0aabad640ea8a5e3ffcce116b980ec477960863cf988eaa",
+      "sources": {
+        "task.yaml": "d4448a7a4dc4459319e68296f84ef1bc1b5e209cfdd6d9f7b231b07eeb33e824",
+        "README.md": "58aee7b8d8b8ed25f8bb1726531a8296050cd22538cc9f51ca628e2d49a44ff5",
+        "scoring.json": "592a593e12f472409766c195e48fad6cc9d0662f776e6ad75c4ba7d1b4da789a"
+      }
+    },
+    "cpipc2025_p04": {
+      "manifest": "tasks/cpipc2025_p04/environment/manifest.json",
+      "sha256": "7023881fe388cbc214a225ddc3fd40f9d2eaf348d5ddbd93d343358b4994b3f2",
+      "sources": {
+        "task.yaml": "c0a0c95872a3a36f9aed466effd0d408367ebd75bfdcc6f6b677782dd064f0d1",
+        "README.md": "956fbef8544f5547c3be55b3a382f7b683d9ec69d530415baa4ecc80e25f3517",
+        "scoring.json": "83f3800a5e0a352748370eedc07a553e23fb297882713afc952d55cab0e926cb"
+      }
+    },
+    "hwmcc24_safety": {
+      "manifest": "tasks/hwmcc24_safety/environment/manifest.json",
+      "sha256": "2417e6cd576a6dc0d350dee543210ecb8a60b095ece2ccf5bfe9f1ac249d51f4",
+      "sources": {
+        "task.yaml": "124eb6e719802630ec306acb3a44b09cb58782154ad32138807ad2ad219f96ee",
+        "README.md": "4332ed1a78f79828b6c1e085bc25df98193276dbaef8f3cef20eda5d41c14094",
+        "scoring.json": "29f5cb13b0bccdceea51ee10d9c1adba6b75eaed84be4bd4dcddc3c21e85f9bc"
+      }
+    },
+    "iccad2017c": {
+      "manifest": "tasks/iccad2017c/environment/manifest.json",
+      "sha256": "6ff81f484e4769aef8c1960d1985baf85d089212a041b5c3ec9013918bbac6e7",
+      "sources": {
+        "task.yaml": "254b4c859c0686621b2b40e2b4e791819377a5c7482423d943d24981173d2ec2",
+        "README.md": "d19cb715c80d356807ef32e3af8766543fe380418eab6abf12830b75f641ce4a",
+        "scoring.json": "70e6887197d5305b783ba99c7d917a37da45558622153f7b31137a88a8acbfb7"
+      }
+    },
+    "iccad2018a": {
+      "manifest": "tasks/iccad2018a/environment/manifest.json",
+      "sha256": "4cfdb5ab55a1713bc91ddcdfddde47eb362b8f73a62eab7708da1da037c32986",
+      "sources": {
+        "task.yaml": "4801e327712d294847a8858bd5a052bf62ca8e6fbd25fa3c20f8214f620ecd3e",
+        "README.md": "4bd6e6ed24fc6fac1bc9051dbbe3c65cc3e2d6e66b2631b2b3574fd60590d80b",
+        "scoring.json": "c15dbb856641af48d4edfc0e514cc35de9386af7a7537b14e34934f61e34ec65"
+      }
+    },
+    "iccad2018b": {
+      "manifest": "tasks/iccad2018b/environment/manifest.json",
+      "sha256": "bcce0919e3756fa7949748649703d52908d28faca5bb712af563a66f0292cfb2",
+      "sources": {
+        "task.yaml": "f6650ec44db053badeb8dd5df96583f69b5626f0161cc6d89372ee177f8b4e57",
+        "README.md": "155370e3d87fd5b15b54a455d64d41ef3c4c39e99fd54fced09a32aa50c8d8fe",
+        "scoring.json": "402e3ab0afe367d04912eaeb6a1ae51cb2085ed0162d253644967afd4008117d"
+      }
+    },
+    "iccad2019a": {
+      "manifest": "tasks/iccad2019a/environment/manifest.json",
+      "sha256": "fb04345d976b9358ae25e57c8b8abc04b2957afa94041da31fdaa5a39c6e02e0",
+      "sources": {
+        "task.yaml": "f31060b9530b889aa556d28899b33b43fa336b61e7ffdffc983015e41930f829",
+        "README.md": "b5059d4c63c90e299e4e9d8bf3ec3818460fb66c0ae112d730d69cb5a4929d8e",
+        "scoring.json": "97b149a42101f97ceb9ab4949553be36fd9339c431b5d20700ce0203e0103708"
+      }
+    },
+    "iccad2019b": {
+      "manifest": "tasks/iccad2019b/environment/manifest.json",
+      "sha256": "43f849a9feefab86ee6c61da2827462c3ea6ec155624439a081568b78fb70f17",
+      "sources": {
+        "task.yaml": "6ce90a0ca16ed473c6f797c040ca6f71e4d3c1de4e9ced5a49ab2f710ec3fdcb",
+        "README.md": "1369249da0929ddddf969ea96ebc7316e9d2e4198c7eb612839311b653a78ff0",
+        "scoring.json": "5581f2c115b1a9b4694057519ed1f42525564077aba89ffe6bae87cd2a558a1d"
+      }
+    },
+    "iccad2020b": {
+      "manifest": "tasks/iccad2020b/environment/manifest.json",
+      "sha256": "077518d2eaaee8829e6fc497b71a0d0eba7a5c1b98fc556593b75e33ea527914",
+      "sources": {
+        "task.yaml": "5555b26124a9c0751b997490bdf7caf82bf7bc573d469dfcfe938f9a55f9e66f",
+        "README.md": "e6054e8263ab8328d9ef331479868f9f636e0425d4839e7e08a35f3ad41abb30",
+        "scoring.json": "e070d780779d1e2abd454074f98edc558ef74ed756cccfa1216e53ac70997622"
+      }
+    },
+    "iccad2021a": {
+      "manifest": "tasks/iccad2021a/environment/manifest.json",
+      "sha256": "9ffbd823a4471f0c8d889aab62f91e465ef28f2e057a9fff05f0761b3b2a13a0",
+      "sources": {
+        "task.yaml": "8fd495b00cca619d22dd6b98833ff90117477f6410f1ff6080d829591314a982",
+        "README.md": "e2e17b6bc5b91793842e02d57ed10bef0dde7f18a62005a2265c9249c9a7384b",
+        "scoring.json": "e456617a838fb571590054924b20f6d23f3afafe0e48a72a54f7b47fac4f34d2"
+      }
+    },
+    "iccad2021b": {
+      "manifest": "tasks/iccad2021b/environment/manifest.json",
+      "sha256": "7781caddb856e1cefd682bca588591be051b163de47cc67671d5b87c44318298",
+      "sources": {
+        "task.yaml": "eb70949a7768568a31b655a8e031adb15546336c74c9f9371f11fbfbfc7ad556",
+        "README.md": "5b089c0cedfc44ac4066386535f5511c7dba6683e3c26bcdbd94d16dece459dc",
+        "scoring.json": "5b5bdba1197f168115d660fc8c1b5d64b35e510fb34986080762bc299ea8fd03"
+      }
+    },
+    "iccad2022a": {
+      "manifest": "tasks/iccad2022a/environment/manifest.json",
+      "sha256": "063e99e66b51f46e0460529657fa17e43f79fe9192675a5f830504b62a9e068f",
+      "sources": {
+        "task.yaml": "45c809464430f92f0f27b652efe3ef9d5782fc27ee108bcb9de35706139cac7a",
+        "README.md": "e87b629398f4af6e3a7217aa894db362a47631defce3994f3bf80987b76b9516",
+        "scoring.json": "962620b20a6ea2416c80a488b54477b4072f09d352437e5b806c56f51f6b6d41"
+      }
+    },
+    "iccad2022b": {
+      "manifest": "tasks/iccad2022b/environment/manifest.json",
+      "sha256": "a8467427b031b25853b6304668c8e5492ea4df57b8d7bf38c6823dbf93cf4726",
+      "sources": {
+        "task.yaml": "d23758e8659f3e3fad21e8215e8b2bf1f655740d0121711cc5fa8c93e507f39b",
+        "README.md": "00e5d1f5271219eb3ac149ab8d814177ac264300c229a1721323cabefa93dc0f",
+        "scoring.json": "40f08854539dda67bae8bfaca98c962f3e7ed087c60cc5f227c04eca5fc95afc"
+      }
+    },
+    "iccad2023_pB": {
+      "manifest": "tasks/iccad2023_pB/environment/manifest.json",
+      "sha256": "7db36bd6c3f3d9c2001c6118e08db2c45ed8014a9d995c390f31f675c32156a1",
+      "sources": {
+        "task.yaml": "5d829ed3078a5bd58b89e2032df4bc5cd769be00ce5df63537fe9bb11126cf6e",
+        "README.md": "5432b1b8226452be18a407f3c151bf04c4fedd55b778a0a07266f11fc414c6c4",
+        "scoring.json": "66f427d04645f224c39652d7dd4682d264bfdf4abe1ede47d34213cff29dd041"
+      }
+    },
+    "iccad2023a": {
+      "manifest": "tasks/iccad2023a/environment/manifest.json",
+      "sha256": "d1d029b78a1f140703ef0a6db882b1e204923189fdef0558cb8bbec46145283b",
+      "sources": {
+        "task.yaml": "823aee049c876631c212bb9e0bcc8cdddb9af77a0072c58b52e258c7fca37ac1",
+        "README.md": "a4bce3e5e3467e39ec7127d2258b722daa5aefe242940fe5821eee7d83d71874",
+        "scoring.json": "a7c2cf72195c1eb49ff1f8acfdda6be499b5692fb80ae493aaeb4ceaac867804"
+      }
+    },
+    "iccad2024b": {
+      "manifest": "tasks/iccad2024b/environment/manifest.json",
+      "sha256": "4f1950387a2c2c4610f874111e2c26df132aa5469611385c4dea29b20e4d3c9f",
+      "sources": {
+        "task.yaml": "dd843db18df16d0ef1bc6bd381137a31d291fc711b61ffc8274b1d56d55e0621",
+        "README.md": "2f71209b67aa28a1cdfae7e67d33c0a57a8a755f02af62b1ad5a7e122bc77723",
+        "scoring.json": "9e0e728594f5a80dd7dc7347728acd367eeb137a41ed8914cf8284768af640a0"
+      }
+    },
+    "iccad2024c": {
+      "manifest": "tasks/iccad2024c/environment/manifest.json",
+      "sha256": "fdcca4393507f000b9d8a9dc9526e33e1072b14da6db810a990a19bb95e04633",
+      "sources": {
+        "task.yaml": "5f8972ceb4de3c987f2228e9e3a16c8504e5b6984f46306c872ce810b8617583",
+        "README.md": "4c06e98301b88ad0493210934fd1cf262b87e89d897b3ec291e0b389965c6c4a",
+        "scoring.json": "fa9bf579b6d0ebe05f493107e629f6a85e1cb5878ad8df0f34b49c2fd12ae265"
+      }
+    },
+    "iccad2025_pc": {
+      "manifest": "tasks/iccad2025_pc/environment/manifest.json",
+      "sha256": "b57590a03435d0ffc0c7cdafa55d8f9ea1146320008fad19549e7213fa17ec00",
+      "sources": {
+        "task.yaml": "2dd55bb01a06f78bc4749a436551f1b750f977e5e8b9205ae265dcdfb55172c0",
+        "README.md": "f3f6631552b258c8a08f196396d0f2b1aa77a11f5ae785438d5a0621debec258",
+        "scoring.json": "ef4bdc22873be929cabd94508d853dfbc8661f5a9c78bead024d3a422257d3f8"
+      }
+    },
+    "iccad2025a": {
+      "manifest": "tasks/iccad2025a/environment/manifest.json",
+      "sha256": "3483566de45973bb4a07015da5f8b1853371d7137097755af3e0abc38d4d9d2b",
+      "sources": {
+        "task.yaml": "5c0f0a0a4a8443584cd27bcf7e17fb7be972d1f86fc63e6034ba803affe706c3",
+        "README.md": "43101613f41d92be8c98f76642fd993afc67a4c7a5998c096776f2d561e63230",
+        "scoring.json": "68947043b0af687ca308621fee7555d33e34aa0204e7d70ef35923224277f81e"
+      }
+    },
+    "iccad2026c": {
+      "manifest": "tasks/iccad2026c/environment/manifest.json",
+      "sha256": "544ac4377e0d1eb0de2ada9c8f59aed4bc4523ecf49095d26b98dd9d3a00f41f",
+      "sources": {
+        "task.yaml": "369fa7f8eba391429e90d19f2149d218d8d00d50764a7b92d027e408897aaf38",
+        "README.md": "2cdc6876a630975bb8035c73245cefa8f255f8b58487038c1901745cba00bda2",
+        "scoring.json": "b215b8ac9dc4bd6c34ae34082cd380039a1c1af5525aeb1b65963b5011f71bde"
+      }
+    },
+    "iccad2026d": {
+      "manifest": "tasks/iccad2026d/environment/manifest.json",
+      "sha256": "48cd7fc96099547ef30e2023ea15064093403633c567ede05fc9697d129f8ec5",
+      "sources": {
+        "task.yaml": "8b43babaf3c61ece2d9c9c688791ac636a592691dbfde20f58023b1123bc43f8",
+        "README.md": "053220d8883d3dabfa672d8ae7e8203d9c3a01ab679bdd2e66da32077f9d3b45",
+        "scoring.json": "4c8780660a27a363eadaa740cf524e87df0b732e0bef91ae0b5cd17fa8f9e3c5"
+      }
+    },
+    "iccad24a": {
+      "manifest": "tasks/iccad24a/environment/manifest.json",
+      "sha256": "e42576061e44769d04f09414cbd64a392b46a079e7bc78c8a5adb27f5e8d60d2",
+      "sources": {
+        "task.yaml": "c4630a6d6ca18880c07dc750816f763fe2ad932a3a1665e89d64fdb7ed22246d",
+        "README.md": "75d09ff45f652e914d83bb35df59a6553d4b9e0cee9f3100f8d5816eab93e626",
+        "scoring.json": "99b88e5b66d9348192773527cce1c1bd3983fcb4e5f9b3ab3d9746dc290ddf55"
+      }
+    },
+    "ispd2005": {
+      "manifest": "tasks/ispd2005/environment/manifest.json",
+      "sha256": "876666194a6b44ecd4bbb380a6193944066fe9aa60989687d3d8f0297be4a5bb",
+      "sources": {
+        "task.yaml": "28b07c18eb2819bc8709063e7e652d07c070c2205316044694a59ec5b318f649",
+        "README.md": "7066147b046396bac9e48677599cf8071152443977600d3e2119d09a8ccc91d8",
+        "scoring.json": "38654f08319b2d854ca6469e2f253fa3002950333d5be25179f98f4f46b76505"
+      }
+    },
+    "ispd2006": {
+      "manifest": "tasks/ispd2006/environment/manifest.json",
+      "sha256": "703c94c57b36b8ff2629a7b6b8e8a6d99698c03cd1664ced2df5cea20cd66afb",
+      "sources": {
+        "task.yaml": "fea984ef0636e58367e99e730973fc96a157938df2c7eb20a420e04efc3569a6",
+        "README.md": "e4318021bac8330bdf714d27a2780059bd6e308dd3df6cb8cf28a2ef12a72cf2",
+        "scoring.json": "e1ac36fbe600a89ce810ee12825760c3c878bb9f860c4ed62e8d346f3acdcc9e"
+      }
+    },
+    "ispd2008_gr": {
+      "manifest": "tasks/ispd2008_gr/environment/manifest.json",
+      "sha256": "a4f6107918c3dbd609ebe76362e2d473650ab806963f596e550f50bc5632d019",
+      "sources": {
+        "task.yaml": "a1fe9ad052265528534c924dc1c987aed24a00ece1ac242a88328d5f4defad75",
+        "README.md": "0b7cd4a880e415c21e1877d65ea6a15e310689c6d6da8a11c1cea63326104c80",
+        "scoring.json": "db24b14142b049888eb3f677aa91aa2522394335ca4095e1152e86fea5f4c93c"
+      }
+    },
+    "ispd2009_cts": {
+      "manifest": "tasks/ispd2009_cts/environment/manifest.json",
+      "sha256": "ad97296996b449a9a58d8e67b48a8962e1b6528d3e76d5651b38e9c91aa0cee5",
+      "sources": {
+        "task.yaml": "3fec2edf7505ab124aff99d609194820a8cdc2750f8d1dd94b96c8bea1a11643",
+        "README.md": "746e2401050b4a089f4143e3a21510ab96850264955b43e3bd7bdc8371d26300",
+        "scoring.json": "652c769c0ffb02ece2194bb2cc9fc04ad535508e25924ec80fd01f145441e7c0"
+      }
+    },
+    "ispd2010": {
+      "manifest": "tasks/ispd2010/environment/manifest.json",
+      "sha256": "b0f7bfeb578f1417b5ef8e01e5211c94004d67555950d362c0d1bedc4a7f79d3",
+      "sources": {
+        "task.yaml": "77d8a85a56db60d44c5010f33888140ce139f2d521f2c5df55987fa22d2689f3",
+        "README.md": "b6f5298de4c22b0b05618b7be48ee57caee73b3988155062d0223df2e94228f0",
+        "scoring.json": "5e09816ebe59871bf54f738e1393db92c43b339e1fe495a33b18a420eea96869"
+      }
+    },
+    "ispd2024_gr": {
+      "manifest": "tasks/ispd2024_gr/environment/manifest.json",
+      "sha256": "4495bae5598d5a60568e321a0da36d064116ea6f038200794133cf0442f2bcae",
+      "sources": {
+        "task.yaml": "452b61bb66c1d314c5bbe0ee246645311250a2d758b29c2d65ee22dcbc3634b5",
+        "README.md": "025ef6e09b8cc978dd1fcb3be73b75347cad56c60f6ab001dc7f0e54005cdbd5",
+        "scoring.json": "6762a81bb70d9e4a94032765afeca1e531a3dfece0508a8ac1ccfd35cccaea89",
+        "judge/evaluator_v3.cpp": "aca8ff1e6339678763c3b3b1717c329a8f643b259aa44dec504f3263cbf48959"
+      }
+    },
+    "ispd2026_bns": {
+      "manifest": "tasks/ispd2026_bns/environment/manifest.json",
+      "sha256": "1d8ef30813d3de7a00305b12af9020112545d66e5521f0a8614b0308627166e0",
+      "sources": {
+        "task.yaml": "dcc7dd5c291bccf02eb30640524f85aca3c581d1fda056cb6577827eadb91ae0",
+        "README.md": "82bbde41f5c3626cd99934e714bb42886cc2bc56d10dee2f370e2eeb453cabd0",
+        "scoring.json": "d6b6d8c8505d32c0bf17b3c1ad09a4976e7b90b9aa17d340262e616e1a252067"
+      }
+    },
+    "iwls2022_synth": {
+      "manifest": "tasks/iwls2022_synth/environment/manifest.json",
+      "sha256": "e22c3ec9e51af41fc6267dbfd341b2d647bacb46339e0e1d28904083d43ef708",
+      "sources": {
+        "task.yaml": "d533b1ac39c8edea78495454be2f8ddbeacaa614f21d311b2d8e9288701986f3",
+        "README.md": "5b5acf79edf3b73f442d445bed4a372a449d6c496f1e850219e88a5a319c153d",
+        "scoring.json": "4d5803ae1f8adc11b6fdafc02700428bad8713f86841276fc89ee020b31e2e80"
+      }
+    },
+    "iwls2023_synth": {
+      "manifest": "tasks/iwls2023_synth/environment/manifest.json",
+      "sha256": "57cd1fe4c3cd2c9b42384e22cf5c76f48a813866a1432e626e10b45d6693783e",
+      "sources": {
+        "task.yaml": "e79217f4b4bbdd5e911a2504f5987e5d6c03763023884ee17427b71ccee071e9",
+        "README.md": "db4b148c9d955cd59186061bc04f294cc819a9d259ef22052273ccd7a419a29c",
+        "scoring.json": "608e96bd60984259af238c9b54c4da0cb2e4c87363dcc54fa4bdc72cfbb59b80"
+      }
+    },
+    "iwls2023_xaig": {
+      "manifest": "tasks/iwls2023_xaig/environment/manifest.json",
+      "sha256": "1f91b36dd7ca1251ea03c92de3b74406ca72328ab2181bc6c97cbfd09ebd1b4c",
+      "sources": {
+        "task.yaml": "29de93911942d83aa289030589175641c6cb6ffa3cda83b812cc100108db9c5c",
+        "README.md": "3234dfd9a6e00e341de4632e84a484f146dbfcf3c1931b62ed9462adedfa8cb6",
+        "scoring.json": "4e114dd49f3d928e0f86502ef7f1597b1830215deda1ea2b950b0bd27cb484d5"
+      }
+    },
+    "iwls2024_synth": {
+      "manifest": "tasks/iwls2024_synth/environment/manifest.json",
+      "sha256": "2c9a0b6879370f234647a209ac61fb5af90628f87c1b13d0a3c21c76f5fce416",
+      "sources": {
+        "task.yaml": "4e3d38fc758e7fb64db97ead5475f6f0ab34a64ab2b3c8c74b52eda7173eb290",
+        "README.md": "16e8e461e0a383142577e0a9e8640f93e3a37b8b3eac7841155d797bac277948",
+        "scoring.json": "95357630af43053117fa88a9d7d359135880b607ec5977e387de78de5cb51f2e"
+      }
+    },
+    "iwls2024_xaig": {
+      "manifest": "tasks/iwls2024_xaig/environment/manifest.json",
+      "sha256": "9dfd371f5f2e7c45cc17823fd7b92fa525f120526636c46fdaf58b94a3de08b8",
+      "sources": {
+        "task.yaml": "e06a4c819cba64d98b01b378a49dc6ff5b24a27a454dc8e7afa2e1bc7466cff3",
+        "README.md": "3234dfd9a6e00e341de4632e84a484f146dbfcf3c1931b62ed9462adedfa8cb6",
+        "scoring.json": "189d84f0b434df3494c57b827b55044ba6efdf2874c25f5da426e8ce080ab129"
+      }
+    },
+    "iwls2025_synth": {
+      "manifest": "tasks/iwls2025_synth/environment/manifest.json",
+      "sha256": "36153451803977d1505daa58a70ebdde6325ddfe8b40271cfaa91b82349b22f8",
+      "sources": {
+        "task.yaml": "41945b5cfaeff5548bf26989a3703c406c6de15dcc7db72fe053aab2474a56db",
+        "README.md": "7357e95ed0d7babf6e9fefd059b8b80d86454e0dcfd3ba898977fa366d1d21ef",
+        "scoring.json": "33a1068a85fd49847e5d443ff1b18e7e43ee0874cfff71940a1a3c2902d0b238"
+      }
+    },
+    "iwls2026_synth": {
+      "manifest": "tasks/iwls2026_synth/environment/manifest.json",
+      "sha256": "bbf960fa68094655735cab30036061f834fb0be0564e7c8dc49ff5a40b55ad9e",
+      "sources": {
+        "task.yaml": "97060dd2e3570a54f2c648b15b5b1822228a9af41641ffdadbe5c1ee76e72597",
+        "README.md": "27dde7e882ef8ad494649efc1948876e3991dac70dec58f7fcc4d4486a124753",
+        "scoring.json": "67455bdf3e90474ad5cb7c5a850576167682bb3141464c4dc7000623a57bf668"
+      }
+    },
+    "tau2015_sta": {
+      "manifest": "tasks/tau2015_sta/environment/manifest.json",
+      "sha256": "d5a66974a8b9e86ab9babd4e67fe6af4335fcb9e12c88023ea90f062db769d38",
+      "sources": {
+        "task.yaml": "c4bdeca290c3f13586491414acfd7f6373f0f10dc97a68f164b0dc383ffe0d11",
+        "README.md": "5f62d146bba509de5c255fde160c27cd54b675cfe475647a11e923488c465c42",
+        "scoring.json": "6970bf71f3ec53f9d58dbd86ac1275d2d7cb5442f735fc8df5780427f78d4e65"
+      }
+    }
+  },
+  "checks": {
+    "openroad": {
+      "mount": "/opt/openroad",
+      "roles": [
+        "agent",
+        "solver",
+        "judge"
+      ],
+      "argv": [
+        "openroad",
+        "-version"
+      ]
+    },
+    "openroad-login": {
+      "mount": "/opt/openroad",
+      "roles": [
+        "agent"
+      ],
+      "argv": [
+        "bash",
+        "-lc",
+        "openroad -version"
+      ]
+    },
+    "ngspice": {
+      "mount": "/opt/ngspice",
+      "roles": [
+        "agent",
+        "solver",
+        "judge"
+      ],
+      "argv": [
+        "ngspice",
+        "--version"
+      ]
+    },
+    "ngspice-login": {
+      "mount": "/opt/ngspice",
+      "roles": [
+        "agent"
+      ],
+      "argv": [
+        "bash",
+        "-lc",
+        "ngspice --version"
+      ]
+    },
+    "abc": {
+      "mount": "/eda-judge-tools",
+      "roles": [
+        "judge"
+      ],
+      "argv": [
+        "yosys-abc",
+        "-c",
+        "version"
+      ]
+    },
+    "yosys": {
+      "mount": "/usr/share/yosys",
+      "roles": [
+        "judge"
+      ],
+      "argv": [
+        "yosys",
+        "-V"
+      ]
+    },
+    "glib": {
+      "mount": "/opt/edaarena/glib",
+      "roles": [
+        "agent",
+        "judge"
+      ],
+      "argv": [
+        "python3",
+        "-IB",
+        "-c",
+        "from ctypes import CDLL, c_uint\nlib = CDLL('libglib-2.0.so.0')\nfields = ('major', 'minor', 'micro')\nversion = tuple(c_uint.in_dll(lib, 'glib_' + f + '_version').value for f in fields)\nprint(*version, sep='.')\nif version != (2, 84, 4): raise RuntimeError('Incorrect GLib release')"
+      ]
+    },
+    "geometry": {
+      "mount": "/opt/edaarena/geometry",
+      "roles": [
+        "agent",
+        "solver",
+        "judge"
+      ],
+      "argv": [
+        "python3",
+        "-IB",
+        "-c",
+        "import numpy, shapely\nprint(numpy.__version__, shapely.__version__, shapely.box(0,0,1,1).area)"
+      ]
+    },
+    "floorset": {
+      "mount": "/opt/edaarena/floorset",
+      "roles": [
+        "judge"
+      ],
+      "argv": [
+        "/opt/eda-judge/venv/bin/python",
+        "-IB",
+        "-c",
+        "import torch, requests, tqdm, matplotlib\nprint(torch.__version__, torch.ones(2).sum().item())"
+      ]
+    }
+  },
+  "repositories": {
+    "edaarena-dependencies": {
+      "repo_type": "dataset",
+      "namespace": "tsbthu",
+      "name": "edaarena-dependencies-standard",
+      "revision": "0a6424b0090e0403a2c94f109b87299fa0a117ce"
+    }
+  }
+}

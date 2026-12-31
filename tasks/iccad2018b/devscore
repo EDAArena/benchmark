@@ -1,0 +1,61 @@
+#!/usr/bin/env bash
+set -uo pipefail
+if [[ $# -lt 1 ]]; then echo 'Usage: ./devscore SUBMISSION [--case example_1|example_2]' >&2; exit 1; fi
+submission=$1; shift
+case_id=example_1
+if [[ $# -gt 0 ]]; then
+    if [[ $# != 2 || $1 != --case || ( $2 != example_1 && $2 != example_2 ) ]]; then echo 'The development cases are example_1 and example_2' >&2; exit 1; fi
+    case_id=$2
+fi
+entry=$(realpath -- "$submission") || exit 1
+[[ -d "$entry" ]] && entry="$entry/submit"
+[[ -f "$entry" && -x "$entry" ]] || { echo 'Submission must provide executable submit' >&2; exit 1; }
+client=${EDA_FEEDBACK_CLIENT:-/feedback-client/client.py}
+input=/devtask/$case_id.input
+[[ -f "$client" && -f "$input" ]] || { echo 'INFRA_ERROR: development feedback/input unavailable' >&2; exit 2; }
+work=$(mktemp -d) || exit 2
+# The solver is given an absolute output path whatever `TMPDIR` the caller set.
+[[ $work == /* ]] || work="$PWD/$work"
+out_dir="$work/out"
+feedback="$work/feedback"
+trap '
+    if [[ -d "$out_dir" && ! -L "$out_dir" ]]; then chmod u+rwx -- "$out_dir"; fi
+    rm -rf -- "$work"
+' EXIT
+mkdir -p -- "$out_dir" "$feedback/artifacts" || exit 2
+out="$out_dir/routing.out"
+# The organiser's rule: a program killed at the time limit has the output it wrote evaluated.
+LIMIT=3600
+started=$(date +%s)
+(cd -- "$(dirname -- "$entry")" && timeout --kill-after=5s "${LIMIT}s" "$entry" "$input" "$out"); rc=$?
+# 124: `timeout` ended the program at the limit. 137 once the limit's time has gone by: the program withstood the
+# first signal and was killed five seconds later, as the final evaluation kills it. 137 before then is a death of
+# the program's own, and fails the case.
+if [[ $rc -eq 124 || ( $rc -eq 137 && $(($(date +%s) - started)) -ge $((LIMIT + 3)) ) ]]; then
+  echo "KILLED AT THE TIME LIMIT ($LIMIT s): the output written by then is evaluated" >&2
+elif [[ $rc -ne 0 ]]; then
+  echo "INVALID: solver exited with status $rc" >&2; exit 1
+fi
+# As the sealed delivery answers: a link at the entry (to something or to
+# nothing), a special file, an unreadable file or a directory that cannot be
+# searched are the submission's refusal; an absent entry is no output.
+if [[ -L "$out" || ( -d "$out_dir" && ! -x "$out_dir" ) || ( -e "$out" && ( ! -f "$out" || ! -r "$out" ) ) ]]
+then
+    echo 'INVALID: routing.out must be a readable regular file' >&2
+    exit 1
+fi
+[[ -e "$out" ]] || { echo 'NO_OUTPUT: missing routing.out' >&2; exit 1; }
+ln -- "$out" "$feedback/artifacts/routing.out" || exit 2
+# The verdict is waited for as long as the evaluation takes: the organiser
+# states no limit on the evaluation.
+verdict="$feedback/verdict.json"
+python3 "$client" --case "$case_id" --output-dir "$feedback/artifacts" > "$verdict" || { cat "$verdict"; exit 2; }
+cat "$verdict"
+python3 - "$verdict" <<'PY'
+import json,sys
+try:
+    status=json.load(open(sys.argv[1]))['status']
+except Exception:
+    sys.exit(2)
+sys.exit(0 if status=='VALID' else 1 if status in ('INVALID','NO_OUTPUT') else 2)
+PY

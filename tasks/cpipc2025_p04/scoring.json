@@ -1,0 +1,112 @@
+{
+  "method": "points",
+  "unit": "相对基准映射成本",
+  "rule": "传递或反相信号的单输入 LUT 各计一级。各例按赛方成本归一，系数下限为 0.7，失败取 0.6。以几何平均积分减去公开基准积分。",
+  "denominator": 100,
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "design_2",
+      "weight": 0.058823529411764705,
+      "visible": false,
+      "solution": "Yosys · synth_pango"
+    },
+    {
+      "name": "design_4",
+      "weight": 0.058823529411764705,
+      "visible": false,
+      "solution": "Yosys · synth_pango"
+    },
+    {
+      "name": "design_6",
+      "weight": 0.058823529411764705,
+      "visible": false,
+      "solution": "Yosys · synth_pango"
+    },
+    {
+      "name": "design_13",
+      "weight": 0.058823529411764705,
+      "visible": false,
+      "solution": "Yosys · synth_pango"
+    },
+    {
+      "name": "design_14",
+      "weight": 0.058823529411764705,
+      "visible": false,
+      "solution": "Yosys · synth_pango"
+    },
+    {
+      "name": "design_17",
+      "weight": 0.058823529411764705,
+      "visible": false,
+      "solution": "Yosys · synth_pango"
+    },
+    {
+      "name": "design_19",
+      "weight": 0.058823529411764705,
+      "visible": false,
+      "solution": "Yosys · synth_pango"
+    },
+    {
+      "name": "design_21",
+      "weight": 0.058823529411764705,
+      "visible": false,
+      "solution": "Yosys · synth_pango"
+    },
+    {
+      "name": "design_24",
+      "weight": 0.058823529411764705,
+      "visible": false,
+      "solution": "Yosys · synth_pango"
+    },
+    {
+      "name": "design_202",
+      "weight": 0.058823529411764705,
+      "visible": false,
+      "solution": "Yosys · synth_pango"
+    },
+    {
+      "name": "design_204",
+      "weight": 0.058823529411764705,
+      "visible": false,
+      "solution": "赛方 Mapper"
+    },
+    {
+      "name": "design_205",
+      "weight": 0.058823529411764705,
+      "visible": false,
+      "solution": "赛方 Mapper"
+    },
+    {
+      "name": "design_208",
+      "weight": 0.058823529411764705,
+      "visible": false,
+      "solution": "Yosys · synth_pango"
+    },
+    {
+      "name": "design_210",
+      "weight": 0.058823529411764705,
+      "visible": false,
+      "solution": "赛方 Mapper"
+    },
+    {
+      "name": "design_230",
+      "weight": 0.058823529411764705,
+      "visible": false,
+      "solution": "赛方 Mapper"
+    },
+    {
+      "name": "design_231",
+      "weight": 0.058823529411764705,
+      "visible": false,
+      "solution": "Yosys · synth_pango"
+    },
+    {
+      "name": "design_301",
+      "weight": 0.058823529411764705,
+      "visible": false,
+      "solution": "Yosys · synth_pango"
+    }
+  ],
+  "reference": 114.9258736702584
+}

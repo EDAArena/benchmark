@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "task_id": "iccad2024c",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/iccad2024c/v1/public",
+      "manifest_sha256": "e97aefebc76855b6b65a8b58498650ffc8d8411e8fd80e1e798bdd01be63a4d5",
+      "members": 10,
+      "uncompressed_bytes": 224451261,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 23097032,
+        "sha256": "05949573a1e490ca34899d8b6446135927e6c585c09f726ae598a43c27c241eb"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/iccad2024c/v1/hidden",
+      "manifest_sha256": "5d3bff59bdca98c2f8b45cfb6a2da61d72c4fa7958061ab06d6231406c7e5001",
+      "members": 10,
+      "uncompressed_bytes": 319578629,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 29464549,
+        "sha256": "fac744a9fb838d680906211d73c55889a97c023071f5baefcb969e50cff9d566"
+      }
+    },
+    "judge": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/iccad2024c/v1/judge",
+      "manifest_sha256": "1cddb85248c7ca084cf434bbc4fb6433dd731191fb76419d7d26a054695408e1",
+      "members": 10,
+      "uncompressed_bytes": 81894941,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 7966629,
+        "sha256": "d6dc51a985032801db1193dcbe24d9cc6f04aeb4a67ad0423d48b666b3287d4d"
+      }
+    }
+  },
+  "public": [
+    "NV_NVDLA_partition_m",
+    "NV_NVDLA_partition_p",
+    "ariane136",
+    "mempool_tile_wrap",
+    "aes_256"
+  ],
+  "hidden": [
+    "hidden1",
+    "hidden2",
+    "hidden3",
+    "hidden4",
+    "hidden5"
+  ],
+  "scored_cases": [
+    "NV_NVDLA_partition_m",
+    "NV_NVDLA_partition_p",
+    "ariane136",
+    "mempool_tile_wrap",
+    "aes_256",
+    "hidden1",
+    "hidden2",
+    "hidden3",
+    "hidden4",
+    "hidden5"
+  ],
+  "case_assets": {
+    "NV_NVDLA_partition_m": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2024c/design/NV_NVDLA_partition_m/NV_NVDLA_partition_m.def",
+        "contest-assets/work/bench/iccad2024c/design/NV_NVDLA_partition_m/NV_NVDLA_partition_m.sdc"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2024c/design/NV_NVDLA_partition_m/NV_NVDLA_partition_m.size"
+      ]
+    },
+    "NV_NVDLA_partition_p": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2024c/design/NV_NVDLA_partition_p/NV_NVDLA_partition_p.def",
+        "contest-assets/work/bench/iccad2024c/design/NV_NVDLA_partition_p/NV_NVDLA_partition_p.sdc"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2024c/design/NV_NVDLA_partition_p/NV_NVDLA_partition_p.size"
+      ]
+    },
+    "ariane136": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2024c/design/ariane136/ariane136.def",
+        "contest-assets/work/bench/iccad2024c/design/ariane136/ariane136.sdc"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2024c/design/ariane136/ariane136.size"
+      ]
+    },
+    "mempool_tile_wrap": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2024c/design/mempool_tile_wrap/mempool_tile_wrap.def",
+        "contest-assets/work/bench/iccad2024c/design/mempool_tile_wrap/mempool_tile_wrap.sdc"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2024c/design/mempool_tile_wrap/mempool_tile_wrap.size"
+      ]
+    },
+    "aes_256": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2024c/design/aes_256/aes_256.def",
+        "contest-assets/work/bench/iccad2024c/design/aes_256/aes_256.sdc"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2024c/design/aes_256/aes_256.size"
+      ]
+    },
+    "hidden1": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2024c/design/hidden1/hidden1.def",
+        "contest-assets/work/bench/iccad2024c/design/hidden1/hidden1.sdc"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2024c/design/hidden1/hidden1.size"
+      ]
+    },
+    "hidden2": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2024c/design/hidden2/hidden2.def",
+        "contest-assets/work/bench/iccad2024c/design/hidden2/hidden2.sdc"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2024c/design/hidden2/hidden2.size"
+      ]
+    },
+    "hidden3": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2024c/design/hidden3/hidden3.def",
+        "contest-assets/work/bench/iccad2024c/design/hidden3/hidden3.sdc"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2024c/design/hidden3/hidden3.size"
+      ]
+    },
+    "hidden4": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2024c/design/hidden4/hidden4.def",
+        "contest-assets/work/bench/iccad2024c/design/hidden4/hidden4.sdc"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2024c/design/hidden4/hidden4.size"
+      ]
+    },
+    "hidden5": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2024c/design/hidden5/hidden5.def",
+        "contest-assets/work/bench/iccad2024c/design/hidden5/hidden5.sdc"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2024c/design/hidden5/hidden5.size"
+      ]
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/iccad2024c/design/NV_NVDLA_partition_m/NV_NVDLA_partition_m.def": {
+      "group": "public",
+      "member": "dev/NV_NVDLA_partition_m.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/NV_NVDLA_partition_m/NV_NVDLA_partition_m.sdc": {
+      "group": "public",
+      "member": "dev/NV_NVDLA_partition_m.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/NV_NVDLA_partition_m/NV_NVDLA_partition_m.size": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2024c/design/NV_NVDLA_partition_m/NV_NVDLA_partition_m.size",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/NV_NVDLA_partition_p/NV_NVDLA_partition_p.def": {
+      "group": "public",
+      "member": "dev/NV_NVDLA_partition_p.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/NV_NVDLA_partition_p/NV_NVDLA_partition_p.sdc": {
+      "group": "public",
+      "member": "dev/NV_NVDLA_partition_p.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/NV_NVDLA_partition_p/NV_NVDLA_partition_p.size": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2024c/design/NV_NVDLA_partition_p/NV_NVDLA_partition_p.size",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/aes_256/aes_256.def": {
+      "group": "public",
+      "member": "dev/aes_256.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/aes_256/aes_256.sdc": {
+      "group": "public",
+      "member": "dev/aes_256.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/aes_256/aes_256.size": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2024c/design/aes_256/aes_256.size",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/ariane136/ariane136.def": {
+      "group": "public",
+      "member": "dev/ariane136.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/ariane136/ariane136.sdc": {
+      "group": "public",
+      "member": "dev/ariane136.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/ariane136/ariane136.size": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2024c/design/ariane136/ariane136.size",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/hidden1/hidden1.def": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2024c/design/hidden1/hidden1.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/hidden1/hidden1.sdc": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2024c/design/hidden1/hidden1.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/hidden1/hidden1.size": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2024c/design/hidden1/hidden1.size",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/hidden2/hidden2.def": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2024c/design/hidden2/hidden2.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/hidden2/hidden2.sdc": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2024c/design/hidden2/hidden2.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/hidden2/hidden2.size": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2024c/design/hidden2/hidden2.size",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/hidden3/hidden3.def": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2024c/design/hidden3/hidden3.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/hidden3/hidden3.sdc": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2024c/design/hidden3/hidden3.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/hidden3/hidden3.size": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2024c/design/hidden3/hidden3.size",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/hidden4/hidden4.def": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2024c/design/hidden4/hidden4.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/hidden4/hidden4.sdc": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2024c/design/hidden4/hidden4.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/hidden4/hidden4.size": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2024c/design/hidden4/hidden4.size",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/hidden5/hidden5.def": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2024c/design/hidden5/hidden5.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/hidden5/hidden5.sdc": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2024c/design/hidden5/hidden5.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/hidden5/hidden5.size": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2024c/design/hidden5/hidden5.size",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/mempool_tile_wrap/mempool_tile_wrap.def": {
+      "group": "public",
+      "member": "dev/mempool_tile_wrap.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/mempool_tile_wrap/mempool_tile_wrap.sdc": {
+      "group": "public",
+      "member": "dev/mempool_tile_wrap.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024c/design/mempool_tile_wrap/mempool_tile_wrap.size": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2024c/design/mempool_tile_wrap/mempool_tile_wrap.size",
+      "executable": false
+    },
+    "development/tasks/iccad2024c/dev/NV_NVDLA_partition_m.def": {
+      "group": "public",
+      "member": "dev/NV_NVDLA_partition_m.def",
+      "executable": false
+    },
+    "development/tasks/iccad2024c/dev/NV_NVDLA_partition_m.sdc": {
+      "group": "public",
+      "member": "dev/NV_NVDLA_partition_m.sdc",
+      "executable": false
+    },
+    "development/tasks/iccad2024c/dev/NV_NVDLA_partition_p.def": {
+      "group": "public",
+      "member": "dev/NV_NVDLA_partition_p.def",
+      "executable": false
+    },
+    "development/tasks/iccad2024c/dev/NV_NVDLA_partition_p.sdc": {
+      "group": "public",
+      "member": "dev/NV_NVDLA_partition_p.sdc",
+      "executable": false
+    },
+    "development/tasks/iccad2024c/dev/aes_256.def": {
+      "group": "public",
+      "member": "dev/aes_256.def",
+      "executable": false
+    },
+    "development/tasks/iccad2024c/dev/aes_256.sdc": {
+      "group": "public",
+      "member": "dev/aes_256.sdc",
+      "executable": false
+    },
+    "development/tasks/iccad2024c/dev/ariane136.def": {
+      "group": "public",
+      "member": "dev/ariane136.def",
+      "executable": false
+    },
+    "development/tasks/iccad2024c/dev/ariane136.sdc": {
+      "group": "public",
+      "member": "dev/ariane136.sdc",
+      "executable": false
+    },
+    "development/tasks/iccad2024c/dev/mempool_tile_wrap.def": {
+      "group": "public",
+      "member": "dev/mempool_tile_wrap.def",
+      "executable": false
+    },
+    "development/tasks/iccad2024c/dev/mempool_tile_wrap.sdc": {
+      "group": "public",
+      "member": "dev/mempool_tile_wrap.sdc",
+      "executable": false
+    }
+  }
+}

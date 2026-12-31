@@ -1,0 +1,114 @@
+task_id: ispd2010
+name: 高性能时钟网络综合
+name_en: High-Performance Clock Network Synthesis
+domain: clock_tree_synthesis
+task_family: clock_network_synthesis
+source:
+  org: ISPD
+  year: 2010
+  contest_task: High Performance Clock Network Synthesis Contest
+language:
+- c
+- cpp
+- python
+objective:
+  name: cap_fF
+  direction: minimize
+  unit: fF
+  contest_score_formula: null
+limits:
+  time_s: 43200
+  threads: 2
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output_dir}'
+  entry_output: clock.res
+cases:
+- id: sample
+  basename: sample
+  input: work/bench/ispd2010/sample
+- id: ispd10cns01
+  basename: ispd10cns01
+  input: work/bench/ispd2010/ispd10cns01
+- id: ispd10cns02
+  basename: ispd10cns02
+  input: work/bench/ispd2010/ispd10cns02
+- id: ispd10cns03
+  basename: ispd10cns03
+  input: work/bench/ispd2010/ispd10cns03
+- id: ispd10cns04
+  basename: ispd10cns04
+  input: work/bench/ispd2010/ispd10cns04
+- id: ispd10cns05
+  basename: ispd10cns05
+  input: work/bench/ispd2010/ispd10cns05
+- id: ispd10cns06
+  basename: ispd10cns06
+  input: work/bench/ispd2010/ispd10cns06
+- id: ispd10cns07
+  basename: ispd10cns07
+  input: work/bench/ispd2010/ispd10cns07
+- id: ispd10cns08
+  basename: ispd10cns08
+  input: work/bench/ispd2010/ispd10cns08
+dev_cases:
+- sample
+held_cases:
+- ispd10cns01
+- ispd10cns02
+- ispd10cns03
+- ispd10cns04
+- ispd10cns05
+- ispd10cns06
+- ispd10cns07
+- ispd10cns08
+scoring:
+  adapter: adapters.ispd2010
+  evaluator:
+    binary: work/bench/ispd2010/eval2010v07.pl
+    invocation:
+    - -f
+    - -v
+    - '1'
+    - '{input}/{basename}'
+    - '{output}'
+    - tuned_45nm_HP.pm
+  evaluator_redistributable: false
+  comparison: lexicographic
+  comparison_metrics:
+  - objective
+  - wlcs_p95_ps
+  - solver_cpu_s
+contest_protocol:
+  groups:
+    sample:
+    - sample
+    final:
+    - ispd10cns01
+    - ispd10cns02
+    - ispd10cns03
+    - ispd10cns04
+    - ispd10cns05
+    - ispd10cns06
+    - ispd10cns07
+    - ispd10cns08
+  official_final_groups:
+  - final
+  official_final_count: 8
+  scoring_status: full_scope_cap_ranks_with_p95_wlcs
+  rule: Evaluate each clock network with eval2010v07.pl (-f -v 1, fixed seed srand(1)) and ngspice using tuned_45nm_HP.pm;
+    enforce zero blockage/polarity/connectivity/slew violations across all simulations and 95th-percentile worst
+    local clock skew (q100(wLCS, 95) from getFinalStatv1.pl) <= limit localskew; rank legal networks by smallest
+    total clock capacitance (fF), breaking ties by 95th-percentile wLCS and solver CPU time.
+evaluation_cases:
+- ispd10cns01
+- ispd10cns02
+- ispd10cns03
+- ispd10cns04
+- ispd10cns05
+- ispd10cns06
+- ispd10cns07
+- ispd10cns08
+scoring_method: ispd10_cap_ranks

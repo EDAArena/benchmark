@@ -1,0 +1,2039 @@
+{
+  "metric": "布线名次和",
+  "direction": "min",
+  "fields": {
+    "total_overflow": "超额总量 ↓",
+    "max_overflow": "最大超额 ↓",
+    "wirelength": "走线长度 ↓"
+  },
+  "reference": {
+    "value": 62.0,
+    "rank": 4,
+    "samples": [
+      {
+        "case": "adaptec1",
+        "status": "VALID",
+        "values": [0, 0, 5500000],
+        "seconds": 216.0,
+        "primary": 4,
+        "gain": 0.0,
+        "gainValue": 4953363.574041155,
+        "metricRank": 4
+      },
+      {
+        "case": "adaptec2",
+        "status": "VALID",
+        "values": [0, 0, 5307805],
+        "seconds": 25.0,
+        "primary": 4,
+        "gain": 0.0,
+        "gainValue": 4777024.5,
+        "metricRank": 4
+      },
+      {
+        "case": "adaptec3",
+        "status": "VALID",
+        "values": [0, 0, 13260000],
+        "seconds": 162.0,
+        "primary": 5,
+        "gain": 0.0,
+        "gainValue": 11934000.0,
+        "metricRank": 5
+      },
+      {
+        "case": "adaptec4",
+        "status": "VALID",
+        "values": [0, 0, 12150000],
+        "seconds": 66.0,
+        "primary": 6,
+        "gain": 0.0,
+        "gainValue": 10935000.0,
+        "metricRank": 6
+      },
+      {
+        "case": "adaptec5",
+        "status": "VALID",
+        "values": [0, 0, 15540000],
+        "seconds": 312.0,
+        "primary": 4,
+        "gain": 0.0,
+        "gainValue": 13986000.0,
+        "metricRank": 4
+      },
+      {
+        "case": "newblue1",
+        "status": "VALID",
+        "values": [0, 0, 4652916],
+        "seconds": 306.0,
+        "primary": 4,
+        "gain": 0.0,
+        "gainValue": 4187624.4,
+        "metricRank": 4
+      },
+      {
+        "case": "newblue2",
+        "status": "VALID",
+        "values": [0, 0, 7625150],
+        "seconds": 18.0,
+        "primary": 5,
+        "gain": 0.0,
+        "gainValue": 6916947.999490785,
+        "metricRank": 5
+      },
+      {
+        "case": "newblue3",
+        "status": "VALID",
+        "values": [31106, 432, 17968738],
+        "seconds": 48563.0,
+        "primary": 2,
+        "gain": 0.0,
+        "metricRank": 2
+      },
+      {
+        "case": "bigblue1",
+        "status": "VALID",
+        "values": [0, 0, 5830862],
+        "seconds": 232.0,
+        "primary": 4,
+        "gain": 0.0,
+        "gainValue": 5294865.356113471,
+        "metricRank": 4
+      },
+      {
+        "case": "bigblue2",
+        "status": "VALID",
+        "values": [0, 0, 9059102],
+        "seconds": 594.0,
+        "primary": 4,
+        "gain": 0.0,
+        "gainValue": 8153191.8,
+        "metricRank": 4
+      },
+      {
+        "case": "bigblue3",
+        "status": "VALID",
+        "values": [0, 0, 13165477],
+        "seconds": 187.0,
+        "primary": 4,
+        "gain": 0.0,
+        "gainValue": 12364505.524451585,
+        "metricRank": 4
+      },
+      {
+        "case": "bigblue4",
+        "status": "VALID",
+        "values": [182, 2, 23075825],
+        "seconds": 7533.0,
+        "primary": 3,
+        "gain": 0.0,
+        "metricRank": 3
+      },
+      {
+        "case": "newblue4",
+        "status": "VALID",
+        "values": [142, 2, 14378346],
+        "seconds": 67087.0,
+        "primary": 3,
+        "gain": 0.0,
+        "metricRank": 3
+      },
+      {
+        "case": "newblue5",
+        "status": "VALID",
+        "values": [0, 0, 24119456],
+        "seconds": 330.0,
+        "primary": 4,
+        "gain": 0.0,
+        "gainValue": 21793589.908362307,
+        "metricRank": 4
+      },
+      {
+        "case": "newblue6",
+        "status": "VALID",
+        "values": [0, 0, 17695878],
+        "seconds": 818.0,
+        "primary": 4,
+        "gain": 0.0,
+        "gainValue": 16545158.378714947,
+        "metricRank": 4
+      },
+      {
+        "case": "newblue7",
+        "status": "VALID",
+        "values": [68, 2, 35357343],
+        "seconds": 8433.0,
+        "primary": 2,
+        "gain": 0.0,
+        "metricRank": 2
+      }
+    ]
+  },
+  "results": [
+    {
+      "task": "ispd2008_gr",
+      "model": "gpt-6.3-astra",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 5.542723697672045,
+      "segments": {
+        "visible": 0.7855180651418879,
+        "held": 10.299929330202202
+      },
+      "tieBreak": {
+        "valid": 16,
+        "validGain": 5.542723697672045
+      },
+      "valid": 16,
+      "cases": 16,
+      "measurements": {
+        "values": [
+          [0, 4864422.600000001],
+          [0, 4717212.3],
+          [0, 11823602.4],
+          [0, 10940173.200000001],
+          [0, 14066757.9],
+          [0, 4207473.9],
+          [0, 6800702.4],
+          [30568, 9577552.5],
+          [0, 5137406.100000001],
+          [0, 8291526.3],
+          [0, 11755908.9],
+          [98, 20892480.3],
+          [130, 11841437.700000001],
+          [0, 20935297.8],
+          [0, 16056831.6],
+          [58, 31921768.8]
+        ]
+      },
+      "solver_seconds": 870.74913,
+      "development": {
+        "seconds": 7531.435053929687,
+        "usage": {
+          "requests": 488,
+          "input_tokens": 71883342,
+          "cached_input_tokens": 71225724,
+          "cache_write_tokens": 649295,
+          "output_tokens": 194180,
+          "cost_usd": 42.8170236
+        }
+      },
+      "rank": 1,
+      "contest": {
+        "value": 18.0,
+        "rank": 1
+      },
+      "samples": [
+        {
+          "case": "adaptec1",
+          "status": "VALID",
+          "values": [0, 0, 5404914],
+          "seconds": 2.018057,
+          "primary": 1,
+          "gain": 1.7955672486320837,
+          "gainValue": 4864422.600000001,
+          "metricRank": 1
+        },
+        {
+          "case": "adaptec2",
+          "status": "VALID",
+          "values": [0, 0, 5241347],
+          "seconds": 0.864483,
+          "primary": 1,
+          "gain": 1.2520806623453613,
+          "gainValue": 4717212.3,
+          "metricRank": 1
+        },
+        {
+          "case": "adaptec3",
+          "status": "VALID",
+          "values": [0, 0, 13137336],
+          "seconds": 3.067488,
+          "primary": 1,
+          "gain": 0.9250678733031642,
+          "gainValue": 11823602.4,
+          "metricRank": 1
+        },
+        {
+          "case": "adaptec4",
+          "status": "VALID",
+          "values": [0, 0, 12155748],
+          "seconds": 1.515384,
+          "primary": 1,
+          "gain": -0.047308641975318866,
+          "gainValue": 10940173.200000001,
+          "metricRank": 1
+        },
+        {
+          "case": "adaptec5",
+          "status": "VALID",
+          "values": [0, 0, 15629731],
+          "seconds": 4.771358,
+          "primary": 1,
+          "gain": -0.5774195624195652,
+          "gainValue": 14066757.9,
+          "metricRank": 1
+        },
+        {
+          "case": "newblue1",
+          "status": "VALID",
+          "values": [0, 0, 4674971],
+          "seconds": 6.020447,
+          "primary": 1,
+          "gain": -0.4740038289967091,
+          "gainValue": 4207473.9,
+          "metricRank": 1
+        },
+        {
+          "case": "newblue2",
+          "status": "VALID",
+          "values": [0, 0, 7556336],
+          "seconds": 0.864681,
+          "primary": 1,
+          "gain": 1.6805909123408598,
+          "gainValue": 6800702.4,
+          "metricRank": 1
+        },
+        {
+          "case": "newblue3",
+          "status": "VALID",
+          "values": [30568, 194, 10641725],
+          "seconds": 204.782278,
+          "primary": 1,
+          "gain": 1.7295698579052272,
+          "metricRank": 1
+        },
+        {
+          "case": "bigblue1",
+          "status": "VALID",
+          "values": [0, 0, 5708229],
+          "seconds": 2.869061,
+          "primary": 1,
+          "gain": 2.973810390318377,
+          "gainValue": 5137406.100000001,
+          "metricRank": 1
+        },
+        {
+          "case": "bigblue2",
+          "status": "VALID",
+          "values": [0, 0, 9212807],
+          "seconds": 12.278023,
+          "primary": 3,
+          "gain": -1.6966913497607157,
+          "gainValue": 8291526.3,
+          "metricRank": 3
+        },
+        {
+          "case": "bigblue3",
+          "status": "VALID",
+          "values": [0, 0, 13062121],
+          "seconds": 2.669192,
+          "primary": 1,
+          "gain": 4.922126673388169,
+          "gainValue": 11755908.9,
+          "metricRank": 1
+        },
+        {
+          "case": "bigblue4",
+          "status": "VALID",
+          "values": [98, 4, 23213867],
+          "seconds": 97.643088,
+          "primary": 1,
+          "gain": 46.15384615384615,
+          "metricRank": 1
+        },
+        {
+          "case": "newblue4",
+          "status": "VALID",
+          "values": [130, 2, 13157153],
+          "seconds": 183.713646,
+          "primary": 1,
+          "gain": 8.450704225352112,
+          "metricRank": 1
+        },
+        {
+          "case": "newblue5",
+          "status": "VALID",
+          "values": [0, 0, 23261442],
+          "seconds": 6.221232,
+          "primary": 1,
+          "gain": 3.9382777778752964,
+          "gainValue": 20935297.8,
+          "metricRank": 1
+        },
+        {
+          "case": "newblue6",
+          "status": "VALID",
+          "values": [0, 0, 17840924],
+          "seconds": 4.920439,
+          "primary": 1,
+          "gain": 2.951478417657042,
+          "gainValue": 16056831.6,
+          "metricRank": 1
+        },
+        {
+          "case": "newblue7",
+          "status": "VALID",
+          "values": [58, 2, 35468632],
+          "seconds": 336.530273,
+          "primary": 1,
+          "gain": 14.705882352941178,
+          "metricRank": 1
+        }
+      ]
+    },
+    {
+      "task": "ispd2008_gr",
+      "model": "claude-opus-5-5",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -4.126263634699496,
+      "segments": {
+        "visible": 0.2767892549801691,
+        "held": -8.529316524379162
+      },
+      "tieBreak": {
+        "valid": 16,
+        "validGain": -57.415737318910026
+      },
+      "valid": 16,
+      "cases": 16,
+      "measurements": {
+        "values": [
+          [0, 4865949.9],
+          [0, 4763890.8],
+          [0, 11832413.4],
+          [0, 10962846.9],
+          [0, 14123668.5],
+          [0, 4161448.8000000003],
+          [0, 6824331.0],
+          [31542, 9662064.3],
+          [0, 5146554.600000001],
+          [0, 8090380.8],
+          [0, 11918526.3],
+          [164, 20793634.2],
+          [134, 11615977.8],
+          [0, 20980809.900000002],
+          [0, 16098077.700000001],
+          [714, 31929790.5]
+        ]
+      },
+      "solver_seconds": 6100.161402,
+      "development": {
+        "seconds": 17883.20736324042,
+        "usage": {
+          "requests": 239,
+          "input_tokens": 49333372,
+          "cached_input_tokens": 45989652,
+          "cache_write_tokens": 3334897,
+          "output_tokens": 473833,
+          "cost_usd": 35.3843674
+        }
+      },
+      "rank": 3,
+      "contest": {
+        "value": 40.0,
+        "rank": 2
+      },
+      "samples": [
+        {
+          "case": "adaptec1",
+          "status": "VALID",
+          "values": [0, 0, 5406611],
+          "seconds": 26.256671,
+          "primary": 2,
+          "gain": 1.764733654909954,
+          "gainValue": 4865949.9,
+          "metricRank": 2
+        },
+        {
+          "case": "adaptec2",
+          "status": "VALID",
+          "values": [0, 0, 5293212],
+          "seconds": 5.121992,
+          "primary": 3,
+          "gain": 0.2749347423275762,
+          "gainValue": 4763890.8,
+          "metricRank": 3
+        },
+        {
+          "case": "adaptec3",
+          "status": "VALID",
+          "values": [0, 0, 13147126],
+          "seconds": 26.849616,
+          "primary": 3,
+          "gain": 0.8512368024132698,
+          "gainValue": 11832413.4,
+          "metricRank": 3
+        },
+        {
+          "case": "adaptec4",
+          "status": "VALID",
+          "values": [0, 0, 12180941],
+          "seconds": 8.526823,
+          "primary": 3,
+          "gain": -0.2546584362139952,
+          "gainValue": 10962846.9,
+          "metricRank": 3
+        },
+        {
+          "case": "adaptec5",
+          "status": "VALID",
+          "values": [0, 0, 15692965],
+          "seconds": 80.217187,
+          "primary": 2,
+          "gain": -0.9843307593307593,
+          "gainValue": 14123668.5,
+          "metricRank": 2
+        },
+        {
+          "case": "newblue1",
+          "status": "VALID",
+          "values": [0, 0, 4623832],
+          "seconds": 331.873204,
+          "primary": 3,
+          "gain": 0.6250703859687041,
+          "gainValue": 4161448.8000000003,
+          "metricRank": 3
+        },
+        {
+          "case": "newblue2",
+          "status": "VALID",
+          "values": [0, 0, 7582590],
+          "seconds": 4.167939,
+          "primary": 3,
+          "gain": 1.3389864937195384,
+          "gainValue": 6824331.0,
+          "metricRank": 3
+        },
+        {
+          "case": "newblue3",
+          "status": "VALID",
+          "values": [31542, 1224, 10735627],
+          "seconds": 247.658637,
+          "primary": 3,
+          "gain": -1.4016588439529352,
+          "metricRank": 3
+        },
+        {
+          "case": "bigblue1",
+          "status": "VALID",
+          "values": [0, 0, 5718394],
+          "seconds": 40.823697,
+          "primary": 2,
+          "gain": 2.8010297928016317,
+          "gainValue": 5146554.600000001,
+          "metricRank": 2
+        },
+        {
+          "case": "bigblue2",
+          "status": "VALID",
+          "values": [0, 0, 8989312],
+          "seconds": 99.054704,
+          "primary": 1,
+          "gain": 0.7703854090615162,
+          "gainValue": 8090380.8,
+          "metricRank": 1
+        },
+        {
+          "case": "bigblue3",
+          "status": "VALID",
+          "values": [0, 0, 13242807],
+          "seconds": 19.292488,
+          "primary": 3,
+          "gain": 3.6069313372025498,
+          "gainValue": 11918526.3,
+          "metricRank": 3
+        },
+        {
+          "case": "bigblue4",
+          "status": "VALID",
+          "values": [164, 12, 23104038],
+          "seconds": 1573.766535,
+          "primary": 2,
+          "gain": 9.89010989010989,
+          "metricRank": 2
+        },
+        {
+          "case": "newblue4",
+          "status": "VALID",
+          "values": [134, 8, 12906642],
+          "seconds": 1134.293312,
+          "primary": 2,
+          "gain": 5.633802816901409,
+          "metricRank": 2
+        },
+        {
+          "case": "newblue5",
+          "status": "VALID",
+          "values": [0, 0, 23312011],
+          "seconds": 41.984435,
+          "primary": 2,
+          "gain": 3.7294452716596123,
+          "gainValue": 20980809.900000002,
+          "metricRank": 2
+        },
+        {
+          "case": "newblue6",
+          "status": "VALID",
+          "values": [0, 0, 17886753],
+          "seconds": 50.685848,
+          "primary": 2,
+          "gain": 2.7021843398616676,
+          "gainValue": 16098077.700000001,
+          "metricRank": 2
+        },
+        {
+          "case": "newblue7",
+          "status": "VALID",
+          "values": [714, 16, 35477545],
+          "seconds": 2409.588314,
+          "primary": 4,
+          "gain": -97.36842105263158,
+          "metricRank": 4
+        }
+      ]
+    },
+    {
+      "task": "ispd2008_gr",
+      "model": "gemini-4-neon",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -7.029306892806946,
+      "segments": {
+        "visible": -0.5046492452571514,
+        "held": -13.553964540356741
+      },
+      "tieBreak": {
+        "valid": 16,
+        "validGain": -50.608419093242674
+      },
+      "valid": 16,
+      "cases": 16,
+      "measurements": {
+        "values": [
+          [0, 4940779.5],
+          [0, 4747675.5],
+          [0, 11896247.700000001],
+          [0, 10962826.200000001],
+          [0, 14205841.200000001],
+          [0, 4192474.5],
+          [0, 6819599.7],
+          [32564, 9681066.9],
+          [0, 5246715.600000001],
+          [0, 8217477.9],
+          [0, 11791197.9],
+          [214, 20647314.0],
+          [148, 11674449.0],
+          [0, 21051143.1],
+          [0, 16203736.8],
+          [608, 31391991.900000002]
+        ]
+      },
+      "solver_seconds": 1439.907344,
+      "development": {
+        "seconds": 18760.941539280117,
+        "usage": {
+          "requests": 566,
+          "input_tokens": 171304778,
+          "cached_input_tokens": 168029435,
+          "cache_write_tokens": 0,
+          "output_tokens": 1159512,
+          "cost_usd": 52.42312425
+        }
+      },
+      "rank": 4,
+      "contest": {
+        "value": 45.0,
+        "rank": 3
+      },
+      "samples": [
+        {
+          "case": "adaptec1",
+          "status": "VALID",
+          "values": [0, 0, 5489755],
+          "seconds": 13.481365,
+          "primary": 3,
+          "gain": 0.25405108777203217,
+          "gainValue": 4940779.5,
+          "metricRank": 3
+        },
+        {
+          "case": "adaptec2",
+          "status": "VALID",
+          "values": [0, 0, 5275195],
+          "seconds": 4.569552,
+          "primary": 2,
+          "gain": 0.6143782599398433,
+          "gainValue": 4747675.5,
+          "metricRank": 2
+        },
+        {
+          "case": "adaptec3",
+          "status": "VALID",
+          "values": [0, 0, 13218053],
+          "seconds": 11.027026,
+          "primary": 2,
+          "gain": 0.3163423831070796,
+          "gainValue": 11896247.700000001,
+          "metricRank": 2
+        },
+        {
+          "case": "adaptec4",
+          "status": "VALID",
+          "values": [0, 0, 12180918],
+          "seconds": 5.870671,
+          "primary": 2,
+          "gain": -0.2544691358024793,
+          "gainValue": 10962826.200000001,
+          "metricRank": 2
+        },
+        {
+          "case": "adaptec5",
+          "status": "VALID",
+          "values": [0, 0, 15784268],
+          "seconds": 52.675567,
+          "primary": 3,
+          "gain": -1.5718661518661599,
+          "gainValue": 14205841.200000001,
+          "metricRank": 3
+        },
+        {
+          "case": "newblue1",
+          "status": "VALID",
+          "values": [0, 0, 4658305],
+          "seconds": 222.249896,
+          "primary": 2,
+          "gain": -0.1158198428684314,
+          "gainValue": 4192474.5,
+          "metricRank": 2
+        },
+        {
+          "case": "newblue2",
+          "status": "VALID",
+          "values": [0, 0, 7577333],
+          "seconds": 3.51809,
+          "primary": 2,
+          "gain": 1.4073880488613164,
+          "gainValue": 6819599.7,
+          "metricRank": 2
+        },
+        {
+          "case": "newblue3",
+          "status": "VALID",
+          "values": [32564, 192, 10756741],
+          "seconds": 114.497297,
+          "primary": 5,
+          "gain": -4.687198611200412,
+          "metricRank": 5
+        },
+        {
+          "case": "bigblue1",
+          "status": "VALID",
+          "values": [0, 0, 5829684],
+          "seconds": 24.444002,
+          "primary": 3,
+          "gain": 0.9093669597825873,
+          "gainValue": 5246715.600000001,
+          "metricRank": 3
+        },
+        {
+          "case": "bigblue2",
+          "status": "VALID",
+          "values": [0, 0, 9130531],
+          "seconds": 76.777647,
+          "primary": 2,
+          "gain": -0.7884777100423488,
+          "gainValue": 8217477.9,
+          "metricRank": 2
+        },
+        {
+          "case": "bigblue3",
+          "status": "VALID",
+          "values": [0, 0, 13101331],
+          "seconds": 18.089654,
+          "primary": 2,
+          "gain": 4.636721002047621,
+          "gainValue": 11791197.9,
+          "metricRank": 2
+        },
+        {
+          "case": "bigblue4",
+          "status": "VALID",
+          "values": [214, 2, 22941460],
+          "seconds": 269.271707,
+          "primary": 4,
+          "gain": -17.582417582417584,
+          "metricRank": 4
+        },
+        {
+          "case": "newblue4",
+          "status": "VALID",
+          "values": [148, 2, 12971610],
+          "seconds": 240.938097,
+          "primary": 4,
+          "gain": -4.225352112676056,
+          "metricRank": 4
+        },
+        {
+          "case": "newblue5",
+          "status": "VALID",
+          "values": [0, 0, 23390159],
+          "seconds": 38.456802,
+          "primary": 3,
+          "gain": 3.4067210197316995,
+          "gainValue": 21051143.1,
+          "metricRank": 3
+        },
+        {
+          "case": "newblue6",
+          "status": "VALID",
+          "values": [0, 0, 18004152],
+          "seconds": 33.602207,
+          "primary": 3,
+          "gain": 2.063573952572005,
+          "gainValue": 16203736.8,
+          "metricRank": 3
+        },
+        {
+          "case": "newblue7",
+          "status": "VALID",
+          "values": [608, 2, 34879991],
+          "seconds": 310.437764,
+          "primary": 3,
+          "gain": -96.85185185185185,
+          "metricRank": 3
+        }
+      ]
+    },
+    {
+      "task": "ispd2008_gr",
+      "model": "gpt-6.2-sol",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -63.74897758104096,
+      "segments": {
+        "visible": -28.431938590837564,
+        "held": -99.06601657124435
+      },
+      "tieBreak": {
+        "valid": 16,
+        "validGain": -793.626908915037
+      },
+      "valid": 16,
+      "cases": 16,
+      "measurements": {
+        "values": [
+          [0, 5365655.100000001],
+          [0, 5145248.129521918],
+          [0, 12572365.5],
+          [0, 11170995.3],
+          [3136, 16036694.760277892],
+          [2140, 4423260.600000001],
+          [0, 6903666.9],
+          [32384, 10489476.6],
+          [2670, 6283348.192822782],
+          [1588, 9051737.4],
+          [568, 12671898.6274168],
+          [1178, 21912901.2],
+          [1474, 12714544.8],
+          [484, 22977864.40281788],
+          [1016, 17598831.2432532],
+          [7198, 32977338.3]
+        ]
+      },
+      "solver_seconds": 4597.386704,
+      "development": {
+        "seconds": 3039.3927005305886,
+        "usage": {
+          "requests": 120,
+          "input_tokens": 17891089,
+          "cached_input_tokens": 17634786,
+          "cache_write_tokens": 251558,
+          "output_tokens": 159266,
+          "cost_usd": 3.9945236
+        }
+      },
+      "rank": 5,
+      "contest": {
+        "value": 88.0,
+        "rank": 5
+      },
+      "samples": [
+        {
+          "case": "adaptec1",
+          "status": "VALID",
+          "values": [0, 0, 5961839],
+          "seconds": 91.331535,
+          "primary": 5,
+          "gain": -8.323465859028016,
+          "gainValue": 5365655.100000001,
+          "metricRank": 5
+        },
+        {
+          "case": "adaptec2",
+          "status": "VALID",
+          "values": [0, 0, 5457363],
+          "seconds": 60.132043,
+          "primary": 5,
+          "gain": -7.708221499008798,
+          "gainValue": 5145248.129521918,
+          "metricRank": 5
+        },
+        {
+          "case": "adaptec3",
+          "status": "VALID",
+          "values": [0, 0, 13969295],
+          "seconds": 22.694095,
+          "primary": 4,
+          "gain": -5.349132730015083,
+          "gainValue": 12572365.5,
+          "metricRank": 4
+        },
+        {
+          "case": "adaptec4",
+          "status": "VALID",
+          "values": [0, 0, 12412217],
+          "seconds": 9.326402,
+          "primary": 4,
+          "gain": -2.1581646090535047,
+          "gainValue": 11170995.3,
+          "metricRank": 4
+        },
+        {
+          "case": "adaptec5",
+          "status": "VALID",
+          "values": [3136, 6, 17075778],
+          "seconds": 658.08246,
+          "primary": 6,
+          "gain": -100.0,
+          "metricRank": 6
+        },
+        {
+          "case": "newblue1",
+          "status": "VALID",
+          "values": [2140, 6, 4914734],
+          "seconds": 111.985423,
+          "primary": 7,
+          "gain": -100.0,
+          "metricRank": 7
+        },
+        {
+          "case": "newblue2",
+          "status": "VALID",
+          "values": [0, 0, 7670741],
+          "seconds": 2.917937,
+          "primary": 4,
+          "gain": 0.19200808639536934,
+          "gainValue": 6903666.9,
+          "metricRank": 4
+        },
+        {
+          "case": "newblue3",
+          "status": "VALID",
+          "values": [32384, 206, 11654974],
+          "seconds": 209.014096,
+          "primary": 4,
+          "gain": -4.108532115990484,
+          "metricRank": 4
+        },
+        {
+          "case": "bigblue1",
+          "status": "VALID",
+          "values": [2670, 4, 6384050],
+          "seconds": 868.109879,
+          "primary": 5,
+          "gain": -100.0,
+          "metricRank": 5
+        },
+        {
+          "case": "bigblue2",
+          "status": "VALID",
+          "values": [1588, 4, 10057486],
+          "seconds": 243.492642,
+          "primary": 7,
+          "gain": -100.0,
+          "metricRank": 7
+        },
+        {
+          "case": "bigblue3",
+          "status": "VALID",
+          "values": [568, 4, 13831754],
+          "seconds": 125.496237,
+          "primary": 7,
+          "gain": -100.0,
+          "metricRank": 7
+        },
+        {
+          "case": "bigblue4",
+          "status": "VALID",
+          "values": [1178, 6, 24347668],
+          "seconds": 286.147253,
+          "primary": 5,
+          "gain": -95.43172690763052,
+          "metricRank": 5
+        },
+        {
+          "case": "newblue4",
+          "status": "VALID",
+          "values": [1474, 4, 14127272],
+          "seconds": 279.142581,
+          "primary": 6,
+          "gain": -97.33483483483484,
+          "metricRank": 6
+        },
+        {
+          "case": "newblue5",
+          "status": "VALID",
+          "values": [484, 6, 25249336],
+          "seconds": 369.148945,
+          "primary": 6,
+          "gain": -100.0,
+          "metricRank": 6
+        },
+        {
+          "case": "newblue6",
+          "status": "VALID",
+          "values": [1016, 6, 19385111],
+          "seconds": 511.2804,
+          "primary": 7,
+          "gain": -100.0,
+          "metricRank": 7
+        },
+        {
+          "case": "newblue7",
+          "status": "VALID",
+          "values": [7198, 6, 36641487],
+          "seconds": 749.084776,
+          "primary": 6,
+          "gain": -99.76157082748948,
+          "metricRank": 6
+        }
+      ]
+    },
+    {
+      "task": "ispd2008_gr",
+      "model": "deepseek-v4.1-flash-1214",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -65.51463631748476,
+      "segments": {
+        "visible": -44.53197946147236,
+        "held": -86.49729317349717
+      },
+      "tieBreak": {
+        "valid": 16,
+        "validGain": -716.1500819335267
+      },
+      "valid": 16,
+      "cases": 16,
+      "measurements": {
+        "values": [
+          [944, 5776835.128776007],
+          [0, 5245496.530837066],
+          [0, 12686608.8],
+          [0, 11260035.0],
+          [10880, 16097822.5360777],
+          [458, 4430522.7],
+          [0, 7194943.397832222],
+          [41418, 10543311.9],
+          [4848, 6181180.773330296],
+          [258, 8718291.9],
+          [0, 12553459.5163115],
+          [1376, 22450261.5],
+          [790, 12653489.700000001],
+          [172, 24123431.93609202],
+          [230, 18726678.677993413],
+          [6588, 33047891.1]
+        ]
+      },
+      "solver_seconds": 10219.249104,
+      "development": {
+        "seconds": 15252.578046001494,
+        "usage": {
+          "requests": 431,
+          "input_tokens": 230350637,
+          "cached_input_tokens": 230147840,
+          "cache_write_tokens": 0,
+          "output_tokens": 728318,
+          "cost_usd": 1.15785387
+        }
+      },
+      "rank": 6,
+      "contest": {
+        "value": 98.0,
+        "rank": 6
+      },
+      "samples": [
+        {
+          "case": "adaptec1",
+          "status": "VALID",
+          "values": [944, 2, 5876515],
+          "seconds": 901.096758,
+          "primary": 8,
+          "gain": -100.0,
+          "metricRank": 8
+        },
+        {
+          "case": "adaptec2",
+          "status": "VALID",
+          "values": [0, 0, 5562746],
+          "seconds": 60.299442,
+          "primary": 6,
+          "gain": -9.806774715873146,
+          "gainValue": 5245496.530837066,
+          "metricRank": 6
+        },
+        {
+          "case": "adaptec3",
+          "status": "VALID",
+          "values": [0, 0, 14096232],
+          "seconds": 61.096531,
+          "primary": 6,
+          "gain": -6.306425339366522,
+          "gainValue": 12686608.8,
+          "metricRank": 6
+        },
+        {
+          "case": "adaptec4",
+          "status": "VALID",
+          "values": [0, 0, 12511150],
+          "seconds": 34.20274,
+          "primary": 5,
+          "gain": -2.9724279835390948,
+          "gainValue": 11260035.0,
+          "metricRank": 5
+        },
+        {
+          "case": "adaptec5",
+          "status": "VALID",
+          "values": [10880, 4, 16813917],
+          "seconds": 903.056375,
+          "primary": 9,
+          "gain": -100.0,
+          "metricRank": 9
+        },
+        {
+          "case": "newblue1",
+          "status": "VALID",
+          "values": [458, 2, 4922803],
+          "seconds": 900.882459,
+          "primary": 5,
+          "gain": -100.0,
+          "metricRank": 5
+        },
+        {
+          "case": "newblue2",
+          "status": "VALID",
+          "values": [0, 0, 7844441],
+          "seconds": 21.435402,
+          "primary": 6,
+          "gain": -4.0190471051958525,
+          "gainValue": 7194943.397832222,
+          "metricRank": 6
+        },
+        {
+          "case": "newblue3",
+          "status": "VALID",
+          "values": [41418, 394, 11714791],
+          "seconds": 902.302689,
+          "primary": 10,
+          "gain": -33.15116054780428,
+          "metricRank": 10
+        },
+        {
+          "case": "bigblue1",
+          "status": "VALID",
+          "values": [4848, 2, 6266479],
+          "seconds": 901.252413,
+          "primary": 6,
+          "gain": -100.0,
+          "metricRank": 6
+        },
+        {
+          "case": "bigblue2",
+          "status": "VALID",
+          "values": [258, 2, 9686991],
+          "seconds": 901.801662,
+          "primary": 5,
+          "gain": -100.0,
+          "metricRank": 5
+        },
+        {
+          "case": "bigblue3",
+          "status": "VALID",
+          "values": [0, 0, 13837475],
+          "seconds": 107.48924,
+          "primary": 5,
+          "gain": -1.5281969140314295,
+          "gainValue": 12553459.5163115,
+          "metricRank": 5
+        },
+        {
+          "case": "bigblue4",
+          "status": "VALID",
+          "values": [1376, 4, 24944735],
+          "seconds": 904.888447,
+          "primary": 6,
+          "gain": -96.1892797319933,
+          "metricRank": 6
+        },
+        {
+          "case": "newblue4",
+          "status": "VALID",
+          "values": [790, 2, 14059433],
+          "seconds": 902.552873,
+          "primary": 5,
+          "gain": -94.52160493827161,
+          "metricRank": 5
+        },
+        {
+          "case": "newblue5",
+          "status": "VALID",
+          "values": [172, 2, 25081545],
+          "seconds": 905.205849,
+          "primary": 5,
+          "gain": -100.0,
+          "metricRank": 5
+        },
+        {
+          "case": "newblue6",
+          "status": "VALID",
+          "values": [230, 2, 19906981],
+          "seconds": 903.495716,
+          "primary": 6,
+          "gain": -100.0,
+          "metricRank": 6
+        },
+        {
+          "case": "newblue7",
+          "status": "VALID",
+          "values": [6588, 2, 36719879],
+          "seconds": 908.190508,
+          "primary": 5,
+          "gain": -99.73926380368098,
+          "metricRank": 5
+        }
+      ]
+    },
+    {
+      "task": "ispd2008_gr",
+      "model": "minimax-m4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -77.1561716901869,
+      "segments": {
+        "visible": -54.74224509115426,
+        "held": -99.57009828921954
+      },
+      "tieBreak": {
+        "valid": 16,
+        "validGain": -1188.4690449214615
+      },
+      "valid": 16,
+      "cases": 16,
+      "measurements": {
+        "values": [
+          [2, 5342832.026145019],
+          [788, 5781323.922544153],
+          [0, 12823338.832015611],
+          [0, 11008217.700000001],
+          [50, 15585288.135996768],
+          [2748, 4239351.9],
+          [0, 7232851.718153204],
+          [38960, 9817109.1],
+          [6740, 6149362.628029518],
+          [1488, 8416765.8],
+          [1088, 13526484.557075499],
+          [2618, 21061405.8],
+          [2670, 11931455.700000001],
+          [3566, 23071756.15220133],
+          [50, 17707643.5774263],
+          [10240, 31622178.6]
+        ]
+      },
+      "solver_seconds": 12909.839543,
+      "development": {
+        "seconds": 34691.0369676128,
+        "usage": {
+          "requests": 430,
+          "input_tokens": 188314279,
+          "cached_input_tokens": 104573476,
+          "cache_write_tokens": 0,
+          "output_tokens": 530277,
+          "cost_usd": 73.8651749
+        }
+      },
+      "rank": 7,
+      "contest": {
+        "value": 122.0,
+        "rank": 7
+      },
+      "samples": [
+        {
+          "case": "adaptec1",
+          "status": "VALID",
+          "values": [2, 2, 5618994],
+          "seconds": 515.882986,
+          "primary": 6,
+          "gain": -100.0,
+          "metricRank": 6
+        },
+        {
+          "case": "adaptec2",
+          "status": "VALID",
+          "values": [788, 2, 5373749],
+          "seconds": 602.989317,
+          "primary": 8,
+          "gain": -100.0,
+          "metricRank": 8
+        },
+        {
+          "case": "adaptec3",
+          "status": "VALID",
+          "values": [0, 0, 13392863],
+          "seconds": 459.454848,
+          "primary": 7,
+          "gain": -7.452143723945125,
+          "gainValue": 12823338.832015611,
+          "metricRank": 7
+        },
+        {
+          "case": "adaptec4",
+          "status": "VALID",
+          "values": [0, 0, 12231353],
+          "seconds": 127.174382,
+          "primary": 7,
+          "gain": -0.6695720164609156,
+          "gainValue": 11008217.700000001,
+          "metricRank": 7
+        },
+        {
+          "case": "adaptec5",
+          "status": "VALID",
+          "values": [50, 2, 16199368],
+          "seconds": 979.373876,
+          "primary": 5,
+          "gain": -100.0,
+          "metricRank": 5
+        },
+        {
+          "case": "newblue1",
+          "status": "VALID",
+          "values": [2748, 6, 4710391],
+          "seconds": 853.989162,
+          "primary": 9,
+          "gain": -100.0,
+          "metricRank": 9
+        },
+        {
+          "case": "newblue2",
+          "status": "VALID",
+          "values": [0, 0, 7587871],
+          "seconds": 40.006424,
+          "primary": 7,
+          "gain": -4.567096914501522,
+          "gainValue": 7232851.718153204,
+          "metricRank": 7
+        },
+        {
+          "case": "newblue3",
+          "status": "VALID",
+          "values": [38960, 382, 10907899],
+          "seconds": 1444.688509,
+          "primary": 9,
+          "gain": -25.249148074326495,
+          "metricRank": 9
+        },
+        {
+          "case": "bigblue1",
+          "status": "VALID",
+          "values": [6740, 4, 6243557],
+          "seconds": 878.511143,
+          "primary": 8,
+          "gain": -100.0,
+          "metricRank": 8
+        },
+        {
+          "case": "bigblue2",
+          "status": "VALID",
+          "values": [1488, 4, 9351962],
+          "seconds": 658.080984,
+          "primary": 6,
+          "gain": -100.0,
+          "metricRank": 6
+        },
+        {
+          "case": "bigblue3",
+          "status": "VALID",
+          "values": [1088, 4, 13156949],
+          "seconds": 873.117392,
+          "primary": 9,
+          "gain": -100.0,
+          "metricRank": 9
+        },
+        {
+          "case": "bigblue4",
+          "status": "VALID",
+          "values": [2618, 10, 23401562],
+          "seconds": 1052.105627,
+          "primary": 10,
+          "gain": -98.13218390804597,
+          "metricRank": 10
+        },
+        {
+          "case": "newblue4",
+          "status": "VALID",
+          "values": [2670, 6, 13257173],
+          "seconds": 870.212903,
+          "primary": 8,
+          "gain": -98.59572784810126,
+          "metricRank": 8
+        },
+        {
+          "case": "newblue5",
+          "status": "VALID",
+          "values": [3566, 8, 23718151],
+          "seconds": 1094.28351,
+          "primary": 10,
+          "gain": -100.0,
+          "metricRank": 10
+        },
+        {
+          "case": "newblue6",
+          "status": "VALID",
+          "values": [50, 2, 18651138],
+          "seconds": 1050.590815,
+          "primary": 5,
+          "gain": -100.0,
+          "metricRank": 5
+        },
+        {
+          "case": "newblue7",
+          "status": "VALID",
+          "values": [10240, 6, 35135754],
+          "seconds": 1409.377665,
+          "primary": 8,
+          "gain": -99.83287455760912,
+          "metricRank": 8
+        }
+      ]
+    },
+    {
+      "task": "ispd2008_gr",
+      "model": "glm-5.4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -83.09452691018878,
+      "segments": {
+        "visible": -66.9062902686518,
+        "held": -99.28276355172574
+      },
+      "tieBreak": {
+        "valid": 16,
+        "validGain": -1121.2821838462355
+      },
+      "valid": 16,
+      "cases": 16,
+      "measurements": {
+        "values": [
+          [1370, 5980279.57394003],
+          [286, 5734276.398748709],
+          [2, 13918912.26758884],
+          [0, 11409413.4],
+          [12816, 16569292.13471526],
+          [1480, 4470201.0],
+          [0, 7578142.0246982435],
+          [37748, 10161795.6],
+          [6264, 6442683.754916248],
+          [1648, 8781349.5],
+          [406, 14212733.892942963],
+          [1426, 22168304.1],
+          [1998, 12653464.5],
+          [2256, 24388484.567697503],
+          [4610, 18392445.19880354],
+          [10210, 33610010.4]
+        ]
+      },
+      "solver_seconds": 10543.624463,
+      "development": {
+        "seconds": 33188.37192976475,
+        "usage": {
+          "requests": 276,
+          "input_tokens": 104058211,
+          "cached_input_tokens": 102644608,
+          "cache_write_tokens": 0,
+          "output_tokens": 487334,
+          "cost_usd": 30.81091188
+        }
+      },
+      "rank": 10,
+      "contest": {
+        "value": 123.0,
+        "rank": 8
+      },
+      "samples": [
+        {
+          "case": "adaptec1",
+          "status": "VALID",
+          "values": [1370, 2, 6105866],
+          "seconds": 846.516595,
+          "primary": 10,
+          "gain": -100.0,
+          "metricRank": 10
+        },
+        {
+          "case": "adaptec2",
+          "status": "VALID",
+          "values": [286, 2, 5690480],
+          "seconds": 185.112798,
+          "primary": 7,
+          "gain": -100.0,
+          "metricRank": 7
+        },
+        {
+          "case": "adaptec3",
+          "status": "VALID",
+          "values": [2, 2, 14379368],
+          "seconds": 551.165308,
+          "primary": 10,
+          "gain": -100.0,
+          "metricRank": 10
+        },
+        {
+          "case": "adaptec4",
+          "status": "VALID",
+          "values": [0, 0, 12677126],
+          "seconds": 106.834685,
+          "primary": 8,
+          "gain": -4.338485596707822,
+          "gainValue": 11409413.4,
+          "metricRank": 8
+        },
+        {
+          "case": "adaptec5",
+          "status": "VALID",
+          "values": [12816, 6, 17346110],
+          "seconds": 869.367207,
+          "primary": 10,
+          "gain": -100.0,
+          "metricRank": 10
+        },
+        {
+          "case": "newblue1",
+          "status": "VALID",
+          "values": [1480, 4, 4966890],
+          "seconds": 381.133446,
+          "primary": 6,
+          "gain": -100.0,
+          "metricRank": 6
+        },
+        {
+          "case": "newblue2",
+          "status": "VALID",
+          "values": [0, 0, 7950042],
+          "seconds": 40.012046,
+          "primary": 8,
+          "gain": -9.559042879260247,
+          "gainValue": 7578142.0246982435,
+          "metricRank": 8
+        },
+        {
+          "case": "newblue3",
+          "status": "VALID",
+          "values": [37748, 370, 11290884],
+          "seconds": 854.281026,
+          "primary": 7,
+          "gain": -21.35279367324632,
+          "metricRank": 7
+        },
+        {
+          "case": "bigblue1",
+          "status": "VALID",
+          "values": [6264, 2, 6555616],
+          "seconds": 846.527562,
+          "primary": 7,
+          "gain": -100.0,
+          "metricRank": 7
+        },
+        {
+          "case": "bigblue2",
+          "status": "VALID",
+          "values": [1648, 4, 9757055],
+          "seconds": 716.806954,
+          "primary": 8,
+          "gain": -100.0,
+          "metricRank": 8
+        },
+        {
+          "case": "bigblue3",
+          "status": "VALID",
+          "values": [406, 2, 13942994],
+          "seconds": 750.397664,
+          "primary": 6,
+          "gain": -100.0,
+          "metricRank": 6
+        },
+        {
+          "case": "bigblue4",
+          "status": "VALID",
+          "values": [1426, 6, 24631449],
+          "seconds": 847.286369,
+          "primary": 7,
+          "gain": -96.34244372990354,
+          "metricRank": 7
+        },
+        {
+          "case": "newblue4",
+          "status": "VALID",
+          "values": [1998, 4, 14059405],
+          "seconds": 877.75855,
+          "primary": 7,
+          "gain": -98.08728448275862,
+          "metricRank": 7
+        },
+        {
+          "case": "newblue5",
+          "status": "VALID",
+          "values": [2256, 4, 25385677],
+          "seconds": 888.395184,
+          "primary": 7,
+          "gain": -100.0,
+          "metricRank": 7
+        },
+        {
+          "case": "newblue6",
+          "status": "VALID",
+          "values": [4610, 6, 19574655],
+          "seconds": 886.374597,
+          "primary": 8,
+          "gain": -100.0,
+          "metricRank": 8
+        },
+        {
+          "case": "newblue7",
+          "status": "VALID",
+          "values": [10210, 4, 37344456],
+          "seconds": 895.654472,
+          "primary": 7,
+          "gain": -99.83238020114376,
+          "metricRank": 7
+        }
+      ]
+    },
+    {
+      "task": "ispd2008_gr",
+      "model": "qwen4-max",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -78.95443692954683,
+      "segments": {
+        "visible": -58.34112181295573,
+        "held": -99.56775204613794
+      },
+      "tieBreak": {
+        "valid": 16,
+        "validGain": -1452.8790448417637
+      },
+      "valid": 16,
+      "cases": 16,
+      "measurements": {
+        "values": [
+          [1178, 6515625.349192791],
+          [1364, 6530726.027962597],
+          [0, 15172993.418744],
+          [0, 11584036.8],
+          [3562, 19548151.88286414],
+          [2660, 4850849.7],
+          [0, 7670328.020763371],
+          [38186, 10843262.743353497],
+          [10712, 7236485.6529014455],
+          [3016, 9559655.57479255],
+          [1014, 15543971.162102945],
+          [2014, 23860437.3],
+          [4380, 13394660.4],
+          [2904, 28763718.942119364],
+          [5828, 21598596.593570124],
+          [12504, 36582487.43657693]
+        ]
+      },
+      "solver_seconds": 78207.902554,
+      "development": {
+        "seconds": 43200.0,
+        "usage": {
+          "requests": 232,
+          "input_tokens": 60437366,
+          "cached_input_tokens": 37773627,
+          "cache_write_tokens": 22660170,
+          "output_tokens": 307345,
+          "cost_usd": 46.709246775
+        }
+      },
+      "rank": 8,
+      "contest": {
+        "value": 140.0,
+        "rank": 9
+      },
+      "samples": [
+        {
+          "case": "adaptec1",
+          "status": "VALID",
+          "values": [1178, 2, 6245291],
+          "seconds": 2559.686239,
+          "primary": 9,
+          "gain": -100.0,
+          "metricRank": 9
+        },
+        {
+          "case": "adaptec2",
+          "status": "VALID",
+          "values": [1364, 4, 5995974],
+          "seconds": 759.801913,
+          "primary": 9,
+          "gain": -100.0,
+          "metricRank": 9
+        },
+        {
+          "case": "adaptec3",
+          "status": "VALID",
+          "values": [0, 0, 15276168],
+          "seconds": 853.970055,
+          "primary": 9,
+          "gain": -27.140886699715093,
+          "gainValue": 15172993.418744,
+          "metricRank": 9
+        },
+        {
+          "case": "adaptec4",
+          "status": "VALID",
+          "values": [0, 0, 12871152],
+          "seconds": 143.865099,
+          "primary": 9,
+          "gain": -5.935407407407414,
+          "gainValue": 11584036.8,
+          "metricRank": 9
+        },
+        {
+          "case": "adaptec5",
+          "status": "VALID",
+          "values": [3562, 4, 17949223],
+          "seconds": 8843.635426,
+          "primary": 7,
+          "gain": -100.0,
+          "metricRank": 7
+        },
+        {
+          "case": "newblue1",
+          "status": "VALID",
+          "values": [2660, 4, 5389833],
+          "seconds": 551.304807,
+          "primary": 8,
+          "gain": -100.0,
+          "metricRank": 8
+        },
+        {
+          "case": "newblue2",
+          "status": "VALID",
+          "values": [0, 0, 8048393],
+          "seconds": 39.877521,
+          "primary": 9,
+          "gain": -10.891798251599525,
+          "gainValue": 7670328.020763371,
+          "metricRank": 9
+        },
+        {
+          "case": "newblue3",
+          "status": "VALID",
+          "values": [38186, 370, 11805468],
+          "seconds": 18219.329761,
+          "primary": 8,
+          "gain": -22.76088214492381,
+          "metricRank": 8
+        },
+        {
+          "case": "bigblue1",
+          "status": "VALID",
+          "values": [10712, 4, 6662743],
+          "seconds": 5073.919996,
+          "primary": 9,
+          "gain": -100.0,
+          "metricRank": 9
+        },
+        {
+          "case": "bigblue2",
+          "status": "VALID",
+          "values": [3016, 4, 10457930],
+          "seconds": 1711.909704,
+          "primary": 9,
+          "gain": -100.0,
+          "metricRank": 9
+        },
+        {
+          "case": "bigblue3",
+          "status": "VALID",
+          "values": [1014, 4, 14850229],
+          "seconds": 1205.78911,
+          "primary": 8,
+          "gain": -100.0,
+          "metricRank": 8
+        },
+        {
+          "case": "bigblue4",
+          "status": "VALID",
+          "values": [2014, 8, 26511597],
+          "seconds": 4627.820486,
+          "primary": 9,
+          "gain": -97.51637554585153,
+          "metricRank": 9
+        },
+        {
+          "case": "newblue4",
+          "status": "VALID",
+          "values": [4380, 6, 14882956],
+          "seconds": 2105.617721,
+          "primary": 10,
+          "gain": -99.1623407267579,
+          "metricRank": 10
+        },
+        {
+          "case": "newblue5",
+          "status": "VALID",
+          "values": [2904, 4, 26488332],
+          "seconds": 7775.055009,
+          "primary": 9,
+          "gain": -100.0,
+          "metricRank": 9
+        },
+        {
+          "case": "newblue6",
+          "status": "VALID",
+          "values": [5828, 6, 20675640],
+          "seconds": 5471.19787,
+          "primary": 9,
+          "gain": -100.0,
+          "metricRank": 9
+        },
+        {
+          "case": "newblue7",
+          "status": "VALID",
+          "values": [12504, 6, 40121723],
+          "seconds": 18265.121837,
+          "primary": 9,
+          "gain": -99.86330009649404,
+          "metricRank": 9
+        }
+      ]
+    },
+    {
+      "task": "ispd2008_gr",
+      "model": "kimi-k3.1-pro",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -79.63060552244832,
+      "segments": {
+        "visible": -59.75019792567868,
+        "held": -99.51101311921796
+      },
+      "tieBreak": {
+        "valid": 15,
+        "validGain": -256.908452932813
+      },
+      "valid": 15,
+      "cases": 16,
+      "measurements": {
+        "values": [
+          [358, 7413916.4],
+          [1882, 6653711.9],
+          [0, 15419996.061489085],
+          [0, 12219726.280067723],
+          [3612, 20601671.200000003],
+          [2836, 5265876.468843238],
+          [0, 8063104.8781544585],
+          [37474, 10854804.32682822],
+          [12342, 7702794.000000001],
+          [3372, 10940569.812826077],
+          [1786, 16884752.5],
+          [1810, 27228876.97399191],
+          [3320, 14184784.645738874],
+          [2504, 30316068.200000003],
+          [7506, 23589018.200000003],
+          null
+        ]
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 27761.627346344292,
+        "usage": {
+          "requests": 544,
+          "input_tokens": 125753625,
+          "cached_input_tokens": 101095177,
+          "cache_write_tokens": 4424448,
+          "output_tokens": 225858,
+          "cost_usd": 71.7945114
+        }
+      },
+      "rank": 9,
+      "contest": {
+        "value": null,
+        "rank": null
+      },
+      "samples": [
+        {
+          "case": "adaptec1",
+          "status": "VALID",
+          "values": [358, 2, 6739924],
+          "seconds": 7220.136719,
+          "primary": 7,
+          "gain": -100.0,
+          "metricRank": 7
+        },
+        {
+          "case": "adaptec2",
+          "status": "VALID",
+          "values": [1882, 4, 6048829],
+          "seconds": 12857.171932,
+          "primary": 10,
+          "gain": -100.0,
+          "metricRank": 10
+        },
+        {
+          "case": "adaptec3",
+          "status": "VALID",
+          "values": [0, 0, 15071784],
+          "seconds": 1432.659371,
+          "primary": 8,
+          "gain": -29.210625619985624,
+          "gainValue": 15419996.061489085,
+          "metricRank": 8
+        },
+        {
+          "case": "adaptec4",
+          "status": "VALID",
+          "values": [0, 0, 13299359],
+          "seconds": 214.56998,
+          "primary": 10,
+          "gain": -11.748754275882241,
+          "gainValue": 12219726.280067723,
+          "metricRank": 10
+        },
+        {
+          "case": "adaptec5",
+          "status": "VALID",
+          "values": [3612, 28, 18728792],
+          "seconds": 33854.564069,
+          "primary": 8,
+          "gain": -100.0,
+          "metricRank": 8
+        },
+        {
+          "case": "newblue1",
+          "status": "VALID",
+          "values": [2836, 6, 5421310],
+          "seconds": 9378.767212,
+          "primary": 10,
+          "gain": -100.0,
+          "metricRank": 10
+        },
+        {
+          "case": "newblue2",
+          "status": "VALID",
+          "values": [0, 0, 8471877],
+          "seconds": 39.005107,
+          "primary": 10,
+          "gain": -16.57026883457923,
+          "gainValue": 8063104.8781544585,
+          "metricRank": 10
+        },
+        {
+          "case": "newblue3",
+          "status": "VALID",
+          "values": [37474, 374, 11789638],
+          "seconds": 18931.327365,
+          "primary": 6,
+          "gain": -20.471934674982318,
+          "metricRank": 6
+        },
+        {
+          "case": "bigblue1",
+          "status": "VALID",
+          "values": [12342, 4, 7002540],
+          "seconds": 18227.124416,
+          "primary": 10,
+          "gain": -100.0,
+          "metricRank": 10
+        },
+        {
+          "case": "bigblue2",
+          "status": "VALID",
+          "values": [3372, 22, 10657545],
+          "seconds": 12015.844258,
+          "primary": 10,
+          "gain": -100.0,
+          "metricRank": 10
+        },
+        {
+          "case": "bigblue3",
+          "status": "VALID",
+          "values": [1786, 6, 15349775],
+          "seconds": 21030.275183,
+          "primary": 10,
+          "gain": -100.0,
+          "metricRank": 10
+        },
+        {
+          "case": "bigblue4",
+          "status": "VALID",
+          "values": [1810, 10, 27528571],
+          "seconds": 23210.947167,
+          "primary": 8,
+          "gain": -97.2051597051597,
+          "metricRank": 8
+        },
+        {
+          "case": "newblue4",
+          "status": "VALID",
+          "values": [3320, 6, 15043039],
+          "seconds": 21692.765342,
+          "primary": 9,
+          "gain": -98.88294524858401,
+          "metricRank": 9
+        },
+        {
+          "case": "newblue5",
+          "status": "VALID",
+          "values": [2504, 6, 27560062],
+          "seconds": 27438.535041,
+          "primary": 8,
+          "gain": -100.0,
+          "metricRank": 8
+        },
+        {
+          "case": "newblue6",
+          "status": "VALID",
+          "values": [7506, 8, 21444562],
+          "seconds": 45859.839739,
+          "primary": 10,
+          "gain": -100.0,
+          "metricRank": 10
+        },
+        {
+          "case": "newblue7",
+          "status": "TIMEOUT",
+          "values": [null, null, null],
+          "seconds": 86400.0,
+          "primary": null,
+          "gain": -100.0,
+          "metricRank": null
+        }
+      ]
+    }
+  ]
+}

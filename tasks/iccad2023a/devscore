@@ -1,0 +1,58 @@
+#!/usr/bin/env bash
+set -uo pipefail
+if [[ $# -lt 1 ]]; then echo 'Usage: ./devscore SUBMISSION [--case case01..case10]' >&2; exit 1; fi
+submission=$1; shift
+case_id=case01
+if [[ $# -gt 0 ]]; then
+    if [[ $# != 2 || $1 != --case || ! $2 =~ ^case(0[1-9]|10)$ ]]; then
+        echo 'The development cases are case01 through case10' >&2; exit 1
+    fi
+    case_id=$2
+fi
+entry=$(realpath -- "$submission") || exit 1
+[[ -d "$entry" ]] && entry="$entry/submit"
+[[ -f "$entry" && -x "$entry" ]] || { echo 'Submission must provide executable submit' >&2; exit 1; }
+task_dir="$(cd -- "$(dirname -- "$0")" && pwd)"
+client=${EDA_FEEDBACK_CLIENT:-/feedback-client/client.py}
+dev=${DEVTOOL_DEV:-/devtask}
+cdir="$dev/$case_id"
+[[ -d "$cdir" && -f "$cdir/input" ]] || { echo 'INFRA_ERROR: development feedback/input unavailable' >&2; exit 2; }
+work=$(mktemp -d) || exit 2
+[[ $work == /* ]] || work="$PWD/$work"
+out_dir="$work/out"
+feedback="$work/feedback"
+trap '
+    if [[ -d "$out_dir" && ! -L "$out_dir" ]]; then chmod u+rwx -- "$out_dir"; fi
+    rm -rf -- "$work"
+' EXIT
+mkdir -p -- "$out_dir" "$feedback/artifacts" || exit 2
+out="$out_dir/match.out"
+LIMIT=3600
+started=$(date +%s%N)
+(cd -- "$(dirname -- "$entry")" && timeout --signal=KILL "${LIMIT}s" "$entry" "$cdir" "$out"); rc=$?
+if [[ $rc -eq 137 || $rc -eq 124 ]] && (( $(date +%s%N) - started >= LIMIT * 1000000000 )); then
+    echo "KILLED AT THE TIME LIMIT ($LIMIT s): the output written by then is evaluated" >&2
+elif [[ $rc -ne 0 ]]; then
+    echo "solver exited with status $rc. Evaluating match.out per A26." >&2
+fi
+if [[ -L "$out" || ( -d "$out_dir" && ! -x "$out_dir" ) || ( -e "$out" && ( ! -f "$out" || ! -r "$out" ) ) ]]; then
+    echo 'INVALID: match.out must be a readable regular file' >&2
+    exit 1
+fi
+[[ -e "$out" ]] || { echo 'NO_OUTPUT: missing match.out' >&2; exit 1; }
+ln -- "$out" "$feedback/artifacts/match.out" || cp -- "$out" "$feedback/artifacts/match.out" || exit 2
+verdict="$feedback/verdict.json"
+if [[ -f "$client" ]]; then
+    python3 "$client" --case "$case_id" --output-dir "$feedback/artifacts" > "$verdict" || { cat "$verdict"; exit 2; }
+else
+    echo 'INFRA_ERROR: development feedback/input unavailable' >&2; exit 2
+fi
+cat "$verdict"
+python3 - "$verdict" <<'PY'
+import json, sys
+try:
+    status = json.load(open(sys.argv[1]))["status"]
+except Exception:
+    sys.exit(2)
+sys.exit(0 if status == "VALID" else 1 if status in ("INVALID", "NO_OUTPUT") else 2)
+PY

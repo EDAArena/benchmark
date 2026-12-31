@@ -1,0 +1,216 @@
+{
+  "iwls2026_synth": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": false
+  },
+  "cpipc2023_p02": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": false
+  },
+  "cpipc2025_p04": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": true
+  },
+  "iccad24a": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": false
+  },
+  "iccad2019a": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": true
+  },
+  "iccad2021a": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": false
+  },
+  "iwls2022_synth": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": false
+  },
+  "iwls2023_synth": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": false
+  },
+  "iwls2023_xaig": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": false
+  },
+  "iwls2024_synth": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": false
+  },
+  "iwls2024_xaig": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": false
+  },
+  "iwls2025_synth": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": false
+  },
+  "iccad2026c": {
+    "contest_decimals": 3,
+    "score_decimals": 1,
+    "conditional_reference": false
+  },
+  "ispd2005": {
+    "contest_decimals": 3,
+    "score_decimals": 1,
+    "conditional_reference": false
+  },
+  "iccad2023_pB": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": true,
+    "scientific_at": 1000000,
+    "mantissa_decimals": 1
+  },
+  "cpipc2024_p03": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": false
+  },
+  "iccad2017c": {
+    "contest_decimals": 2,
+    "score_decimals": 1,
+    "conditional_reference": false
+  },
+  "ispd2006": {
+    "contest_decimals": 2,
+    "score_decimals": 2,
+    "conditional_reference": true
+  },
+  "iccad2022b": {
+    "contest_decimals": 0,
+    "score_decimals": 1,
+    "conditional_reference": true
+  },
+  "iccad2024b": {
+    "contest_decimals": 0,
+    "score_decimals": 1,
+    "conditional_reference": true
+  },
+  "iccad2024c": {
+    "contest_decimals": 3,
+    "score_decimals": 1,
+    "conditional_reference": true
+  },
+  "iccad2025_pc": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": false
+  },
+  "ispd2026_bns": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": true
+  },
+  "tau2015_sta": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": true
+  },
+  "ispd2009_cts": {
+    "contest_decimals": 0,
+    "score_decimals": 1,
+    "conditional_reference": true
+  },
+  "iccad2026d": {
+    "contest_decimals": 2,
+    "score_decimals": 2,
+    "conditional_reference": true
+  },
+  "ispd2010": {
+    "contest_decimals": 0,
+    "score_decimals": 1,
+    "conditional_reference": true
+  },
+  "iccad2018b": {
+    "contest_decimals": 2,
+    "score_decimals": 2,
+    "conditional_reference": true
+  },
+  "iccad2020b": {
+    "contest_decimals": 0,
+    "score_decimals": 1,
+    "conditional_reference": true
+  },
+  "ispd2024_gr": {
+    "contest_decimals": 2,
+    "score_decimals": 1,
+    "conditional_reference": true
+  },
+  "cpipc2025_p01": {
+    "contest_decimals": 1,
+    "score_decimals": 2,
+    "conditional_reference": false
+  },
+  "ispd2008_gr": {
+    "contest_decimals": 0,
+    "score_decimals": 1,
+    "conditional_reference": true
+  },
+  "iccad2019b": {
+    "contest_decimals": 1,
+    "score_decimals": 2,
+    "conditional_reference": true,
+    "scientific_at": 1000000,
+    "mantissa_decimals": 3
+  },
+  "iccad2021b": {
+    "contest_decimals": 2,
+    "score_decimals": 1,
+    "conditional_reference": true
+  },
+  "combinational_stuck_at_atpg": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": true
+  },
+  "cpipc2025_p03": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": false
+  },
+  "cpipc2023_p10": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": false
+  },
+  "iccad2018a": {
+    "contest_decimals": 0,
+    "score_decimals": 1,
+    "conditional_reference": true
+  },
+  "iccad2022a": {
+    "contest_decimals": 1,
+    "score_decimals": 2,
+    "conditional_reference": true
+  },
+  "iccad2023a": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": true
+  },
+  "hwmcc24_safety": {
+    "contest_decimals": 0,
+    "score_decimals": 1,
+    "conditional_reference": true
+  },
+  "iccad2025a": {
+    "contest_decimals": 1,
+    "score_decimals": 1,
+    "conditional_reference": true
+  }
+}

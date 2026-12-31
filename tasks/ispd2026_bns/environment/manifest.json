@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "task_id": "ispd2026_bns",
+  "roles": {
+    "agent": {
+      "image": "cpu",
+      "packages": [
+        "runtime/agent",
+        "tasks/ispd2026_bns/common",
+        "tools/native-common",
+        "tools/openroad-common",
+        "tools/openroad-ispd2026_bns",
+        "tools/platform-common",
+        "tools/platform-ispd2026_bns"
+      ],
+      "mounts": [
+        "/dev-feedback",
+        "/devplatform",
+        "/devtask",
+        "/devtool",
+        "/feedback-client",
+        "/opt/eda-development-files",
+        "/opt/openroad",
+        "/smoke-client",
+        "/usr/local/bin/openroad"
+      ],
+      "environment": {
+        "PATH": "/opt/openroad:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      }
+    },
+    "solver": {
+      "image": "cpu",
+      "packages": [
+        "tools/native-common",
+        "tools/openroad-common",
+        "tools/openroad-ispd2026_bns",
+        "tools/platform-common",
+        "tools/platform-ispd2026_bns"
+      ],
+      "mounts": [
+        "/devplatform",
+        "/opt/openroad"
+      ],
+      "environment": {
+        "PATH": "/opt/openroad:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      }
+    },
+    "judge": {
+      "image": "judge",
+      "packages": [
+        "tasks/ispd2026_bns/common",
+        "tasks/ispd2026_bns/judge",
+        "tools/native-common",
+        "tools/openroad-common",
+        "tools/openroad-ispd2026_bns",
+        "tools/platform-common",
+        "tools/platform-ispd2026_bns"
+      ],
+      "mounts": [
+        "/eda-blackbox.py",
+        "/opt/eda-benchmark",
+        "/opt/openroad"
+      ],
+      "environment": {
+        "PATH": "/eda-judge-tools/bin:/opt/eda-judge/venv/bin:/opt/openroad:/opt/ngspice:/usr/local/bin:/usr/bin:/bin"
+      }
+    }
+  },
+  "layout_sha256": "e783274e86ac89325d6b3fa1efd2f787b12e84bae01eb90e078cdbff2cad78a1",
+  "development": {
+    "cpus": 16,
+    "memory_mib": 61035
+  },
+  "judging": {
+    "memory_gib": 64,
+    "control_allowance_s": 0,
+    "flow_passes": 10
+  }
+}

@@ -1,0 +1,130 @@
+#!/usr/bin/env bash
+# Development feedback for CPIPC 2023 Problem 10 (Layout Pattern Matching).
+#   ./devscore <submission> [--case <public_case_id>] [--threads 1|8]
+set -u
+LIMIT=43200
+unset CDPATH
+
+case_id="small_lib1_exact"
+threads=8
+sub=""
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --threads)
+      shift
+      [[ ${1:-} = 1 || ${1:-} = 8 ]] || { echo "choose --threads 1 or 8" >&2; exit 2; }
+      threads="$1"
+      ;;
+    --case)
+      shift
+      [ $# -gt 0 ] || { echo "missing value after --case" >&2; exit 2; }
+      case_id="$1"
+      ;;
+    -*)
+      echo "unknown option: $1" >&2
+      exit 2
+      ;;
+    *)
+      [ -z "$sub" ] || { echo "usage: devscore <submission> [--case <public_case_id>]" >&2; exit 2; }
+      sub="$1"
+      ;;
+  esac
+  shift
+done
+
+if [ -z "$sub" ]; then
+  echo "usage: devscore <submission> [--case <public_case_id>]" >&2
+  exit 2
+fi
+
+case "$case_id" in
+  small_lib[123]_exact|small_lib[123]_rot_mir|large_lib[123]_exact|large_lib[123]_rot_mir) ;;
+  *)
+    echo "Choose a public case: {small,large}_lib{1,2,3}_{exact,rot_mir}" >&2
+    exit 2
+    ;;
+esac
+
+if [ -d "$sub" ]; then exe="$(cd -- "$sub" && pwd)/submit"
+else exe="$(cd -- "$(dirname -- "$sub")" && pwd)/$(basename -- "$sub")"; fi
+if [ ! -x "$exe" ]; then
+  echo "no executable submission at: $exe" >&2
+  exit 2
+fi
+
+TASK_DIR="$(cd -- "$(dirname -- "$0")" && pwd)"
+if [ -d "/devtask/public_case" ]; then
+  PUB_DIR="/devtask/public_case"
+else
+  echo "missing development public_case directory" >&2
+  exit 2
+fi
+
+sz="${case_id%%_*}"
+rest="${case_id#*_}"
+lib="${rest%%_*}"
+mode="${rest#*_}"
+LAYOUT="$PUB_DIR/layout/$sz.txt"
+LIB_FILE="$PUB_DIR/lib/$lib.txt"
+if [ "$mode" = "exact" ]; then
+  ROT_FLAG="N"
+else
+  ROT_FLAG="Y"
+fi
+
+run=$(mktemp -d) || exit 2
+run=$(cd -- "$run" && pwd) || exit 2
+cleanup() {
+  if [[ -d "$run/out" && ! -L "$run/out" ]]; then chmod u+rwx -- "$run/out" 2>/dev/null; fi
+  rm -rf -- "$run"
+}
+trap cleanup EXIT
+mkdir -p "$run/out"
+OUT="$run/out/res.txt"
+observer=/dev-feedback
+
+(
+  cd -- "$(dirname -- "$exe")" || exit 1
+  python3 -IB -c 'import sys
+sys.path.insert(0, sys.argv[1])
+from solver_processes import development_trace
+raise SystemExit(development_trace(sys.argv[3:], limit=float(sys.argv[2])))' \
+    "$observer" "$LIMIT" "$threads" "$run/execution.json" "$exe" -layout "$LAYOUT" -lib "$LIB_FILE" \
+    -with_rot_mir "$ROT_FLAG" -thread "$threads" -output "$OUT"
+) >"$run/sub.log" 2>&1
+rc=$?
+if [[ ! -s "$run/execution.json" ]]; then
+  echo "JUDGE_ERROR: solver process observation failed" >&2
+  exit 2
+fi
+if grep -q '"timed_out": true' "$run/execution.json"; then
+  echo "TIMEOUT: solver exceeded $LIMIT seconds, the case fails."
+  exit 1
+fi
+if [ $rc -ne 0 ]; then
+  echo "submission failed (exit $rc):"
+  tail -5 "$run/sub.log"
+  exit 1
+fi
+
+if [ -f /feedback-client/client.py ]; then
+  python3 /feedback-client/client.py --case "$case_id" --output-dir "$run/out" >"$run/verdict.json" || {
+    cat "$run/verdict.json"
+    exit 2
+  }
+else
+  echo 'Development feedback is unavailable' >&2
+  exit 2
+fi
+
+python3 - "$run/verdict.json" "$run/execution.json" <<'PY'
+import json, sys
+with open(sys.argv[1], encoding="utf-8") as f:
+    row = json.load(f)
+with open(sys.argv[2]) as f:
+    execution = json.load(f)
+row.update(solver_runtime_s=execution["seconds"], solver_processes=execution["execution"])
+print(json.dumps(row, indent=2))
+st = row["status"]
+raise SystemExit(0 if st == "VALID" else 1 if st in ("INVALID", "NO_OUTPUT") else 2)
+PY

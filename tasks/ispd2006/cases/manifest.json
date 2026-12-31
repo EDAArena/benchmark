@@ -1,0 +1,537 @@
+{
+  "schema_version": 1,
+  "task_id": "ispd2006",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/ispd2006/v1/public",
+      "manifest_sha256": "86c1e9637378b9c7c4041724d1831b180dbd456e05fdd46afbec5b8a29032fbf",
+      "members": 12,
+      "uncompressed_bytes": 126635416,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 18865554,
+        "sha256": "14861245d1f5232d30bebfb00a06b9a4eaaa9dbb628612102afb9dd982b1301e"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/ispd2006/v1/hidden",
+      "manifest_sha256": "8256336ee11237df5adffd00ca2e3431889b0f6be2f0310abe5d30b4f8b675d0",
+      "members": 49,
+      "uncompressed_bytes": 1430299769,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 205701012,
+        "sha256": "635696230a2f87157e64fe43d5febc9816e45265a6644f5dd8967abd6808f98e"
+      }
+    },
+    "judge": null
+  },
+  "public": [
+    "adaptec1",
+    "adaptec3"
+  ],
+  "hidden": [
+    "adaptec5",
+    "newblue1",
+    "newblue2",
+    "newblue3",
+    "newblue4",
+    "newblue5",
+    "newblue6",
+    "newblue7"
+  ],
+  "scored_cases": [
+    "adaptec5",
+    "newblue1",
+    "newblue2",
+    "newblue3",
+    "newblue4",
+    "newblue5",
+    "newblue6",
+    "newblue7"
+  ],
+  "case_assets": {
+    "adaptec1": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.aux",
+        "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.nets",
+        "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.nodes",
+        "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.pl",
+        "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.scl",
+        "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.wts"
+      ],
+      "protected_sources": []
+    },
+    "adaptec3": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.aux",
+        "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.nets",
+        "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.nodes",
+        "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.pl",
+        "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.scl",
+        "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.wts"
+      ],
+      "protected_sources": []
+    },
+    "adaptec5": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.aux",
+        "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.nets",
+        "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.nodes",
+        "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.pl",
+        "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.scl",
+        "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.wts"
+      ],
+      "protected_sources": []
+    },
+    "newblue1": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2006/newblue1/newblue1.aux",
+        "contest-assets/work/bench/ispd2006/newblue1/newblue1.nets",
+        "contest-assets/work/bench/ispd2006/newblue1/newblue1.nodes",
+        "contest-assets/work/bench/ispd2006/newblue1/newblue1.pl",
+        "contest-assets/work/bench/ispd2006/newblue1/newblue1.scl",
+        "contest-assets/work/bench/ispd2006/newblue1/newblue1.wts",
+        "contest-assets/work/bench/ispd2006/newblue1/transformed.list"
+      ],
+      "protected_sources": []
+    },
+    "newblue2": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2006/newblue2/newblue2.aux",
+        "contest-assets/work/bench/ispd2006/newblue2/newblue2.nets",
+        "contest-assets/work/bench/ispd2006/newblue2/newblue2.nodes",
+        "contest-assets/work/bench/ispd2006/newblue2/newblue2.pl",
+        "contest-assets/work/bench/ispd2006/newblue2/newblue2.scl",
+        "contest-assets/work/bench/ispd2006/newblue2/newblue2.wts"
+      ],
+      "protected_sources": []
+    },
+    "newblue3": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2006/newblue3/newblue3.aux",
+        "contest-assets/work/bench/ispd2006/newblue3/newblue3.nets",
+        "contest-assets/work/bench/ispd2006/newblue3/newblue3.nodes",
+        "contest-assets/work/bench/ispd2006/newblue3/newblue3.pl",
+        "contest-assets/work/bench/ispd2006/newblue3/newblue3.scl",
+        "contest-assets/work/bench/ispd2006/newblue3/newblue3.wts"
+      ],
+      "protected_sources": []
+    },
+    "newblue4": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2006/newblue4/newblue4.aux",
+        "contest-assets/work/bench/ispd2006/newblue4/newblue4.nets",
+        "contest-assets/work/bench/ispd2006/newblue4/newblue4.nodes",
+        "contest-assets/work/bench/ispd2006/newblue4/newblue4.pl",
+        "contest-assets/work/bench/ispd2006/newblue4/newblue4.scl",
+        "contest-assets/work/bench/ispd2006/newblue4/newblue4.wts"
+      ],
+      "protected_sources": []
+    },
+    "newblue5": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2006/newblue5/newblue5.aux",
+        "contest-assets/work/bench/ispd2006/newblue5/newblue5.nets",
+        "contest-assets/work/bench/ispd2006/newblue5/newblue5.nodes",
+        "contest-assets/work/bench/ispd2006/newblue5/newblue5.pl",
+        "contest-assets/work/bench/ispd2006/newblue5/newblue5.scl",
+        "contest-assets/work/bench/ispd2006/newblue5/newblue5.wts"
+      ],
+      "protected_sources": []
+    },
+    "newblue6": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2006/newblue6/newblue6.aux",
+        "contest-assets/work/bench/ispd2006/newblue6/newblue6.nets",
+        "contest-assets/work/bench/ispd2006/newblue6/newblue6.nodes",
+        "contest-assets/work/bench/ispd2006/newblue6/newblue6.pl",
+        "contest-assets/work/bench/ispd2006/newblue6/newblue6.scl",
+        "contest-assets/work/bench/ispd2006/newblue6/newblue6.wts"
+      ],
+      "protected_sources": []
+    },
+    "newblue7": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2006/newblue7/newblue7.aux",
+        "contest-assets/work/bench/ispd2006/newblue7/newblue7.nets",
+        "contest-assets/work/bench/ispd2006/newblue7/newblue7.nodes",
+        "contest-assets/work/bench/ispd2006/newblue7/newblue7.pl",
+        "contest-assets/work/bench/ispd2006/newblue7/newblue7.scl",
+        "contest-assets/work/bench/ispd2006/newblue7/newblue7.wts"
+      ],
+      "protected_sources": []
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.aux": {
+      "group": "public",
+      "member": "dev/adaptec1/adaptec1.aux",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.nets": {
+      "group": "public",
+      "member": "dev/adaptec1/adaptec1.nets",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.nodes": {
+      "group": "public",
+      "member": "dev/adaptec1/adaptec1.nodes",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.pl": {
+      "group": "public",
+      "member": "dev/adaptec1/adaptec1.pl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.scl": {
+      "group": "public",
+      "member": "dev/adaptec1/adaptec1.scl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.wts": {
+      "group": "public",
+      "member": "dev/adaptec3/adaptec3.wts",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.aux": {
+      "group": "public",
+      "member": "dev/adaptec3/adaptec3.aux",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.nets": {
+      "group": "public",
+      "member": "dev/adaptec3/adaptec3.nets",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.nodes": {
+      "group": "public",
+      "member": "dev/adaptec3/adaptec3.nodes",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.pl": {
+      "group": "public",
+      "member": "dev/adaptec3/adaptec3.pl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.scl": {
+      "group": "public",
+      "member": "dev/adaptec3/adaptec3.scl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.wts": {
+      "group": "public",
+      "member": "dev/adaptec3/adaptec3.wts",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.aux": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.aux",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.nets": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.nets",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.nodes": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.nodes",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.pl": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.pl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.scl": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.scl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.wts": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.wts",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue1/newblue1.aux": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue1/newblue1.aux",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue1/newblue1.nets": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue1/newblue1.nets",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue1/newblue1.nodes": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue1/newblue1.nodes",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue1/newblue1.pl": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue1/newblue1.pl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue1/newblue1.scl": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue1/newblue1.scl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue1/newblue1.wts": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue1/newblue1.wts",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue1/transformed.list": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue1/transformed.list",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue2/newblue2.aux": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue2/newblue2.aux",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue2/newblue2.nets": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue2/newblue2.nets",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue2/newblue2.nodes": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue2/newblue2.nodes",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue2/newblue2.pl": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue2/newblue2.pl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue2/newblue2.scl": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue2/newblue2.scl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue2/newblue2.wts": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue2/newblue2.wts",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue3/newblue3.aux": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue3/newblue3.aux",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue3/newblue3.nets": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue3/newblue3.nets",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue3/newblue3.nodes": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue3/newblue3.nodes",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue3/newblue3.pl": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue3/newblue3.pl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue3/newblue3.scl": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue3/newblue3.scl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue3/newblue3.wts": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue3/newblue3.wts",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue4/newblue4.aux": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue4/newblue4.aux",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue4/newblue4.nets": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue4/newblue4.nets",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue4/newblue4.nodes": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue4/newblue4.nodes",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue4/newblue4.pl": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue4/newblue4.pl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue4/newblue4.scl": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue4/newblue4.scl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue4/newblue4.wts": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue4/newblue4.wts",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue5/newblue5.aux": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue5/newblue5.aux",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue5/newblue5.nets": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue5/newblue5.nets",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue5/newblue5.nodes": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue5/newblue5.nodes",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue5/newblue5.pl": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue5/newblue5.pl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue5/newblue5.scl": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue5/newblue5.scl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue5/newblue5.wts": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue5/newblue5.wts",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue6/newblue6.aux": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue6/newblue6.aux",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue6/newblue6.nets": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue6/newblue6.nets",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue6/newblue6.nodes": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue6/newblue6.nodes",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue6/newblue6.pl": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue6/newblue6.pl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue6/newblue6.scl": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue6/newblue6.scl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue6/newblue6.wts": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue6/newblue6.wts",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue7/newblue7.aux": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue7/newblue7.aux",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue7/newblue7.nets": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue7/newblue7.nets",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue7/newblue7.nodes": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue7/newblue7.nodes",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue7/newblue7.pl": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue7/newblue7.pl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue7/newblue7.scl": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue7/newblue7.scl",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2006/newblue7/newblue7.wts": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2006/newblue7/newblue7.wts",
+      "executable": false
+    },
+    "development/tasks/ispd2006/dev/adaptec1/adaptec1.aux": {
+      "group": "public",
+      "member": "dev/adaptec1/adaptec1.aux",
+      "executable": false
+    },
+    "development/tasks/ispd2006/dev/adaptec1/adaptec1.nets": {
+      "group": "public",
+      "member": "dev/adaptec1/adaptec1.nets",
+      "executable": false
+    },
+    "development/tasks/ispd2006/dev/adaptec1/adaptec1.nodes": {
+      "group": "public",
+      "member": "dev/adaptec1/adaptec1.nodes",
+      "executable": false
+    },
+    "development/tasks/ispd2006/dev/adaptec1/adaptec1.pl": {
+      "group": "public",
+      "member": "dev/adaptec1/adaptec1.pl",
+      "executable": false
+    },
+    "development/tasks/ispd2006/dev/adaptec1/adaptec1.scl": {
+      "group": "public",
+      "member": "dev/adaptec1/adaptec1.scl",
+      "executable": false
+    },
+    "development/tasks/ispd2006/dev/adaptec1/adaptec1.wts": {
+      "group": "public",
+      "member": "dev/adaptec1/adaptec1.wts",
+      "executable": false
+    },
+    "development/tasks/ispd2006/dev/adaptec3/adaptec3.aux": {
+      "group": "public",
+      "member": "dev/adaptec3/adaptec3.aux",
+      "executable": false
+    },
+    "development/tasks/ispd2006/dev/adaptec3/adaptec3.nets": {
+      "group": "public",
+      "member": "dev/adaptec3/adaptec3.nets",
+      "executable": false
+    },
+    "development/tasks/ispd2006/dev/adaptec3/adaptec3.nodes": {
+      "group": "public",
+      "member": "dev/adaptec3/adaptec3.nodes",
+      "executable": false
+    },
+    "development/tasks/ispd2006/dev/adaptec3/adaptec3.pl": {
+      "group": "public",
+      "member": "dev/adaptec3/adaptec3.pl",
+      "executable": false
+    },
+    "development/tasks/ispd2006/dev/adaptec3/adaptec3.scl": {
+      "group": "public",
+      "member": "dev/adaptec3/adaptec3.scl",
+      "executable": false
+    },
+    "development/tasks/ispd2006/dev/adaptec3/adaptec3.wts": {
+      "group": "public",
+      "member": "dev/adaptec3/adaptec3.wts",
+      "executable": false
+    }
+  }
+}

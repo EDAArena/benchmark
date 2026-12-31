@@ -1,0 +1,119 @@
+{
+  "method": "cost",
+  "unit": "映射脚本字节数",
+  "rule": "精确重建名称映射后逐例比较脚本字节数，15 例等权。生成时间仅用于原题破平。",
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "case09",
+      "weight": 0.06666666666666667,
+      "visible": false,
+      "solution": "决赛逐例最小脚本"
+    },
+    {
+      "name": "case10",
+      "weight": 0.06666666666666667,
+      "visible": false,
+      "solution": "决赛逐例最小脚本"
+    },
+    {
+      "name": "case11",
+      "weight": 0.06666666666666667,
+      "visible": false,
+      "solution": "决赛逐例最小脚本"
+    },
+    {
+      "name": "case12",
+      "weight": 0.06666666666666667,
+      "visible": false,
+      "solution": "决赛逐例最小脚本"
+    },
+    {
+      "name": "case13",
+      "weight": 0.06666666666666667,
+      "visible": false,
+      "solution": "决赛逐例最小脚本"
+    },
+    {
+      "name": "case14",
+      "weight": 0.06666666666666667,
+      "visible": false,
+      "solution": "决赛逐例最小脚本"
+    },
+    {
+      "name": "case15",
+      "weight": 0.06666666666666667,
+      "visible": false,
+      "solution": "决赛逐例最小脚本"
+    },
+    {
+      "name": "case16",
+      "weight": 0.06666666666666667,
+      "visible": false,
+      "solution": "决赛逐例最小脚本"
+    },
+    {
+      "name": "case17",
+      "weight": 0.06666666666666667,
+      "visible": false,
+      "solution": "决赛逐例最小脚本"
+    },
+    {
+      "name": "case18",
+      "weight": 0.06666666666666667,
+      "visible": false,
+      "solution": "决赛逐例最小脚本"
+    },
+    {
+      "name": "case19",
+      "weight": 0.06666666666666667,
+      "visible": false,
+      "solution": "决赛逐例最小脚本"
+    },
+    {
+      "name": "case20",
+      "weight": 0.06666666666666667,
+      "visible": false,
+      "solution": "决赛逐例最小脚本"
+    },
+    {
+      "name": "case21",
+      "weight": 0.06666666666666667,
+      "visible": false,
+      "solution": "决赛逐例最小脚本"
+    },
+    {
+      "name": "case22",
+      "weight": 0.06666666666666667,
+      "visible": false,
+      "solution": "决赛逐例最小脚本"
+    },
+    {
+      "name": "case23",
+      "weight": 0.06666666666666667,
+      "visible": false,
+      "solution": "决赛逐例最小脚本"
+    }
+  ],
+  "tieBreak": [
+    "valid",
+    "validGain"
+  ],
+  "reference": [
+    2109,
+    2929,
+    2928,
+    33629,
+    2039,
+    166,
+    2042,
+    1103,
+    55498,
+    166,
+    2141,
+    2226,
+    1987,
+    12191,
+    3196
+  ]
+}

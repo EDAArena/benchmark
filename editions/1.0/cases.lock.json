@@ -1,0 +1,1206 @@
+{
+  "schema_version": 1,
+  "edition": "1.0",
+  "track": "cpu",
+  "archive_format": "tar.zst",
+  "repositories": {
+    "edaarena-cases-public": {
+      "repo_type": "dataset",
+      "namespace": "tsbthu",
+      "name": "edaarena-cases-public",
+      "revision": "1dd3fe5b9c32590ea097196d85f0722ad834a741"
+    },
+    "edaarena-cases-private": {
+      "repo_type": "dataset",
+      "namespace": "tsbthu",
+      "name": "edaarena-cases-private",
+      "revision": "57fafb8fbf38962927e2475263d9267677a0475f"
+    }
+  },
+  "tasks": {
+    "combinational_stuck_at_atpg": {
+      "version": "v1",
+      "manifest": "tasks/combinational_stuck_at_atpg/cases/manifest.json",
+      "sha256": "73d221a8b767d26d2eee12ffad7328e41e3d3c75f91d9fc229579467653f68f1",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/combinational_stuck_at_atpg/v1/public",
+          "manifest_sha256": "11b34a8036c3d8ab9a3cb5a87f0c48a295b69b256d5742a5aa3da70e151d4a8e",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 5211,
+            "sha256": "5fb075e86951fcb371254a6fe681cdbc0e52a34da1e0a8b70d30d8de1f7fe934"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/combinational_stuck_at_atpg/v1/hidden",
+          "manifest_sha256": "8533e6d3b0bbd06bb6bef6e0038a736b75af77d2cfe312b3db3cd8b43b241ce6",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 68181,
+            "sha256": "8afe43e72e502b653dbeff78e95909f4c504eb64458b8fdd206e411dbda2d6f7"
+          }
+        },
+        "judge": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/combinational_stuck_at_atpg/v1/judge",
+          "manifest_sha256": "28f06c29afa4201c24f0a2b76e8821fbc402905e0d13c5c073e3822e51151757",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 112237,
+            "sha256": "04b3cbc542cdcf3bb183bea9200b1d63cf56ca4d53a657005ebaaa6c613d4f64"
+          }
+        }
+      }
+    },
+    "cpipc2023_p02": {
+      "version": "v1",
+      "manifest": "tasks/cpipc2023_p02/cases/manifest.json",
+      "sha256": "8c027360593dcb3c4bb71683c9d0387f4a7673de5444113944eb8673c964610a",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/cpipc2023_p02/v1/public",
+          "manifest_sha256": "4cb379b24e95f6a3a54bfad1b05086ab0b1ba57458189a491df3dfa5282d1293",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 2788908,
+            "sha256": "d58c035b21ae774d71bde4c0fbf48d75f4a0f75492bee47a5e99c2fa44d6b5bc"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/cpipc2023_p02/v1/hidden",
+          "manifest_sha256": "706912f26202309ab653537ac316c4dfddb3ad3b6c448189437946da8bdfb112",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 1468273,
+            "sha256": "92e0ef5f0ff72736a422e0b112fdc2b88334900efc6f7eff36e48ba065a221af"
+          }
+        }
+      }
+    },
+    "cpipc2023_p10": {
+      "version": "v1",
+      "manifest": "tasks/cpipc2023_p10/cases/manifest.json",
+      "sha256": "60e1ca83f42183131395d7510833f0d15effb0abf3dc504d84c38c26a26f6555",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/cpipc2023_p10/v1/public",
+          "manifest_sha256": "1f8a01b14b2855666604294025614b50cab4ff86f77785e135ec50751904d722",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 121237892,
+            "sha256": "51db88e7ebf8cd89a7fd87b202a801e302f7c2216ae927d0127e463857b88c9f"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/cpipc2023_p10/v1/hidden",
+          "manifest_sha256": "03107a218abe4595a91167db57b10c2c9bfa485d3442bbb66ae75f45a5cdff22",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 84530581,
+            "sha256": "44e78d61fea12792f230d02571fef94fb88dd34c19410e441bd265c1171873a4"
+          }
+        },
+        "judge": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/cpipc2023_p10/v1/judge",
+          "manifest_sha256": "3fbaee1c1c261bd1768ca94ac031ad85ac0b6afe9ba9a875ed3cddbeeff8fc41",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 10118,
+            "sha256": "d62175d13b472c9e88917088b0d30d0ca8e48fa45f61a6795f6b26c4bd1574ab"
+          }
+        }
+      }
+    },
+    "cpipc2024_p03": {
+      "version": "v1",
+      "manifest": "tasks/cpipc2024_p03/cases/manifest.json",
+      "sha256": "f97cdd0ff413d412d458917430d8c050424696ed26aac5c1731b87a9a086e043",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/cpipc2024_p03/v1/public",
+          "manifest_sha256": "fb6b726c483d55964458bce692b25614b4e43e4e806648dac158fb1ed6ce9bab",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 14016230,
+            "sha256": "717278f1ce15fb5b007a7cd3977cedfed50a9cb1f722d42affc69f6593a62ebb"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/cpipc2024_p03/v1/hidden",
+          "manifest_sha256": "0b7bc53117d58f7c16694c30f2cc253f5fd2bcb04c4702f84e28666235d1fabd",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 20186024,
+            "sha256": "f4fc3ecf4cdb2e893fde91cbeea29ea6c8f71ac6a29a00423bdf42ce33a59f2b"
+          }
+        }
+      }
+    },
+    "cpipc2025_p01": {
+      "version": "v1",
+      "manifest": "tasks/cpipc2025_p01/cases/manifest.json",
+      "sha256": "96c8afb7651f33231b1af3111e2ae749c36f381229b5ccceb9e7c82b58c458d7",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/cpipc2025_p01/v1/public",
+          "manifest_sha256": "97b6eb2ab779b914f90a5297ced5782ef9f68c596d404274a4460cd71aae177c",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 14275259,
+            "sha256": "f52378d579a1579fd5d23e78a16ae8e9f7bf8c8a89dd9a4f240347d663fb80ff"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/cpipc2025_p01/v1/hidden",
+          "manifest_sha256": "7f72c3d407ae8a6d5263d5fba67ff72ee9b1f1831ba50159396c901ec8a5a23a",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 19463805,
+            "sha256": "8e7c4a4cd8d2c6c979762b10b611c93640813b104a663e4193b409079984d47e"
+          }
+        }
+      }
+    },
+    "cpipc2025_p03": {
+      "version": "v1",
+      "manifest": "tasks/cpipc2025_p03/cases/manifest.json",
+      "sha256": "4152bd210bbf17bb6a392703ce75c4769ef40896866534d4b70ac8cebea6c1cb",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/cpipc2025_p03/v1/public",
+          "manifest_sha256": "e2497362678f322b5d01b0de826cf15c97954a82d941be4ec73ba321dee811b7",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 1055717315,
+            "sha256": "28339d989f7decf757dbd9c9355fe48f738afae61d2a4ee70cedb197af1073fd"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/cpipc2025_p03/v1/hidden",
+          "manifest_sha256": "ad816fc98a5bf1854600786abb19e9bd804f4ab8a8b8d0b288a139530b26fb7d",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 273072763,
+            "sha256": "a8b8fa022f297473bc2506aca50d34844cf36a9a43bd771925ae135269ccd350"
+          }
+        },
+        "judge": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/cpipc2025_p03/v1/judge",
+          "manifest_sha256": "a99728935630b5aaf3dabd3eb1126df8dac8ac625491f3671dbffecd43a88c26",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 454641720,
+            "sha256": "cea2aff4ee1e20ecc668028b4a728c8ecabdfecd305dee84488a146c677e402f"
+          }
+        }
+      }
+    },
+    "cpipc2025_p04": {
+      "version": "v1",
+      "manifest": "tasks/cpipc2025_p04/cases/manifest.json",
+      "sha256": "7ad10f0aa2d5417c24918852b8f9903eaa02d0e7c20d23e6535f970f802f00e7",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/cpipc2025_p04/v1/public",
+          "manifest_sha256": "5dec6545d597092003390746bf6d3b7c4cb625a46d54fae8246cc3ee29d25f47",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 17689379,
+            "sha256": "dd01e911453e4425caeeddcaddc0dd4d80d2ebe976d9b6b789b6599747a2e923"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/cpipc2025_p04/v1/hidden",
+          "manifest_sha256": "16f74d113c5bc749d193f35042a3ba31778ee68b497ed399abbaf5c372b02edc",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 55294965,
+            "sha256": "140cf229a8fa104565518e7dd748887b85a86b540242d3fcdd4cfa18242867dc"
+          }
+        },
+        "judge": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/cpipc2025_p04/v1/judge",
+          "manifest_sha256": "3afdbcbefa547bd700d17b7cf2db051d036d6cdf5be480a05138c747704c77e3",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 854,
+            "sha256": "247a1b53999299070d818cd00eb4e96c52a9a7cc446999d89bf40c9ca66acc3a"
+          }
+        }
+      }
+    },
+    "hwmcc24_safety": {
+      "version": "v1",
+      "manifest": "tasks/hwmcc24_safety/cases/manifest.json",
+      "sha256": "6b729ec00c8112e7ac10384270284d4bc29f43419a6ec235e1fc5a02f7207b63",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/hwmcc24_safety/v1/public",
+          "manifest_sha256": "145c7833409bfc43bbf767346edadbf157ab051c54312b80067f40e4e78c92db",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 356620,
+            "sha256": "a8b3bcc3e81068efacfd096021f84707fd9b364b7bd5f86cfb4ccca3869c6e8e"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/hwmcc24_safety/v1/hidden",
+          "manifest_sha256": "4e444bc2674d76176fd494ecd423fcbe0fbbde45d4de5f0aa8a7e09bccffeb98",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 7705309,
+            "sha256": "ee2e4b10f093be12e11f81441c1ed1ace0e81c146ee70cdedd67763be138c7b9"
+          }
+        }
+      }
+    },
+    "iccad2017c": {
+      "version": "v1",
+      "manifest": "tasks/iccad2017c/cases/manifest.json",
+      "sha256": "cc8c731c736567b18d4452ed617c784d3b378dd3fcbb15d42b89edb94f1c3059",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iccad2017c/v1/public",
+          "manifest_sha256": "c34ac2a6a3e3589874d988256bd293f19b95702b25cd6ff321bdab1e8b4ff9e2",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 10390602,
+            "sha256": "f7a6126835210b586d570ce0e83175d7e2a0254eedd7b82edd57065514510966"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2017c/v1/hidden",
+          "manifest_sha256": "c0c62ce274117c9c998008fa7df01876bf7f3696b1280d3222cf6e9535cb39c8",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 6741157,
+            "sha256": "970972a91787e433ca7cb1c1f1319af8b79711301d59924d588a7e7f7091569a"
+          }
+        }
+      }
+    },
+    "iccad2018a": {
+      "version": "v1",
+      "manifest": "tasks/iccad2018a/cases/manifest.json",
+      "sha256": "c943adca62b9ff8b8d96cff5debbe2c74bfda2693da889300d12ba50b084fb86",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iccad2018a/v1/public",
+          "manifest_sha256": "f08fddec478b616807ec47ece79aaf7f9b5291224850c616901a5bd5293d8580",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 10978816,
+            "sha256": "3431e338091a19b6999640c99d58c3729d2d1af0d7a2fbcf92bfd3d0214626db"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2018a/v1/hidden",
+          "manifest_sha256": "285f108b6f6b927ae7a08fe63a21e3b6b6a979e2e3eb5b738f841ca8d2a50807",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 16701646,
+            "sha256": "faae728010858b13e0d310523d124391b82cc6559eed1a5c2a32f1c9403f19af"
+          }
+        },
+        "judge": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2018a/v1/judge",
+          "manifest_sha256": "f223d6dbb8940b94eba3883b092e1e8d9de921f97909deb2577276f1e7d838fb",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 1081,
+            "sha256": "c2f2243da48aa1c418efa21b0cc877f0e360ccab9ba62977218158d588939b01"
+          }
+        }
+      }
+    },
+    "iccad2018b": {
+      "version": "v1",
+      "manifest": "tasks/iccad2018b/cases/manifest.json",
+      "sha256": "14b70a7b6e5311d86a4db375b9758dd1675edc13515c124600650af4973b4f02",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iccad2018b/v1/public",
+          "manifest_sha256": "3c2676f8d1014903aaf2c5ddca1f23429d786228ea44aed33b9948193c6004f8",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 20880,
+            "sha256": "c79a1d21c3d48daaef82d14689576077458603476fe45167bb259e4f6a449ba4"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2018b/v1/hidden",
+          "manifest_sha256": "72e8712b55ec99e8f88dc9abfa3d091e87befa0d27b2520125171a67d025bd1c",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 1782762,
+            "sha256": "30291a0f07ebe89b0036df2193a22fe40e43baad115cbcf865bb305035dd1539"
+          }
+        }
+      }
+    },
+    "iccad2019a": {
+      "version": "v1",
+      "manifest": "tasks/iccad2019a/cases/manifest.json",
+      "sha256": "08109ca390be46c1676a9e33ebb4f7513b4edce4c6428f991068fae66edf8b52",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iccad2019a/v1/public",
+          "manifest_sha256": "11771e4ddf96a1b802aabe9a5e85fb56c7b3f2a7b7f91c75b69c5fa75f773755",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 372097,
+            "sha256": "594594ab641eb395fa4cdfa155b887827315296a1fb6c2d443a7221fd0caa597"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2019a/v1/hidden",
+          "manifest_sha256": "4074486c27c2006d6852120d152f6e88aa6a4915c474c1d864b4174abd34d3bd",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 1611163,
+            "sha256": "bfba6ef0680486f596f8e7251ac5a652165ccf1be058cab893b55c27b599193c"
+          }
+        },
+        "judge": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2019a/v1/judge",
+          "manifest_sha256": "04cc53083494b6641b3b43d44c38e27f47466a24fd4897143df2efd7532d3c96",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 943,
+            "sha256": "2f4366db2a5164e0214a56ec773106d7e21dbdf8280fc224ed1ea9f4d9cc3d24"
+          }
+        }
+      }
+    },
+    "iccad2019b": {
+      "version": "v1",
+      "manifest": "tasks/iccad2019b/cases/manifest.json",
+      "sha256": "ad8d3cc82dab9e5f53e59310e3dea0f1413939fd0ddbc05dfe4c19a68ce5a5f9",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iccad2019b/v1/public",
+          "manifest_sha256": "7eee24d14e91375351bf7988108c4c3706c16ddb2570d44c73e7fae5a39adf64",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 442099658,
+            "sha256": "4e8768532cdf6925a1557b91f784e9642ed06d01f3b5e4faf9e5d222c0181e9b"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2019b/v1/hidden",
+          "manifest_sha256": "d4f1a0804f4d4c0a6961dcbf035234b326f9ddf7cb4bf3d00119d48f2370535d",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 310645827,
+            "sha256": "d064412e2cfc4cc3ae1982ffe5ca83162a138e56195594c1b86181c65c3eaf4a"
+          }
+        }
+      }
+    },
+    "iccad2020b": {
+      "version": "v1",
+      "manifest": "tasks/iccad2020b/cases/manifest.json",
+      "sha256": "237d8959f2d51057b390d362cd1c48c5a79a14d85aca6cdb7449d5a4506eb381",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iccad2020b/v1/public",
+          "manifest_sha256": "e5486827a63d6ab4dff2a59bfa6b78103ba7387e104c80c0e7854461c138fe1a",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 60198843,
+            "sha256": "d906bf80dea9ad4b1b6900d819dc58ca33bcdfa9fcfd0c55ba9e3c77d27cff1b"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2020b/v1/hidden",
+          "manifest_sha256": "353a0ac96158017bfd6f2b3e5bd2d13d7e8cc2a93f5851744a2bf37d60275f8d",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 61534737,
+            "sha256": "b3f11e290255da944436eee040f27d8dc2fa3a390dffa4b66118a008b32eaa0e"
+          }
+        }
+      }
+    },
+    "iccad2021a": {
+      "version": "v1",
+      "manifest": "tasks/iccad2021a/cases/manifest.json",
+      "sha256": "dac21b5d4952b960bff239e403c3d4280f51e708894eaa283134b38e9ca1bde7",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iccad2021a/v1/public",
+          "manifest_sha256": "2835e6788ed28a4276fea4b04dd3d6353ed891ccaf0b535dfae98411b2dc7aca",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 33980,
+            "sha256": "7de1097db6912a14fbd45c86d80b0e6753a3f91280adc33fa12c92a325e9b83c"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2021a/v1/hidden",
+          "manifest_sha256": "723852689702e4687c1462a8bcd8c36321d516dd74df661d495a52bc67f443ce",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 35601,
+            "sha256": "f4c477baed8adb8b288663858915020a5118d350afc53ce11873a3a54f530d4e"
+          }
+        }
+      }
+    },
+    "iccad2021b": {
+      "version": "v1",
+      "manifest": "tasks/iccad2021b/cases/manifest.json",
+      "sha256": "ad9eda5ab53a7c30179bc8ad4136ce1cffad33f4b3da7d7236addfe04b9269dc",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iccad2021b/v1/public",
+          "manifest_sha256": "852ff90a2b5e0a9395d1949f5bf7e12b23cd1030880f61654e3d3e7d86d9ab7d",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 52124440,
+            "sha256": "3b632240a728f148b7712e04ea831bdf70d8aeed8064b5172e3d22147d521a97"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2021b/v1/hidden",
+          "manifest_sha256": "8be319b7d44ab2d0649351f93018b1cca55a30aefe9e3cde88ed6db881cd1abb",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 51957369,
+            "sha256": "cce95489a47591d89a13a6eb49332f1045b4a7aba474fbeb066844108179b520"
+          }
+        }
+      }
+    },
+    "iccad2022a": {
+      "version": "v1",
+      "manifest": "tasks/iccad2022a/cases/manifest.json",
+      "sha256": "2d3a0e7c9001a8b525e1125f6d990d5a611b5d053fd45d07b8097ea41975af1f",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iccad2022a/v1/public",
+          "manifest_sha256": "b11e1749455eebbfe311453b4b4460c258c7fe629c0b7ef4daeb40a7535d387d",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 723733,
+            "sha256": "2f39dc7b76c96fcde90ed0dd3973667140051566ed0aa118dabf0ee9de37ec89"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2022a/v1/hidden",
+          "manifest_sha256": "0c81e4f2ff9146ef5fd2879ba2a6e806ca5f45164904882016ac033d7ea008f7",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 1807475,
+            "sha256": "98c7432c0fbd560c5334284d6189f8558b3a8fa826dc0ec2f1b9f3c8ee985f82"
+          }
+        }
+      }
+    },
+    "iccad2022b": {
+      "version": "v1",
+      "manifest": "tasks/iccad2022b/cases/manifest.json",
+      "sha256": "26d449c00ed5520b0f5179705354e12d4f614271b487b86ee680de3b5bbb178c",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iccad2022b/v1/public",
+          "manifest_sha256": "8a9b14a5a726ee0eb9b0c29668960dd6c676460f35c2fe7d785aa099ccb580fe",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 5024825,
+            "sha256": "2e30379b4a858c2fceda52af04247d3880d375f105000b5e1182e32535d59a3e"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2022b/v1/hidden",
+          "manifest_sha256": "1394b447c53f79f44292b9a5028c1a05ec3729bdff21c99347421552ebbc8a11",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 5021450,
+            "sha256": "8a417433f26e4dccdd0282133dc06152d1f654837ac4349ab1139e9ade001a95"
+          }
+        }
+      }
+    },
+    "iccad2023_pB": {
+      "version": "v1",
+      "manifest": "tasks/iccad2023_pB/cases/manifest.json",
+      "sha256": "7eca022b4ad8470a92339cbf933a4689c961574a5a7eb94a8d3138a611539d76",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iccad2023_pB/v1/public",
+          "manifest_sha256": "6ec180bc6ca3cf2271b7e0cfe0d334f52e4816e66bf8b0faa948063d1019d8e5",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 15855044,
+            "sha256": "94f6d2922ce7f73ed56d810a25269f95a4eb267dbb06c33d6b1152ae80cb99a0"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2023_pB/v1/hidden",
+          "manifest_sha256": "2b29b12c2c9fa547144568896895ac6c68d4a7686bfcadf527a5db3324df9aaf",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 15846306,
+            "sha256": "7fd052c68819fc4f035d0fbf0e4148e4a536a444f4baef8c8a3bdb66cb5245b2"
+          }
+        }
+      }
+    },
+    "iccad2023a": {
+      "version": "v1",
+      "manifest": "tasks/iccad2023a/cases/manifest.json",
+      "sha256": "394e752eb12a8abd62f2506f88d4ab388896f40de2ea257a265d3ecf5dc50e00",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iccad2023a/v1/public",
+          "manifest_sha256": "9058317cb66925a362aab97c4cc17a2ca559cad163b504122d3bcdcf21782b48",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 474406,
+            "sha256": "dc0879cadd5f9eba2e9d381215d9b2141887fc40010441ec4581a51d5c976725"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2023a/v1/hidden",
+          "manifest_sha256": "4a07c0aee74ae9e7f197b0f28075ba89b4c2c0f4905a5d4e1cd3d4b21b6a733b",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 2572524,
+            "sha256": "ef5eb00015b80f1cda969ec2313f439d0f06b2e0717d72cb79f2b2ab1880e42f"
+          }
+        }
+      }
+    },
+    "iccad2024b": {
+      "version": "v1",
+      "manifest": "tasks/iccad2024b/cases/manifest.json",
+      "sha256": "76f0c5d45e7d864b6b113c8874759a39bebe5798621dc468c6799fe38254db73",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iccad2024b/v1/public",
+          "manifest_sha256": "7466973b7fc48f9f2f3c3a66b1dc18b69e0a2888882a9c61949b58b2e57a9cb0",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 12827024,
+            "sha256": "87942fd28ffaf1af7b8b5cdfcb11dab5da5a66dba28fa903f62c23c6482d4ed0"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2024b/v1/hidden",
+          "manifest_sha256": "79336a2f9b45d63c802050aa1d3c172b5ff5677df0d9661ade78d492e84960f1",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 13960507,
+            "sha256": "c06361b95841f260a2adf2d63667a673b55af52442ce0633024f17e46cbf1a5b"
+          }
+        }
+      }
+    },
+    "iccad2024c": {
+      "version": "v1",
+      "manifest": "tasks/iccad2024c/cases/manifest.json",
+      "sha256": "b500e25cf7860dff914defc6ad0916c91c3737b32d6624cfe34cee6e9e587de8",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iccad2024c/v1/public",
+          "manifest_sha256": "e97aefebc76855b6b65a8b58498650ffc8d8411e8fd80e1e798bdd01be63a4d5",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 23097032,
+            "sha256": "05949573a1e490ca34899d8b6446135927e6c585c09f726ae598a43c27c241eb"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2024c/v1/hidden",
+          "manifest_sha256": "5d3bff59bdca98c2f8b45cfb6a2da61d72c4fa7958061ab06d6231406c7e5001",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 29464549,
+            "sha256": "fac744a9fb838d680906211d73c55889a97c023071f5baefcb969e50cff9d566"
+          }
+        },
+        "judge": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2024c/v1/judge",
+          "manifest_sha256": "1cddb85248c7ca084cf434bbc4fb6433dd731191fb76419d7d26a054695408e1",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 7966629,
+            "sha256": "d6dc51a985032801db1193dcbe24d9cc6f04aeb4a67ad0423d48b666b3287d4d"
+          }
+        }
+      }
+    },
+    "iccad2025_pc": {
+      "version": "v1",
+      "manifest": "tasks/iccad2025_pc/cases/manifest.json",
+      "sha256": "3d3da50a1c2295addceaae0571d04e4b67b5ba8f4912403fd51853644969ee86",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iccad2025_pc/v1/public",
+          "manifest_sha256": "86e72e2b13e2f62d8d6a6b4fbb701b8bf949ef67d2eb3e1890fbb19f270c463e",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 138690270,
+            "sha256": "61134d931e8400afe0e4b3ca22383677de4dc937cc1e02ddb3bc2515ba8a618f"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2025_pc/v1/hidden",
+          "manifest_sha256": "95599d51b2908aef810caa662d09b2742467256d0697245e5fece54589943b67",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 291529912,
+            "sha256": "e2aa1933348fad0290d00b2ad4cf1f3afd20d74cf0937ed16d5d3fd1773adbb0"
+          }
+        }
+      }
+    },
+    "iccad2025a": {
+      "version": "v1",
+      "manifest": "tasks/iccad2025a/cases/manifest.json",
+      "sha256": "ef84b4b32b1dbb85314e652a7918422361b7a845f9b66edab01838a2f5980fa3",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iccad2025a/v1/public",
+          "manifest_sha256": "cc35964d9de6b93f6e5c7a5daa78b67d7da31a706dd8792f9aa077883d466e36",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 769595,
+            "sha256": "d5f39327b41e43d4909ba267cb48455c20454f398da46deae006a4f8df3462c2"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2025a/v1/hidden",
+          "manifest_sha256": "35faaf965584023b620500974963e194b6784e46935d96a34ced0550cf6a240a",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 1414764,
+            "sha256": "5e22c7482c65415d98074608a316dd0e797bcbcbdf4e3aa58ed36bef86d1ed79"
+          }
+        },
+        "judge": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2025a/v1/judge",
+          "manifest_sha256": "2c6ae7db9f8621dc22d0ca60567c044d43bab527170e3ce22b786470ae56fa7b",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 56652,
+            "sha256": "85468a09ea479aaa18e28cd3b7a1aaaef81556df1af795c02edb8f0e94c1e1c0"
+          }
+        }
+      }
+    },
+    "iccad2026c": {
+      "version": "v2",
+      "manifest": "tasks/iccad2026c/cases/manifest.json",
+      "sha256": "3685a1d4674eee17f12d22b8761b5e6b0d7f1dfe621a0e52414f6314c0d8eb99",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iccad2026c/v2/public",
+          "manifest_sha256": "f5f7d5ee7f55d6c52f3b77fafbf84e45423fd415e65ffd04b3ad62904470f8f7",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 144196,
+            "sha256": "0246edc57a81df7f1dab083a29b8c70392e18d7ea2a037579e157b1aaf657dca"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2026c/v2/hidden",
+          "manifest_sha256": "0ca4100445f069a3dbd311a9f0b17657877a5f45f78232813c4cb63c20f60e4a",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 655847,
+            "sha256": "30eebda9cf34d5049235aed37e8576948bded4a6f6bb60a67470ba941c77304c"
+          }
+        }
+      }
+    },
+    "iccad2026d": {
+      "version": "v1",
+      "manifest": "tasks/iccad2026d/cases/manifest.json",
+      "sha256": "7e71da3c69ace11671fd5247b85a9a6636ec46acf76894d8ab23d1524ca0f43d",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iccad2026d/v1/public",
+          "manifest_sha256": "5d14b1a1ce9b048c8f86776928b883f153dd9ba82ee7b3a2e821b8dfe5e5d7bf",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 5806396,
+            "sha256": "db395425b581f79fe727b23a47555a98cf1268a1a7d8f59b8ae9cd6b2554713c"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2026d/v1/hidden",
+          "manifest_sha256": "66f7478db5120598dd7f3ae5e835eb3e73e640749e8f7d391d99c5b05320bee9",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 362368829,
+            "sha256": "8197d5ac2a5f768694c20275ad6b36a52998f44f3f2a2bbbe04e4a8d603d1e06"
+          }
+        },
+        "judge": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad2026d/v1/judge",
+          "manifest_sha256": "8c5884984af7c42ca72d037123c54f11bf9b5394e9244308e5b3029de3658120",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 243974,
+            "sha256": "09aeae68a9bcbb5b0f7d2108311fca1ec787ac9c8888fe1f167f36c133f994bb"
+          }
+        }
+      }
+    },
+    "iccad24a": {
+      "version": "v1",
+      "manifest": "tasks/iccad24a/cases/manifest.json",
+      "sha256": "3c871c5d5494cb63044c34919d2284e9edc00280b82bb671b2aadcf66ded96ca",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iccad24a/v1/public",
+          "manifest_sha256": "525df8c5debe502cfe2fa16acd9ed0003e9f1469bdd2a788e1fca17e129921ba",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 1313,
+            "sha256": "f3ccc3b1e55bb7b71cf14df499b3707afef422a457012fd91dcd605aeca65270"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad24a/v1/hidden",
+          "manifest_sha256": "0cd20b9b32fcbfff74cd9ae339acd6efad333dcb02b141bb9554104aff58bb12",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 821205,
+            "sha256": "1661153958a06857916b7273c44271db6126529a3c5dcc61d7e7908e373d597a"
+          }
+        },
+        "judge": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/iccad24a/v1/judge",
+          "manifest_sha256": "a83b5db20974274fd98b28dab798c6bf6f269bbac78f37d47d4926776edcf9ea",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 295772,
+            "sha256": "343c5f8d28f8ff915b27f881f3fcf5be3af15cc520b87692e7adf1402a35b837"
+          }
+        }
+      }
+    },
+    "ispd2005": {
+      "version": "v1",
+      "manifest": "tasks/ispd2005/cases/manifest.json",
+      "sha256": "fffee8c2d6d2c136a32bce7f61d29e5cfb5181ef7b5b88c10811e7cba83daaf9",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/ispd2005/v1/public",
+          "manifest_sha256": "738525c5902303af09f5a9f5faf0440462b2857881df3c5dc49b23ad1f7c9dcf",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 18865554,
+            "sha256": "14861245d1f5232d30bebfb00a06b9a4eaaa9dbb628612102afb9dd982b1301e"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/ispd2005/v1/hidden",
+          "manifest_sha256": "ac912615811822cfbe55f0d182df8906544a1a4b819ed1a0dc1afb5fc2fa3faa",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 122502903,
+            "sha256": "2fd025b3406dd4b757433d43499211ac8277d7cc109e9c1aee245301f05b65bc"
+          }
+        }
+      }
+    },
+    "ispd2006": {
+      "version": "v1",
+      "manifest": "tasks/ispd2006/cases/manifest.json",
+      "sha256": "9fadc819f7bc601bc6177ad5bca68de94a5b493132995cc8b7494acf8cce6a7b",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/ispd2006/v1/public",
+          "manifest_sha256": "86c1e9637378b9c7c4041724d1831b180dbd456e05fdd46afbec5b8a29032fbf",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 18865554,
+            "sha256": "14861245d1f5232d30bebfb00a06b9a4eaaa9dbb628612102afb9dd982b1301e"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/ispd2006/v1/hidden",
+          "manifest_sha256": "8256336ee11237df5adffd00ca2e3431889b0f6be2f0310abe5d30b4f8b675d0",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 205701012,
+            "sha256": "635696230a2f87157e64fe43d5febc9816e45265a6644f5dd8967abd6808f98e"
+          }
+        }
+      }
+    },
+    "ispd2008_gr": {
+      "version": "v1",
+      "manifest": "tasks/ispd2008_gr/cases/manifest.json",
+      "sha256": "efc98864842875760763c6e4d8f9620cd15cf9970d2568b51e857321368f7344",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/ispd2008_gr/v1/public",
+          "manifest_sha256": "038d46618c76983d9dff7d952e45ea5bc4478620264c7f47b8839789d2a2bb8b",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 121919590,
+            "sha256": "16e3d2eab6236e04419e72c7fd12c4e54830244b092bfd0ea38b5b5cfce93bfa"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/ispd2008_gr/v1/hidden",
+          "manifest_sha256": "34c958a485a0c6ddb0be5d12cc19e28bd9fddf30168f168e6f43187a8a6eae74",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 251746202,
+            "sha256": "32744a8dab1d64a2e5947065002f591312349848cd5a7560c67247653a31ca4d"
+          }
+        }
+      }
+    },
+    "ispd2009_cts": {
+      "version": "v1",
+      "manifest": "tasks/ispd2009_cts/cases/manifest.json",
+      "sha256": "b6d3bb792c2c8d2672dc2b597c9339e50dbfc50590cbd4e9b9c526dd870706d1",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/ispd2009_cts/v1/public",
+          "manifest_sha256": "c9daf9dc7086b9a8db328ed9c74986c5d1ea1549396ae40fbf865f9eeb66d013",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 10296,
+            "sha256": "6348be50c409426d43f2c9f2486773aa14edb6ff72f196153c119182b7aba32f"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/ispd2009_cts/v1/hidden",
+          "manifest_sha256": "a71e1168902a433f5b0a898488f646e0b2ea96545d34820d59b89f6ca6aee1bb",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 14671,
+            "sha256": "88ec5fdf753e5790d2030ca193e1935ea6ae9b57f6717c4bb6f74d045fd30dd1"
+          }
+        }
+      }
+    },
+    "ispd2010": {
+      "version": "v1",
+      "manifest": "tasks/ispd2010/cases/manifest.json",
+      "sha256": "3ecb5062cb345d98b7d87f4f70f299ea20aaa33cf5a8d01af443ea865aff59ba",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/ispd2010/v1/public",
+          "manifest_sha256": "4b2a239e1c20aa94b30da64cb5fde040e22fa0d3138e93ecec16baee4a256a13",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 359,
+            "sha256": "9a97f54cded03cd619e7474f251ccb4f5b2204cf13323a75a42be7643883beee"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/ispd2010/v1/hidden",
+          "manifest_sha256": "4f1959339ca3187b662f503719f993ef7d48aacd822ceaefff3f02217e44a0cf",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 115112,
+            "sha256": "f5fe7a85d6c8cbe92949b37f0f1eb8992c38e11f93633d636baf9729acf48f93"
+          }
+        }
+      }
+    },
+    "ispd2024_gr": {
+      "version": "v1",
+      "manifest": "tasks/ispd2024_gr/cases/manifest.json",
+      "sha256": "db71fdb9da0d1c22c72ac9f59ae6849020f7b106df5b0fc9af0316650b704168",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/ispd2024_gr/v1/public",
+          "manifest_sha256": "f243bed9786d7f5eeea30c912fe8329367867dde233a2c9043f3194e8d6f331b",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 1321856281,
+            "sha256": "c8a93a62860fae847b43a1dfc0541ae52022a879ef1c6607a2f20a93dc9edf1c"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/ispd2024_gr/v1/hidden",
+          "manifest_sha256": "818c00fad8d19579ceea851cdf2ad0270b2ae0b0e86f89c25efefc61f764732f",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 1316810925,
+            "sha256": "8bcdcb7f1c64fad64c1a4afd06005355fe762565cc310d32fc4c1aab7309d5c2"
+          }
+        }
+      }
+    },
+    "ispd2026_bns": {
+      "version": "v1",
+      "manifest": "tasks/ispd2026_bns/cases/manifest.json",
+      "sha256": "fed51838ab689b1a28f5ac7cb75ff873c1a710709bda58691832da160991f122",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/ispd2026_bns/v1/public",
+          "manifest_sha256": "4533d88bcf8033ae8664a2cbe94b8038fcd5e2ae945e5d30690a9be328b576a8",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 112312277,
+            "sha256": "413cf7159ecf7621cbb833ff36909eca8fe7df8995bea0b7e65ce675dd0fdf89"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/ispd2026_bns/v1/hidden",
+          "manifest_sha256": "12f57ff99355377a9616ea2d7c0ac5018f04b31097b0dca1e7ed39d65483de1c",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 84822634,
+            "sha256": "72831668ccd36c5a6e818186511e0938b334960be0713541e1e7cd52ccd7096c"
+          }
+        },
+        "judge": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/ispd2026_bns/v1/judge",
+          "manifest_sha256": "abf9b2c3d448c0ed0a11af47281108832098a3a89545e1f02c34409dbef6be2d",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 206530476,
+            "sha256": "342f50dd5071d3a98de8ccc2ce897ed573e2adfcfb83ca87ec8e8a018e2dd7a0"
+          }
+        }
+      }
+    },
+    "iwls2022_synth": {
+      "version": "v1",
+      "manifest": "tasks/iwls2022_synth/cases/manifest.json",
+      "sha256": "6bbe4afbbc78fe1e159b2150f60f2e65e15959895fa072f04b03b5b38a238694",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iwls2022_synth/v1/public",
+          "manifest_sha256": "7745340283a8fa45b94eec151086856b9110d66520ed9df17ee4cfdf8f450426",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 199226,
+            "sha256": "5a3aacf20bd5304c3cfbba46413fb55ebbbca7f63e8b239f3ec92aba88661e42"
+          }
+        }
+      }
+    },
+    "iwls2023_synth": {
+      "version": "v1",
+      "manifest": "tasks/iwls2023_synth/cases/manifest.json",
+      "sha256": "13e7f2d042c63567093942711a66e872121c9d1b95fc031e9f3a284266dd8e80",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iwls2023_synth/v1/public",
+          "manifest_sha256": "a93131a82f6679cde3a878337dc07f852ce06887bbb9c998cf40eaf32709d845",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 469673,
+            "sha256": "7654906e1f21192345a373a516d418a1682d892488a241b634e1055828436f9f"
+          }
+        }
+      }
+    },
+    "iwls2023_xaig": {
+      "version": "v1",
+      "manifest": "tasks/iwls2023_xaig/cases/manifest.json",
+      "sha256": "f7f5aa6f79e1592411ed6be1cf35372645d54d469e6ba0665b98f573208edeac",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iwls2023_xaig/v1/public",
+          "manifest_sha256": "af8ab24a74c48c9cb39e7115272df5969f4abae7d8546ef5d3bfc74387c4768c",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 469673,
+            "sha256": "7654906e1f21192345a373a516d418a1682d892488a241b634e1055828436f9f"
+          }
+        }
+      }
+    },
+    "iwls2024_synth": {
+      "version": "v1",
+      "manifest": "tasks/iwls2024_synth/cases/manifest.json",
+      "sha256": "de5d09b7a1c7e822bad76d5519f7b92266a9455ee0f3a2069840999fbe00209e",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iwls2024_synth/v1/public",
+          "manifest_sha256": "ed5222709a49461af6bda724fd4a593d1fb1a263811ecfa895c7ac3f769b6232",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 488864,
+            "sha256": "9a3816106c3cfc65c0285ab97fafb9f8345bc497d58b7ead5669ef0a965497f3"
+          }
+        }
+      }
+    },
+    "iwls2024_xaig": {
+      "version": "v1",
+      "manifest": "tasks/iwls2024_xaig/cases/manifest.json",
+      "sha256": "c433384c4ea7119ae713322adae548ed95ec68ed7019829bd97afa438fe51945",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iwls2024_xaig/v1/public",
+          "manifest_sha256": "618c90a8b011e75fae37ac0c290f77b47dff8464e5fbcebcada12bf64829944c",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 488864,
+            "sha256": "9a3816106c3cfc65c0285ab97fafb9f8345bc497d58b7ead5669ef0a965497f3"
+          }
+        }
+      }
+    },
+    "iwls2025_synth": {
+      "version": "v1",
+      "manifest": "tasks/iwls2025_synth/cases/manifest.json",
+      "sha256": "884992a6abd3672ae0008bca8c0612d3dc23b4801d7671701a4bcec5344eb055",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iwls2025_synth/v1/public",
+          "manifest_sha256": "270543c57bf3ec16798c275269cdf46df1e26265d79312cd66221b575a15f1c6",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 1451809,
+            "sha256": "e68bc02aae886d9a2f76275e4fcd609d0991c37409b1105999a0a4e36a41de2f"
+          }
+        }
+      }
+    },
+    "iwls2026_synth": {
+      "version": "v1",
+      "manifest": "tasks/iwls2026_synth/cases/manifest.json",
+      "sha256": "4cdb9ca216d1e5f7f39a82f5fceb0487896041ff27de7d8cff2aee01e66d3250",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/iwls2026_synth/v1/public",
+          "manifest_sha256": "d77e44730e917ac7122ea4d2870e174dab7cfe89a72f609834a12c11909a369a",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 1814137,
+            "sha256": "d997b938e12e161bd53c23b1bdff6ec167b33fe1d7c033af2f7a39e14a1b76f3"
+          }
+        }
+      }
+    },
+    "tau2015_sta": {
+      "version": "v1",
+      "manifest": "tasks/tau2015_sta/cases/manifest.json",
+      "sha256": "2300239ca0d1fbf2c210e24cd881652894d4a1cae88a9054eab4fe925eb430da",
+      "groups": {
+        "public": {
+          "store": "edaarena-cases-public",
+          "prefix": "cpu/tau2015_sta/v1/public",
+          "manifest_sha256": "c29c18c5473d097456e1e04e490516813774cad2500e532c515596fb0e9ca2dd",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 17089294,
+            "sha256": "c2a1d3ceabf22d5e301e0b3926d50c00f1511bc377e2bba9a4b2e96a27b244a6"
+          }
+        },
+        "hidden": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/tau2015_sta/v1/hidden",
+          "manifest_sha256": "2ba6cd8b23526ded015f23bc549e52e88fca1b649330bb8da9c087c8e9e8f7af",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 79596466,
+            "sha256": "74c9dd6175b934d3e8b22ac23e7829bcddf73f6d0f95fab20747fa506a554fcb"
+          }
+        },
+        "judge": {
+          "store": "edaarena-cases-private",
+          "prefix": "cpu/tau2015_sta/v1/judge",
+          "manifest_sha256": "18ab7f1e8b8b8d8b6249f937003cda6c09f175a19b7e9006b492bf4cb34c932e",
+          "archive": {
+            "name": "data.tar.zst",
+            "size": 21353810,
+            "sha256": "a240d1259b7624670cb29f7a6c6c9f4b77affe4c3e5bb8e7d38b3d832d3da822"
+          }
+        }
+      }
+    }
+  }
+}

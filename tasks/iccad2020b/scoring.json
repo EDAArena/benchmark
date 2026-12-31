@@ -1,0 +1,94 @@
+{
+  "method": "savings",
+  "unit": "线长总节省量",
+  "rule": "原题保留线长增加产生的负节省量。相对得分按例将负节省量和失败例记为零，再按模型与基准的总节省量之差除以基准总节省量，乘 100。",
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "case1",
+      "weight": 0.1,
+      "visible": true,
+      "solution": "TakaneP"
+    },
+    {
+      "name": "case2",
+      "weight": 0.1,
+      "visible": true,
+      "solution": "leo304git"
+    },
+    {
+      "name": "case3",
+      "weight": 0.1,
+      "visible": true,
+      "solution": "ATLAS"
+    },
+    {
+      "name": "case4",
+      "weight": 0.1,
+      "visible": true,
+      "solution": "ATLAS"
+    },
+    {
+      "name": "case5",
+      "weight": 0.1,
+      "visible": true,
+      "solution": "ATLAS"
+    },
+    {
+      "name": "case6",
+      "weight": 0.1,
+      "visible": true,
+      "solution": "ATLAS"
+    },
+    {
+      "name": "case3_hidden",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "ATLAS"
+    },
+    {
+      "name": "case4_hidden",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "ATLAS"
+    },
+    {
+      "name": "case5_hidden",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "ATLAS"
+    },
+    {
+      "name": "case6_hidden",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "ATLAS"
+    }
+  ],
+  "initial": [
+    64,
+    30,
+    32600,
+    4680681,
+    1763627,
+    7188481,
+    29748,
+    4886698,
+    1721530,
+    7340802
+  ],
+  "reference": [
+    35,
+    10,
+    11745,
+    2083357,
+    707887,
+    2791708,
+    11451,
+    2218962,
+    678901,
+    2859700
+  ],
+  "denominator": 11363756.0,
+  "caseFloor": 0
+}

@@ -1,0 +1,99 @@
+task_id: ispd2005
+name: 标准单元布局
+name_en: Standard-cell placement
+domain: placement
+task_family: standard_cell_placement
+source:
+  org: ISPD
+  year: 2005
+  contest_task: Placement Contest
+language:
+- c
+- cpp
+- python
+objective:
+  name: HPWL
+  direction: minimize
+  unit: half-perimeter wirelength
+  contest_score_formula: null
+limits:
+  time_s: 3600
+  threads: 1
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output_dir}'
+  entry_output: output.pl
+cases:
+- id: adaptec2
+  input: work/bench/ispd2005/adaptec2
+  basename: adaptec2
+- id: adaptec1
+  input: work/bench/ispd2005/adaptec1
+  basename: adaptec1
+- id: adaptec3
+  input: work/bench/ispd2005/adaptec3
+  basename: adaptec3
+- id: adaptec4
+  input: work/bench/ispd2005/adaptec4
+  basename: adaptec4
+- id: bigblue1
+  input: work/bench/ispd2005/bigblue1
+  basename: bigblue1
+- id: bigblue2
+  input: work/bench/ispd2005/bigblue2
+  basename: bigblue2
+- id: bigblue3
+  input: work/bench/ispd2005/bigblue3
+  basename: bigblue3
+- id: bigblue4
+  input: work/bench/ispd2005/bigblue4
+  basename: bigblue4
+dev_cases:
+- adaptec1
+- adaptec3
+held_cases:
+- adaptec2
+- adaptec4
+- bigblue1
+- bigblue2
+- bigblue3
+- bigblue4
+scoring:
+  adapter: adapters.ispd2005
+  evaluator:
+    binary: work/bench/ispd2005/legal.pl
+    invocation:
+    - '{input}/{basename}.nodes'
+    - '{input}/{basename}.pl'
+    - '{output}'
+    - '{input}/{basename}.scl'
+    - <numRows>
+  evaluator_redistributable: false
+contest_protocol:
+  groups:
+    qualification:
+    - adaptec1
+    - adaptec3
+    final:
+    - adaptec2
+    - adaptec4
+    - bigblue1
+    - bigblue2
+    - bigblue3
+    - bigblue4
+  official_final_groups:
+  - final
+  scoring_status: full_scope_normalized_hpwl
+  rule: Sum each legal final placement HPWL divided by the minimum legal HPWL on that design from the same frozen
+    cohort.
+  official_final_count: 6
+evaluation_cases:
+- adaptec2
+- adaptec4
+- bigblue1
+- bigblue2
+- bigblue3
+- bigblue4
+scoring_method: ispd05_normalized_hpwl

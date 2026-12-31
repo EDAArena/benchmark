@@ -1,0 +1,441 @@
+{
+  "solver": {
+    "case05": {
+      "files": {
+        "case05/design.fpga.out": "contest-assets/work/bench/cpipc2025/case05/design.fpga.out",
+        "case05/design.info": "contest-assets/work/bench/cpipc2025/case05/design.info",
+        "case05/design.net": "contest-assets/work/bench/cpipc2025/case05/design.net",
+        "case05/design.topo": "contest-assets/work/bench/cpipc2025/case05/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case05"
+      }
+    },
+    "case01": {
+      "files": {
+        "case01/design.fpga.out": "contest-assets/work/bench/cpipc2025/public/case01/design.fpga.out",
+        "case01/design.info": "contest-assets/work/bench/cpipc2025/public/case01/design.info",
+        "case01/design.net": "contest-assets/work/bench/cpipc2025/public/case01/design.net",
+        "case01/design.topo": "contest-assets/work/bench/cpipc2025/public/case01/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case01"
+      }
+    },
+    "case02": {
+      "files": {
+        "case02/design.fpga.out": "contest-assets/work/bench/cpipc2025/public/case02/design.fpga.out",
+        "case02/design.info": "contest-assets/work/bench/cpipc2025/public/case02/design.info",
+        "case02/design.net": "contest-assets/work/bench/cpipc2025/public/case02/design.net",
+        "case02/design.topo": "contest-assets/work/bench/cpipc2025/public/case02/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case02"
+      }
+    },
+    "case03": {
+      "files": {
+        "case03/design.fpga.out": "contest-assets/work/bench/cpipc2025/public/case03/design.fpga.out",
+        "case03/design.info": "contest-assets/work/bench/cpipc2025/public/case03/design.info",
+        "case03/design.net": "contest-assets/work/bench/cpipc2025/public/case03/design.net",
+        "case03/design.topo": "contest-assets/work/bench/cpipc2025/public/case03/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case03"
+      }
+    },
+    "case04": {
+      "files": {
+        "case04/design.fpga.out": "contest-assets/work/bench/cpipc2025/public/case04/design.fpga.out",
+        "case04/design.info": "contest-assets/work/bench/cpipc2025/public/case04/design.info",
+        "case04/design.net": "contest-assets/work/bench/cpipc2025/public/case04/design.net",
+        "case04/design.topo": "contest-assets/work/bench/cpipc2025/public/case04/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case04"
+      }
+    },
+    "case06": {
+      "files": {
+        "case06/design.fpga.out": "contest-assets/work/bench/cpipc2025/case06/design.fpga.out",
+        "case06/design.info": "contest-assets/work/bench/cpipc2025/case06/design.info",
+        "case06/design.net": "contest-assets/work/bench/cpipc2025/case06/design.net",
+        "case06/design.topo": "contest-assets/work/bench/cpipc2025/case06/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case06"
+      }
+    },
+    "case07": {
+      "files": {
+        "case07/design.fpga.out": "contest-assets/work/bench/cpipc2025/case07/design.fpga.out",
+        "case07/design.info": "contest-assets/work/bench/cpipc2025/case07/design.info",
+        "case07/design.net": "contest-assets/work/bench/cpipc2025/case07/design.net",
+        "case07/design.topo": "contest-assets/work/bench/cpipc2025/case07/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case07"
+      }
+    },
+    "case08": {
+      "files": {
+        "case08/design.fpga.out": "contest-assets/work/bench/cpipc2025/case08/design.fpga.out",
+        "case08/design.info": "contest-assets/work/bench/cpipc2025/case08/design.info",
+        "case08/design.net": "contest-assets/work/bench/cpipc2025/case08/design.net",
+        "case08/design.topo": "contest-assets/work/bench/cpipc2025/case08/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case08"
+      }
+    },
+    "case09": {
+      "files": {
+        "case09/design.fpga.out": "contest-assets/work/bench/cpipc2025/case09/design.fpga.out",
+        "case09/design.info": "contest-assets/work/bench/cpipc2025/case09/design.info",
+        "case09/design.net": "contest-assets/work/bench/cpipc2025/case09/design.net",
+        "case09/design.topo": "contest-assets/work/bench/cpipc2025/case09/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case09"
+      }
+    },
+    "case10": {
+      "files": {
+        "case10/design.fpga.out": "contest-assets/work/bench/cpipc2025/case10/design.fpga.out",
+        "case10/design.info": "contest-assets/work/bench/cpipc2025/case10/design.info",
+        "case10/design.net": "contest-assets/work/bench/cpipc2025/case10/design.net",
+        "case10/design.topo": "contest-assets/work/bench/cpipc2025/case10/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case10"
+      }
+    }
+  },
+  "anonymous": false,
+  "corrections": {},
+  "feedback": [
+    "contest-assets/work/bench/cpipc2025/public/case01/design.fpga.out",
+    "contest-assets/work/bench/cpipc2025/public/case01/design.info",
+    "contest-assets/work/bench/cpipc2025/public/case01/design.net",
+    "contest-assets/work/bench/cpipc2025/public/case01/design.topo",
+    "contest-assets/work/bench/cpipc2025/public/case02/design.fpga.out",
+    "contest-assets/work/bench/cpipc2025/public/case02/design.info",
+    "contest-assets/work/bench/cpipc2025/public/case02/design.net",
+    "contest-assets/work/bench/cpipc2025/public/case02/design.topo",
+    "contest-assets/work/bench/cpipc2025/public/case03/design.fpga.out",
+    "contest-assets/work/bench/cpipc2025/public/case03/design.info",
+    "contest-assets/work/bench/cpipc2025/public/case03/design.net",
+    "contest-assets/work/bench/cpipc2025/public/case03/design.topo",
+    "contest-assets/work/bench/cpipc2025/public/case04/design.fpga.out",
+    "contest-assets/work/bench/cpipc2025/public/case04/design.info",
+    "contest-assets/work/bench/cpipc2025/public/case04/design.net",
+    "contest-assets/work/bench/cpipc2025/public/case04/design.topo"
+  ],
+  "roles": {
+    "agent": {
+      "dev-feedback": {
+        "directory_mode": 493
+      },
+      "dev-feedback/dev": {
+        "link": "/devtask"
+      },
+      "dev-feedback/devscore": {
+        "sha256": "b4bded530bcc68cfb838b209c57cb5f054f4732ff89c83f010e14b146f839620",
+        "mode": 493,
+        "source": "tasks/cpipc2025_p01/devscore"
+      },
+      "devtask": {
+        "directory_mode": 493
+      },
+      "devtask/case01": {
+        "directory_mode": 493
+      },
+      "devtask/case01/design.fpga.out": {
+        "link": "/case-development/dev/case01/design.fpga.out"
+      },
+      "devtask/case01/design.info": {
+        "link": "/case-development/dev/case01/design.info"
+      },
+      "devtask/case01/design.net": {
+        "link": "/case-development/dev/case01/design.net"
+      },
+      "devtask/case01/design.topo": {
+        "link": "/case-development/dev/case01/design.topo"
+      },
+      "devtask/case02": {
+        "directory_mode": 493
+      },
+      "devtask/case02/design.fpga.out": {
+        "link": "/case-development/dev/case02/design.fpga.out"
+      },
+      "devtask/case02/design.info": {
+        "link": "/case-development/dev/case02/design.info"
+      },
+      "devtask/case02/design.net": {
+        "link": "/case-development/dev/case02/design.net"
+      },
+      "devtask/case02/design.topo": {
+        "link": "/case-development/dev/case02/design.topo"
+      },
+      "devtask/case03": {
+        "directory_mode": 493
+      },
+      "devtask/case03/design.fpga.out": {
+        "link": "/case-development/dev/case03/design.fpga.out"
+      },
+      "devtask/case03/design.info": {
+        "link": "/case-development/dev/case03/design.info"
+      },
+      "devtask/case03/design.net": {
+        "link": "/case-development/dev/case03/design.net"
+      },
+      "devtask/case03/design.topo": {
+        "link": "/case-development/dev/case03/design.topo"
+      },
+      "devtask/case04": {
+        "directory_mode": 493
+      },
+      "devtask/case04/design.fpga.out": {
+        "link": "/case-development/dev/case04/design.fpga.out"
+      },
+      "devtask/case04/design.info": {
+        "link": "/case-development/dev/case04/design.info"
+      },
+      "devtask/case04/design.net": {
+        "link": "/case-development/dev/case04/design.net"
+      },
+      "devtask/case04/design.topo": {
+        "link": "/case-development/dev/case04/design.topo"
+      },
+      "feedback-client": {
+        "directory_mode": 493
+      },
+      "feedback-client/client.py": {
+        "sha256": "2bd901fca79dd051aadd522e03262d54a289fd1f93a59076aed7054830fdd8bd",
+        "mode": 420,
+        "source": "runtime/feedback-client/client.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files": {
+        "directory_mode": 493
+      },
+      "smoke-client": {
+        "directory_mode": 493
+      },
+      "smoke-client/client.py": {
+        "sha256": "e7f37da0495734764fdb421941e35af32e9cbf8d45978ff4de252b3874df4d90",
+        "mode": 420,
+        "source": "runtime/smoke-client/client.py"
+      }
+    },
+    "solver": {},
+    "judge": {
+      "eda-blackbox.py": {
+        "sha256": "02f6684149dd19bd1156d18e51491464a367cbf607d481e812b9047317f807c0",
+        "mode": 420,
+        "source": "runtime/judge.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/__init__.py": {
+        "sha256": "2cde8589ab89cd9e18a38a1df18c3f94407c3ddde107215f7d2c44332b30135c",
+        "mode": 420,
+        "source": "runtime/adapters/__init__.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/cpipc2025_p01.py": {
+        "sha256": "9a5a37a6ab125333386b2113b1655b6a2af2aec46683af4885a46fce3fd9fb2a",
+        "mode": 420,
+        "source": "tasks/cpipc2025_p01/judge/cpipc2025_p01.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/evaluation": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/runner.py": {
+        "sha256": "49601f9e3c5e8dfec9d585687be007aeb255d54ad5164d78e45f2eb8aa249860",
+        "mode": 420,
+        "source": "runtime/inputs.py"
+      },
+      "opt/eda-benchmark/evidence/work": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case05": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case05/design.fpga.out": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case05/design.fpga.out"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case05/design.info": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case05/design.info"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case05/design.net": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case05/design.net"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case05/design.topo": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case05/design.topo"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case06": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case06/design.fpga.out": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case06/design.fpga.out"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case06/design.info": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case06/design.info"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case06/design.net": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case06/design.net"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case06/design.topo": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case06/design.topo"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case07": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case07/design.fpga.out": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case07/design.fpga.out"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case07/design.info": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case07/design.info"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case07/design.net": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case07/design.net"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case07/design.topo": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case07/design.topo"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case08": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case08/design.fpga.out": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case08/design.fpga.out"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case08/design.info": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case08/design.info"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case08/design.net": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case08/design.net"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case08/design.topo": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case08/design.topo"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case09": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case09/design.fpga.out": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case09/design.fpga.out"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case09/design.info": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case09/design.info"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case09/design.net": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case09/design.net"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case09/design.topo": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case09/design.topo"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case10": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case10/design.fpga.out": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case10/design.fpga.out"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case10/design.info": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case10/design.info"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case10/design.net": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case10/design.net"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/case10/design.topo": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/case10/design.topo"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case01": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case01/design.fpga.out": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/public/case01/design.fpga.out"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case01/design.info": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/public/case01/design.info"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case01/design.net": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/public/case01/design.net"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case01/design.topo": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/public/case01/design.topo"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case02": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case02/design.fpga.out": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/public/case02/design.fpga.out"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case02/design.info": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/public/case02/design.info"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case02/design.net": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/public/case02/design.net"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case02/design.topo": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/public/case02/design.topo"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case03": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case03/design.fpga.out": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/public/case03/design.fpga.out"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case03/design.info": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/public/case03/design.info"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case03/design.net": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/public/case03/design.net"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case03/design.topo": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/public/case03/design.topo"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case04": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case04/design.fpga.out": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/public/case04/design.fpga.out"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case04/design.info": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/public/case04/design.info"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case04/design.net": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/public/case04/design.net"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/case04/design.topo": {
+        "link": "/case-data/evidence/work/bench/cpipc2025/public/case04/design.topo"
+      },
+      "opt/eda-benchmark/evidence/work/bench/cpipc2025/public/checker": {
+        "sha256": "237a26404f1a5e37a76f83a0e7fc8fb515f19b5544afbccea8738d301067dd3b",
+        "mode": 493
+      }
+    }
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "task_id": "iccad24a",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/iccad24a/v1/public",
+      "manifest_sha256": "525df8c5debe502cfe2fa16acd9ed0003e9f1469bdd2a788e1fca17e129921ba",
+      "members": 5,
+      "uncompressed_bytes": 4088,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 1313,
+        "sha256": "f3ccc3b1e55bb7b71cf14df499b3707afef422a457012fd91dcd605aeca65270"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/iccad24a/v1/hidden",
+      "manifest_sha256": "0cd20b9b32fcbfff74cd9ae339acd6efad333dcb02b141bb9554104aff58bb12",
+      "members": 6,
+      "uncompressed_bytes": 2863438,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 821205,
+        "sha256": "1661153958a06857916b7273c44271db6126529a3c5dcc61d7e7908e373d597a"
+      }
+    },
+    "judge": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/iccad24a/v1/judge",
+      "manifest_sha256": "a83b5db20974274fd98b28dab798c6bf6f269bbac78f37d47d4926776edcf9ea",
+      "members": 14,
+      "uncompressed_bytes": 4464352,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 295772,
+        "sha256": "343c5f8d28f8ff915b27f881f3fcf5be3af15cc520b87692e7adf1402a35b837"
+      }
+    }
+  },
+  "public": [
+    "design1"
+  ],
+  "hidden": [
+    "design2_e1",
+    "design3_e2",
+    "design4_e3",
+    "design5_e4",
+    "design6_e5",
+    "design2_e6",
+    "design3_e7",
+    "design4_e8"
+  ],
+  "scored_cases": [
+    "design2_e1",
+    "design3_e2",
+    "design4_e3",
+    "design5_e4",
+    "design6_e5",
+    "design2_e6",
+    "design3_e7",
+    "design4_e8"
+  ],
+  "case_assets": {
+    "design1": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad24a/design1.v",
+        "contest-assets/work/bench/iccad24a/lib1.json"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad24a/estimators/cost_estimator_2"
+      ]
+    },
+    "design2_e1": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad24a/design2.v",
+        "contest-assets/work/bench/iccad24a/lib1.json"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad24a/estimators/cost_estimator_1"
+      ]
+    },
+    "design3_e2": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad24a/design3.v",
+        "contest-assets/work/bench/iccad24a/lib1.json"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad24a/estimators/cost_estimator_2"
+      ]
+    },
+    "design4_e3": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad24a/design4.v",
+        "contest-assets/work/bench/iccad24a/lib1.json"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad24a/estimators/cost_estimator_3"
+      ]
+    },
+    "design5_e4": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad24a/design5.v",
+        "contest-assets/work/bench/iccad24a/lib1.json"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad24a/estimators/cost_estimator_4"
+      ]
+    },
+    "design6_e5": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad24a/design6.v",
+        "contest-assets/work/bench/iccad24a/lib1.json"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad24a/estimators/cost_estimator_5"
+      ]
+    },
+    "design2_e6": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad24a/design2.v",
+        "contest-assets/work/bench/iccad24a/lib1.json"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad24a/estimators/cost_estimator_6"
+      ]
+    },
+    "design3_e7": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad24a/design3.v",
+        "contest-assets/work/bench/iccad24a/lib1.json"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad24a/estimators/cost_estimator_7"
+      ]
+    },
+    "design4_e8": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad24a/design4.v",
+        "contest-assets/work/bench/iccad24a/lib1.json"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad24a/estimators/cost_estimator_8"
+      ]
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/iccad24a/design1.v": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad24a/design1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad24a/design2.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad24a/design2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad24a/design3.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad24a/design3.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad24a/design4.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad24a/design4.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad24a/design5.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad24a/design5.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad24a/design6.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad24a/design6.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad24a/estimators/cost_estimator_1": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad24a/estimators/cost_estimator_1",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad24a/estimators/cost_estimator_2": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad24a/estimators/cost_estimator_2",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad24a/estimators/cost_estimator_3": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad24a/estimators/cost_estimator_3",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad24a/estimators/cost_estimator_4": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad24a/estimators/cost_estimator_4",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad24a/estimators/cost_estimator_5": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad24a/estimators/cost_estimator_5",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad24a/estimators/cost_estimator_6": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad24a/estimators/cost_estimator_6",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad24a/estimators/cost_estimator_7": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad24a/estimators/cost_estimator_7",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad24a/estimators/cost_estimator_8": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad24a/estimators/cost_estimator_8",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad24a/lib1.json": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad24a/lib1.json",
+      "executable": false
+    },
+    "development/tasks/iccad24a/dev/design1.v": {
+      "group": "judge",
+      "member": "development/tasks/iccad24a/dev/design1.v",
+      "executable": false
+    },
+    "development/tasks/iccad24a/dev/examples/toy_case1.v": {
+      "group": "judge",
+      "member": "development/tasks/iccad24a/dev/examples/toy_case1.v",
+      "executable": false
+    },
+    "development/tasks/iccad24a/dev/examples/toy_case2.v": {
+      "group": "judge",
+      "member": "development/tasks/iccad24a/dev/examples/toy_case2.v",
+      "executable": false
+    },
+    "development/tasks/iccad24a/dev/examples/toy_case3.v": {
+      "group": "judge",
+      "member": "development/tasks/iccad24a/dev/examples/toy_case3.v",
+      "executable": false
+    },
+    "development/tasks/iccad24a/dev/examples/toy_case4.v": {
+      "group": "judge",
+      "member": "development/tasks/iccad24a/dev/examples/toy_case4.v",
+      "executable": false
+    }
+  },
+  "stage": {
+    "public_and_solver_netlists": "iccad24a_oracle.public_netlist",
+    "estimator": "private_oracle"
+  }
+}

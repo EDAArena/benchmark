@@ -1,0 +1,96 @@
+{
+  "method": "rate",
+  "unit": "时序与功耗改善率",
+  "rule": "时序、动态功耗、漏电的改善率分别乘 80、40、40 后相加。每例 PPA 积分为负或失败时按零计。逐例积分差除以 160 后乘 100，再按设计权重汇总。",
+  "denominator": 160,
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "aes_cipher_top",
+      "weight": 0.06756756756756756,
+      "visible": true,
+      "solution": "Team33"
+    },
+    {
+      "name": "aes_cipher_top_v2",
+      "weight": 0.06756756756756756,
+      "visible": true,
+      "solution": "Team33"
+    },
+    {
+      "name": "ariane",
+      "weight": 0.08108108108108107,
+      "visible": true,
+      "solution": "Team33"
+    },
+    {
+      "name": "ariane_v2",
+      "weight": 0.08108108108108107,
+      "visible": true,
+      "solution": "Team33"
+    },
+    {
+      "name": "bsg_chip",
+      "weight": 0.10135135135135134,
+      "visible": true,
+      "solution": "Team33"
+    },
+    {
+      "name": "bsg_chip_v2",
+      "weight": 0.10135135135135134,
+      "visible": true,
+      "solution": "Team33"
+    },
+    {
+      "name": "jpeg_encoder",
+      "weight": 0.06756756756756756,
+      "visible": true,
+      "solution": "Team33"
+    },
+    {
+      "name": "jpeg_encoder_v2",
+      "weight": 0.06756756756756756,
+      "visible": true,
+      "solution": "Team33"
+    },
+    {
+      "name": "ariane_h1",
+      "weight": 0.08108108108108107,
+      "visible": false,
+      "solution": "Team33"
+    },
+    {
+      "name": "ariane_h2",
+      "weight": 0.08108108108108107,
+      "visible": false,
+      "solution": "Team33"
+    },
+    {
+      "name": "bsg_chip_h1",
+      "weight": 0.10135135135135134,
+      "visible": false,
+      "solution": "Team33"
+    },
+    {
+      "name": "bsg_chip_h2",
+      "weight": 0.10135135135135134,
+      "visible": false,
+      "solution": "Team33"
+    }
+  ],
+  "reference": [
+    116.22236508696851,
+    108.76114377839717,
+    88.20274341801934,
+    79.06116346975864,
+    82.76800757854522,
+    88.54925401531126,
+    137.20812399103662,
+    129.40263271942865,
+    70.10641987659142,
+    71.8980779128537,
+    76.58520276911548,
+    74.83522725252406
+  ],
+  "caseFloor": 0
+}

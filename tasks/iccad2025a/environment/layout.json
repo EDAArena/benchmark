@@ -1,0 +1,1598 @@
+{
+  "solver": {
+    "pub_design00": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design00.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design01": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design01.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design02": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design02.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design03": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design03.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design04": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design04.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design05": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design05.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design06": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design06.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design07": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design07.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design08": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design08.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design09": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design09.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design10": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design10.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design11": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design11.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design12": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design12.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design13": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design13.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design14": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design14.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design15": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design15.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design16": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design16.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design17": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design17.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design18": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design18.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design19": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design19.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design20": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design20.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design21": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design21.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design22": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design22.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design23": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design23.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design24": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design24.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design25": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design25.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design26": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design26.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design27": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design27.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design28": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design28.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "pub_design29": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/pub_design29.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design00": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design00.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design01": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design01.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design02": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design02.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design03": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design03.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design04": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design04.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design05": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design05.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design06": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design06.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design07": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design07.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design08": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design08.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design09": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design09.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design10": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design10.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design11": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design11.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design12": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design12.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design13": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design13.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design14": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design14.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design15": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design15.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design16": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design16.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design17": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design17.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design18": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design18.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design19": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design19.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design20": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design20.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design21": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design21.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design22": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design22.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design23": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design23.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design24": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design24.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design25": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design25.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design26": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design26.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design27": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design27.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design28": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design28.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design29": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design29.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design30": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design30.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design31": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design31.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design32": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design32.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design33": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design33.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design34": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design34.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design35": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design35.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design36": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design36.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design37": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design37.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design38": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design38.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design39": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design39.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design40": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design40.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design41": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design41.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design42": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design42.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design43": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design43.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design44": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design44.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design45": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design45.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design46": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design46.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design47": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design47.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design48": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design48.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design49": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design49.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design50": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design50.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design51": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design51.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design52": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design52.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design53": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design53.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design54": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design54.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design55": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design55.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design56": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design56.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design57": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design57.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design58": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design58.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    },
+    "hid_design59": {
+      "files": {
+        "design.v": "contest-assets/work/bench/iccad2025a/hid_design59.v"
+      },
+      "arguments": {
+        "input": "/in/design.v"
+      }
+    }
+  },
+  "anonymous": true,
+  "corrections": {},
+  "feedback": [
+    "contest-assets/work/bench/iccad2025a/pub_design00.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design00.v",
+    "contest-assets/work/bench/iccad2025a/pub_design01.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design01.v",
+    "contest-assets/work/bench/iccad2025a/pub_design02.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design02.v",
+    "contest-assets/work/bench/iccad2025a/pub_design03.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design03.v",
+    "contest-assets/work/bench/iccad2025a/pub_design04.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design04.v",
+    "contest-assets/work/bench/iccad2025a/pub_design05.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design05.v",
+    "contest-assets/work/bench/iccad2025a/pub_design06.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design06.v",
+    "contest-assets/work/bench/iccad2025a/pub_design07.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design07.v",
+    "contest-assets/work/bench/iccad2025a/pub_design08.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design08.v",
+    "contest-assets/work/bench/iccad2025a/pub_design09.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design09.v",
+    "contest-assets/work/bench/iccad2025a/pub_design10.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design10.v",
+    "contest-assets/work/bench/iccad2025a/pub_design11.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design11.v",
+    "contest-assets/work/bench/iccad2025a/pub_design12.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design12.v",
+    "contest-assets/work/bench/iccad2025a/pub_design13.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design13.v",
+    "contest-assets/work/bench/iccad2025a/pub_design14.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design14.v",
+    "contest-assets/work/bench/iccad2025a/pub_design15.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design15.v",
+    "contest-assets/work/bench/iccad2025a/pub_design16.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design16.v",
+    "contest-assets/work/bench/iccad2025a/pub_design17.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design17.v",
+    "contest-assets/work/bench/iccad2025a/pub_design18.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design18.v",
+    "contest-assets/work/bench/iccad2025a/pub_design19.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design19.v",
+    "contest-assets/work/bench/iccad2025a/pub_design20.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design20.v",
+    "contest-assets/work/bench/iccad2025a/pub_design21.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design21.v",
+    "contest-assets/work/bench/iccad2025a/pub_design22.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design22.v",
+    "contest-assets/work/bench/iccad2025a/pub_design23.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design23.v",
+    "contest-assets/work/bench/iccad2025a/pub_design24.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design24.v",
+    "contest-assets/work/bench/iccad2025a/pub_design25.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design25.v",
+    "contest-assets/work/bench/iccad2025a/pub_design26.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design26.v",
+    "contest-assets/work/bench/iccad2025a/pub_design27.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design27.v",
+    "contest-assets/work/bench/iccad2025a/pub_design28.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design28.v",
+    "contest-assets/work/bench/iccad2025a/pub_design29.golden.txt",
+    "contest-assets/work/bench/iccad2025a/pub_design29.v"
+  ],
+  "roles": {
+    "agent": {
+      "dev-feedback": {
+        "directory_mode": 493
+      },
+      "dev-feedback/dev": {
+        "link": "/devtask"
+      },
+      "dev-feedback/devscore": {
+        "sha256": "1e4a29e50590aed7d7712f7748c002512da59b6a6ba879c1ca06c1cb5ce01447",
+        "mode": 493,
+        "source": "tasks/iccad2025a/devscore"
+      },
+      "devtask": {
+        "directory_mode": 493
+      },
+      "devtask/pub_design00.golden.txt": {
+        "link": "/case-development/dev/pub_design00.golden.txt"
+      },
+      "devtask/pub_design00.v": {
+        "link": "/case-development/dev/pub_design00.v"
+      },
+      "devtask/pub_design01.golden.txt": {
+        "link": "/case-development/dev/pub_design01.golden.txt"
+      },
+      "devtask/pub_design01.v": {
+        "link": "/case-development/dev/pub_design01.v"
+      },
+      "devtask/pub_design02.golden.txt": {
+        "link": "/case-development/dev/pub_design02.golden.txt"
+      },
+      "devtask/pub_design02.v": {
+        "link": "/case-development/dev/pub_design02.v"
+      },
+      "devtask/pub_design03.golden.txt": {
+        "link": "/case-development/dev/pub_design03.golden.txt"
+      },
+      "devtask/pub_design03.v": {
+        "link": "/case-development/dev/pub_design03.v"
+      },
+      "devtask/pub_design04.golden.txt": {
+        "link": "/case-development/dev/pub_design04.golden.txt"
+      },
+      "devtask/pub_design04.v": {
+        "link": "/case-development/dev/pub_design04.v"
+      },
+      "devtask/pub_design05.golden.txt": {
+        "link": "/case-development/dev/pub_design05.golden.txt"
+      },
+      "devtask/pub_design05.v": {
+        "link": "/case-development/dev/pub_design05.v"
+      },
+      "devtask/pub_design06.golden.txt": {
+        "link": "/case-development/dev/pub_design06.golden.txt"
+      },
+      "devtask/pub_design06.v": {
+        "link": "/case-development/dev/pub_design06.v"
+      },
+      "devtask/pub_design07.golden.txt": {
+        "link": "/case-development/dev/pub_design07.golden.txt"
+      },
+      "devtask/pub_design07.v": {
+        "link": "/case-development/dev/pub_design07.v"
+      },
+      "devtask/pub_design08.golden.txt": {
+        "link": "/case-development/dev/pub_design08.golden.txt"
+      },
+      "devtask/pub_design08.v": {
+        "link": "/case-development/dev/pub_design08.v"
+      },
+      "devtask/pub_design09.golden.txt": {
+        "link": "/case-development/dev/pub_design09.golden.txt"
+      },
+      "devtask/pub_design09.v": {
+        "link": "/case-development/dev/pub_design09.v"
+      },
+      "devtask/pub_design10.golden.txt": {
+        "link": "/case-development/dev/pub_design10.golden.txt"
+      },
+      "devtask/pub_design10.v": {
+        "link": "/case-development/dev/pub_design10.v"
+      },
+      "devtask/pub_design11.golden.txt": {
+        "link": "/case-development/dev/pub_design11.golden.txt"
+      },
+      "devtask/pub_design11.v": {
+        "link": "/case-development/dev/pub_design11.v"
+      },
+      "devtask/pub_design12.golden.txt": {
+        "link": "/case-development/dev/pub_design12.golden.txt"
+      },
+      "devtask/pub_design12.v": {
+        "link": "/case-development/dev/pub_design12.v"
+      },
+      "devtask/pub_design13.golden.txt": {
+        "link": "/case-development/dev/pub_design13.golden.txt"
+      },
+      "devtask/pub_design13.v": {
+        "link": "/case-development/dev/pub_design13.v"
+      },
+      "devtask/pub_design14.golden.txt": {
+        "link": "/case-development/dev/pub_design14.golden.txt"
+      },
+      "devtask/pub_design14.v": {
+        "link": "/case-development/dev/pub_design14.v"
+      },
+      "devtask/pub_design15.golden.txt": {
+        "link": "/case-development/dev/pub_design15.golden.txt"
+      },
+      "devtask/pub_design15.v": {
+        "link": "/case-development/dev/pub_design15.v"
+      },
+      "devtask/pub_design16.golden.txt": {
+        "link": "/case-development/dev/pub_design16.golden.txt"
+      },
+      "devtask/pub_design16.v": {
+        "link": "/case-development/dev/pub_design16.v"
+      },
+      "devtask/pub_design17.golden.txt": {
+        "link": "/case-development/dev/pub_design17.golden.txt"
+      },
+      "devtask/pub_design17.v": {
+        "link": "/case-development/dev/pub_design17.v"
+      },
+      "devtask/pub_design18.golden.txt": {
+        "link": "/case-development/dev/pub_design18.golden.txt"
+      },
+      "devtask/pub_design18.v": {
+        "link": "/case-development/dev/pub_design18.v"
+      },
+      "devtask/pub_design19.golden.txt": {
+        "link": "/case-development/dev/pub_design19.golden.txt"
+      },
+      "devtask/pub_design19.v": {
+        "link": "/case-development/dev/pub_design19.v"
+      },
+      "devtask/pub_design20.golden.txt": {
+        "link": "/case-development/dev/pub_design20.golden.txt"
+      },
+      "devtask/pub_design20.v": {
+        "link": "/case-development/dev/pub_design20.v"
+      },
+      "devtask/pub_design21.golden.txt": {
+        "link": "/case-development/dev/pub_design21.golden.txt"
+      },
+      "devtask/pub_design21.v": {
+        "link": "/case-development/dev/pub_design21.v"
+      },
+      "devtask/pub_design22.golden.txt": {
+        "link": "/case-development/dev/pub_design22.golden.txt"
+      },
+      "devtask/pub_design22.v": {
+        "link": "/case-development/dev/pub_design22.v"
+      },
+      "devtask/pub_design23.golden.txt": {
+        "link": "/case-development/dev/pub_design23.golden.txt"
+      },
+      "devtask/pub_design23.v": {
+        "link": "/case-development/dev/pub_design23.v"
+      },
+      "devtask/pub_design24.golden.txt": {
+        "link": "/case-development/dev/pub_design24.golden.txt"
+      },
+      "devtask/pub_design24.v": {
+        "link": "/case-development/dev/pub_design24.v"
+      },
+      "devtask/pub_design25.golden.txt": {
+        "link": "/case-development/dev/pub_design25.golden.txt"
+      },
+      "devtask/pub_design25.v": {
+        "link": "/case-development/dev/pub_design25.v"
+      },
+      "devtask/pub_design26.golden.txt": {
+        "link": "/case-development/dev/pub_design26.golden.txt"
+      },
+      "devtask/pub_design26.v": {
+        "link": "/case-development/dev/pub_design26.v"
+      },
+      "devtask/pub_design27.golden.txt": {
+        "link": "/case-development/dev/pub_design27.golden.txt"
+      },
+      "devtask/pub_design27.v": {
+        "link": "/case-development/dev/pub_design27.v"
+      },
+      "devtask/pub_design28.golden.txt": {
+        "link": "/case-development/dev/pub_design28.golden.txt"
+      },
+      "devtask/pub_design28.v": {
+        "link": "/case-development/dev/pub_design28.v"
+      },
+      "devtask/pub_design29.golden.txt": {
+        "link": "/case-development/dev/pub_design29.golden.txt"
+      },
+      "devtask/pub_design29.v": {
+        "link": "/case-development/dev/pub_design29.v"
+      },
+      "feedback-client": {
+        "directory_mode": 493
+      },
+      "feedback-client/client.py": {
+        "sha256": "2bd901fca79dd051aadd522e03262d54a289fd1f93a59076aed7054830fdd8bd",
+        "mode": 420,
+        "source": "runtime/feedback-client/client.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files": {
+        "directory_mode": 493
+      },
+      "smoke-client": {
+        "directory_mode": 493
+      },
+      "smoke-client/client.py": {
+        "sha256": "e7f37da0495734764fdb421941e35af32e9cbf8d45978ff4de252b3874df4d90",
+        "mode": 420,
+        "source": "runtime/smoke-client/client.py"
+      }
+    },
+    "solver": {},
+    "judge": {
+      "eda-blackbox.py": {
+        "sha256": "02f6684149dd19bd1156d18e51491464a367cbf607d481e812b9047317f807c0",
+        "mode": 420,
+        "source": "runtime/judge.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/__init__.py": {
+        "sha256": "2cde8589ab89cd9e18a38a1df18c3f94407c3ddde107215f7d2c44332b30135c",
+        "mode": 420,
+        "source": "runtime/adapters/__init__.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/iccad2025a.py": {
+        "sha256": "435bd4453141d4ab4de1a6d0dd20aad30bf871e7a9bb2f156075633a0228f0e0",
+        "mode": 420,
+        "source": "tasks/iccad2025a/judge/iccad2025a.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/evaluation": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/runner.py": {
+        "sha256": "49601f9e3c5e8dfec9d585687be007aeb255d54ad5164d78e45f2eb8aa249860",
+        "mode": 420,
+        "source": "runtime/inputs.py"
+      },
+      "opt/eda-benchmark/evidence/work": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design00.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design00.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design00.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design00.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design01.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design01.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design01.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design01.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design02.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design02.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design02.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design02.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design03.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design03.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design03.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design03.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design04.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design04.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design04.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design04.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design05.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design05.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design05.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design05.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design06.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design06.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design06.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design06.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design07.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design07.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design07.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design07.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design08.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design08.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design08.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design08.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design09.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design09.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design09.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design09.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design10.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design10.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design10.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design10.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design11.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design11.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design11.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design11.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design12.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design12.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design12.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design12.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design13.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design13.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design13.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design13.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design14.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design14.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design14.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design14.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design15.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design15.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design15.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design15.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design16.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design16.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design16.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design16.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design17.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design17.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design17.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design17.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design18.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design18.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design18.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design18.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design19.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design19.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design19.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design19.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design20.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design20.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design20.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design20.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design21.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design21.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design21.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design21.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design22.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design22.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design22.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design22.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design23.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design23.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design23.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design23.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design24.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design24.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design24.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design24.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design25.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design25.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design25.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design25.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design26.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design26.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design26.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design26.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design27.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design27.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design27.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design27.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design28.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design28.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design28.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design28.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design29.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design29.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design29.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design29.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design30.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design30.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design30.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design30.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design31.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design31.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design31.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design31.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design32.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design32.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design32.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design32.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design33.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design33.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design33.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design33.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design34.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design34.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design34.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design34.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design35.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design35.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design35.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design35.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design36.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design36.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design36.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design36.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design37.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design37.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design37.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design37.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design38.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design38.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design38.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design38.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design39.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design39.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design39.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design39.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design40.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design40.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design40.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design40.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design41.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design41.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design41.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design41.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design42.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design42.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design42.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design42.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design43.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design43.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design43.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design43.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design44.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design44.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design44.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design44.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design45.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design45.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design45.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design45.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design46.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design46.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design46.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design46.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design47.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design47.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design47.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design47.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design48.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design48.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design48.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design48.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design49.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design49.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design49.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design49.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design50.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design50.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design50.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design50.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design51.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design51.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design51.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design51.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design52.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design52.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design52.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design52.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design53.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design53.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design53.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design53.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design54.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design54.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design54.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design54.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design55.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design55.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design55.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design55.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design56.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design56.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design56.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design56.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design57.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design57.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design57.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design57.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design58.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design58.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design58.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design58.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design59.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design59.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/hid_design59.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/hid_design59.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design00.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design00.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design00.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design00.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design01.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design01.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design01.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design01.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design02.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design02.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design02.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design02.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design03.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design03.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design03.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design03.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design04.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design04.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design04.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design04.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design05.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design05.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design05.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design05.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design06.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design06.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design06.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design06.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design07.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design07.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design07.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design07.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design08.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design08.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design08.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design08.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design09.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design09.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design09.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design09.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design10.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design10.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design10.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design10.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design11.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design11.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design11.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design11.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design12.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design12.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design12.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design12.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design13.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design13.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design13.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design13.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design14.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design14.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design14.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design14.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design15.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design15.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design15.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design15.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design16.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design16.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design16.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design16.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design17.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design17.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design17.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design17.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design18.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design18.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design18.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design18.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design19.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design19.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design19.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design19.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design20.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design20.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design20.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design20.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design21.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design21.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design21.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design21.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design22.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design22.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design22.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design22.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design23.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design23.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design23.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design23.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design24.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design24.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design24.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design24.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design25.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design25.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design25.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design25.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design26.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design26.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design26.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design26.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design27.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design27.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design27.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design27.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design28.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design28.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design28.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design28.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design29.golden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design29.golden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2025a/pub_design29.v": {
+        "link": "/case-data/evidence/work/bench/iccad2025a/pub_design29.v"
+      }
+    }
+  }
+}

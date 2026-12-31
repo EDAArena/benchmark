@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "task_id": "iccad2019a",
+  "roles": {
+    "agent": {
+      "image": "cpu",
+      "packages": [],
+      "mounts": [
+        "/dev-feedback",
+        "/devtask",
+        "/feedback-client",
+        "/opt/eda-development-files",
+        "/smoke-client"
+      ],
+      "environment": {}
+    },
+    "solver": {
+      "image": "cpu",
+      "packages": [],
+      "mounts": [],
+      "environment": {}
+    },
+    "judge": {
+      "image": "judge",
+      "packages": [
+        "tasks/iccad2019a/judge"
+      ],
+      "mounts": [
+        "/eda-blackbox.py",
+        "/opt/eda-benchmark"
+      ],
+      "environment": {
+        "PATH": "/eda-judge-tools/bin:/opt/eda-judge/venv/bin:/opt/openroad:/opt/ngspice:/usr/local/bin:/usr/bin:/bin"
+      }
+    }
+  },
+  "layout_sha256": "772514776f6ec404b7ed910605445be78c5aecc54f64c3a864f058faf20b4847",
+  "development": {
+    "cpus": 1,
+    "memory_mib": 32768
+  },
+  "judging": {
+    "memory_gib": 128
+  }
+}

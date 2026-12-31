@@ -1,0 +1,714 @@
+{
+  "method": "cost",
+  "unit": "AIG 门数",
+  "rule": "通过等价验证后逐函数比较 AND 数，对 100 个函数等权平均。",
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "ex100",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains"
+    },
+    {
+      "name": "ex101",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains"
+    },
+    {
+      "name": "ex102",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains"
+    },
+    {
+      "name": "ex103",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains"
+    },
+    {
+      "name": "ex104",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex105",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex106",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains"
+    },
+    {
+      "name": "ex107",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains"
+    },
+    {
+      "name": "ex108",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex109",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex110",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex111",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex112",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex113",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex114",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCLA"
+    },
+    {
+      "name": "ex115",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex116",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex117",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex118",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex119",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex120",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex121",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex122",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex123",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex124",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex125",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex126",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL"
+    },
+    {
+      "name": "ex127",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex128",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex129",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex130",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex131",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex132",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex133",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex134",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex135",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCLA"
+    },
+    {
+      "name": "ex136",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex137",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex138",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex139",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex140",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex141",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex142",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex143",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex144",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains"
+    },
+    {
+      "name": "ex145",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex146",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex147",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCLA"
+    },
+    {
+      "name": "ex148",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains"
+    },
+    {
+      "name": "ex149",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex150",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL"
+    },
+    {
+      "name": "ex151",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCLA"
+    },
+    {
+      "name": "ex152",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex153",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex154",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex155",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains"
+    },
+    {
+      "name": "ex156",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex157",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex158",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains"
+    },
+    {
+      "name": "ex159",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex160",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex161",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex162",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL"
+    },
+    {
+      "name": "ex163",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL"
+    },
+    {
+      "name": "ex164",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex165",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL"
+    },
+    {
+      "name": "ex166",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL"
+    },
+    {
+      "name": "ex167",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL"
+    },
+    {
+      "name": "ex168",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL"
+    },
+    {
+      "name": "ex169",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex170",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL"
+    },
+    {
+      "name": "ex171",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL"
+    },
+    {
+      "name": "ex172",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex173",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex174",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL"
+    },
+    {
+      "name": "ex175",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex176",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex177",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex178",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex179",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL"
+    },
+    {
+      "name": "ex180",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex181",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL"
+    },
+    {
+      "name": "ex182",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL"
+    },
+    {
+      "name": "ex183",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex184",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL"
+    },
+    {
+      "name": "ex185",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex186",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL"
+    },
+    {
+      "name": "ex187",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex188",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL"
+    },
+    {
+      "name": "ex189",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex190",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex191",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex192",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex193",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex194",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex195",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex196",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex197",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex198",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU"
+    },
+    {
+      "name": "ex199",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL"
+    }
+  ],
+  "tieBreak": [
+    "valid",
+    "validGain"
+  ],
+  "reference": [
+    156,
+    193,
+    239,
+    277,
+    109,
+    149,
+    246,
+    300,
+    112,
+    160,
+    188,
+    215,
+    80,
+    104,
+    147,
+    172,
+    148,
+    176,
+    239,
+    196,
+    69,
+    125,
+    207,
+    300,
+    407,
+    67,
+    137,
+    354,
+    469,
+    612,
+    36,
+    71,
+    115,
+    164,
+    226,
+    67,
+    172,
+    290,
+    446,
+    707,
+    131,
+    284,
+    403,
+    620,
+    848,
+    32,
+    56,
+    93,
+    174,
+    204,
+    117,
+    85,
+    57,
+    60,
+    130,
+    684,
+    588,
+    708,
+    711,
+    533,
+    203,
+    2327,
+    2850,
+    2073,
+    6323,
+    908,
+    1347,
+    1328,
+    668,
+    8514,
+    653,
+    318,
+    375,
+    192,
+    6086,
+    237,
+    126,
+    135,
+    107,
+    1948,
+    2632,
+    2181,
+    2168,
+    2245,
+    2183,
+    2277,
+    31323,
+    30936,
+    6373,
+    12632,
+    312,
+    241,
+    305,
+    203,
+    285,
+    364,
+    27339,
+    26770,
+    1813,
+    2942
+  ]
+}

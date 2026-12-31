@@ -1,0 +1,455 @@
+{
+  "solver": {
+    "anderson_3_p1": {
+      "files": {
+        "anderson_3_p1.aig": "contest-assets/work/bench/hwmcc24_safety/cases/anderson_3_p1.aig"
+      },
+      "arguments": {
+        "input": "/in/anderson_3_p1.aig"
+      }
+    },
+    "vis_vsa16a_p6": {
+      "files": {
+        "vis_vsa16a_p6.aig": "contest-assets/work/bench/hwmcc24_safety/cases/vis_vsa16a_p6.aig"
+      },
+      "arguments": {
+        "input": "/in/vis_vsa16a_p6.aig"
+      }
+    },
+    "ponylink_txlen": {
+      "files": {
+        "ponylink_txlen.aig": "contest-assets/work/bench/hwmcc24_safety/cases/ponylink_txlen.aig"
+      },
+      "arguments": {
+        "input": "/in/ponylink_txlen.aig"
+      }
+    },
+    "picorv32_mutcx_p2": {
+      "files": {
+        "picorv32_mutcx_p2.aig": "contest-assets/work/bench/hwmcc24_safety/cases/picorv32_mutcx_p2.aig"
+      },
+      "arguments": {
+        "input": "/in/picorv32_mutcx_p2.aig"
+      }
+    },
+    "h_arbiter": {
+      "files": {
+        "h_arbiter.aig": "contest-assets/work/bench/hwmcc24_safety/cases/h_arbiter.aig"
+      },
+      "arguments": {
+        "input": "/in/h_arbiter.aig"
+      }
+    },
+    "sw_ball2004_2": {
+      "files": {
+        "sw_ball2004_2.aig": "contest-assets/work/bench/hwmcc24_safety/cases/sw_ball2004_2.aig"
+      },
+      "arguments": {
+        "input": "/in/sw_ball2004_2.aig"
+      }
+    },
+    "stack_p2": {
+      "files": {
+        "stack_p2.aig": "contest-assets/work/bench/hwmcc24_safety/cases/stack_p2.aig"
+      },
+      "arguments": {
+        "input": "/in/stack_p2.aig"
+      }
+    },
+    "fib_37": {
+      "files": {
+        "fib_37.aig": "contest-assets/work/bench/hwmcc24_safety/cases/fib_37.aig"
+      },
+      "arguments": {
+        "input": "/in/fib_37.aig"
+      }
+    },
+    "mul9": {
+      "files": {
+        "mul9.aig": "contest-assets/work/bench/hwmcc24_safety/cases/mul9.aig"
+      },
+      "arguments": {
+        "input": "/in/mul9.aig"
+      }
+    },
+    "arbitrated_fifo_n5": {
+      "files": {
+        "arbitrated_fifo_n5.aig": "contest-assets/work/bench/hwmcc24_safety/cases/arbitrated_fifo_n5.aig"
+      },
+      "arguments": {
+        "input": "/in/arbitrated_fifo_n5.aig"
+      }
+    },
+    "ridecore_unsafe": {
+      "files": {
+        "ridecore_unsafe.aig": "contest-assets/work/bench/hwmcc24_safety/cases/ridecore_unsafe.aig"
+      },
+      "arguments": {
+        "input": "/in/ridecore_unsafe.aig"
+      }
+    },
+    "rocket_2045": {
+      "files": {
+        "rocket_2045.aig": "contest-assets/work/bench/hwmcc24_safety/cases/rocket_2045.aig"
+      },
+      "arguments": {
+        "input": "/in/rocket_2045.aig"
+      }
+    },
+    "ila_ridecore_lbu": {
+      "files": {
+        "ila_ridecore_lbu.aig": "contest-assets/work/bench/hwmcc24_safety/cases/ila_ridecore_lbu.aig"
+      },
+      "arguments": {
+        "input": "/in/ila_ridecore_lbu.aig"
+      }
+    },
+    "xepic_a03": {
+      "files": {
+        "xepic_a03.aig": "contest-assets/work/bench/hwmcc24_safety/cases/xepic_a03.aig"
+      },
+      "arguments": {
+        "input": "/in/xepic_a03.aig"
+      }
+    },
+    "cal182": {
+      "files": {
+        "cal182.aig": "contest-assets/work/bench/hwmcc24_safety/cases/cal182.aig"
+      },
+      "arguments": {
+        "input": "/in/cal182.aig"
+      }
+    },
+    "gen53": {
+      "files": {
+        "gen53.aig": "contest-assets/work/bench/hwmcc24_safety/cases/gen53.aig"
+      },
+      "arguments": {
+        "input": "/in/gen53.aig"
+      }
+    },
+    "dspfilters_fastfir_p06": {
+      "files": {
+        "dspfilters_fastfir_p06.aig": "contest-assets/work/bench/hwmcc24_safety/cases/dspfilters_fastfir_p06.aig"
+      },
+      "arguments": {
+        "input": "/in/dspfilters_fastfir_p06.aig"
+      }
+    },
+    "minepump_spec3_p45": {
+      "files": {
+        "minepump_spec3_p45.aig": "contest-assets/work/bench/hwmcc24_safety/cases/minepump_spec3_p45.aig"
+      },
+      "arguments": {
+        "input": "/in/minepump_spec3_p45.aig"
+      }
+    },
+    "token_ring_03": {
+      "files": {
+        "token_ring_03.aig": "contest-assets/work/bench/hwmcc24_safety/cases/token_ring_03.aig"
+      },
+      "arguments": {
+        "input": "/in/token_ring_03.aig"
+      }
+    },
+    "byte_add_1": {
+      "files": {
+        "byte_add_1.aig": "contest-assets/work/bench/hwmcc24_safety/cases/byte_add_1.aig"
+      },
+      "arguments": {
+        "input": "/in/byte_add_1.aig"
+      }
+    }
+  },
+  "anonymous": false,
+  "corrections": {},
+  "feedback": [
+    "contest-assets/work/bench/hwmcc24_safety/cases/anderson_3_p1.aig",
+    "contest-assets/work/bench/hwmcc24_safety/cases/fib_37.aig",
+    "contest-assets/work/bench/hwmcc24_safety/cases/h_arbiter.aig",
+    "contest-assets/work/bench/hwmcc24_safety/cases/picorv32_mutcx_p2.aig",
+    "contest-assets/work/bench/hwmcc24_safety/cases/ponylink_txlen.aig",
+    "contest-assets/work/bench/hwmcc24_safety/cases/stack_p2.aig",
+    "contest-assets/work/bench/hwmcc24_safety/cases/sw_ball2004_2.aig",
+    "contest-assets/work/bench/hwmcc24_safety/cases/vis_vsa16a_p6.aig"
+  ],
+  "roles": {
+    "agent": {
+      "dev-feedback": {
+        "directory_mode": 493
+      },
+      "dev-feedback/dev": {
+        "link": "/devtask"
+      },
+      "dev-feedback/devscore": {
+        "sha256": "0c03236884760f4efd46404bfe79260fb378faffd91f4e943b4867b06facefd6",
+        "mode": 493,
+        "source": "tasks/hwmcc24_safety/devscore"
+      },
+      "devtask": {
+        "directory_mode": 493
+      },
+      "devtask/anderson_3_p1.aig": {
+        "link": "/case-development/dev/anderson_3_p1.aig"
+      },
+      "devtask/fib_37.aig": {
+        "link": "/case-development/dev/fib_37.aig"
+      },
+      "devtask/h_arbiter.aig": {
+        "link": "/case-development/dev/h_arbiter.aig"
+      },
+      "devtask/picorv32_mutcx_p2.aig": {
+        "link": "/case-development/dev/picorv32_mutcx_p2.aig"
+      },
+      "devtask/ponylink_txlen.aig": {
+        "link": "/case-development/dev/ponylink_txlen.aig"
+      },
+      "devtask/stack_p2.aig": {
+        "link": "/case-development/dev/stack_p2.aig"
+      },
+      "devtask/sw_ball2004_2.aig": {
+        "link": "/case-development/dev/sw_ball2004_2.aig"
+      },
+      "devtask/vis_vsa16a_p6.aig": {
+        "link": "/case-development/dev/vis_vsa16a_p6.aig"
+      },
+      "devtool": {
+        "directory_mode": 493
+      },
+      "devtool/aigsim": {
+        "sha256": "c4685bdc7e6b657bd30abaeccf3d164613197775da9f083a04d0ef75e57300f5",
+        "mode": 493
+      },
+      "devtool/aigsplit": {
+        "sha256": "c5782b2613fb9959cf101c9084e192eacd8eb5f4ceb9beda5116bd37766094f8",
+        "mode": 493
+      },
+      "devtool/aigtoaig": {
+        "sha256": "bd82cd5c12fe4bb70d1010e4fbf5d48abe9d896de7e3c3689210c03f3c4b1603",
+        "mode": 493
+      },
+      "devtool/aigtocnf": {
+        "sha256": "3afdc64d4c8035ea3e9736408518f8cf9fe46fa9039207dd57a8427c33fb88c0",
+        "mode": 493
+      },
+      "devtool/cadical": {
+        "sha256": "ef58c4293a1e6f7038bccccd134fae06869e6d07dd11d97fc8f8ade53dcead65",
+        "mode": 493
+      },
+      "devtool/certifaiger": {
+        "sha256": "2795d3dfbfcf45d746537b883227d93fc727074561fc49dbe8e36b35271626cc",
+        "mode": 493
+      },
+      "devtool/check": {
+        "sha256": "5025dc68cc22a1d8d898757bd59603403e2e89de6d35d2350e618c37850c382a",
+        "mode": 493
+      },
+      "devtool/check_sat": {
+        "sha256": "62728268d9e20048e58bae76ec8b30a08204eada798032af71580a7e1ba54121",
+        "mode": 493
+      },
+      "devtool/check_unsat": {
+        "sha256": "2e1d1aa7b2ff99bfe596db826006f1e6e7f8967e45eb05aa93cb2c11452bfcfe",
+        "mode": 493
+      },
+      "devtool/limit": {
+        "sha256": "c9ba450f59b414b7998ac0e864b9255403f702eb06db3d0db68b47dacc6dcc2c",
+        "mode": 493
+      },
+      "devtool/lrat-trim": {
+        "sha256": "c2fd1f455288068f0447795e0a4f4da2262ab0625bcb5c59d04a2fcf15fd1880",
+        "mode": 493
+      },
+      "devtool/runlim": {
+        "sha256": "7b61cfe7b48e391cbc311a6702eb0445f02632a257109e6cd3968fe669811f3d",
+        "mode": 493
+      },
+      "feedback-client": {
+        "directory_mode": 493
+      },
+      "feedback-client/client.py": {
+        "sha256": "2bd901fca79dd051aadd522e03262d54a289fd1f93a59076aed7054830fdd8bd",
+        "mode": 420,
+        "source": "runtime/feedback-client/client.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files": {
+        "directory_mode": 493
+      },
+      "smoke-client": {
+        "directory_mode": 493
+      },
+      "smoke-client/client.py": {
+        "sha256": "e7f37da0495734764fdb421941e35af32e9cbf8d45978ff4de252b3874df4d90",
+        "mode": 420,
+        "source": "runtime/smoke-client/client.py"
+      }
+    },
+    "solver": {},
+    "judge": {
+      "eda-blackbox.py": {
+        "sha256": "02f6684149dd19bd1156d18e51491464a367cbf607d481e812b9047317f807c0",
+        "mode": 420,
+        "source": "runtime/judge.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/__init__.py": {
+        "sha256": "2cde8589ab89cd9e18a38a1df18c3f94407c3ddde107215f7d2c44332b30135c",
+        "mode": 420,
+        "source": "runtime/adapters/__init__.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/hwmcc24_safety.py": {
+        "sha256": "002ddbfed19ada422e2a3be3d05401a9179833803da7ecfc7afccc581c059249",
+        "mode": 420,
+        "source": "tasks/hwmcc24_safety/judge/hwmcc24_safety.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/evaluation": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/runner.py": {
+        "sha256": "49601f9e3c5e8dfec9d585687be007aeb255d54ad5164d78e45f2eb8aa249860",
+        "mode": 420,
+        "source": "runtime/inputs.py"
+      },
+      "opt/eda-benchmark/evidence/work": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/anderson_3_p1.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/anderson_3_p1.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/arbitrated_fifo_n5.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/arbitrated_fifo_n5.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/byte_add_1.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/byte_add_1.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/cal182.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/cal182.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/dspfilters_fastfir_p06.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/dspfilters_fastfir_p06.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/fib_37.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/fib_37.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/gen53.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/gen53.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/h_arbiter.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/h_arbiter.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/ila_ridecore_lbu.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/ila_ridecore_lbu.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/minepump_spec3_p45.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/minepump_spec3_p45.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/mul9.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/mul9.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/picorv32_mutcx_p2.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/picorv32_mutcx_p2.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/ponylink_txlen.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/ponylink_txlen.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/ridecore_unsafe.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/ridecore_unsafe.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/rocket_2045.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/rocket_2045.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/stack_p2.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/stack_p2.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/sw_ball2004_2.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/sw_ball2004_2.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/token_ring_03.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/token_ring_03.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/vis_vsa16a_p6.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/vis_vsa16a_p6.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/cases/xepic_a03.aig": {
+        "link": "/case-data/evidence/work/bench/hwmcc24_safety/cases/xepic_a03.aig"
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/checker": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/checker/aigsim": {
+        "sha256": "c4685bdc7e6b657bd30abaeccf3d164613197775da9f083a04d0ef75e57300f5",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/checker/aigsplit": {
+        "sha256": "c5782b2613fb9959cf101c9084e192eacd8eb5f4ceb9beda5116bd37766094f8",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/checker/aigtoaig": {
+        "sha256": "bd82cd5c12fe4bb70d1010e4fbf5d48abe9d896de7e3c3689210c03f3c4b1603",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/checker/aigtocnf": {
+        "sha256": "3afdc64d4c8035ea3e9736408518f8cf9fe46fa9039207dd57a8427c33fb88c0",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/checker/cadical": {
+        "sha256": "ef58c4293a1e6f7038bccccd134fae06869e6d07dd11d97fc8f8ade53dcead65",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/checker/certifaiger": {
+        "sha256": "2795d3dfbfcf45d746537b883227d93fc727074561fc49dbe8e36b35271626cc",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/checker/check": {
+        "sha256": "5025dc68cc22a1d8d898757bd59603403e2e89de6d35d2350e618c37850c382a",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/checker/check_sat": {
+        "sha256": "62728268d9e20048e58bae76ec8b30a08204eada798032af71580a7e1ba54121",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/checker/check_unsat": {
+        "sha256": "2e1d1aa7b2ff99bfe596db826006f1e6e7f8967e45eb05aa93cb2c11452bfcfe",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/checker/limit": {
+        "sha256": "c9ba450f59b414b7998ac0e864b9255403f702eb06db3d0db68b47dacc6dcc2c",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/checker/lrat-trim": {
+        "sha256": "c2fd1f455288068f0447795e0a4f4da2262ab0625bcb5c59d04a2fcf15fd1880",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/hwmcc24_safety/checker/runlim": {
+        "sha256": "7b61cfe7b48e391cbc311a6702eb0445f02632a257109e6cd3968fe669811f3d",
+        "mode": 493
+      }
+    }
+  }
+}

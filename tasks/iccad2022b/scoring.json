@@ -1,0 +1,63 @@
+{
+  "method": "totalCost",
+  "unit": "双层总线长",
+  "rule": "满足两层利用率和端子约束后，先汇总 7 个设计的半周长线长，再比较总量。缺少任一有效结果，整题相对得分记 −100。",
+  "requireAll": true,
+  "cases": [
+    {
+      "name": "case1",
+      "weight": 0.14285714285714285,
+      "visible": true,
+      "solution": "决赛逐例最佳"
+    },
+    {
+      "name": "case2",
+      "weight": 0.14285714285714285,
+      "visible": true,
+      "solution": "Liao 等"
+    },
+    {
+      "name": "case3",
+      "weight": 0.14285714285714285,
+      "visible": true,
+      "solution": "Liao 等"
+    },
+    {
+      "name": "case4",
+      "weight": 0.14285714285714285,
+      "visible": true,
+      "solution": "Liao 等"
+    },
+    {
+      "name": "case2_hidden",
+      "weight": 0.14285714285714285,
+      "visible": false,
+      "solution": "Liao 等"
+    },
+    {
+      "name": "case3_hidden",
+      "weight": 0.14285714285714285,
+      "visible": false,
+      "solution": "Liao 等"
+    },
+    {
+      "name": "case4_hidden",
+      "weight": 0.14285714285714285,
+      "visible": false,
+      "solution": "Liao 等"
+    }
+  ],
+  "tieBreak": [
+    "valid",
+    "costRatio"
+  ],
+  "reference": [
+    97.0,
+    1944656,
+    30062713,
+    267400694,
+    2462553,
+    26727327,
+    289245472
+  ]
+}

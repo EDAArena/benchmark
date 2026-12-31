@@ -1,0 +1,225 @@
+{
+  "method": "routing",
+  "unit": "溢出与计时线长",
+  "rule": "基准解零溢出的 12 例先要求零溢出，再比较按历史用时中位数修正的线长，未达到零溢出记 −100。另 4 例比较总溢出降幅。每例最低 −100 分。无效例记 −100 分，有效例的正负得分均计入加权平均。含无效例时，整题最高 0 分。",
+  "requireAll": true,
+  "cases": [
+    {
+      "name": "adaptec1",
+      "weight": 0.0625,
+      "visible": true,
+      "solution": "FastRoute 4.0 · 论文"
+    },
+    {
+      "name": "adaptec2",
+      "weight": 0.0625,
+      "visible": true,
+      "solution": "FastRoute 3.0 · 决赛"
+    },
+    {
+      "name": "adaptec3",
+      "weight": 0.0625,
+      "visible": true,
+      "solution": "FastRoute 4.0 · 论文"
+    },
+    {
+      "name": "adaptec4",
+      "weight": 0.0625,
+      "visible": true,
+      "solution": "FastRoute 4.0 · 论文"
+    },
+    {
+      "name": "adaptec5",
+      "weight": 0.0625,
+      "visible": true,
+      "solution": "NTHU-Route 2.0 · 论文"
+    },
+    {
+      "name": "newblue1",
+      "weight": 0.0625,
+      "visible": true,
+      "solution": "NTHU-Route · 决赛"
+    },
+    {
+      "name": "newblue2",
+      "weight": 0.0625,
+      "visible": true,
+      "solution": "FastRoute 3.0 · 决赛"
+    },
+    {
+      "name": "newblue3",
+      "weight": 0.0625,
+      "visible": true,
+      "solution": "NTUgr · 决赛"
+    },
+    {
+      "name": "bigblue1",
+      "weight": 0.0625,
+      "visible": false,
+      "solution": "FastRoute 3.0 · 决赛"
+    },
+    {
+      "name": "bigblue2",
+      "weight": 0.0625,
+      "visible": false,
+      "solution": "NTHU-Route · 决赛"
+    },
+    {
+      "name": "bigblue3",
+      "weight": 0.0625,
+      "visible": false,
+      "solution": "FastRoute 3.0 · 决赛"
+    },
+    {
+      "name": "bigblue4",
+      "weight": 0.0625,
+      "visible": false,
+      "solution": "NTHU-Route · 决赛"
+    },
+    {
+      "name": "newblue4",
+      "weight": 0.0625,
+      "visible": false,
+      "solution": "NTUgr · 决赛"
+    },
+    {
+      "name": "newblue5",
+      "weight": 0.0625,
+      "visible": false,
+      "solution": "FastRoute 3.0 · 决赛"
+    },
+    {
+      "name": "newblue6",
+      "weight": 0.0625,
+      "visible": false,
+      "solution": "NTHU-Route · 决赛"
+    },
+    {
+      "name": "newblue7",
+      "weight": 0.0625,
+      "visible": false,
+      "solution": "NTHU-Route · 决赛"
+    }
+  ],
+  "partialCredit": true,
+  "tieBreak": [
+    "valid",
+    "validGain"
+  ],
+  "resources": {
+    "adaptec1": {
+      "medianSeconds": 1209.0
+    },
+    "adaptec2": {
+      "medianSeconds": 162.0
+    },
+    "adaptec3": {
+      "medianSeconds": 960.0
+    },
+    "adaptec4": {
+      "medianSeconds": 876.0
+    },
+    "adaptec5": {
+      "medianSeconds": 1889.0
+    },
+    "newblue1": {
+      "medianSeconds": 15413.999999999998
+    },
+    "newblue2": {
+      "medianSeconds": 90.0
+    },
+    "newblue3": {
+      "medianSeconds": 74803.0
+    },
+    "bigblue1": {
+      "medianSeconds": 1141.0
+    },
+    "bigblue2": {
+      "medianSeconds": 7584.0
+    },
+    "bigblue3": {
+      "medianSeconds": 536.6597214999999
+    },
+    "bigblue4": {
+      "medianSeconds": 28030.0
+    },
+    "newblue4": {
+      "medianSeconds": 58302.0
+    },
+    "newblue5": {
+      "medianSeconds": 1754.8112529999999
+    },
+    "newblue6": {
+      "medianSeconds": 2524.2617920000002
+    },
+    "newblue7": {
+      "medianSeconds": 84234.0
+    }
+  },
+  "reference": [
+    [
+      0,
+      4953363.574041155
+    ],
+    [
+      0,
+      4777024.5
+    ],
+    [
+      0,
+      11934000.0
+    ],
+    [
+      0,
+      10935000.0
+    ],
+    [
+      0,
+      13986000.0
+    ],
+    [
+      0,
+      4187624.4
+    ],
+    [
+      0,
+      6916947.999490785
+    ],
+    [
+      31106,
+      17520785.56718749
+    ],
+    [
+      0,
+      5294865.356113471
+    ],
+    [
+      0,
+      8153191.8
+    ],
+    [
+      0,
+      12364505.524451585
+    ],
+    [
+      182,
+      21326054.131651968
+    ],
+    [
+      142,
+      14494803.61813528
+    ],
+    [
+      0,
+      21793589.908362307
+    ],
+    [
+      0,
+      16545158.378714947
+    ],
+    [
+      68,
+      31821608.7
+    ]
+  ]
+}

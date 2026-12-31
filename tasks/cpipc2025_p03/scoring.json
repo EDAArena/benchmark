@@ -1,0 +1,31 @@
+{
+  "method": "trace",
+  "unit": "正确性与求解用时",
+  "rule": "正确性按原题取 60 分制的分差。全部正确后，以单线程与八线程总用时分别作为成本计分，各乘以 20%。未取得某项速度资格，该项相对达标基准解记 −20。",
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "hidden_q1",
+      "weight": 0.3333333333333333,
+      "visible": false,
+      "solution": "LayTrace"
+    },
+    {
+      "name": "hidden_q2",
+      "weight": 0.3333333333333333,
+      "visible": false,
+      "solution": "LayTrace"
+    },
+    {
+      "name": "hidden_q3",
+      "weight": 0.3333333333333333,
+      "visible": false,
+      "solution": "LayTrace"
+    }
+  ],
+  "reference": [
+    60,
+    184.432391,
+    52.675262
+  ]
+}

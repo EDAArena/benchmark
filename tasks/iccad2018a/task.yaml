@@ -1,0 +1,240 @@
+task_id: iccad2018a
+name: 等价性验证名称映射程序综合
+name_en: 'Smart EC: Program-Building for Name Mapping'
+domain: formal_verification
+task_family: ec_name_mapping_synthesis
+source:
+  org: ICCAD
+  year: 2018
+  contest_task: Problem A
+language:
+- c
+- cpp
+- python
+objective:
+  name: script_bytes
+  direction: minimize
+  unit: bytes
+  contest_score_formula: sum_i(rank_points(script_bytes_i))
+limits:
+  time_s: 1800
+  threads: 1
+  decoder_time_s: 900
+judge_only_case_fields:
+- shuffle_seed
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: map.py
+  decoder: judge/iccad2018a.py
+cases:
+- id: case00
+  basename: case00.json
+  input: work/bench/iccad2018a/case00.json
+  shuffle_seed: work/bench/iccad2018a/case00.seed
+  n_pairs: 105376
+- id: case01
+  basename: case01.json
+  input: work/bench/iccad2018a/case01.json
+  shuffle_seed: work/bench/iccad2018a/case01.seed
+  n_pairs: 11316
+- id: case02
+  basename: case02.json
+  input: work/bench/iccad2018a/case02.json
+  shuffle_seed: work/bench/iccad2018a/case02.seed
+  n_pairs: 10871
+- id: case03
+  basename: case03.json
+  input: work/bench/iccad2018a/case03.json
+  shuffle_seed: work/bench/iccad2018a/case03.seed
+  n_pairs: 62726
+- id: case04
+  basename: case04.json
+  input: work/bench/iccad2018a/case04.json
+  shuffle_seed: work/bench/iccad2018a/case04.seed
+  n_pairs: 33731
+- id: case05
+  basename: case05.json
+  input: work/bench/iccad2018a/case05.json
+  shuffle_seed: work/bench/iccad2018a/case05.seed
+  n_pairs: 55522
+- id: case06
+  basename: case06.json
+  input: work/bench/iccad2018a/case06.json
+  shuffle_seed: work/bench/iccad2018a/case06.seed
+  n_pairs: 23933
+- id: case07
+  basename: case07.json
+  input: work/bench/iccad2018a/case07.json
+  shuffle_seed: work/bench/iccad2018a/case07.seed
+  n_pairs: 22034
+- id: case08
+  basename: case08.json
+  input: work/bench/iccad2018a/case08.json
+  shuffle_seed: work/bench/iccad2018a/case08.seed
+  n_pairs: 55980
+- id: case09
+  basename: case09.json
+  input: work/bench/iccad2018a/case09.json
+  shuffle_seed: work/bench/iccad2018a/case09.seed
+  n_pairs: 58497
+- id: case10
+  basename: case10.json
+  input: work/bench/iccad2018a/case10.json
+  shuffle_seed: work/bench/iccad2018a/case10.seed
+  n_pairs: 70577
+- id: case11
+  basename: case11.json
+  input: work/bench/iccad2018a/case11.json
+  shuffle_seed: work/bench/iccad2018a/case11.seed
+  n_pairs: 72830
+- id: case12
+  basename: case12.json
+  input: work/bench/iccad2018a/case12.json
+  shuffle_seed: work/bench/iccad2018a/case12.seed
+  n_pairs: 80061
+- id: case13
+  basename: case13.json
+  input: work/bench/iccad2018a/case13.json
+  shuffle_seed: work/bench/iccad2018a/case13.seed
+  n_pairs: 84918
+- id: case14
+  basename: case14.json
+  input: work/bench/iccad2018a/case14.json
+  shuffle_seed: work/bench/iccad2018a/case14.seed
+  n_pairs: 75899
+- id: case15
+  basename: case15.json
+  input: work/bench/iccad2018a/case15.json
+  shuffle_seed: work/bench/iccad2018a/case15.seed
+  n_pairs: 79882
+- id: case16
+  basename: case16.json
+  input: work/bench/iccad2018a/case16.json
+  shuffle_seed: work/bench/iccad2018a/case16.seed
+  n_pairs: 54502
+- id: case17
+  basename: case17.json
+  input: work/bench/iccad2018a/case17.json
+  shuffle_seed: work/bench/iccad2018a/case17.seed
+  n_pairs: 243969
+- id: case18
+  basename: case18.json
+  input: work/bench/iccad2018a/case18.json
+  shuffle_seed: work/bench/iccad2018a/case18.seed
+  n_pairs: 189730
+- id: case19
+  basename: case19.json
+  input: work/bench/iccad2018a/case19.json
+  shuffle_seed: work/bench/iccad2018a/case19.seed
+  n_pairs: 54209
+- id: case20
+  basename: case20.json
+  input: work/bench/iccad2018a/case20.json
+  shuffle_seed: work/bench/iccad2018a/case20.seed
+  n_pairs: 50563
+- id: case21
+  basename: case21.json
+  input: work/bench/iccad2018a/case21.json
+  shuffle_seed: work/bench/iccad2018a/case21.seed
+  n_pairs: 62853
+- id: case22
+  basename: case22.json
+  input: work/bench/iccad2018a/case22.json
+  shuffle_seed: work/bench/iccad2018a/case22.seed
+  n_pairs: 64628
+- id: case23
+  basename: case23.json
+  input: work/bench/iccad2018a/case23.json
+  shuffle_seed: work/bench/iccad2018a/case23.seed
+  n_pairs: 55608
+dev_cases:
+- case00
+- case01
+- case02
+- case03
+- case04
+- case05
+- case06
+- case07
+- case08
+held_cases:
+- case09
+- case10
+- case11
+- case12
+- case13
+- case14
+- case15
+- case16
+- case17
+- case18
+- case19
+- case20
+- case21
+- case22
+- case23
+scoring:
+  comparison: lexicographic
+  comparison_metrics:
+  - objective
+  - solver_runtime_s
+  adapter: adapters.iccad2018a
+  evaluator:
+    binary: benchmark/adapters/iccad2018a.py
+  evaluator_redistributable: true
+contest_protocol:
+  groups:
+    public:
+    - case00
+    - case01
+    - case02
+    - case03
+    - case04
+    - case05
+    - case06
+    - case07
+    - case08
+    hidden:
+    - case09
+    - case10
+    - case11
+    - case12
+    - case13
+    - case14
+    - case15
+    - case16
+    - case17
+    - case18
+    - case19
+    - case20
+    - case21
+    - case22
+    - case23
+  official_final_groups:
+  - hidden
+  official_final_count: 15
+  scoring_status: rule_verified
+  rule: Run the generated Python 3 script in isolated stdlib-only mode on shuffled [names_1, names_2] within 900
+    s, verify exact JSON mapping equality with map_in.json, and rank by exact script byte size (per 2018-07-04 /
+    FAQ A16, A18, A26) across the 15 hidden final cases. Smaller is better. Break ties by lower main-program elapsed
+    time.
+evaluation_cases:
+- case09
+- case10
+- case11
+- case12
+- case13
+- case14
+- case15
+- case16
+- case17
+- case18
+- case19
+- case20
+- case21
+- case22
+- case23
+scoring_method: iccad18a_rank_points

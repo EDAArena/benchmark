@@ -1,0 +1,82 @@
+{
+  "method": "points",
+  "unit": "证书验证通过率",
+  "rule": "通过证书验证的用例数之差除以 12 后乘 100。",
+  "denominator": 12,
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "mul9",
+      "weight": 0.08333333333333333,
+      "visible": false,
+      "solution": "rIC3"
+    },
+    {
+      "name": "arbitrated_fifo_n5",
+      "weight": 0.08333333333333333,
+      "visible": false,
+      "solution": "rIC3"
+    },
+    {
+      "name": "ridecore_unsafe",
+      "weight": 0.08333333333333333,
+      "visible": false,
+      "solution": "supercar · 原赛"
+    },
+    {
+      "name": "rocket_2045",
+      "weight": 0.08333333333333333,
+      "visible": false,
+      "solution": "mc-zhulf · 原赛"
+    },
+    {
+      "name": "ila_ridecore_lbu",
+      "weight": 0.08333333333333333,
+      "visible": false,
+      "solution": "mc-zhulf · 原赛"
+    },
+    {
+      "name": "xepic_a03",
+      "weight": 0.08333333333333333,
+      "visible": false,
+      "solution": "rIC3"
+    },
+    {
+      "name": "cal182",
+      "weight": 0.08333333333333333,
+      "visible": false,
+      "solution": "rIC3"
+    },
+    {
+      "name": "gen53",
+      "weight": 0.08333333333333333,
+      "visible": false,
+      "solution": "rIC3"
+    },
+    {
+      "name": "dspfilters_fastfir_p06",
+      "weight": 0.08333333333333333,
+      "visible": false,
+      "solution": "rIC3"
+    },
+    {
+      "name": "minepump_spec3_p45",
+      "weight": 0.08333333333333333,
+      "visible": false,
+      "solution": "ncip-minicraig · 原赛"
+    },
+    {
+      "name": "token_ring_03",
+      "weight": 0.08333333333333333,
+      "visible": false,
+      "solution": "rIC3"
+    },
+    {
+      "name": "byte_add_1",
+      "weight": 0.08333333333333333,
+      "visible": false,
+      "solution": "rIC3"
+    }
+  ],
+  "reference": 12.0
+}

@@ -1,0 +1,213 @@
+task_id: ispd2026_bns
+name: 布局后缓冲与尺寸优化
+name_en: Post-Placement Buffering and Sizing
+domain: buffering_sizing
+task_family: buffering_sizing
+source:
+  org: ISPD
+  year: 2026
+  contest_task: Post-Placement Buffering and Sizing Contest
+language:
+- c
+- cpp
+- python
+- tcl
+objective:
+  name: S_PPA
+  direction: maximize
+  unit: normalized_improvement
+  contest_score_formula: S_PPA - P_ERC - R - P_dis - P_overflow
+limits:
+  time_s: 18000
+  memory_bytes: 64000000000
+  memory_gb: 64
+  threads: 16
+  judge_time_s: 18000
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{input_platform}'
+  - '{output_dir}'
+  - '{input_top}'
+  literal_inputs:
+  - input_top
+  entry_output: contest.def
+  optional_outputs:
+  - contest.v
+cases:
+- id: aes_cipher_top
+  design_name: aes_cipher_top
+  folder: TCP_250_UTIL_0.40
+  input: work/bench/ispd2026_solver_inputs_v2/aes_cipher_top/TCP_250_UTIL_0.40
+  input_platform: work/bench/ispd2026/Platform/ASAP7
+  mount_platform_at: /devplatform
+  input_top: aes_cipher_top
+  entry_verilog: contest.v
+- id: aes_cipher_top_v2
+  design_name: aes_cipher_top
+  folder: TCP_200_UTIL_0.40
+  input: work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_200_UTIL_0.40
+  input_platform: work/bench/ispd2026/Platform/ASAP7
+  mount_platform_at: /devplatform
+  input_top: aes_cipher_top
+  entry_verilog: contest.v
+- id: ariane
+  design_name: ariane
+  folder: TCP_900_UTIL_0.30
+  input: work/bench/ispd2026_solver_inputs_v2/ariane/TCP_900_UTIL_0.30
+  input_platform: work/bench/ispd2026/Platform/ASAP7
+  mount_platform_at: /devplatform
+  input_top: ariane
+  entry_verilog: contest.v
+- id: ariane_v2
+  design_name: ariane
+  folder: TCP_950_UTIL_0.45
+  input: work/bench/ispd2026/Benchmarks/ariane/TCP_950_UTIL_0.45
+  input_platform: work/bench/ispd2026/Platform/ASAP7
+  mount_platform_at: /devplatform
+  input_top: ariane
+  entry_verilog: contest.v
+- id: bsg_chip
+  design_name: bsg_chip
+  folder: TCP_1200_UTIL_0.30
+  input: work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1200_UTIL_0.30
+  bsg_clock_source: work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1200_UTIL_0.30
+  input_platform: work/bench/ispd2026/Platform/ASAP7
+  mount_platform_at: /devplatform
+  input_top: bsg_chip
+  entry_verilog: contest.v
+- id: bsg_chip_v2
+  design_name: bsg_chip
+  folder: TCP_1300_UTIL_0.50
+  input: work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1300_UTIL_0.50
+  input_platform: work/bench/ispd2026/Platform/ASAP7
+  mount_platform_at: /devplatform
+  input_top: bsg_chip
+  entry_verilog: contest.v
+- id: jpeg_encoder
+  design_name: jpeg_encoder
+  folder: TCP_350_UTIL_0.70
+  input: work/bench/ispd2026_solver_inputs_v2/jpeg_encoder/TCP_350_UTIL_0.70
+  input_platform: work/bench/ispd2026/Platform/ASAP7
+  mount_platform_at: /devplatform
+  input_top: jpeg_encoder
+  entry_verilog: contest.v
+- id: jpeg_encoder_v2
+  design_name: jpeg_encoder
+  folder: TCP_450_UTIL_0.65
+  input: work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_450_UTIL_0.65
+  input_platform: work/bench/ispd2026/Platform/ASAP7
+  mount_platform_at: /devplatform
+  input_top: jpeg_encoder
+  entry_verilog: contest.v
+- id: ariane_h1
+  design_name: ariane
+  folder: TCP_800_UTIL_0.60
+  input: work/bench/ispd2026/Benchmarks/ariane/TCP_800_UTIL_0.60
+  input_platform: work/bench/ispd2026/Platform/ASAP7
+  mount_platform_at: /devplatform
+  input_top: ariane
+  entry_verilog: contest.v
+- id: ariane_h2
+  design_name: ariane
+  folder: TCP_850_UTIL_0.50
+  input: work/bench/ispd2026/Benchmarks/ariane/TCP_850_UTIL_0.50
+  input_platform: work/bench/ispd2026/Platform/ASAP7
+  mount_platform_at: /devplatform
+  input_top: ariane
+  entry_verilog: contest.v
+- id: bsg_chip_h1
+  design_name: bsg_chip
+  folder: TCP_1150_UTIL_0.50
+  input: work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1150_UTIL_0.50
+  bsg_clock_source: work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1150_UTIL_0.50
+  input_platform: work/bench/ispd2026/Platform/ASAP7
+  mount_platform_at: /devplatform
+  input_top: bsg_chip
+  entry_verilog: contest.v
+- id: bsg_chip_h2
+  design_name: bsg_chip
+  folder: TCP_1250_UTIL_0.50
+  input: work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1250_UTIL_0.50
+  bsg_clock_source: work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1250_UTIL_0.50
+  input_platform: work/bench/ispd2026/Platform/ASAP7
+  mount_platform_at: /devplatform
+  input_top: bsg_chip
+  entry_verilog: contest.v
+dev_cases:
+- aes_cipher_top
+- aes_cipher_top_v2
+- ariane
+- ariane_v2
+- bsg_chip
+- bsg_chip_v2
+- jpeg_encoder
+- jpeg_encoder_v2
+held_cases:
+- ariane_h1
+- ariane_h2
+- bsg_chip_h1
+- bsg_chip_h2
+scoring:
+  adapter: adapters.ispd2026_bns
+  requires_submission: true
+  evaluator:
+    binary: /opt/openroad/openroad
+    invocation:
+    - -exit
+    - work/bench/ispd2026/tools/evaluation.tcl
+  evaluator_redistributable: true
+functional_consistency: exact signal topology, cell types and I/O directions
+contest_protocol:
+  groups:
+    public:
+    - aes_cipher_top
+    - aes_cipher_top_v2
+    - ariane
+    - ariane_v2
+    - bsg_chip
+    - bsg_chip_v2
+    - jpeg_encoder
+    - jpeg_encoder_v2
+    hidden:
+    - ariane_h1
+    - ariane_h2
+    - bsg_chip_h1
+    - bsg_chip_h2
+  official_final_groups:
+  - public
+  - hidden
+  scoring_status: full_scope_verified_design_weights
+  rule: Weight all 12 designs by published multipliers. Use TNS 80, dynamic power 40 and leakage power 40 in the
+    measured PPA component. Reproduce the original weighted totals from original per-design points.
+  official_final_count: 12
+  case_weights:
+    aes_cipher_top: 1
+    aes_cipher_top_v2: 1
+    ariane: 1.2
+    ariane_v2: 1.2
+    bsg_chip: 1.5
+    bsg_chip_v2: 1.5
+    jpeg_encoder: 1
+    jpeg_encoder_v2: 1
+    ariane_h1: 1.2
+    ariane_h2: 1.2
+    bsg_chip_h1: 1.5
+    bsg_chip_h2: 1.5
+  benchmark_rule: Measure the weighted PPA component under the same OpenROAD build in every role, the one that scores,
+    on all 12 designs. Keep the ERC diagnostics outside the objective.
+evaluation_cases:
+- aes_cipher_top
+- aes_cipher_top_v2
+- ariane
+- ariane_v2
+- bsg_chip
+- bsg_chip_v2
+- jpeg_encoder
+- jpeg_encoder_v2
+- ariane_h1
+- ariane_h2
+- bsg_chip_h1
+- bsg_chip_h2
+scoring_method: ispd26_bns_weighted_native

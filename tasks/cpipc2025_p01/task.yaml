@@ -1,0 +1,113 @@
+task_id: cpipc2025_p01
+name: 支持重新组网的多 FPGA 系统布线
+name_en: Multi-FPGA system-level routing with re-networking
+domain: routing
+task_family: system_level_routing
+source:
+  org: CPIPC
+  year: 2025
+  contest_task: 赛题一
+language:
+- c
+- cpp
+- python
+objective:
+  name: max_delay
+  direction: minimize
+  unit: null
+  contest_score_formula: objective * (1 + 0.2 * solver_runtime_s / 3600)
+  comparable: relative_only
+  comparable_note: the checker's max delay is reproducible but nothing anchors it; compare submissions to each other,
+    never report the number as an absolute score
+limits:
+  time_s: 3600
+  memory_bytes: 32000000000
+  memory_gb: 32
+  threads: 1
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output_dir}'
+  entry_output: design.route.out
+  optional_outputs:
+  - design.newtopo
+cases:
+- id: case05
+  input: work/bench/cpipc2025/case05
+- id: case01
+  input: work/bench/cpipc2025/public/case01
+- id: case02
+  input: work/bench/cpipc2025/public/case02
+- id: case03
+  input: work/bench/cpipc2025/public/case03
+- id: case04
+  input: work/bench/cpipc2025/public/case04
+- id: case06
+  input: work/bench/cpipc2025/case06
+- id: case07
+  input: work/bench/cpipc2025/case07
+- id: case08
+  input: work/bench/cpipc2025/case08
+- id: case09
+  input: work/bench/cpipc2025/case09
+- id: case10
+  input: work/bench/cpipc2025/case10
+dev_cases:
+- case01
+- case02
+- case03
+- case04
+held_cases:
+- case05
+- case06
+- case07
+- case08
+- case09
+- case10
+scoring:
+  adapter: adapters.cpipc2025_p01
+  evaluator:
+    binary: work/bench/cpipc2025/public/checker
+    invocation:
+    - '{case_dir}'
+  evaluator_redistributable: true
+contest_protocol:
+  groups:
+    public:
+    - case01
+    - case02
+    - case03
+    - case04
+    hidden:
+    - case05
+    - case06
+    - case07
+    - case08
+    - case09
+    - case10
+  official_final_groups:
+  - public
+  - hidden
+  group_case_weights:
+    public: 0.6
+    hidden: 1.0
+  scoring_status: rule_verified
+  rule: Rank the maximum delay with the official solver-time factor within each case, then sum weighted rank points.
+evaluation_cases:
+- case01
+- case02
+- case03
+- case04
+- case05
+- case06
+- case07
+- case08
+- case09
+- case10
+scoring_method: cpipc_timed_weighted_ranks
+development_payload_files:
+- design.info
+- design.topo
+- design.net
+- design.fpga.out

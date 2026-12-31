@@ -1,0 +1,94 @@
+{
+  "method": "totalCost",
+  "unit": "双层布局计时总成本",
+  "rule": "先合计线长和跨层端子成本，再比较总量。七例按各自的历史用时中位数修正成本。case1 缺少历史用时，所有方案在该例直接比较布局成本。缺少任一有效结果，整题相对得分记 −100。",
+  "requireAll": true,
+  "cases": [
+    {
+      "name": "case1",
+      "weight": 0.125,
+      "visible": true,
+      "solution": "cadb0013"
+    },
+    {
+      "name": "case2",
+      "weight": 0.125,
+      "visible": true,
+      "solution": "Zhao 等 · GPU"
+    },
+    {
+      "name": "case3",
+      "weight": 0.125,
+      "visible": true,
+      "solution": "Zhao 等 · GPU"
+    },
+    {
+      "name": "case4",
+      "weight": 0.125,
+      "visible": true,
+      "solution": "Zhao 等 · GPU"
+    },
+    {
+      "name": "case2_hidden_v1",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Zhao 等 · GPU"
+    },
+    {
+      "name": "case2_hidden_v2",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Zhao 等 · GPU"
+    },
+    {
+      "name": "case3_hidden",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Zhao 等 · GPU"
+    },
+    {
+      "name": "case4_hidden",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Zhao 等 · GPU"
+    }
+  ],
+  "tieBreak": [
+    "valid",
+    "costRatio"
+  ],
+  "resources": {
+    "case1": null,
+    "case2": {
+      "medianSeconds": 52.5
+    },
+    "case3": {
+      "medianSeconds": 236
+    },
+    "case4": {
+      "medianSeconds": 3070
+    },
+    "case2_hidden_v1": {
+      "medianSeconds": 43
+    },
+    "case2_hidden_v2": {
+      "medianSeconds": 42
+    },
+    "case3_hidden": {
+      "medianSeconds": 171.5
+    },
+    "case4_hidden": {
+      "medianSeconds": 1567
+    }
+  },
+  "reference": [
+    113,
+    15489531.077200864,
+    95536833.17379212,
+    971347785.3016838,
+    16471285.01617881,
+    16746142.91952793,
+    106012520.583865,
+    608350717.5795428
+  ]
+}

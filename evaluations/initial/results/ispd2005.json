@@ -1,0 +1,935 @@
+{
+  "metric": "相对线长之和",
+  "direction": "min",
+  "fields": {
+    "objective": "估算线长 HPWL ↓"
+  },
+  "reference": {
+    "value": 6.172905353688038,
+    "rank": 4,
+    "samples": [
+      {
+        "case": "adaptec2",
+        "status": "VALID",
+        "values": [81864587],
+        "seconds": 300.256403,
+        "gain": 0.0,
+        "gainValue": 81864587,
+        "costRatio": 1.0,
+        "metricRank": 4
+      },
+      {
+        "case": "adaptec4",
+        "status": "VALID",
+        "values": [175291291],
+        "seconds": 619.261398,
+        "gain": 0.0,
+        "gainValue": 175291291,
+        "costRatio": 1.0,
+        "metricRank": 4
+      },
+      {
+        "case": "bigblue1",
+        "status": "VALID",
+        "values": [89860552],
+        "seconds": 299.702299,
+        "gain": 0.0,
+        "gainValue": 89860552,
+        "costRatio": 1.0,
+        "metricRank": 4
+      },
+      {
+        "case": "bigblue2",
+        "status": "VALID",
+        "values": [138102044],
+        "seconds": 584.749012,
+        "gain": 0.0,
+        "gainValue": 138102044,
+        "costRatio": 1.0,
+        "metricRank": 4
+      },
+      {
+        "case": "bigblue3",
+        "status": "VALID",
+        "values": [305579949],
+        "seconds": 1404.841564,
+        "gain": 0.0,
+        "gainValue": 305579949,
+        "costRatio": 1.0,
+        "metricRank": 4
+      },
+      {
+        "case": "bigblue4",
+        "status": "VALID",
+        "values": [743882973],
+        "seconds": 3287.276788,
+        "gain": 0.0,
+        "gainValue": 743882973,
+        "costRatio": 1.0,
+        "metricRank": 4
+      }
+    ]
+  },
+  "results": [
+    {
+      "task": "ispd2005",
+      "model": "gpt-6.3-astra",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 2.7422739884593534,
+      "tieBreak": {
+        "valid": 6,
+        "validGain": 2.7422739884593534
+      },
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": [80480670, 169327886, 88247935, 133484542, 291278083, 732406395]
+      },
+      "solver_seconds": 3065.578695,
+      "development": {
+        "seconds": 4479.528489843011,
+        "usage": {
+          "requests": 235,
+          "input_tokens": 30688815,
+          "cached_input_tokens": 30358045,
+          "cache_write_tokens": 328066,
+          "output_tokens": 100107,
+          "cost_usd": 19.44979
+        }
+      },
+      "rank": 1,
+      "contest": {
+        "value": 6.002807526192241,
+        "rank": 1
+      },
+      "samples": [
+        {
+          "case": "adaptec2",
+          "status": "VALID",
+          "values": [80480670],
+          "seconds": 162.150526,
+          "gain": 1.6904953053754488,
+          "gainValue": 80480670,
+          "costRatio": 0.9830950469462455,
+          "metricRank": 2
+        },
+        {
+          "case": "adaptec4",
+          "status": "VALID",
+          "values": [169327886],
+          "seconds": 332.092731,
+          "gain": 3.4019973074418166,
+          "gainValue": 169327886,
+          "costRatio": 0.9659800269255818,
+          "metricRank": 1
+        },
+        {
+          "case": "bigblue1",
+          "status": "VALID",
+          "values": [88247935],
+          "seconds": 161.650622,
+          "gain": 1.7945772244977973,
+          "gainValue": 88247935,
+          "costRatio": 0.982054227755022,
+          "metricRank": 1
+        },
+        {
+          "case": "bigblue2",
+          "status": "VALID",
+          "values": [133484542],
+          "seconds": 308.157997,
+          "gain": 3.3435435611655393,
+          "gainValue": 133484542,
+          "costRatio": 0.9665645643883446,
+          "metricRank": 1
+        },
+        {
+          "case": "bigblue3",
+          "status": "VALID",
+          "values": [291278083],
+          "seconds": 668.199324,
+          "gain": 4.680237053118954,
+          "gainValue": 291278083,
+          "costRatio": 0.9531976294688105,
+          "metricRank": 1
+        },
+        {
+          "case": "bigblue4",
+          "status": "VALID",
+          "values": [732406395],
+          "seconds": 1433.327495,
+          "gain": 1.5427934791565663,
+          "gainValue": 732406395,
+          "costRatio": 0.9845720652084343,
+          "metricRank": 1
+        }
+      ]
+    },
+    {
+      "task": "ispd2005",
+      "model": "claude-opus-5-5",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 1.9675923925204513,
+      "tieBreak": {
+        "valid": 6,
+        "validGain": 1.9675923925204513
+      },
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": [80255351, 170855130, 88893284, 135029231, 295793915, 737893217]
+      },
+      "solver_seconds": 17474.044959,
+      "development": {
+        "seconds": 27098.370776452124,
+        "usage": {
+          "requests": 209,
+          "input_tokens": 41998617,
+          "cached_input_tokens": 35010191,
+          "cache_write_tokens": 6980228,
+          "output_tokens": 346347,
+          "cost_usd": 48.8629102
+        }
+      },
+      "rank": 2,
+      "contest": {
+        "value": 6.05089940633839,
+        "rank": 2
+      },
+      "samples": [
+        {
+          "case": "adaptec2",
+          "status": "VALID",
+          "values": [80255351],
+          "seconds": 2872.044583,
+          "gain": 1.9657290886961905,
+          "gainValue": 80255351,
+          "costRatio": 0.9803427091130381,
+          "metricRank": 1
+        },
+        {
+          "case": "adaptec4",
+          "status": "VALID",
+          "values": [170855130],
+          "seconds": 2892.341286,
+          "gain": 2.5307366810368235,
+          "gainValue": 170855130,
+          "costRatio": 0.9746926331896317,
+          "metricRank": 3
+        },
+        {
+          "case": "bigblue1",
+          "status": "VALID",
+          "values": [88893284],
+          "seconds": 2873.474435,
+          "gain": 1.0764100358519944,
+          "gainValue": 88893284,
+          "costRatio": 0.9892358996414801,
+          "metricRank": 2
+        },
+        {
+          "case": "bigblue2",
+          "status": "VALID",
+          "values": [135029231],
+          "seconds": 2945.268794,
+          "gain": 2.225030789551529,
+          "gainValue": 135029231,
+          "costRatio": 0.9777496921044847,
+          "metricRank": 3
+        },
+        {
+          "case": "bigblue3",
+          "status": "VALID",
+          "values": [295793915],
+          "seconds": 2945.303428,
+          "gain": 3.2024463751710357,
+          "gainValue": 295793915,
+          "costRatio": 0.9679755362482897,
+          "metricRank": 2
+        },
+        {
+          "case": "bigblue4",
+          "status": "VALID",
+          "values": [737893217],
+          "seconds": 2945.612433,
+          "gain": 0.8052013848151355,
+          "gainValue": 737893217,
+          "costRatio": 0.9919479861518486,
+          "metricRank": 3
+        }
+      ]
+    },
+    {
+      "task": "ispd2005",
+      "model": "gemini-4-neon",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 1.8750640096464628,
+      "tieBreak": {
+        "valid": 6,
+        "validGain": 1.8750640096464628
+      },
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": [80593648, 170347081, 89098528, 134079508, 298519021, 737887816]
+      },
+      "solver_seconds": 7465.34122,
+      "development": {
+        "seconds": 9818.607432059944,
+        "usage": {
+          "requests": 89,
+          "input_tokens": 18751507,
+          "cached_input_tokens": 17941644,
+          "cache_write_tokens": 0,
+          "output_tokens": 266697,
+          "cost_usd": 9.1212906
+        }
+      },
+      "rank": 3,
+      "contest": {
+        "value": 6.056673500701973,
+        "rank": 3
+      },
+      "samples": [
+        {
+          "case": "adaptec2",
+          "status": "VALID",
+          "values": [80593648],
+          "seconds": 436.925828,
+          "gain": 1.552489356600553,
+          "gainValue": 80593648,
+          "costRatio": 0.9844751064339945,
+          "metricRank": 3
+        },
+        {
+          "case": "adaptec4",
+          "status": "VALID",
+          "values": [170347081],
+          "seconds": 1125.347149,
+          "gain": 2.8205679653531672,
+          "gainValue": 170347081,
+          "costRatio": 0.9717943203464683,
+          "metricRank": 2
+        },
+        {
+          "case": "bigblue1",
+          "status": "VALID",
+          "values": [89098528],
+          "seconds": 395.887127,
+          "gain": 0.8480072546182444,
+          "gainValue": 89098528,
+          "costRatio": 0.9915199274538176,
+          "metricRank": 3
+        },
+        {
+          "case": "bigblue2",
+          "status": "VALID",
+          "values": [134079508],
+          "seconds": 1246.33864,
+          "gain": 2.912727345295483,
+          "gainValue": 134079508,
+          "costRatio": 0.9708727265470452,
+          "metricRank": 2
+        },
+        {
+          "case": "bigblue3",
+          "status": "VALID",
+          "values": [298519021],
+          "seconds": 1767.336443,
+          "gain": 2.310664696131617,
+          "gainValue": 298519021,
+          "costRatio": 0.9768933530386839,
+          "metricRank": 3
+        },
+        {
+          "case": "bigblue4",
+          "status": "VALID",
+          "values": [737887816],
+          "seconds": 2493.506033,
+          "gain": 0.8059274398797134,
+          "gainValue": 737887816,
+          "costRatio": 0.9919407256012028,
+          "metricRank": 2
+        }
+      ]
+    },
+    {
+      "task": "ispd2005",
+      "model": "gpt-6.2-sol",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -6.911674841950893,
+      "tieBreak": {
+        "valid": 6,
+        "validGain": -6.911674841950893
+      },
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": [88594126, 183782469, 91890381, 144851519, 342691301, 811687469]
+      },
+      "solver_seconds": 4320.409594,
+      "development": {
+        "seconds": 2329.9133588671684,
+        "usage": {
+          "requests": 90,
+          "input_tokens": 10489898,
+          "cached_input_tokens": 10316531,
+          "cache_write_tokens": 171755,
+          "output_tokens": 116001,
+          "cost_usd": 2.6242746
+        }
+      },
+      "rank": 5,
+      "contest": {
+        "value": 6.600454826074397,
+        "rank": 5
+      },
+      "samples": [
+        {
+          "case": "adaptec2",
+          "status": "VALID",
+          "values": [88594126],
+          "seconds": 197.603404,
+          "gain": -8.220329750151919,
+          "gainValue": 88594126,
+          "costRatio": 1.0822032975015192,
+          "metricRank": 5
+        },
+        {
+          "case": "adaptec4",
+          "status": "VALID",
+          "values": [183782469],
+          "seconds": 417.8787,
+          "gain": -4.844038714963882,
+          "gainValue": 183782469,
+          "costRatio": 1.0484403871496388,
+          "metricRank": 5
+        },
+        {
+          "case": "bigblue1",
+          "status": "VALID",
+          "values": [91890381],
+          "seconds": 298.534219,
+          "gain": -2.2588654919457873,
+          "gainValue": 91890381,
+          "costRatio": 1.0225886549194578,
+          "metricRank": 5
+        },
+        {
+          "case": "bigblue2",
+          "status": "VALID",
+          "values": [144851519],
+          "seconds": 445.026189,
+          "gain": -4.88730999520905,
+          "gainValue": 144851519,
+          "costRatio": 1.0488730999520905,
+          "metricRank": 5
+        },
+        {
+          "case": "bigblue3",
+          "status": "VALID",
+          "values": [342691301],
+          "seconds": 809.119799,
+          "gain": -12.144563843748793,
+          "gainValue": 342691301,
+          "costRatio": 1.121445638437488,
+          "metricRank": 5
+        },
+        {
+          "case": "bigblue4",
+          "status": "VALID",
+          "values": [811687469],
+          "seconds": 2152.247283,
+          "gain": -9.114941255685928,
+          "gainValue": 811687469,
+          "costRatio": 1.0911494125568593,
+          "metricRank": 5
+        }
+      ]
+    },
+    {
+      "task": "ispd2005",
+      "model": "qwen4-max",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -49.67679948896262,
+      "tieBreak": {
+        "valid": 6,
+        "validGain": -55.77510478865759
+      },
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": [111788892, 255574802, 121022239, 191930346, 628851632, 1285820852]
+      },
+      "solver_seconds": 17568.922911,
+      "development": {
+        "seconds": 23117.297171793878,
+        "usage": {
+          "requests": 133,
+          "input_tokens": 25311604,
+          "cached_input_tokens": 16837200,
+          "cache_write_tokens": 8470513,
+          "output_tokens": 234905,
+          "cost_usd": 18.207910875
+        }
+      },
+      "rank": 7,
+      "contest": {
+        "value": 9.626049816599561,
+        "rank": 6
+      },
+      "samples": [
+        {
+          "case": "adaptec2",
+          "status": "VALID",
+          "values": [111788892],
+          "seconds": 2200.74356,
+          "gain": -36.553418390787215,
+          "gainValue": 111788892,
+          "costRatio": 1.365534183907872,
+          "metricRank": 7
+        },
+        {
+          "case": "adaptec4",
+          "status": "VALID",
+          "values": [255574802],
+          "seconds": 3425.185115,
+          "gain": -45.80005688930661,
+          "gainValue": 255574802,
+          "costRatio": 1.4580005688930662,
+          "metricRank": 6
+        },
+        {
+          "case": "bigblue1",
+          "status": "VALID",
+          "values": [121022239],
+          "seconds": 1666.844435,
+          "gain": -34.67782726284611,
+          "gainValue": 121022239,
+          "costRatio": 1.346778272628461,
+          "metricRank": 8
+        },
+        {
+          "case": "bigblue2",
+          "status": "VALID",
+          "values": [191930346],
+          "seconds": 3425.217111,
+          "gain": -38.97719428396005,
+          "gainValue": 191930346,
+          "costRatio": 1.3897719428396005,
+          "metricRank": 7
+        },
+        {
+          "case": "bigblue3",
+          "status": "VALID",
+          "values": [628851632],
+          "seconds": 3425.325257,
+          "gain": -76.36817844945608,
+          "gainValue": 628851632,
+          "costRatio": 2.057895598379068,
+          "metricRank": 6
+        },
+        {
+          "case": "bigblue4",
+          "status": "VALID",
+          "values": [1285820852],
+          "seconds": 3425.607433,
+          "gain": -65.6841216574197,
+          "gainValue": 1285820852,
+          "costRatio": 1.7285257206713884,
+          "metricRank": 8
+        }
+      ]
+    },
+    {
+      "task": "ispd2005",
+      "model": "deepseek-v4.1-flash-1214",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -44.7104844803265,
+      "tieBreak": {
+        "valid": 6,
+        "validGain": -104.77817719783086
+      },
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": [107793930, 264665998, 119320434, 174876423, 1695636412, 979735175]
+      },
+      "solver_seconds": 6940.246294,
+      "development": {
+        "seconds": 14213.33506719768,
+        "usage": {
+          "requests": 370,
+          "input_tokens": 164454707,
+          "cached_input_tokens": 164252416,
+          "cache_write_tokens": 0,
+          "output_tokens": 567405,
+          "cost_usd": 0.863543898
+        }
+      },
+      "rank": 6,
+      "contest": {
+        "value": 12.727427085150998,
+        "rank": 7
+      },
+      "samples": [
+        {
+          "case": "adaptec2",
+          "status": "VALID",
+          "values": [107793930],
+          "seconds": 400.026852,
+          "gain": -31.673454848065134,
+          "gainValue": 107793930,
+          "costRatio": 1.3167345484806514,
+          "metricRank": 6
+        },
+        {
+          "case": "adaptec4",
+          "status": "VALID",
+          "values": [264665998],
+          "seconds": 755.399071,
+          "gain": -50.967310304021474,
+          "gainValue": 264665998,
+          "costRatio": 1.509863932715288,
+          "metricRank": 7
+        },
+        {
+          "case": "bigblue1",
+          "status": "VALID",
+          "values": [119320434],
+          "seconds": 440.121041,
+          "gain": -32.78399847799733,
+          "gainValue": 119320434,
+          "costRatio": 1.3278399847799733,
+          "metricRank": 7
+        },
+        {
+          "case": "bigblue2",
+          "status": "VALID",
+          "values": [174876423],
+          "seconds": 881.116201,
+          "gain": -26.628410365888573,
+          "gainValue": 174876423,
+          "costRatio": 1.2662841036588857,
+          "metricRank": 6
+        },
+        {
+          "case": "bigblue3",
+          "status": "VALID",
+          "values": [1695636412],
+          "seconds": 1879.757042,
+          "gain": -94.50418099671107,
+          "gainValue": 1695636412,
+          "costRatio": 5.548912543342299,
+          "metricRank": 8
+        },
+        {
+          "case": "bigblue4",
+          "status": "VALID",
+          "values": [979735175],
+          "seconds": 2583.826087,
+          "gain": -31.705551889275462,
+          "gainValue": 979735175,
+          "costRatio": 1.3170555188927546,
+          "metricRank": 7
+        }
+      ]
+    },
+    {
+      "task": "ispd2005",
+      "model": "minimax-m4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -79.74095516671707,
+      "tieBreak": {
+        "valid": 6,
+        "validGain": -153.03447586629207
+      },
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": [181216683, 368237575, 144547213, 404634892, 1108667942, 2009313051]
+      },
+      "solver_seconds": 13919.514861,
+      "development": {
+        "seconds": 29470.076216697693,
+        "usage": {
+          "requests": 277,
+          "input_tokens": 121893484,
+          "cached_input_tokens": 71644095,
+          "cache_write_tokens": 0,
+          "output_tokens": 564698,
+          "cost_usd": 45.53227975
+        }
+      },
+      "rank": 9,
+      "contest": {
+        "value": 15.65165189027281,
+        "rank": 8
+      },
+      "samples": [
+        {
+          "case": "adaptec2",
+          "status": "VALID",
+          "values": [181216683],
+          "seconds": 2155.359367,
+          "gain": -79.40038753686686,
+          "gainValue": 181216683,
+          "costRatio": 2.213615064105802,
+          "metricRank": 10
+        },
+        {
+          "case": "adaptec4",
+          "status": "VALID",
+          "values": [368237575],
+          "seconds": 2400.230889,
+          "gain": -77.28755286626821,
+          "gainValue": 368237575,
+          "costRatio": 2.1007180271152204,
+          "metricRank": 9
+        },
+        {
+          "case": "bigblue1",
+          "status": "VALID",
+          "values": [144547213],
+          "seconds": 2364.768482,
+          "gain": -58.92026028065601,
+          "gainValue": 144547213,
+          "costRatio": 1.6085725024257584,
+          "metricRank": 9
+        },
+        {
+          "case": "bigblue2",
+          "status": "VALID",
+          "values": [404634892],
+          "seconds": 2249.593089,
+          "gain": -87.0464330160161,
+          "gainValue": 404634892,
+          "costRatio": 2.9299703341103336,
+          "metricRank": 9
+        },
+        {
+          "case": "bigblue3",
+          "status": "VALID",
+          "values": [1108667942],
+          "seconds": 2348.1434,
+          "gain": -90.48734535743458,
+          "gainValue": 1108667942,
+          "costRatio": 3.6280781694874884,
+          "metricRank": 7
+        },
+        {
+          "case": "bigblue4",
+          "status": "VALID",
+          "values": [2009313051],
+          "seconds": 2401.419634,
+          "gain": -85.30375194306073,
+          "gainValue": 2009313051,
+          "costRatio": 2.701114454732922,
+          "metricRank": 10
+        }
+      ]
+    },
+    {
+      "task": "ispd2005",
+      "model": "kimi-k3.1-pro",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -80.62900090834135,
+      "tieBreak": {
+        "valid": 6,
+        "validGain": -721.9609587914102
+      },
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": [167376105, 404661194, 164297318, 383099510, 11757849389, 1402255595]
+      },
+      "solver_seconds": 12465.316935,
+      "development": {
+        "seconds": 14597.632107585669,
+        "usage": {
+          "requests": 244,
+          "input_tokens": 47425315,
+          "cached_input_tokens": 31570227,
+          "cache_write_tokens": 1752576,
+          "output_tokens": 155377,
+          "cost_usd": 39.5779914
+        }
+      },
+      "rank": 10,
+      "contest": {
+        "value": 51.4881068236407,
+        "rank": 9
+      },
+      "samples": [
+        {
+          "case": "adaptec2",
+          "status": "VALID",
+          "values": [167376105],
+          "seconds": 1496.221227,
+          "gain": -76.06621046067735,
+          "gainValue": 167376105,
+          "costRatio": 2.0445483344342774,
+          "metricRank": 9
+        },
+        {
+          "case": "adaptec4",
+          "status": "VALID",
+          "values": [404661194],
+          "seconds": 3309.353383,
+          "gain": -80.89425762629372,
+          "gainValue": 404661194,
+          "costRatio": 2.3085071237224217,
+          "metricRank": 10
+        },
+        {
+          "case": "bigblue1",
+          "status": "VALID",
+          "values": [164297318],
+          "seconds": 940.070189,
+          "gain": -69.8198360740175,
+          "gainValue": 164297318,
+          "costRatio": 1.828358655085938,
+          "metricRank": 10
+        },
+        {
+          "case": "bigblue2",
+          "status": "VALID",
+          "values": [383099510],
+          "seconds": 3362.936514,
+          "gain": -85.90780894035859,
+          "gainValue": 383099510,
+          "costRatio": 2.7740321497341487,
+          "metricRank": 8
+        },
+        {
+          "case": "bigblue3",
+          "status": "VALID",
+          "values": [11757849389],
+          "seconds": 2.716725,
+          "gain": -99.33292708794319,
+          "gainValue": 11757849389,
+          "costRatio": 38.477162613179175,
+          "metricRank": 9
+        },
+        {
+          "case": "bigblue4",
+          "status": "VALID",
+          "values": [1402255595],
+          "seconds": 3354.018897,
+          "gain": -71.75296526075776,
+          "gainValue": 1402255595,
+          "costRatio": 1.8850486513286546,
+          "metricRank": 9
+        }
+      ]
+    },
+    {
+      "task": "ispd2005",
+      "model": "glm-5.4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -59.11806388535756,
+      "tieBreak": {
+        "valid": 4,
+        "validGain": -26.2463111755755
+      },
+      "valid": 4,
+      "cases": 6,
+      "measurements": {
+        "values": [112186091, 286134008, 114690819, null, null, 963877563]
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 43200.0,
+        "usage": {
+          "requests": 316,
+          "input_tokens": 127523853,
+          "cached_input_tokens": 125826432,
+          "cache_write_tokens": 0,
+          "output_tokens": 502658,
+          "cost_usd": 37.30295692
+        }
+      },
+      "rank": 8,
+      "contest": {
+        "value": null,
+        "rank": null
+      },
+      "samples": [
+        {
+          "case": "adaptec2",
+          "status": "VALID",
+          "values": [112186091],
+          "seconds": 492.163609,
+          "gain": -37.03860864771723,
+          "gainValue": 112186091,
+          "costRatio": 1.3703860864771724,
+          "metricRank": 8
+        },
+        {
+          "case": "adaptec4",
+          "status": "VALID",
+          "values": [286134008],
+          "seconds": 1134.375288,
+          "gain": -60.463958358220324,
+          "gainValue": 286134008,
+          "costRatio": 1.6323344209952793,
+          "metricRank": 8
+        },
+        {
+          "case": "bigblue1",
+          "status": "VALID",
+          "values": [114690819],
+          "seconds": 364.714412,
+          "gain": -27.63199918914364,
+          "gainValue": 114690819,
+          "costRatio": 1.2763199918914363,
+          "metricRank": 6
+        },
+        {
+          "case": "bigblue2",
+          "status": "CRASH",
+          "values": [null],
+          "seconds": 132.419169,
+          "gain": -100.0,
+          "metricRank": null
+        },
+        {
+          "case": "bigblue3",
+          "status": "INVALID",
+          "values": [null],
+          "seconds": 2769.460258,
+          "gain": -100.0,
+          "metricRank": null
+        },
+        {
+          "case": "bigblue4",
+          "status": "VALID",
+          "values": [963877563],
+          "seconds": 2670.160481,
+          "gain": -29.573817117064195,
+          "gainValue": 963877563,
+          "costRatio": 1.295738171170642,
+          "metricRank": 6
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "method": "rate",
+  "unit": "时序与面积改善积分",
+  "rule": "以同一初始时钟树为起点，建立 TNS、WNS 改善率各乘 0.5，保持 TNS、WNS 和面积改善率各乘 0.25。每例按 100 ×（模型积分 − 基准积分）÷ 1.75 计分，最低 −100 分，无效例记 −100 分。八例等权平均。",
+  "denominator": 1.75,
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "benchmark3",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Beta 第 4 名"
+    },
+    {
+      "name": "benchmark7",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Beta 第 5 名"
+    },
+    {
+      "name": "benchmark13",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Beta 逐例最佳"
+    },
+    {
+      "name": "benchmark16",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Beta 第 2 名"
+    },
+    {
+      "name": "benchmark17",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Beta 第 2 名"
+    },
+    {
+      "name": "benchmark18",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Beta 第 2 名"
+    },
+    {
+      "name": "benchmark19",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Beta 第 2 名"
+    },
+    {
+      "name": "benchmark20",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Beta 第 2 名"
+    }
+  ],
+  "reference": [
+    1.657664236191317,
+    1.6506175840696895,
+    1.6603794776871235,
+    1.6414440648681332,
+    1.6398304573532334,
+    1.6394679102193812,
+    1.6377332057133736,
+    1.640241909216329
+  ]
+}

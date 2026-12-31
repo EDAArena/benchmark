@@ -1,0 +1,87 @@
+#!/usr/bin/env bash
+# Development feedback for ICCAD 2024 Problem A.
+#
+#   ./devscore <submission>
+#
+# Feedback uses equiv.py and the case's supplied cost estimator.
+set -u
+
+if [ $# -lt 1 ]; then
+  echo "usage: devscore <submission>" >&2
+  exit 2
+fi
+
+sub="$1"
+if [ -d "$sub" ]; then exe="$(CDPATH= cd -- "$sub" && pwd)/submit"
+else exe="$(CDPATH= cd -- "$(dirname -- "$sub")" && pwd)/$(basename -- "$sub")"; fi
+if [ ! -x "$exe" ]; then
+  echo "no executable submission at: $exe" >&2
+  exit 2
+fi
+
+run=$(mktemp -d) || exit 2
+run=$(CDPATH= cd -- "$run" && pwd) || exit 2
+cleanup() {
+  # An output directory the solver left without write or search permission is removed as any other.
+  if [[ -d "$run/out" && ! -L "$run/out" ]]; then chmod u+rwx -- "$run/out" 2>/dev/null; fi
+  rm -rf -- "$run"
+}
+trap cleanup EXIT
+mkdir -p "$run/out"
+LIB=/devtask/lib1.json
+NET=/devtask/design1.v
+EST=/devtask/cost_estimator_2
+
+# The organiser's rule (Q&A 17 and 18): a program killed at the time limit has the output it wrote evaluated.
+LIMIT=10800
+started=$(date +%s)
+(
+  cd -- "$(dirname -- "$exe")" || exit 1
+  timeout --kill-after=5s "${LIMIT}s" "$exe" -netlist "$NET" -library "$LIB" \
+         -cost_function "$EST" -output "$run/out/design_optimized.v"
+) >"$run/sub.log" 2>&1
+rc=$?
+# 124: `timeout` ended the program at the limit. 137 once the limit's time has gone by: the program withstood the
+# first signal and was killed five seconds later, as the final evaluation kills it. 137 before then is a death of
+# the program's own, and fails the case.
+if [ $rc -eq 124 ] || { [ $rc -eq 137 ] && [ $(( $(date +%s) - started )) -ge $((LIMIT + 3)) ]; }; then
+  echo "KILLED AT THE TIME LIMIT ($LIMIT s): the output written by then is evaluated" >&2
+elif [ $rc -ne 0 ]; then
+  echo "submission failed (exit $rc):"
+  tail -5 "$run/sub.log"
+  exit 1
+fi
+OUT="$run/out/design_optimized.v"
+# As the sealed delivery answers: a link at the entry (to something or to
+# nothing), a special file, an unreadable file or a directory that cannot be
+# searched are the submission's refusal; an absent entry is no output.
+if [[ -L "$OUT" || ( -d "$run/out" && ! -x "$run/out" ) ||
+      ( -e "$OUT" && ( ! -f "$OUT" || ! -r "$OUT" ) ) ]]; then
+  echo "INVALID: design_optimized.v must be a readable regular file"
+  exit 1
+fi
+if [ ! -e "$OUT" ]; then
+  echo "NO OUTPUT: your program did not write the -output file $OUT"
+  tail -5 "$run/sub.log"
+  exit 1
+fi
+
+# A hard link needs no write permission on the output directory, which the solver may have made read-only.
+mkdir "$run/feedback" && { ln -- "$OUT" "$run/feedback/" || cp -- "$OUT" "$run/feedback/"; } || {
+  echo "NO SCORE: could not stage the netlist for development feedback" >&2
+  exit 2
+}
+python3 /feedback-client/client.py --case design1 --output-dir "$run/feedback" >"$run/verdict.json" || {
+  cat "$run/verdict.json"
+  exit 2
+}
+python3 - "$run/verdict.json" <<'PY'
+import json
+import sys
+
+with open(sys.argv[1]) as stream:
+    row = json.load(stream)
+print(json.dumps(row, indent=2))
+status = row['status']
+raise SystemExit(0 if status == 'VALID' else 1 if status in ('INVALID', 'NO_OUTPUT') else 2)
+PY

@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "task_id": "iccad2019b",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/iccad2019b/v1/public",
+      "manifest_sha256": "7eee24d14e91375351bf7988108c4c3706c16ddb2570d44c73e7fae5a39adf64",
+      "members": 8,
+      "uncompressed_bytes": 1000584565,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 442099658,
+        "sha256": "4e8768532cdf6925a1557b91f784e9642ed06d01f3b5e4faf9e5d222c0181e9b"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/iccad2019b/v1/hidden",
+      "manifest_sha256": "d4f1a0804f4d4c0a6961dcbf035234b326f9ddf7cb4bf3d00119d48f2370535d",
+      "members": 3,
+      "uncompressed_bytes": 734778412,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 310645827,
+        "sha256": "d064412e2cfc4cc3ae1982ffe5ca83162a138e56195594c1b86181c65c3eaf4a"
+      }
+    },
+    "judge": null
+  },
+  "public": [
+    "synopsys01",
+    "synopsys02",
+    "synopsys03",
+    "synopsys04",
+    "synopsys05",
+    "synopsys06"
+  ],
+  "hidden": [
+    "synopsyshidden01",
+    "synopsyshidden02",
+    "synopsyshidden03"
+  ],
+  "scored_cases": [
+    "synopsys01",
+    "synopsys02",
+    "synopsys03",
+    "synopsys04",
+    "synopsys05",
+    "synopsys06",
+    "synopsyshidden01",
+    "synopsyshidden02",
+    "synopsyshidden03"
+  ],
+  "case_assets": {
+    "synopsys01": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019b/synopsys01.txt"
+      ],
+      "protected_sources": []
+    },
+    "synopsys02": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019b/synopsys02.txt"
+      ],
+      "protected_sources": []
+    },
+    "synopsys03": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019b/synopsys03.txt"
+      ],
+      "protected_sources": []
+    },
+    "synopsys04": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019b/synopsys04.txt"
+      ],
+      "protected_sources": []
+    },
+    "synopsys05": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019b/synopsys05.txt"
+      ],
+      "protected_sources": []
+    },
+    "synopsys06": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019b/synopsys06.txt"
+      ],
+      "protected_sources": []
+    },
+    "synopsyshidden01": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019b/synopsyshidden01.txt"
+      ],
+      "protected_sources": []
+    },
+    "synopsyshidden02": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019b/synopsyshidden02.txt"
+      ],
+      "protected_sources": []
+    },
+    "synopsyshidden03": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019b/synopsyshidden03.txt"
+      ],
+      "protected_sources": []
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/iccad2019b/synopsys01.txt": {
+      "group": "public",
+      "member": "dev/synopsys01.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019b/synopsys02.txt": {
+      "group": "public",
+      "member": "dev/synopsys02.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019b/synopsys03.txt": {
+      "group": "public",
+      "member": "dev/synopsys03.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019b/synopsys04.txt": {
+      "group": "public",
+      "member": "dev/synopsys04.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019b/synopsys05.txt": {
+      "group": "public",
+      "member": "dev/synopsys05.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019b/synopsys06.txt": {
+      "group": "public",
+      "member": "dev/synopsys06.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019b/synopsyshidden01.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019b/synopsyshidden01.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019b/synopsyshidden02.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019b/synopsyshidden02.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019b/synopsyshidden03.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019b/synopsyshidden03.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019b/dev/SampleInput.txt": {
+      "group": "public",
+      "member": "dev/SampleInput.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019b/dev/SampleOutput.txt": {
+      "group": "public",
+      "member": "dev/SampleOutput.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019b/dev/synopsys01.txt": {
+      "group": "public",
+      "member": "dev/synopsys01.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019b/dev/synopsys02.txt": {
+      "group": "public",
+      "member": "dev/synopsys02.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019b/dev/synopsys03.txt": {
+      "group": "public",
+      "member": "dev/synopsys03.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019b/dev/synopsys04.txt": {
+      "group": "public",
+      "member": "dev/synopsys04.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019b/dev/synopsys05.txt": {
+      "group": "public",
+      "member": "dev/synopsys05.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019b/dev/synopsys06.txt": {
+      "group": "public",
+      "member": "dev/synopsys06.txt",
+      "executable": false
+    }
+  }
+}

@@ -1,0 +1,110 @@
+task_id: iccad2020b
+name: 布线与单元移动联合优化
+name_en: Routing with Cell Movement
+domain: routing
+task_family: routing_with_cell_movement
+source:
+  org: ICCAD
+  year: 2020
+  contest_task: Problem B
+language:
+- c
+- cpp
+- python
+objective:
+  name: gcell_reduction
+  direction: maximize
+  unit: gcell_length
+limits:
+  time_s: 3600
+  threads: 8
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: cell_move_router.out
+cases:
+- id: case1
+  basename: case1.txt
+  input: work/bench/iccad2020b/case1.txt
+- id: case2
+  basename: case2.txt
+  input: work/bench/iccad2020b/case2.txt
+- id: case3
+  basename: case3.txt
+  input: work/bench/iccad2020b/case3.txt
+- id: case4
+  basename: case4.txt
+  input: work/bench/iccad2020b/case4.txt
+- id: case5
+  basename: case5.txt
+  input: work/bench/iccad2020b/case5.txt
+- id: case6
+  basename: case6.txt
+  input: work/bench/iccad2020b/case6.txt
+- id: case3_hidden
+  basename: case3_hidden.txt
+  input: work/bench/iccad2020b/case3_hidden.txt
+- id: case4_hidden
+  basename: case4_hidden.txt
+  input: work/bench/iccad2020b/case4_hidden.txt
+- id: case5_hidden
+  basename: case5_hidden.txt
+  input: work/bench/iccad2020b/case5_hidden.txt
+- id: case6_hidden
+  basename: case6_hidden.txt
+  input: work/bench/iccad2020b/case6_hidden.txt
+dev_cases:
+- case1
+- case2
+- case3
+- case4
+- case5
+- case6
+held_cases:
+- case3_hidden
+- case4_hidden
+- case5_hidden
+- case6_hidden
+scoring:
+  adapter: adapters.iccad2020b
+  evaluator:
+    binary: work/bench/iccad2020b/evaluator
+    invocation:
+    - '{input}'
+    - '{output}'
+  evaluator_redistributable: false
+contest_protocol:
+  groups:
+    public:
+    - case1
+    - case2
+    - case3
+    - case4
+    - case5
+    - case6
+    hidden:
+    - case3_hidden
+    - case4_hidden
+    - case5_hidden
+    - case6_hidden
+  official_final_groups:
+  - public
+  - hidden
+  official_final_count: 10
+  scoring_status: rule_verified
+  rule: Sum the evaluator's gGrid length reductions over all six public and four hidden cases. Invalid and timed-out
+    cases score zero.
+evaluation_cases:
+- case1
+- case2
+- case3
+- case4
+- case5
+- case6
+- case3_hidden
+- case4_hidden
+- case5_hidden
+- case6_hidden
+scoring_method: iccad2020b_reduction_sum

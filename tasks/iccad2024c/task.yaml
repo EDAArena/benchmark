@@ -1,0 +1,177 @@
+task_id: iccad2024c
+name: 大规模逻辑门尺寸优化
+name_en: Scalable Logic Gate Sizing Using ML Techniques and GPU Acceleration
+domain: logic_optimization
+task_family: gate_sizing
+scoring_status: EVALUATOR_SCORE_ONLY / OFFICIAL_RAWSCORE_REQUIRES_FIELD_STATISTICS
+source:
+  org: ICCAD
+  year: 2024
+  contest_task: Problem C
+  repo: https://github.com/ASU-VDA-Lab/2024_ICCAD_Contest_Gate_Sizing_Benchmark
+  commit: 2037507
+language:
+- c
+- cpp
+- python
+objective:
+  name: evaluator_gate_sizing_cost
+  proxy: true
+  official: false
+  direction: minimize
+  unit: cost
+  contest_score_formula: null
+  official_score: unavailable
+  official_score_reason: The contest score is relative. RawScore needs the median solver time and the least raw
+    score across the compared models on each design; one run alone has neither
+limits:
+  time_s: 7200
+  after_timeout: evaluate
+  memory_gb: 200
+  threads: 4
+  judge_time_s: 7200
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{input_sdc}'
+  - '{input_def}'
+  - '{output}'
+  entry_output: sized.size
+cases:
+- id: NV_NVDLA_partition_m
+  basename: NV_NVDLA_partition_m
+  design: NV_NVDLA_partition_m
+  input: work/bench/iccad2024c/design/NV_NVDLA_partition_m/NV_NVDLA_partition_m.def
+  input_sdc: work/bench/iccad2024c/design/NV_NVDLA_partition_m/NV_NVDLA_partition_m.sdc
+  input_def: work/bench/iccad2024c/design/NV_NVDLA_partition_m/NV_NVDLA_partition_m.def
+  input_refsize: work/bench/iccad2024c/design/NV_NVDLA_partition_m/NV_NVDLA_partition_m.size
+- id: NV_NVDLA_partition_p
+  basename: NV_NVDLA_partition_p
+  design: NV_NVDLA_partition_p
+  input: work/bench/iccad2024c/design/NV_NVDLA_partition_p/NV_NVDLA_partition_p.def
+  input_sdc: work/bench/iccad2024c/design/NV_NVDLA_partition_p/NV_NVDLA_partition_p.sdc
+  input_def: work/bench/iccad2024c/design/NV_NVDLA_partition_p/NV_NVDLA_partition_p.def
+  input_refsize: work/bench/iccad2024c/design/NV_NVDLA_partition_p/NV_NVDLA_partition_p.size
+- id: ariane136
+  basename: ariane136
+  design: ariane136
+  input: work/bench/iccad2024c/design/ariane136/ariane136.def
+  input_sdc: work/bench/iccad2024c/design/ariane136/ariane136.sdc
+  input_def: work/bench/iccad2024c/design/ariane136/ariane136.def
+  input_refsize: work/bench/iccad2024c/design/ariane136/ariane136.size
+- id: mempool_tile_wrap
+  basename: mempool_tile_wrap
+  design: mempool_tile_wrap
+  input: work/bench/iccad2024c/design/mempool_tile_wrap/mempool_tile_wrap.def
+  input_sdc: work/bench/iccad2024c/design/mempool_tile_wrap/mempool_tile_wrap.sdc
+  input_def: work/bench/iccad2024c/design/mempool_tile_wrap/mempool_tile_wrap.def
+  input_refsize: work/bench/iccad2024c/design/mempool_tile_wrap/mempool_tile_wrap.size
+- id: aes_256
+  basename: aes_256
+  design: aes_256
+  input: work/bench/iccad2024c/design/aes_256/aes_256.def
+  input_sdc: work/bench/iccad2024c/design/aes_256/aes_256.sdc
+  input_def: work/bench/iccad2024c/design/aes_256/aes_256.def
+  input_refsize: work/bench/iccad2024c/design/aes_256/aes_256.size
+- id: hidden1
+  basename: hidden1
+  design: hidden1
+  input: work/bench/iccad2024c/design/hidden1/hidden1.def
+  input_sdc: work/bench/iccad2024c/design/hidden1/hidden1.sdc
+  input_def: work/bench/iccad2024c/design/hidden1/hidden1.def
+  input_refsize: work/bench/iccad2024c/design/hidden1/hidden1.size
+- id: hidden2
+  basename: hidden2
+  design: hidden2
+  input: work/bench/iccad2024c/design/hidden2/hidden2.def
+  input_sdc: work/bench/iccad2024c/design/hidden2/hidden2.sdc
+  input_def: work/bench/iccad2024c/design/hidden2/hidden2.def
+  input_refsize: work/bench/iccad2024c/design/hidden2/hidden2.size
+- id: hidden3
+  basename: hidden3
+  design: hidden3
+  input: work/bench/iccad2024c/design/hidden3/hidden3.def
+  input_sdc: work/bench/iccad2024c/design/hidden3/hidden3.sdc
+  input_def: work/bench/iccad2024c/design/hidden3/hidden3.def
+  input_refsize: work/bench/iccad2024c/design/hidden3/hidden3.size
+- id: hidden4
+  basename: hidden4
+  design: hidden4
+  input: work/bench/iccad2024c/design/hidden4/hidden4.def
+  input_sdc: work/bench/iccad2024c/design/hidden4/hidden4.sdc
+  input_def: work/bench/iccad2024c/design/hidden4/hidden4.def
+  input_refsize: work/bench/iccad2024c/design/hidden4/hidden4.size
+- id: hidden5
+  basename: hidden5
+  design: hidden5
+  input: work/bench/iccad2024c/design/hidden5/hidden5.def
+  input_sdc: work/bench/iccad2024c/design/hidden5/hidden5.sdc
+  input_def: work/bench/iccad2024c/design/hidden5/hidden5.def
+  input_refsize: work/bench/iccad2024c/design/hidden5/hidden5.size
+dev_cases:
+- NV_NVDLA_partition_m
+- NV_NVDLA_partition_p
+- ariane136
+- mempool_tile_wrap
+- aes_256
+held_cases:
+- hidden1
+- hidden2
+- hidden3
+- hidden4
+- hidden5
+scoring:
+  adapter: adapters.iccad2024c
+  evaluator:
+    binary: /opt/eda-benchmark/host-tools/openroad-iccad2024c/bin/openroad
+    invocation:
+    - -python
+    - -exit
+    - -no_init
+    - -threads
+    - '8'
+    - /opt/eda-benchmark/evidence/benchmark/judges/iccad2024c/drive_evaluation.py
+    - --base
+    - /opt/eda-benchmark/evidence/work/bench/iccad2024c
+    - --design
+    - '{design}'
+    - --size
+    - '{output}'
+    - --result
+    - '{result}'
+  evaluator_redistributable: true
+contest_protocol:
+  groups:
+    public:
+    - NV_NVDLA_partition_m
+    - NV_NVDLA_partition_p
+    - ariane136
+    - mempool_tile_wrap
+    - aes_256
+    hidden:
+    - hidden1
+    - hidden2
+    - hidden3
+    - hidden4
+    - hidden5
+  official_final_groups:
+  - public
+  - hidden
+  scoring_status: full_scope_scaled_points
+  rule: Apply the final statement raw score using the same-case median solver time and the released design power
+    delta. Scale each legal result to the lowest same-case score and sum points over ten designs.
+  official_final_count: 10
+evaluation_cases:
+- NV_NVDLA_partition_m
+- NV_NVDLA_partition_p
+- ariane136
+- mempool_tile_wrap
+- aes_256
+- hidden1
+- hidden2
+- hidden3
+- hidden4
+- hidden5
+scoring_method: iccad24c_capped_log_points
+timed_cost: iccad24c

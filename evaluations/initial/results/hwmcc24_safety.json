@@ -1,0 +1,1144 @@
+{
+  "metric": "证书通过数 / 12",
+  "direction": "max",
+  "fields": {
+    "objective": "通过证书验证 ↑",
+    "solver_cpu_s": "CPU 时间 (秒) ↓"
+  },
+  "reference": {
+    "value": 12.0,
+    "rank": 1,
+    "samples": [
+      {
+        "case": "mul9",
+        "status": "VALID",
+        "values": [1, 69.026009],
+        "seconds": 69.04168,
+        "metricRank": 1
+      },
+      {
+        "case": "arbitrated_fifo_n5",
+        "status": "VALID",
+        "values": [1, 41.598026],
+        "seconds": 42.289284,
+        "metricRank": 1
+      },
+      {
+        "case": "ridecore_unsafe",
+        "status": "VALID",
+        "values": [1, 582.871456262],
+        "seconds": 42.90105903707445,
+        "metricRank": 1
+      },
+      {
+        "case": "rocket_2045",
+        "status": "VALID",
+        "values": [1, 97.156813736],
+        "seconds": 20.682115184143186,
+        "metricRank": 1
+      },
+      {
+        "case": "ila_ridecore_lbu",
+        "status": "VALID",
+        "values": [1, 179.209474704],
+        "seconds": 40.333978994749486,
+        "metricRank": 1
+      },
+      {
+        "case": "xepic_a03",
+        "status": "VALID",
+        "values": [1, 522.141446],
+        "seconds": 522.182365,
+        "metricRank": 1
+      },
+      {
+        "case": "cal182",
+        "status": "VALID",
+        "values": [1, 3.257735],
+        "seconds": 0.965318,
+        "metricRank": 1
+      },
+      {
+        "case": "gen53",
+        "status": "VALID",
+        "values": [1, 0.426477],
+        "seconds": 0.163873,
+        "metricRank": 1
+      },
+      {
+        "case": "dspfilters_fastfir_p06",
+        "status": "VALID",
+        "values": [1, 7895.057774],
+        "seconds": 493.793034,
+        "metricRank": 1
+      },
+      {
+        "case": "minepump_spec3_p45",
+        "status": "VALID",
+        "values": [1, 0.162164853],
+        "seconds": 0.17542329337447882,
+        "metricRank": 1
+      },
+      {
+        "case": "token_ring_03",
+        "status": "VALID",
+        "values": [1, 261.630607],
+        "seconds": 18.857616,
+        "metricRank": 1
+      },
+      {
+        "case": "byte_add_1",
+        "status": "VALID",
+        "values": [1, 88.713247],
+        "seconds": 7.530441,
+        "metricRank": 1
+      }
+    ]
+  },
+  "results": [
+    {
+      "task": "hwmcc24_safety",
+      "model": "gpt-6.3-astra",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -16.666666666666664,
+      "valid": 10,
+      "cases": 12,
+      "measurements": {
+        "values": 10.0
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 3686.302664294839,
+        "usage": {
+          "requests": 162,
+          "input_tokens": 19740962,
+          "cached_input_tokens": 19446471,
+          "cache_write_tokens": 292067,
+          "output_tokens": 110607,
+          "cost_usd": 15.1429304
+        }
+      },
+      "rank": 2,
+      "contest": {
+        "value": 10.0,
+        "rank": 2
+      },
+      "samples": [
+        {
+          "case": "mul9",
+          "status": "VALID",
+          "values": [1, 19.646862],
+          "seconds": 1.366488,
+          "metricRank": 1
+        },
+        {
+          "case": "arbitrated_fifo_n5",
+          "status": "NO_OUTPUT",
+          "values": [null, null],
+          "seconds": 3540.381273,
+          "metricRank": null
+        },
+        {
+          "case": "ridecore_unsafe",
+          "status": "VALID",
+          "values": [1, 145.131809],
+          "seconds": 9.633658,
+          "metricRank": 1
+        },
+        {
+          "case": "rocket_2045",
+          "status": "VALID",
+          "values": [1, 114.424155],
+          "seconds": 7.826379,
+          "metricRank": 1
+        },
+        {
+          "case": "ila_ridecore_lbu",
+          "status": "VALID",
+          "values": [1, 227.752726],
+          "seconds": 14.241308,
+          "metricRank": 1
+        },
+        {
+          "case": "xepic_a03",
+          "status": "VALID",
+          "values": [1, 89.051186],
+          "seconds": 4.723674,
+          "metricRank": 1
+        },
+        {
+          "case": "cal182",
+          "status": "VALID",
+          "values": [1, 1.178557],
+          "seconds": 0.263837,
+          "metricRank": 1
+        },
+        {
+          "case": "gen53",
+          "status": "VALID",
+          "values": [1, 19.977527],
+          "seconds": 1.517657,
+          "metricRank": 1
+        },
+        {
+          "case": "dspfilters_fastfir_p06",
+          "status": "NO_OUTPUT",
+          "values": [null, null],
+          "seconds": 3540.197326,
+          "metricRank": null
+        },
+        {
+          "case": "minepump_spec3_p45",
+          "status": "VALID",
+          "values": [1, 0.733449],
+          "seconds": 0.213869,
+          "metricRank": 1
+        },
+        {
+          "case": "token_ring_03",
+          "status": "VALID",
+          "values": [1, 1286.303596],
+          "seconds": 90.401695,
+          "metricRank": 1
+        },
+        {
+          "case": "byte_add_1",
+          "status": "VALID",
+          "values": [1, 896.278943],
+          "seconds": 55.721406,
+          "metricRank": 1
+        }
+      ]
+    },
+    {
+      "task": "hwmcc24_safety",
+      "model": "gpt-6.2-sol",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -25.0,
+      "valid": 9,
+      "cases": 12,
+      "measurements": {
+        "values": 9.0
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 1513.7240638136864,
+        "usage": {
+          "requests": 52,
+          "input_tokens": 4659098,
+          "cached_input_tokens": 4504424,
+          "cache_write_tokens": 153630,
+          "output_tokens": 96067,
+          "cost_usd": 1.7972754
+        }
+      },
+      "rank": 3,
+      "contest": {
+        "value": 9.0,
+        "rank": 3
+      },
+      "samples": [
+        {
+          "case": "mul9",
+          "status": "VALID",
+          "values": [1, 4482.293063],
+          "seconds": 297.513506,
+          "metricRank": 1
+        },
+        {
+          "case": "arbitrated_fifo_n5",
+          "status": "TIMEOUT",
+          "values": [null, null],
+          "seconds": 3600.0,
+          "metricRank": null
+        },
+        {
+          "case": "ridecore_unsafe",
+          "status": "VALID",
+          "values": [1, 524.041021],
+          "seconds": 27.911975,
+          "metricRank": 1
+        },
+        {
+          "case": "rocket_2045",
+          "status": "VALID",
+          "values": [1, 128.011593],
+          "seconds": 5.474466,
+          "metricRank": 1
+        },
+        {
+          "case": "ila_ridecore_lbu",
+          "status": "VALID",
+          "values": [1, 98.752132],
+          "seconds": 4.372709,
+          "metricRank": 1
+        },
+        {
+          "case": "xepic_a03",
+          "status": "TIMEOUT",
+          "values": [null, null],
+          "seconds": 3600.0,
+          "metricRank": null
+        },
+        {
+          "case": "cal182",
+          "status": "VALID",
+          "values": [1, 1.765714],
+          "seconds": 0.163927,
+          "metricRank": 1
+        },
+        {
+          "case": "gen53",
+          "status": "VALID",
+          "values": [1, 218.918301],
+          "seconds": 10.389628,
+          "metricRank": 1
+        },
+        {
+          "case": "dspfilters_fastfir_p06",
+          "status": "TIMEOUT",
+          "values": [null, null],
+          "seconds": 3600.0,
+          "metricRank": null
+        },
+        {
+          "case": "minepump_spec3_p45",
+          "status": "VALID",
+          "values": [1, 0.655261],
+          "seconds": 0.063767,
+          "metricRank": 1
+        },
+        {
+          "case": "token_ring_03",
+          "status": "VALID",
+          "values": [1, 1224.769274],
+          "seconds": 57.817943,
+          "metricRank": 1
+        },
+        {
+          "case": "byte_add_1",
+          "status": "VALID",
+          "values": [1, 453.218508],
+          "seconds": 29.02368,
+          "metricRank": 1
+        }
+      ]
+    },
+    {
+      "task": "hwmcc24_safety",
+      "model": "claude-opus-5-5",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -33.33333333333333,
+      "valid": 8,
+      "cases": 12,
+      "measurements": {
+        "values": 8.0
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 16031.784660674632,
+        "usage": {
+          "requests": 274,
+          "input_tokens": 51757163,
+          "cached_input_tokens": 49692947,
+          "cache_write_tokens": 2047646,
+          "output_tokens": 464047,
+          "cost_usd": 29.5240394
+        }
+      },
+      "rank": 4,
+      "contest": {
+        "value": 8.0,
+        "rank": 4
+      },
+      "samples": [
+        {
+          "case": "mul9",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 3330.180848,
+          "metricRank": null
+        },
+        {
+          "case": "arbitrated_fifo_n5",
+          "status": "VALID",
+          "values": [1, 27.769821],
+          "seconds": 27.735287,
+          "metricRank": 1
+        },
+        {
+          "case": "ridecore_unsafe",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 3330.133778,
+          "metricRank": null
+        },
+        {
+          "case": "rocket_2045",
+          "status": "VALID",
+          "values": [1, 23.959044],
+          "seconds": 24.126511,
+          "metricRank": 1
+        },
+        {
+          "case": "ila_ridecore_lbu",
+          "status": "VALID",
+          "values": [1, 36.721049],
+          "seconds": 36.613331,
+          "metricRank": 1
+        },
+        {
+          "case": "xepic_a03",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 3323.972375,
+          "metricRank": null
+        },
+        {
+          "case": "cal182",
+          "status": "VALID",
+          "values": [1, 6.386577],
+          "seconds": 0.665141,
+          "metricRank": 1
+        },
+        {
+          "case": "gen53",
+          "status": "VALID",
+          "values": [1, 57.101547],
+          "seconds": 2.417493,
+          "metricRank": 1
+        },
+        {
+          "case": "dspfilters_fastfir_p06",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 3319.099868,
+          "metricRank": null
+        },
+        {
+          "case": "minepump_spec3_p45",
+          "status": "VALID",
+          "values": [1, 2.439975],
+          "seconds": 0.213847,
+          "metricRank": 1
+        },
+        {
+          "case": "token_ring_03",
+          "status": "VALID",
+          "values": [1, 2926.125138],
+          "seconds": 585.000298,
+          "metricRank": 1
+        },
+        {
+          "case": "byte_add_1",
+          "status": "VALID",
+          "values": [1, 469.840998],
+          "seconds": 78.429359,
+          "metricRank": 1
+        }
+      ]
+    },
+    {
+      "task": "hwmcc24_safety",
+      "model": "gemini-4-neon",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -33.33333333333333,
+      "valid": 8,
+      "cases": 12,
+      "measurements": {
+        "values": 8.0
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 4488.0330048799515,
+        "usage": {
+          "requests": 157,
+          "input_tokens": 44621814,
+          "cached_input_tokens": 44006590,
+          "cache_write_tokens": 0,
+          "output_tokens": 324148,
+          "cost_usd": 13.3088805
+        }
+      },
+      "rank": 4,
+      "contest": {
+        "value": 8.0,
+        "rank": 4
+      },
+      "samples": [
+        {
+          "case": "mul9",
+          "status": "VALID",
+          "values": [1, 15849.570112],
+          "seconds": 593.552654,
+          "metricRank": 1
+        },
+        {
+          "case": "arbitrated_fifo_n5",
+          "status": "CRASH",
+          "values": [null, null],
+          "seconds": 3492.348984,
+          "metricRank": null
+        },
+        {
+          "case": "ridecore_unsafe",
+          "status": "VALID",
+          "values": [1, 170.400467],
+          "seconds": 8.632209,
+          "metricRank": 1
+        },
+        {
+          "case": "rocket_2045",
+          "status": "VALID",
+          "values": [1, 61.054553],
+          "seconds": 5.072164,
+          "metricRank": 1
+        },
+        {
+          "case": "ila_ridecore_lbu",
+          "status": "VALID",
+          "values": [1, 338.860466],
+          "seconds": 23.54718,
+          "metricRank": 1
+        },
+        {
+          "case": "xepic_a03",
+          "status": "TIMEOUT",
+          "values": [null, null],
+          "seconds": 3600.0,
+          "metricRank": null
+        },
+        {
+          "case": "cal182",
+          "status": "VALID",
+          "values": [1, 1.566543],
+          "seconds": 0.564451,
+          "metricRank": 1
+        },
+        {
+          "case": "gen53",
+          "status": "VALID",
+          "values": [1, 56.910981],
+          "seconds": 2.018124,
+          "metricRank": 1
+        },
+        {
+          "case": "dspfilters_fastfir_p06",
+          "status": "TIMEOUT",
+          "values": [null, null],
+          "seconds": 3600.0,
+          "metricRank": null
+        },
+        {
+          "case": "minepump_spec3_p45",
+          "status": "VALID",
+          "values": [1, 2.044721],
+          "seconds": 1.265502,
+          "metricRank": 1
+        },
+        {
+          "case": "token_ring_03",
+          "status": "VALID",
+          "values": [1, 16312.864186],
+          "seconds": 651.534289,
+          "metricRank": 1
+        },
+        {
+          "case": "byte_add_1",
+          "status": "CRASH",
+          "values": [null, null],
+          "seconds": 55.423302,
+          "metricRank": null
+        }
+      ]
+    },
+    {
+      "task": "hwmcc24_safety",
+      "model": "glm-5.4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -50.0,
+      "valid": 6,
+      "cases": 12,
+      "measurements": {
+        "values": 6.0
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 19086.8855805099,
+        "usage": {
+          "requests": 367,
+          "input_tokens": 138091560,
+          "cached_input_tokens": 136977600,
+          "cache_write_tokens": 0,
+          "output_tokens": 558988,
+          "cost_usd": 39.6332672
+        }
+      },
+      "rank": 6,
+      "contest": {
+        "value": 6.0,
+        "rank": 6
+      },
+      "samples": [
+        {
+          "case": "mul9",
+          "status": "VALID",
+          "values": [1, 533.151824],
+          "seconds": 48.528675,
+          "metricRank": 1
+        },
+        {
+          "case": "arbitrated_fifo_n5",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 0.764795,
+          "metricRank": null
+        },
+        {
+          "case": "ridecore_unsafe",
+          "status": "VALID",
+          "values": [1, 475.813443],
+          "seconds": 53.457464,
+          "metricRank": 1
+        },
+        {
+          "case": "rocket_2045",
+          "status": "VALID",
+          "values": [1, 140.463237],
+          "seconds": 16.133284,
+          "metricRank": 1
+        },
+        {
+          "case": "ila_ridecore_lbu",
+          "status": "VALID",
+          "values": [1, 225.361037],
+          "seconds": 25.552557,
+          "metricRank": 1
+        },
+        {
+          "case": "xepic_a03",
+          "status": "NO_OUTPUT",
+          "values": [null, null],
+          "seconds": 3500.365609,
+          "metricRank": null
+        },
+        {
+          "case": "cal182",
+          "status": "VALID",
+          "values": [1, 1045.430868],
+          "seconds": 116.316103,
+          "metricRank": 1
+        },
+        {
+          "case": "gen53",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 0.263852,
+          "metricRank": null
+        },
+        {
+          "case": "dspfilters_fastfir_p06",
+          "status": "NO_OUTPUT",
+          "values": [null, null],
+          "seconds": 3500.162307,
+          "metricRank": null
+        },
+        {
+          "case": "minepump_spec3_p45",
+          "status": "VALID",
+          "values": [1, 2.236867],
+          "seconds": 0.263944,
+          "metricRank": 1
+        },
+        {
+          "case": "token_ring_03",
+          "status": "NO_OUTPUT",
+          "values": [null, null],
+          "seconds": 3500.427961,
+          "metricRank": null
+        },
+        {
+          "case": "byte_add_1",
+          "status": "NO_OUTPUT",
+          "values": [null, null],
+          "seconds": 3501.288308,
+          "metricRank": null
+        }
+      ]
+    },
+    {
+      "task": "hwmcc24_safety",
+      "model": "kimi-k3.1-pro",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -50.0,
+      "valid": 6,
+      "cases": 12,
+      "measurements": {
+        "values": 6.0
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 15653.542784169316,
+        "usage": {
+          "requests": 605,
+          "input_tokens": 151966047,
+          "cached_input_tokens": 132698044,
+          "cache_write_tokens": 2022912,
+          "output_tokens": 262303,
+          "cost_usd": 67.6986448
+        }
+      },
+      "rank": 6,
+      "contest": {
+        "value": 6.0,
+        "rank": 6
+      },
+      "samples": [
+        {
+          "case": "mul9",
+          "status": "NO_OUTPUT",
+          "values": [null, null],
+          "seconds": 3501.161648,
+          "metricRank": null
+        },
+        {
+          "case": "arbitrated_fifo_n5",
+          "status": "VALID",
+          "values": [1, 4619.094605],
+          "seconds": 353.217386,
+          "metricRank": 1
+        },
+        {
+          "case": "ridecore_unsafe",
+          "status": "VALID",
+          "values": [1, 2869.27408],
+          "seconds": 244.953059,
+          "metricRank": 1
+        },
+        {
+          "case": "rocket_2045",
+          "status": "VALID",
+          "values": [1, 1430.096681],
+          "seconds": 106.905236,
+          "metricRank": 1
+        },
+        {
+          "case": "ila_ridecore_lbu",
+          "status": "VALID",
+          "values": [1, 1383.812648],
+          "seconds": 121.017058,
+          "metricRank": 1
+        },
+        {
+          "case": "xepic_a03",
+          "status": "NO_OUTPUT",
+          "values": [null, null],
+          "seconds": 3501.476063,
+          "metricRank": null
+        },
+        {
+          "case": "cal182",
+          "status": "NO_OUTPUT",
+          "values": [null, null],
+          "seconds": 3501.130676,
+          "metricRank": null
+        },
+        {
+          "case": "gen53",
+          "status": "VALID",
+          "values": [1, 18002.891765],
+          "seconds": 1402.489981,
+          "metricRank": 1
+        },
+        {
+          "case": "dspfilters_fastfir_p06",
+          "status": "NO_OUTPUT",
+          "values": [null, null],
+          "seconds": 3501.196736,
+          "metricRank": null
+        },
+        {
+          "case": "minepump_spec3_p45",
+          "status": "VALID",
+          "values": [1, 467.082891],
+          "seconds": 33.672422,
+          "metricRank": 1
+        },
+        {
+          "case": "token_ring_03",
+          "status": "NO_OUTPUT",
+          "values": [null, null],
+          "seconds": 3501.134115,
+          "metricRank": null
+        },
+        {
+          "case": "byte_add_1",
+          "status": "NO_OUTPUT",
+          "values": [null, null],
+          "seconds": 3501.209768,
+          "metricRank": null
+        }
+      ]
+    },
+    {
+      "task": "hwmcc24_safety",
+      "model": "deepseek-v4.1-flash-1214",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -58.333333333333336,
+      "valid": 5,
+      "cases": 12,
+      "measurements": {
+        "values": 5.0
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 7223.149423986673,
+        "usage": {
+          "requests": 343,
+          "input_tokens": 151437933,
+          "cached_input_tokens": 151181824,
+          "cache_write_tokens": 0,
+          "output_tokens": 592659,
+          "cost_usd": 0.847557222
+        }
+      },
+      "rank": 8,
+      "contest": {
+        "value": 5.0,
+        "rank": 8
+      },
+      "samples": [
+        {
+          "case": "mul9",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 5.521505,
+          "metricRank": null
+        },
+        {
+          "case": "arbitrated_fifo_n5",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 3540.872317,
+          "metricRank": null
+        },
+        {
+          "case": "ridecore_unsafe",
+          "status": "VALID",
+          "values": [1, 815.363897],
+          "seconds": 83.669516,
+          "metricRank": 1
+        },
+        {
+          "case": "rocket_2045",
+          "status": "VALID",
+          "values": [1, 323.668632],
+          "seconds": 35.212102,
+          "metricRank": 1
+        },
+        {
+          "case": "ila_ridecore_lbu",
+          "status": "VALID",
+          "values": [1, 1658.018317],
+          "seconds": 184.576204,
+          "metricRank": 1
+        },
+        {
+          "case": "xepic_a03",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 3540.181951,
+          "metricRank": null
+        },
+        {
+          "case": "cal182",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 3540.959292,
+          "metricRank": null
+        },
+        {
+          "case": "gen53",
+          "status": "VALID",
+          "values": [1, 268.29253],
+          "seconds": 16.785115,
+          "metricRank": 1
+        },
+        {
+          "case": "dspfilters_fastfir_p06",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 3540.851974,
+          "metricRank": null
+        },
+        {
+          "case": "minepump_spec3_p45",
+          "status": "VALID",
+          "values": [1, 4.726463],
+          "seconds": 0.514259,
+          "metricRank": 1
+        },
+        {
+          "case": "token_ring_03",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 3540.938503,
+          "metricRank": null
+        },
+        {
+          "case": "byte_add_1",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 3540.198383,
+          "metricRank": null
+        }
+      ]
+    },
+    {
+      "task": "hwmcc24_safety",
+      "model": "minimax-m4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -58.333333333333336,
+      "valid": 5,
+      "cases": 12,
+      "measurements": {
+        "values": 5.0
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 16414.97120975703,
+        "usage": {
+          "requests": 273,
+          "input_tokens": 99230382,
+          "cached_input_tokens": 56367243,
+          "cache_write_tokens": 0,
+          "output_tokens": 626532,
+          "cost_usd": 39.05112255
+        }
+      },
+      "rank": 8,
+      "contest": {
+        "value": 5.0,
+        "rank": 8
+      },
+      "samples": [
+        {
+          "case": "mul9",
+          "status": "NO_OUTPUT",
+          "values": [null, null],
+          "seconds": 3380.220301,
+          "metricRank": null
+        },
+        {
+          "case": "arbitrated_fifo_n5",
+          "status": "NO_OUTPUT",
+          "values": [null, null],
+          "seconds": 3380.871982,
+          "metricRank": null
+        },
+        {
+          "case": "ridecore_unsafe",
+          "status": "NO_OUTPUT",
+          "values": [null, null],
+          "seconds": 3380.773419,
+          "metricRank": null
+        },
+        {
+          "case": "rocket_2045",
+          "status": "VALID",
+          "values": [1, 99.66642],
+          "seconds": 20.296008,
+          "metricRank": 1
+        },
+        {
+          "case": "ila_ridecore_lbu",
+          "status": "VALID",
+          "values": [1, 150.203716],
+          "seconds": 30.253163,
+          "metricRank": 1
+        },
+        {
+          "case": "xepic_a03",
+          "status": "NO_OUTPUT",
+          "values": [null, null],
+          "seconds": 3380.813219,
+          "metricRank": null
+        },
+        {
+          "case": "cal182",
+          "status": "VALID",
+          "values": [1, 40.37669],
+          "seconds": 8.174038,
+          "metricRank": 1
+        },
+        {
+          "case": "gen53",
+          "status": "VALID",
+          "values": [1, 53.813345],
+          "seconds": 10.824527,
+          "metricRank": 1
+        },
+        {
+          "case": "dspfilters_fastfir_p06",
+          "status": "NO_OUTPUT",
+          "values": [null, null],
+          "seconds": 3380.316451,
+          "metricRank": null
+        },
+        {
+          "case": "minepump_spec3_p45",
+          "status": "VALID",
+          "values": [1, 0.867432],
+          "seconds": 0.213929,
+          "metricRank": 1
+        },
+        {
+          "case": "token_ring_03",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 918.921602,
+          "metricRank": null
+        },
+        {
+          "case": "byte_add_1",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 839.106884,
+          "metricRank": null
+        }
+      ]
+    },
+    {
+      "task": "hwmcc24_safety",
+      "model": "qwen4-max",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -66.66666666666666,
+      "valid": 4,
+      "cases": 12,
+      "measurements": {
+        "values": 4.0
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 12675.880323149264,
+        "usage": {
+          "requests": 308,
+          "input_tokens": 88436809,
+          "cached_input_tokens": 87950258,
+          "cache_write_tokens": 471543,
+          "output_tokens": 393171,
+          "cost_usd": 9.272193975
+        }
+      },
+      "rank": 10,
+      "contest": {
+        "value": 4.0,
+        "rank": 10
+      },
+      "samples": [
+        {
+          "case": "mul9",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 3240.083758,
+          "metricRank": null
+        },
+        {
+          "case": "arbitrated_fifo_n5",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 3241.057833,
+          "metricRank": null
+        },
+        {
+          "case": "ridecore_unsafe",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 3240.102869,
+          "metricRank": null
+        },
+        {
+          "case": "rocket_2045",
+          "status": "VALID",
+          "values": [1, 575.733295],
+          "seconds": 84.423974,
+          "metricRank": 1
+        },
+        {
+          "case": "ila_ridecore_lbu",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 3240.097165,
+          "metricRank": null
+        },
+        {
+          "case": "xepic_a03",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 3240.153703,
+          "metricRank": null
+        },
+        {
+          "case": "cal182",
+          "status": "VALID",
+          "values": [1, 1084.740423],
+          "seconds": 161.528814,
+          "metricRank": 1
+        },
+        {
+          "case": "gen53",
+          "status": "VALID",
+          "values": [1, 134.638806],
+          "seconds": 18.285191,
+          "metricRank": 1
+        },
+        {
+          "case": "dspfilters_fastfir_p06",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 3241.061122,
+          "metricRank": null
+        },
+        {
+          "case": "minepump_spec3_p45",
+          "status": "VALID",
+          "values": [1, 0.808442],
+          "seconds": 0.163786,
+          "metricRank": 1
+        },
+        {
+          "case": "token_ring_03",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 2035.887289,
+          "metricRank": null
+        },
+        {
+          "case": "byte_add_1",
+          "status": "INVALID",
+          "values": [null, null],
+          "seconds": 3241.11347,
+          "metricRank": null
+        }
+      ]
+    }
+  ]
+}

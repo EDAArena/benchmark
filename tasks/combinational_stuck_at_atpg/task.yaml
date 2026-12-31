@@ -1,0 +1,100 @@
+task_id: combinational_stuck_at_atpg
+name: 组合逻辑单固定故障测试向量生成
+name_en: Combinational Single Stuck-at ATPG
+domain: dft_test
+task_family: combinational_stuck_at_atpg
+language:
+- c
+- cpp
+- python
+objective:
+  name: null
+  comparable: relative_only
+limits:
+  time_s: 43200
+  threads: 32
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: patterns.txt
+scoring:
+  type: multi_objective
+  adapter: adapters.combinational_stuck_at_atpg
+  objectives:
+    fc:
+      direction: maximize
+      unit: ratio
+    vectors:
+      direction: minimize
+      unit: count
+    solver_s:
+      direction: minimize
+      unit: seconds
+  comparison: lexicographic
+  comparison_metrics:
+  - fc
+  - vectors
+  evaluator:
+    binary: judges/combinational_stuck_at_atpg/judge.py
+    invocation:
+    - --netlist
+    - '{input}'
+    - --vectors
+    - '{output}'
+    - --result
+    - '{result}'
+  evaluator_redistributable: true
+cases:
+- id: adder
+  input: work/bench/epfl/adder.v
+  pi: 256
+  po: 129
+  faults_total: 12974
+- id: bar
+  input: work/bench/epfl/bar.v
+  pi: 135
+  po: 128
+  faults_total: 33886
+- id: ctrl
+  input: work/bench/epfl/ctrl.v
+  pi: 7
+  po: 26
+  faults_total: 2054
+- id: int2float
+  input: work/bench/epfl/int2float.v
+  pi: 11
+  po: 7
+  faults_total: 2736
+- id: router
+  input: work/bench/epfl/router.v
+  pi: 60
+  po: 30
+  faults_total: 2762
+- id: max
+  input: work/bench/epfl/max.v
+  pi: 512
+  po: 130
+  faults_total: 31454
+dev_cases:
+- ctrl
+held_cases:
+- adder
+- bar
+- int2float
+- router
+- max
+contest_protocol:
+  groups:
+    local_development:
+    - ctrl
+    local_test:
+    - adder
+    - bar
+    - int2float
+    - router
+    - max
+  scoring_status: benchmark_specific
+  rule: Rank valid submissions by higher fault coverage, then by fewer vectors at equal coverage. Record runtime
+    separately.

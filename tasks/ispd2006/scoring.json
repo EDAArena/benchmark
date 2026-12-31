@@ -1,0 +1,81 @@
+{
+  "method": "cost",
+  "unit": "密度修正线长",
+  "rule": "历史记录缺少可比的 CPU 用时。所有方案按赛后参数计算密度修正线长，逐例比较后平均。每例最低 −100 分。无效例记 −100 分，有效例的正负得分均计入加权平均。含无效例时，整题最高 0 分。",
+  "requireAll": true,
+  "cases": [
+    {
+      "name": "adaptec5",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "RePlAce-ds"
+    },
+    {
+      "name": "newblue1",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "RePlAce-ds"
+    },
+    {
+      "name": "newblue2",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "RePlAce-ds"
+    },
+    {
+      "name": "newblue3",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "RePlAce-ds"
+    },
+    {
+      "name": "newblue4",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "RePlAce-ds"
+    },
+    {
+      "name": "newblue5",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "RePlAce-ds"
+    },
+    {
+      "name": "newblue6",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "RePlAce-ds"
+    },
+    {
+      "name": "newblue7",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "RePlAce-ds"
+    }
+  ],
+  "partialCredit": true,
+  "tieBreak": [
+    "valid",
+    "validGain"
+  ],
+  "resources": {
+    "adaptec5": null,
+    "newblue1": null,
+    "newblue2": null,
+    "newblue3": null,
+    "newblue4": null,
+    "newblue5": null,
+    "newblue6": null,
+    "newblue7": null
+  },
+  "reference": [
+    391240000,
+    57440000,
+    177820000,
+    255070000,
+    267710000,
+    486370000,
+    460240000,
+    950270000
+  ]
+}

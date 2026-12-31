@@ -1,0 +1,462 @@
+{
+  "solver": {
+    "case01": {
+      "files": {
+        "case01/design.are": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case01/design.are",
+        "case01/design.info": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case01/design.info",
+        "case01/design.net": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case01/design.net",
+        "case01/design.topo": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case01/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case01"
+      }
+    },
+    "case02": {
+      "files": {
+        "case02/design.are": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case02/design.are",
+        "case02/design.info": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case02/design.info",
+        "case02/design.net": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case02/design.net",
+        "case02/design.topo": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case02/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case02"
+      }
+    },
+    "case03": {
+      "files": {
+        "case03/design.are": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case03/design.are",
+        "case03/design.info": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case03/design.info",
+        "case03/design.net": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case03/design.net",
+        "case03/design.topo": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case03/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case03"
+      }
+    },
+    "case04": {
+      "files": {
+        "case04/design.are": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case04/design.are",
+        "case04/design.info": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case04/design.info",
+        "case04/design.net": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case04/design.net",
+        "case04/design.topo": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case04/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case04"
+      }
+    },
+    "case05": {
+      "files": {
+        "case05/design.are": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case05/design.are",
+        "case05/design.info": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case05/design.info",
+        "case05/design.net": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case05/design.net",
+        "case05/design.topo": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case05/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case05"
+      }
+    },
+    "case06": {
+      "files": {
+        "case06/design.are": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case06/design.are",
+        "case06/design.info": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case06/design.info",
+        "case06/design.net": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case06/design.net",
+        "case06/design.topo": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case06/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case06"
+      }
+    },
+    "case07": {
+      "files": {
+        "case07/design.are": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case07/design.are",
+        "case07/design.info": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case07/design.info",
+        "case07/design.net": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case07/design.net",
+        "case07/design.topo": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case07/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case07"
+      }
+    },
+    "case08": {
+      "files": {
+        "case08/design.are": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case08/design.are",
+        "case08/design.info": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case08/design.info",
+        "case08/design.net": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case08/design.net",
+        "case08/design.topo": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case08/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case08"
+      }
+    },
+    "case09": {
+      "files": {
+        "case09/design.are": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case09/design.are",
+        "case09/design.info": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case09/design.info",
+        "case09/design.net": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case09/design.net",
+        "case09/design.topo": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case09/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case09"
+      }
+    },
+    "case10": {
+      "files": {
+        "case10/design.are": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case10/design.are",
+        "case10/design.info": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case10/design.info",
+        "case10/design.net": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case10/design.net",
+        "case10/design.topo": "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case10/design.topo"
+      },
+      "arguments": {
+        "input": "/in/case10"
+      }
+    }
+  },
+  "anonymous": false,
+  "corrections": {},
+  "feedback": [
+    "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case01/design.are",
+    "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case01/design.info",
+    "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case01/design.net",
+    "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case01/design.topo",
+    "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case02/design.are",
+    "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case02/design.info",
+    "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case02/design.net",
+    "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case02/design.topo",
+    "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case03/design.are",
+    "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case03/design.info",
+    "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case03/design.net",
+    "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case03/design.topo",
+    "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case04/design.are",
+    "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case04/design.info",
+    "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case04/design.net",
+    "contest-assets/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case04/design.topo"
+  ],
+  "roles": {
+    "agent": {
+      "dev-feedback": {
+        "directory_mode": 493
+      },
+      "dev-feedback/dev": {
+        "link": "/devtask"
+      },
+      "dev-feedback/devscore": {
+        "sha256": "4eccecff017a16ad43e58b9303664e6612db2098228c9a31be97a9ca829a4329",
+        "mode": 493,
+        "source": "tasks/cpipc2024_p03/devscore"
+      },
+      "devtask": {
+        "directory_mode": 493
+      },
+      "devtask/case01": {
+        "directory_mode": 493
+      },
+      "devtask/case01/design.are": {
+        "link": "/case-development/dev/case01/design.are"
+      },
+      "devtask/case01/design.info": {
+        "link": "/case-development/dev/case01/design.info"
+      },
+      "devtask/case01/design.net": {
+        "link": "/case-development/dev/case01/design.net"
+      },
+      "devtask/case01/design.topo": {
+        "link": "/case-development/dev/case01/design.topo"
+      },
+      "devtask/case02": {
+        "directory_mode": 493
+      },
+      "devtask/case02/design.are": {
+        "link": "/case-development/dev/case02/design.are"
+      },
+      "devtask/case02/design.info": {
+        "link": "/case-development/dev/case02/design.info"
+      },
+      "devtask/case02/design.net": {
+        "link": "/case-development/dev/case02/design.net"
+      },
+      "devtask/case02/design.topo": {
+        "link": "/case-development/dev/case02/design.topo"
+      },
+      "devtask/case03": {
+        "directory_mode": 493
+      },
+      "devtask/case03/design.are": {
+        "link": "/case-development/dev/case03/design.are"
+      },
+      "devtask/case03/design.info": {
+        "link": "/case-development/dev/case03/design.info"
+      },
+      "devtask/case03/design.net": {
+        "link": "/case-development/dev/case03/design.net"
+      },
+      "devtask/case03/design.topo": {
+        "link": "/case-development/dev/case03/design.topo"
+      },
+      "devtask/case04": {
+        "directory_mode": 493
+      },
+      "devtask/case04/design.are": {
+        "link": "/case-development/dev/case04/design.are"
+      },
+      "devtask/case04/design.info": {
+        "link": "/case-development/dev/case04/design.info"
+      },
+      "devtask/case04/design.net": {
+        "link": "/case-development/dev/case04/design.net"
+      },
+      "devtask/case04/design.topo": {
+        "link": "/case-development/dev/case04/design.topo"
+      },
+      "devtool": {
+        "directory_mode": 493
+      },
+      "devtool/evaluator": {
+        "sha256": "ceb37a9a40b11cfc56f8cee8be8ed4e9396b3d336d094fd40fc6166a79c2c410",
+        "mode": 493
+      },
+      "feedback-client": {
+        "directory_mode": 493
+      },
+      "feedback-client/client.py": {
+        "sha256": "2bd901fca79dd051aadd522e03262d54a289fd1f93a59076aed7054830fdd8bd",
+        "mode": 420,
+        "source": "runtime/feedback-client/client.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files": {
+        "directory_mode": 493
+      },
+      "smoke-client": {
+        "directory_mode": 493
+      },
+      "smoke-client/client.py": {
+        "sha256": "e7f37da0495734764fdb421941e35af32e9cbf8d45978ff4de252b3874df4d90",
+        "mode": 420,
+        "source": "runtime/smoke-client/client.py"
+      }
+    },
+    "solver": {},
+    "judge": {
+      "eda-blackbox.py": {
+        "sha256": "02f6684149dd19bd1156d18e51491464a367cbf607d481e812b9047317f807c0",
+        "mode": 420,
+        "source": "runtime/judge.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/__init__.py": {
+        "sha256": "2cde8589ab89cd9e18a38a1df18c3f94407c3ddde107215f7d2c44332b30135c",
+        "mode": 420,
+        "source": "runtime/adapters/__init__.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/cpipc2024_p03.py": {
+        "sha256": "049b14afcd878baab87574b7217d4d4e661710c2ef618df8bc335f3427a59331",
+        "mode": 420,
+        "source": "tasks/cpipc2024_p03/judge/cpipc2024_p03.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/p03_statement_audit.py": {
+        "sha256": "4d8999f8de6263bcf319f8f9ad64e21ef3be84a12c56ba7cc6add519b9a149d4",
+        "mode": 420,
+        "source": "tasks/cpipc2024_p03/judge/p03_statement_audit.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/evaluation": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/runner.py": {
+        "sha256": "49601f9e3c5e8dfec9d585687be007aeb255d54ad5164d78e45f2eb8aa249860",
+        "mode": 420,
+        "source": "runtime/inputs.py"
+      },
+      "opt/eda-benchmark/evidence/cpipc": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case05": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case05/design.are": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case05/design.are"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case05/design.info": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case05/design.info"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case05/design.net": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case05/design.net"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case05/design.topo": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case05/design.topo"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case06": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case06/design.are": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case06/design.are"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case06/design.info": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case06/design.info"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case06/design.net": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case06/design.net"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case06/design.topo": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case06/design.topo"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case07": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case07/design.are": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case07/design.are"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case07/design.info": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case07/design.info"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case07/design.net": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case07/design.net"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case07/design.topo": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case07/design.topo"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case08": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case08/design.are": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case08/design.are"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case08/design.info": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case08/design.info"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case08/design.net": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case08/design.net"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case08/design.topo": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case08/design.topo"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case09": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case09/design.are": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case09/design.are"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case09/design.info": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case09/design.info"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case09/design.net": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case09/design.net"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case09/design.topo": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case09/design.topo"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case10": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case10/design.are": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case10/design.are"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case10/design.info": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case10/design.info"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case10/design.net": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case10/design.net"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case10/design.topo": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case10/design.topo"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/evaluator": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/evaluator/evaluator": {
+        "sha256": "ceb37a9a40b11cfc56f8cee8be8ed4e9396b3d336d094fd40fc6166a79c2c410",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case01": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case01/design.are": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case01/design.are"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case01/design.info": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case01/design.info"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case01/design.net": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case01/design.net"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case01/design.topo": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case01/design.topo"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case02": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case02/design.are": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case02/design.are"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case02/design.info": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case02/design.info"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case02/design.net": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case02/design.net"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case02/design.topo": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case02/design.topo"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case03": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case03/design.are": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case03/design.are"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case03/design.info": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case03/design.info"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case03/design.net": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case03/design.net"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case03/design.topo": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case03/design.topo"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case04": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case04/design.are": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case04/design.are"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case04/design.info": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case04/design.info"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case04/design.net": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case04/design.net"
+      },
+      "opt/eda-benchmark/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case04/design.topo": {
+        "link": "/case-data/evidence/cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case04/design.topo"
+      }
+    }
+  }
+}

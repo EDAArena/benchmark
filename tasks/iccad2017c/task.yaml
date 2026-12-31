@@ -1,0 +1,94 @@
+task_id: iccad2017c
+name: 多倍行高标准单元合法化
+name_en: Multi-Deck Standard Cell Legalization
+domain: placement
+task_family: multi_deck_legalization
+source:
+  org: ICCAD
+  year: 2017
+  contest_task: Problem C — Multi-Deck Standard Cell Legalization
+language:
+- c
+- cpp
+- python
+objective:
+  name: legalization_score
+  direction: minimize
+  unit: score
+  benchmark_score_formula: S_am * S_mm * (1 + S_hpwl_proxy + S_v) * (1 + S_t)
+timed_cost: iccad2017c
+limits:
+  time_s: 43200
+  memory_bytes: 16000000000
+  threads: 8
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: legalized.def
+cases:
+- id: fft_2_md2
+  basename: fft_2_md2
+  input: work/bench/iccad2017c/cases/fft_2_md2
+- id: fft_a_md2
+  basename: fft_a_md2
+  input: work/bench/iccad2017c/cases/fft_a_md2
+- id: fft_a_md3
+  basename: fft_a_md3
+  input: work/bench/iccad2017c/cases/fft_a_md3
+- id: edit_dist_1_md1
+  basename: edit_dist_1_md1
+  input: work/bench/iccad2017c/cases/edit_dist_1_md1
+- id: edit_dist_a_md2
+  basename: edit_dist_a_md2
+  input: work/bench/iccad2017c/cases/edit_dist_a_md2
+- id: pci_bridge32_a_md1
+  basename: pci_bridge32_a_md1
+  input: work/bench/iccad2017c/cases/pci_bridge32_a_md1
+- id: des_perf_b_md1
+  basename: des_perf_b_md1
+  input: work/bench/iccad2017c/cases/des_perf_b_md1
+- id: des_perf_b_md2
+  basename: des_perf_b_md2
+  input: work/bench/iccad2017c/cases/des_perf_b_md2
+dev_cases:
+- fft_2_md2
+- fft_a_md2
+- fft_a_md3
+- edit_dist_1_md1
+- edit_dist_a_md2
+held_cases:
+- pci_bridge32_a_md1
+- des_perf_b_md1
+- des_perf_b_md2
+scoring:
+  adapter: adapters.iccad2017c
+  evaluator:
+    binary: work/bench/iccad2017c/eval_iccad2017c.py
+    invocation:
+    - '{input}'
+    - '{output}'
+  evaluator_redistributable: true
+contest_protocol:
+  groups:
+    public:
+    - fft_2_md2
+    - fft_a_md2
+    - fft_a_md3
+    - edit_dist_1_md1
+    - edit_dist_a_md2
+    eval:
+    - pci_bridge32_a_md1
+    - des_perf_b_md1
+    - des_perf_b_md2
+  official_final_groups:
+  - eval
+  official_final_count: 3
+  scoring_status: benchmark_hpwl_proxy_and_section_vii_time_factor
+  rule: Verify hard LEF/DEF 5.8 legalization constraints (netlist preservation, unchanged FIXED macros, DIEAREA
+    containment, row/site grid alignment across 1..4 deck heights, SPECIALNETS metal1 vdd/vss P/G rail alignment,
+    single-deck row orientation on rail-less rows, rectilinear FENCE region containment and unassigned cell exclusion,
+    and zero overlaps among movable cells, fixed macro metal1 OBS shapes, and PLACEMENT blockages), then evaluate
+    S_am * S_mm * (1 + S_hpwl + S_v) using direct HPWL degradation, then apply the Section VII factor (1 + S_t)
+    using the median valid solver wall time on this case.

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "task_id": "iccad2023a",
+  "roles": {
+    "agent": {
+      "image": "cpu",
+      "packages": [],
+      "mounts": [
+        "/dev-feedback",
+        "/devtask",
+        "/feedback-client",
+        "/opt/eda-development-files",
+        "/smoke-client"
+      ],
+      "environment": {}
+    },
+    "solver": {
+      "image": "cpu",
+      "packages": [],
+      "mounts": [],
+      "environment": {}
+    },
+    "judge": {
+      "image": "judge",
+      "packages": [
+        "tools/abc",
+        "tools/native-common",
+        "tools/yosys"
+      ],
+      "mounts": [
+        "/eda-blackbox.py",
+        "/eda-judge-tools",
+        "/opt/eda-benchmark",
+        "/usr/share/yosys"
+      ],
+      "environment": {
+        "PATH": "/eda-judge-tools/bin:/opt/eda-judge/venv/bin:/opt/openroad:/opt/ngspice:/usr/local/bin:/usr/bin:/bin"
+      }
+    }
+  },
+  "layout_sha256": "32b88cf094b9d53e75ce9d56e7a01efb8d781b2e163e9afe39d149b9a26b3e51",
+  "development": {
+    "cpus": 1,
+    "memory_mib": 32768
+  },
+  "judging": {
+    "memory_gib": 128
+  }
+}

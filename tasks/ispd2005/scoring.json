@@ -1,0 +1,57 @@
+{
+  "method": "cost",
+  "unit": "半周长线长",
+  "rule": "逐例比较半周长线长（HPWL）相对历史解的降幅，六例等权。每例最低 −100 分。无效例记 −100 分，有效例的正负得分均计入加权平均。含无效例时，整题最高 0 分。",
+  "requireAll": true,
+  "cases": [
+    {
+      "name": "adaptec2",
+      "weight": 0.16666666666666666,
+      "visible": false,
+      "solution": "RePlAce"
+    },
+    {
+      "name": "adaptec4",
+      "weight": 0.16666666666666666,
+      "visible": false,
+      "solution": "RePlAce"
+    },
+    {
+      "name": "bigblue1",
+      "weight": 0.16666666666666666,
+      "visible": false,
+      "solution": "RePlAce"
+    },
+    {
+      "name": "bigblue2",
+      "weight": 0.16666666666666666,
+      "visible": false,
+      "solution": "RePlAce"
+    },
+    {
+      "name": "bigblue3",
+      "weight": 0.16666666666666666,
+      "visible": false,
+      "solution": "RePlAce"
+    },
+    {
+      "name": "bigblue4",
+      "weight": 0.16666666666666666,
+      "visible": false,
+      "solution": "RePlAce"
+    }
+  ],
+  "partialCredit": true,
+  "tieBreak": [
+    "valid",
+    "validGain"
+  ],
+  "reference": [
+    81864587,
+    175291291,
+    89860552,
+    138102044,
+    305579949,
+    743882973
+  ]
+}

@@ -1,0 +1,2543 @@
+{
+  "schema_version": 1,
+  "task_id": "cpipc2023_p02",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/cpipc2023_p02/v1/public",
+      "manifest_sha256": "4cb379b24e95f6a3a54bfad1b05086ab0b1ba57458189a491df3dfa5282d1293",
+      "members": 96,
+      "uncompressed_bytes": 6480776,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 2788908,
+        "sha256": "d58c035b21ae774d71bde4c0fbf48d75f4a0f75492bee47a5e99c2fa44d6b5bc"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/cpipc2023_p02/v1/hidden",
+      "manifest_sha256": "706912f26202309ab653537ac316c4dfddb3ad3b6c448189437946da8bdfb112",
+      "members": 64,
+      "uncompressed_bytes": 2378732,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 1468273,
+        "sha256": "92e0ef5f0ff72736a422e0b112fdc2b88334900efc6f7eff36e48ba065a221af"
+      }
+    },
+    "judge": null
+  },
+  "public": [
+    "ADDERFDS_comb",
+    "C1908.iscas_comb",
+    "C2670.iscas_comb",
+    "C432.iscas_comb",
+    "C499.iscas_comb",
+    "C880.iscas_comb",
+    "DMA_comb",
+    "DSP_comb",
+    "ac97_ctrl_comb",
+    "aes_core_comb",
+    "arbiter",
+    "b03_comb",
+    "b04_comb",
+    "b05_comb",
+    "b10_comb",
+    "b11_comb",
+    "b13_comb",
+    "b14_1_comb",
+    "b15_1_comb",
+    "b15_comb",
+    "b17_1_comb",
+    "b17_comb",
+    "b20_1_comb",
+    "b20_comb",
+    "b21_1_comb",
+    "b21_comb",
+    "b22_1_comb",
+    "b22_comb",
+    "b9_comb",
+    "c8_comb",
+    "comp_comb",
+    "des_perf_comb",
+    "ethernet_comb",
+    "int2float",
+    "lal_comb",
+    "mux_cl_comb",
+    "s1196_comb",
+    "s1238_comb",
+    "s13207_comb",
+    "s1488_comb",
+    "s1494_comb",
+    "s15850_comb",
+    "s298_comb",
+    "s400_comb",
+    "s444_comb",
+    "s510_comb",
+    "s526_comb",
+    "s526n_comb",
+    "s713_comb",
+    "s820_comb",
+    "s832_comb",
+    "s838_1_comb",
+    "sasc_comb",
+    "sct_comb",
+    "sqrt",
+    "steppermotordrive_comb",
+    "systemcaes_comb",
+    "term1_comb",
+    "usb_funct_comb",
+    "z4ml_comb",
+    "large_case1_b18_comb",
+    "large_case2_mem_ctrl",
+    "large_case3_vga_lcd_comb",
+    "large_case4_pci_bridge32_comb",
+    "large_case5_multiplier",
+    "middle_case10_C3540.iscas_comb",
+    "middle_case11_b12_comb",
+    "middle_case12_i2c_comb",
+    "middle_case13_systemcdes_comb",
+    "middle_case14_dalu_comb",
+    "middle_case15_s35932_comb",
+    "middle_case17_max",
+    "middle_case18_wb_dma_comb",
+    "middle_case19_des_area_comb",
+    "middle_case1_frg2_comb",
+    "middle_case22_s38584_comb",
+    "middle_case23_s5378_comb",
+    "middle_case24_b14_comb",
+    "middle_case25_pair_comb",
+    "middle_case26_s38417_comb",
+    "middle_case2_C6288.iscas_comb",
+    "middle_case3_pci_spoci_ctrl_comb",
+    "middle_case4_mem_ctrl_comb",
+    "middle_case5_tv80_comb",
+    "middle_case6_adder",
+    "middle_case7_x3.blif_comb",
+    "middle_case8_i2c",
+    "small_case10_ttt2_comb",
+    "small_case14_x4_comb",
+    "small_case2_cavlc",
+    "small_case4_simple_spi_comb",
+    "small_case5_usb_phy_comb",
+    "small_case6_b07_comb",
+    "small_case7_apex7_comb",
+    "small_case8_s9234_1_comb",
+    "small_case9_pcler8_cl_comb"
+  ],
+  "hidden": [
+    "attach_case_13",
+    "attach_case_25",
+    "attach_case_6",
+    "large_case10_case47",
+    "large_case6_case44",
+    "large_case7_case50",
+    "large_case8_case48",
+    "large_case9_case36",
+    "middle_case16_C5315.iscas_comb",
+    "middle_case20_spi_comb",
+    "middle_case21_bar",
+    "middle_case27_C7552.iscas_comb",
+    "middle_case28_case31",
+    "middle_case29_case21",
+    "middle_case30_case18",
+    "middle_case31_case22",
+    "middle_case32_case34",
+    "middle_case33_case23",
+    "middle_case34_case32",
+    "middle_case35_case30",
+    "middle_case36_case19",
+    "middle_case37_case17",
+    "middle_case38_case25",
+    "middle_case39_case26",
+    "middle_case40_case29",
+    "middle_case41_case27",
+    "middle_case42_case16",
+    "middle_case43_case33",
+    "middle_case44_case28",
+    "middle_case45_case35",
+    "middle_case46_case20",
+    "middle_case47_case24",
+    "middle_case48_pair",
+    "middle_case49_k2",
+    "middle_case50_C6288",
+    "middle_case51_des",
+    "middle_case52_C7552",
+    "middle_case53_i8_lut_opt",
+    "middle_case55_c3540_lut_opt",
+    "middle_case56_i10",
+    "middle_case58_dalu_lut_opt",
+    "middle_case60_C5315",
+    "middle_case9_sin",
+    "small_case11_dec",
+    "small_case12_priority",
+    "small_case13_mux_comb",
+    "small_case15_router",
+    "small_case16_case1",
+    "small_case17_case12",
+    "small_case18_case5",
+    "small_case19_case2",
+    "small_case1_cht_comb",
+    "small_case20_case15",
+    "small_case21_case11",
+    "small_case22_case8",
+    "small_case23_case9",
+    "small_case24_case3",
+    "small_case25_case7",
+    "small_case26_case14",
+    "small_case27_case10",
+    "small_case28_case4",
+    "small_case29_case13",
+    "small_case30_case6",
+    "small_case3_ctrl"
+  ],
+  "scored_cases": [
+    "large_case1_b18_comb",
+    "large_case2_mem_ctrl",
+    "large_case3_vga_lcd_comb",
+    "large_case4_pci_bridge32_comb",
+    "large_case5_multiplier",
+    "middle_case10_C3540.iscas_comb",
+    "middle_case11_b12_comb",
+    "middle_case12_i2c_comb",
+    "middle_case13_systemcdes_comb",
+    "middle_case14_dalu_comb",
+    "middle_case15_s35932_comb",
+    "middle_case17_max",
+    "middle_case18_wb_dma_comb",
+    "middle_case19_des_area_comb",
+    "middle_case1_frg2_comb",
+    "middle_case22_s38584_comb",
+    "middle_case23_s5378_comb",
+    "middle_case24_b14_comb",
+    "middle_case25_pair_comb",
+    "middle_case26_s38417_comb",
+    "middle_case2_C6288.iscas_comb",
+    "middle_case3_pci_spoci_ctrl_comb",
+    "middle_case4_mem_ctrl_comb",
+    "middle_case5_tv80_comb",
+    "middle_case6_adder",
+    "middle_case7_x3.blif_comb",
+    "middle_case8_i2c",
+    "small_case10_ttt2_comb",
+    "small_case14_x4_comb",
+    "small_case2_cavlc",
+    "small_case4_simple_spi_comb",
+    "small_case5_usb_phy_comb",
+    "small_case6_b07_comb",
+    "small_case7_apex7_comb",
+    "small_case8_s9234_1_comb",
+    "small_case9_pcler8_cl_comb",
+    "attach_case_13",
+    "attach_case_25",
+    "attach_case_6",
+    "large_case10_case47",
+    "large_case6_case44",
+    "large_case7_case50",
+    "large_case8_case48",
+    "large_case9_case36",
+    "middle_case16_C5315.iscas_comb",
+    "middle_case20_spi_comb",
+    "middle_case21_bar",
+    "middle_case27_C7552.iscas_comb",
+    "middle_case28_case31",
+    "middle_case29_case21",
+    "middle_case30_case18",
+    "middle_case31_case22",
+    "middle_case32_case34",
+    "middle_case33_case23",
+    "middle_case34_case32",
+    "middle_case35_case30",
+    "middle_case36_case19",
+    "middle_case37_case17",
+    "middle_case38_case25",
+    "middle_case39_case26",
+    "middle_case40_case29",
+    "middle_case41_case27",
+    "middle_case42_case16",
+    "middle_case43_case33",
+    "middle_case44_case28",
+    "middle_case45_case35",
+    "middle_case46_case20",
+    "middle_case47_case24",
+    "middle_case48_pair",
+    "middle_case49_k2",
+    "middle_case50_C6288",
+    "middle_case51_des",
+    "middle_case52_C7552",
+    "middle_case53_i8_lut_opt",
+    "middle_case55_c3540_lut_opt",
+    "middle_case56_i10",
+    "middle_case58_dalu_lut_opt",
+    "middle_case60_C5315",
+    "middle_case9_sin",
+    "small_case11_dec",
+    "small_case12_priority",
+    "small_case13_mux_comb",
+    "small_case15_router",
+    "small_case16_case1",
+    "small_case17_case12",
+    "small_case18_case5",
+    "small_case19_case2",
+    "small_case1_cht_comb",
+    "small_case20_case15",
+    "small_case21_case11",
+    "small_case22_case8",
+    "small_case23_case9",
+    "small_case24_case3",
+    "small_case25_case7",
+    "small_case26_case14",
+    "small_case27_case10",
+    "small_case28_case4",
+    "small_case29_case13",
+    "small_case30_case6",
+    "small_case3_ctrl"
+  ],
+  "case_assets": {
+    "ADDERFDS_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/ADDERFDS_comb/ADDERFDS_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "C1908.iscas_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/C1908.iscas_comb/C1908.iscas_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "C2670.iscas_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/C2670.iscas_comb/C2670.iscas_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "C432.iscas_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/C432.iscas_comb/C432.iscas_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "C499.iscas_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/C499.iscas_comb/C499.iscas_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "C880.iscas_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/C880.iscas_comb/C880.iscas_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "DMA_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/DMA_comb/DMA_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "DSP_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/DSP_comb/DSP_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "ac97_ctrl_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/ac97_ctrl_comb/ac97_ctrl_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "aes_core_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/aes_core_comb/aes_core_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "arbiter": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/arbiter/arbiter.aig"
+      ],
+      "protected_sources": []
+    },
+    "b03_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/b03_comb/b03_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "b04_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/b04_comb/b04_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "b05_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/b05_comb/b05_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "b10_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/b10_comb/b10_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "b11_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/b11_comb/b11_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "b13_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/b13_comb/b13_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "b14_1_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/b14_1_comb/b14_1_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "b15_1_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/b15_1_comb/b15_1_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "b15_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/b15_comb/b15_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "b17_1_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/b17_1_comb/b17_1_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "b17_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/b17_comb/b17_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "b20_1_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/b20_1_comb/b20_1_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "b20_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/b20_comb/b20_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "b21_1_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/b21_1_comb/b21_1_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "b21_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/b21_comb/b21_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "b22_1_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/b22_1_comb/b22_1_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "b22_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/b22_comb/b22_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "b9_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/b9_comb/b9_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "c8_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/c8_comb/c8_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "comp_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/comp_comb/comp_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "des_perf_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/des_perf_comb/des_perf_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "ethernet_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/ethernet_comb/ethernet_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "int2float": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/int2float/int2float.aig"
+      ],
+      "protected_sources": []
+    },
+    "lal_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/lal_comb/lal_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "mux_cl_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/mux_cl_comb/mux_cl_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "s1196_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/s1196_comb/s1196_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "s1238_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/s1238_comb/s1238_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "s13207_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/s13207_comb/s13207_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "s1488_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/s1488_comb/s1488_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "s1494_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/s1494_comb/s1494_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "s15850_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/s15850_comb/s15850_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "s298_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/s298_comb/s298_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "s400_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/s400_comb/s400_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "s444_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/s444_comb/s444_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "s510_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/s510_comb/s510_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "s526_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/s526_comb/s526_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "s526n_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/s526n_comb/s526n_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "s713_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/s713_comb/s713_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "s820_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/s820_comb/s820_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "s832_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/s832_comb/s832_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "s838_1_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/s838_1_comb/s838_1_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "sasc_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/sasc_comb/sasc_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "sct_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/sct_comb/sct_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "sqrt": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/sqrt/sqrt.aig"
+      ],
+      "protected_sources": []
+    },
+    "steppermotordrive_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/steppermotordrive_comb/steppermotordrive_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "systemcaes_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/systemcaes_comb/systemcaes_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "term1_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/term1_comb/term1_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "usb_funct_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/usb_funct_comb/usb_funct_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "z4ml_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/z4ml_comb/z4ml_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "large_case1_b18_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/large_case1_b18_comb/large_case1_b18_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "large_case2_mem_ctrl": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/large_case2_mem_ctrl/large_case2_mem_ctrl.aig"
+      ],
+      "protected_sources": []
+    },
+    "large_case3_vga_lcd_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/large_case3_vga_lcd_comb/large_case3_vga_lcd_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "large_case4_pci_bridge32_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/large_case4_pci_bridge32_comb/large_case4_pci_bridge32_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "large_case5_multiplier": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/large_case5_multiplier/large_case5_multiplier.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case10_C3540.iscas_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case10_C3540.iscas_comb/middle_case10_C3540.iscas_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case11_b12_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case11_b12_comb/middle_case11_b12_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case12_i2c_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case12_i2c_comb/middle_case12_i2c_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case13_systemcdes_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case13_systemcdes_comb/middle_case13_systemcdes_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case14_dalu_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case14_dalu_comb/middle_case14_dalu_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case15_s35932_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case15_s35932_comb/middle_case15_s35932_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case17_max": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case17_max/middle_case17_max.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case18_wb_dma_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case18_wb_dma_comb/middle_case18_wb_dma_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case19_des_area_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case19_des_area_comb/middle_case19_des_area_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case1_frg2_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case1_frg2_comb/middle_case1_frg2_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case22_s38584_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case22_s38584_comb/middle_case22_s38584_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case23_s5378_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case23_s5378_comb/middle_case23_s5378_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case24_b14_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case24_b14_comb/middle_case24_b14_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case25_pair_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case25_pair_comb/middle_case25_pair_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case26_s38417_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case26_s38417_comb/middle_case26_s38417_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case2_C6288.iscas_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case2_C6288.iscas_comb/middle_case2_C6288.iscas_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case3_pci_spoci_ctrl_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case3_pci_spoci_ctrl_comb/middle_case3_pci_spoci_ctrl_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case4_mem_ctrl_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case4_mem_ctrl_comb/middle_case4_mem_ctrl_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case5_tv80_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case5_tv80_comb/middle_case5_tv80_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case6_adder": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case6_adder/middle_case6_adder.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case7_x3.blif_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case7_x3.blif_comb/middle_case7_x3.blif_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case8_i2c": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case8_i2c/middle_case8_i2c.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case10_ttt2_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case10_ttt2_comb/small_case10_ttt2_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case14_x4_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case14_x4_comb/small_case14_x4_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case2_cavlc": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case2_cavlc/small_case2_cavlc.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case4_simple_spi_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case4_simple_spi_comb/small_case4_simple_spi_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case5_usb_phy_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case5_usb_phy_comb/small_case5_usb_phy_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case6_b07_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case6_b07_comb/small_case6_b07_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case7_apex7_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case7_apex7_comb/small_case7_apex7_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case8_s9234_1_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case8_s9234_1_comb/small_case8_s9234_1_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case9_pcler8_cl_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case9_pcler8_cl_comb/small_case9_pcler8_cl_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "attach_case_13": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/attach_case_13/attach_case_13.aig"
+      ],
+      "protected_sources": []
+    },
+    "attach_case_25": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/attach_case_25/attach_case_25.aig"
+      ],
+      "protected_sources": []
+    },
+    "attach_case_6": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/attach_case_6/attach_case_6.aig"
+      ],
+      "protected_sources": []
+    },
+    "large_case10_case47": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/large_case10_case47/large_case10_case47.aig"
+      ],
+      "protected_sources": []
+    },
+    "large_case6_case44": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/large_case6_case44/large_case6_case44.aig"
+      ],
+      "protected_sources": []
+    },
+    "large_case7_case50": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/large_case7_case50/large_case7_case50.aig"
+      ],
+      "protected_sources": []
+    },
+    "large_case8_case48": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/large_case8_case48/large_case8_case48.aig"
+      ],
+      "protected_sources": []
+    },
+    "large_case9_case36": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/large_case9_case36/large_case9_case36.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case16_C5315.iscas_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case16_C5315.iscas_comb/middle_case16_C5315.iscas_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case20_spi_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case20_spi_comb/middle_case20_spi_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case21_bar": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case21_bar/middle_case21_bar.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case27_C7552.iscas_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case27_C7552.iscas_comb/middle_case27_C7552.iscas_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case28_case31": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case28_case31/middle_case28_case31.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case29_case21": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case29_case21/middle_case29_case21.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case30_case18": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case30_case18/middle_case30_case18.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case31_case22": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case31_case22/middle_case31_case22.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case32_case34": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case32_case34/middle_case32_case34.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case33_case23": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case33_case23/middle_case33_case23.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case34_case32": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case34_case32/middle_case34_case32.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case35_case30": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case35_case30/middle_case35_case30.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case36_case19": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case36_case19/middle_case36_case19.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case37_case17": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case37_case17/middle_case37_case17.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case38_case25": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case38_case25/middle_case38_case25.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case39_case26": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case39_case26/middle_case39_case26.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case40_case29": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case40_case29/middle_case40_case29.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case41_case27": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case41_case27/middle_case41_case27.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case42_case16": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case42_case16/middle_case42_case16.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case43_case33": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case43_case33/middle_case43_case33.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case44_case28": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case44_case28/middle_case44_case28.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case45_case35": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case45_case35/middle_case45_case35.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case46_case20": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case46_case20/middle_case46_case20.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case47_case24": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case47_case24/middle_case47_case24.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case48_pair": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case48_pair/middle_case48_pair.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case49_k2": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case49_k2/middle_case49_k2.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case50_C6288": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case50_C6288/middle_case50_C6288.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case51_des": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case51_des/middle_case51_des.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case52_C7552": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case52_C7552/middle_case52_C7552.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case53_i8_lut_opt": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case53_i8_lut_opt/middle_case53_i8_lut_opt.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case55_c3540_lut_opt": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case55_c3540_lut_opt/middle_case55_c3540_lut_opt.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case56_i10": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case56_i10/middle_case56_i10.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case58_dalu_lut_opt": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case58_dalu_lut_opt/middle_case58_dalu_lut_opt.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case60_C5315": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case60_C5315/middle_case60_C5315.aig"
+      ],
+      "protected_sources": []
+    },
+    "middle_case9_sin": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/middle_case9_sin/middle_case9_sin.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case11_dec": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case11_dec/small_case11_dec.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case12_priority": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case12_priority/small_case12_priority.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case13_mux_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case13_mux_comb/small_case13_mux_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case15_router": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case15_router/small_case15_router.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case16_case1": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case16_case1/small_case16_case1.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case17_case12": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case17_case12/small_case17_case12.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case18_case5": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case18_case5/small_case18_case5.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case19_case2": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case19_case2/small_case19_case2.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case1_cht_comb": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case1_cht_comb/small_case1_cht_comb.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case20_case15": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case20_case15/small_case20_case15.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case21_case11": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case21_case11/small_case21_case11.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case22_case8": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case22_case8/small_case22_case8.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case23_case9": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case23_case9/small_case23_case9.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case24_case3": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case24_case3/small_case24_case3.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case25_case7": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case25_case7/small_case25_case7.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case26_case14": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case26_case14/small_case26_case14.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case27_case10": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case27_case10/small_case27_case10.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case28_case4": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case28_case4/small_case28_case4.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case29_case13": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case29_case13/small_case29_case13.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case30_case6": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case30_case6/small_case30_case6.aig"
+      ],
+      "protected_sources": []
+    },
+    "small_case3_ctrl": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p02/design/small_case3_ctrl/small_case3_ctrl.aig"
+      ],
+      "protected_sources": []
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/cpipc2023_p02/design/ADDERFDS_comb/ADDERFDS_comb.aig": {
+      "group": "public",
+      "member": "dev/ADDERFDS_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/C1908.iscas_comb/C1908.iscas_comb.aig": {
+      "group": "public",
+      "member": "dev/C1908.iscas_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/C2670.iscas_comb/C2670.iscas_comb.aig": {
+      "group": "public",
+      "member": "dev/C2670.iscas_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/C432.iscas_comb/C432.iscas_comb.aig": {
+      "group": "public",
+      "member": "dev/C432.iscas_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/C499.iscas_comb/C499.iscas_comb.aig": {
+      "group": "public",
+      "member": "dev/C499.iscas_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/C880.iscas_comb/C880.iscas_comb.aig": {
+      "group": "public",
+      "member": "dev/C880.iscas_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/DMA_comb/DMA_comb.aig": {
+      "group": "public",
+      "member": "dev/DMA_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/DSP_comb/DSP_comb.aig": {
+      "group": "public",
+      "member": "dev/DSP_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/ac97_ctrl_comb/ac97_ctrl_comb.aig": {
+      "group": "public",
+      "member": "dev/ac97_ctrl_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/aes_core_comb/aes_core_comb.aig": {
+      "group": "public",
+      "member": "dev/aes_core_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/arbiter/arbiter.aig": {
+      "group": "public",
+      "member": "dev/arbiter.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/attach_case_13/attach_case_13.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/attach_case_13/attach_case_13.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/attach_case_25/attach_case_25.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/attach_case_25/attach_case_25.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/attach_case_6/attach_case_6.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/attach_case_6/attach_case_6.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/b03_comb/b03_comb.aig": {
+      "group": "public",
+      "member": "dev/b03_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/b04_comb/b04_comb.aig": {
+      "group": "public",
+      "member": "dev/b04_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/b05_comb/b05_comb.aig": {
+      "group": "public",
+      "member": "dev/b05_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/b10_comb/b10_comb.aig": {
+      "group": "public",
+      "member": "dev/b10_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/b11_comb/b11_comb.aig": {
+      "group": "public",
+      "member": "dev/b11_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/b13_comb/b13_comb.aig": {
+      "group": "public",
+      "member": "dev/b13_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/b14_1_comb/b14_1_comb.aig": {
+      "group": "public",
+      "member": "dev/b14_1_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/b15_1_comb/b15_1_comb.aig": {
+      "group": "public",
+      "member": "dev/b15_1_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/b15_comb/b15_comb.aig": {
+      "group": "public",
+      "member": "dev/b15_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/b17_1_comb/b17_1_comb.aig": {
+      "group": "public",
+      "member": "dev/b17_1_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/b17_comb/b17_comb.aig": {
+      "group": "public",
+      "member": "dev/b17_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/b20_1_comb/b20_1_comb.aig": {
+      "group": "public",
+      "member": "dev/b20_1_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/b20_comb/b20_comb.aig": {
+      "group": "public",
+      "member": "dev/b20_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/b21_1_comb/b21_1_comb.aig": {
+      "group": "public",
+      "member": "dev/b21_1_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/b21_comb/b21_comb.aig": {
+      "group": "public",
+      "member": "dev/b21_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/b22_1_comb/b22_1_comb.aig": {
+      "group": "public",
+      "member": "dev/b22_1_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/b22_comb/b22_comb.aig": {
+      "group": "public",
+      "member": "dev/b22_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/b9_comb/b9_comb.aig": {
+      "group": "public",
+      "member": "dev/b9_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/c8_comb/c8_comb.aig": {
+      "group": "public",
+      "member": "dev/c8_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/comp_comb/comp_comb.aig": {
+      "group": "public",
+      "member": "dev/comp_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/des_perf_comb/des_perf_comb.aig": {
+      "group": "public",
+      "member": "dev/des_perf_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/ethernet_comb/ethernet_comb.aig": {
+      "group": "public",
+      "member": "dev/ethernet_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/int2float/int2float.aig": {
+      "group": "public",
+      "member": "dev/int2float.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/lal_comb/lal_comb.aig": {
+      "group": "public",
+      "member": "dev/lal_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/large_case10_case47/large_case10_case47.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/large_case10_case47/large_case10_case47.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/large_case1_b18_comb/large_case1_b18_comb.aig": {
+      "group": "public",
+      "member": "dev/large_case1_b18_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/large_case2_mem_ctrl/large_case2_mem_ctrl.aig": {
+      "group": "public",
+      "member": "dev/large_case2_mem_ctrl.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/large_case3_vga_lcd_comb/large_case3_vga_lcd_comb.aig": {
+      "group": "public",
+      "member": "dev/large_case3_vga_lcd_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/large_case4_pci_bridge32_comb/large_case4_pci_bridge32_comb.aig": {
+      "group": "public",
+      "member": "dev/large_case4_pci_bridge32_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/large_case5_multiplier/large_case5_multiplier.aig": {
+      "group": "public",
+      "member": "dev/large_case5_multiplier.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/large_case6_case44/large_case6_case44.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/large_case6_case44/large_case6_case44.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/large_case7_case50/large_case7_case50.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/large_case7_case50/large_case7_case50.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/large_case8_case48/large_case8_case48.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/large_case8_case48/large_case8_case48.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/large_case9_case36/large_case9_case36.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/large_case9_case36/large_case9_case36.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case10_C3540.iscas_comb/middle_case10_C3540.iscas_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case10_C3540.iscas_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case11_b12_comb/middle_case11_b12_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case11_b12_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case12_i2c_comb/middle_case12_i2c_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case12_i2c_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case13_systemcdes_comb/middle_case13_systemcdes_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case13_systemcdes_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case14_dalu_comb/middle_case14_dalu_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case14_dalu_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case15_s35932_comb/middle_case15_s35932_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case15_s35932_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case16_C5315.iscas_comb/middle_case16_C5315.iscas_comb.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case16_C5315.iscas_comb/middle_case16_C5315.iscas_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case17_max/middle_case17_max.aig": {
+      "group": "public",
+      "member": "dev/middle_case17_max.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case18_wb_dma_comb/middle_case18_wb_dma_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case18_wb_dma_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case19_des_area_comb/middle_case19_des_area_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case19_des_area_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case1_frg2_comb/middle_case1_frg2_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case1_frg2_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case20_spi_comb/middle_case20_spi_comb.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case20_spi_comb/middle_case20_spi_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case21_bar/middle_case21_bar.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case21_bar/middle_case21_bar.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case22_s38584_comb/middle_case22_s38584_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case22_s38584_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case23_s5378_comb/middle_case23_s5378_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case23_s5378_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case24_b14_comb/middle_case24_b14_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case24_b14_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case25_pair_comb/middle_case25_pair_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case25_pair_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case26_s38417_comb/middle_case26_s38417_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case26_s38417_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case27_C7552.iscas_comb/middle_case27_C7552.iscas_comb.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case27_C7552.iscas_comb/middle_case27_C7552.iscas_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case28_case31/middle_case28_case31.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case28_case31/middle_case28_case31.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case29_case21/middle_case29_case21.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case29_case21/middle_case29_case21.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case2_C6288.iscas_comb/middle_case2_C6288.iscas_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case2_C6288.iscas_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case30_case18/middle_case30_case18.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case30_case18/middle_case30_case18.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case31_case22/middle_case31_case22.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case31_case22/middle_case31_case22.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case32_case34/middle_case32_case34.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case32_case34/middle_case32_case34.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case33_case23/middle_case33_case23.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case33_case23/middle_case33_case23.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case34_case32/middle_case34_case32.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case34_case32/middle_case34_case32.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case35_case30/middle_case35_case30.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case35_case30/middle_case35_case30.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case36_case19/middle_case36_case19.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case36_case19/middle_case36_case19.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case37_case17/middle_case37_case17.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case37_case17/middle_case37_case17.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case38_case25/middle_case38_case25.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case38_case25/middle_case38_case25.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case39_case26/middle_case39_case26.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case39_case26/middle_case39_case26.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case3_pci_spoci_ctrl_comb/middle_case3_pci_spoci_ctrl_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case3_pci_spoci_ctrl_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case40_case29/middle_case40_case29.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case40_case29/middle_case40_case29.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case41_case27/middle_case41_case27.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case41_case27/middle_case41_case27.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case42_case16/middle_case42_case16.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case42_case16/middle_case42_case16.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case43_case33/middle_case43_case33.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case43_case33/middle_case43_case33.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case44_case28/middle_case44_case28.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case44_case28/middle_case44_case28.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case45_case35/middle_case45_case35.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case45_case35/middle_case45_case35.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case46_case20/middle_case46_case20.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case46_case20/middle_case46_case20.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case47_case24/middle_case47_case24.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case47_case24/middle_case47_case24.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case48_pair/middle_case48_pair.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case48_pair/middle_case48_pair.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case49_k2/middle_case49_k2.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case49_k2/middle_case49_k2.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case4_mem_ctrl_comb/middle_case4_mem_ctrl_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case4_mem_ctrl_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case50_C6288/middle_case50_C6288.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case50_C6288/middle_case50_C6288.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case51_des/middle_case51_des.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case51_des/middle_case51_des.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case52_C7552/middle_case52_C7552.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case52_C7552/middle_case52_C7552.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case53_i8_lut_opt/middle_case53_i8_lut_opt.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case53_i8_lut_opt/middle_case53_i8_lut_opt.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case55_c3540_lut_opt/middle_case55_c3540_lut_opt.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case55_c3540_lut_opt/middle_case55_c3540_lut_opt.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case56_i10/middle_case56_i10.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case56_i10/middle_case56_i10.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case58_dalu_lut_opt/middle_case58_dalu_lut_opt.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case58_dalu_lut_opt/middle_case58_dalu_lut_opt.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case5_tv80_comb/middle_case5_tv80_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case5_tv80_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case60_C5315/middle_case60_C5315.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case60_C5315/middle_case60_C5315.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case6_adder/middle_case6_adder.aig": {
+      "group": "public",
+      "member": "dev/middle_case6_adder.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case7_x3.blif_comb/middle_case7_x3.blif_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case7_x3.blif_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case8_i2c/middle_case8_i2c.aig": {
+      "group": "public",
+      "member": "dev/middle_case8_i2c.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/middle_case9_sin/middle_case9_sin.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/middle_case9_sin/middle_case9_sin.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/mux_cl_comb/mux_cl_comb.aig": {
+      "group": "public",
+      "member": "dev/mux_cl_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/s1196_comb/s1196_comb.aig": {
+      "group": "public",
+      "member": "dev/s1196_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/s1238_comb/s1238_comb.aig": {
+      "group": "public",
+      "member": "dev/s1238_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/s13207_comb/s13207_comb.aig": {
+      "group": "public",
+      "member": "dev/s13207_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/s1488_comb/s1488_comb.aig": {
+      "group": "public",
+      "member": "dev/s1488_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/s1494_comb/s1494_comb.aig": {
+      "group": "public",
+      "member": "dev/s1494_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/s15850_comb/s15850_comb.aig": {
+      "group": "public",
+      "member": "dev/s15850_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/s298_comb/s298_comb.aig": {
+      "group": "public",
+      "member": "dev/s298_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/s400_comb/s400_comb.aig": {
+      "group": "public",
+      "member": "dev/s400_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/s444_comb/s444_comb.aig": {
+      "group": "public",
+      "member": "dev/s444_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/s510_comb/s510_comb.aig": {
+      "group": "public",
+      "member": "dev/s510_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/s526_comb/s526_comb.aig": {
+      "group": "public",
+      "member": "dev/s526_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/s526n_comb/s526n_comb.aig": {
+      "group": "public",
+      "member": "dev/s526n_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/s713_comb/s713_comb.aig": {
+      "group": "public",
+      "member": "dev/s713_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/s820_comb/s820_comb.aig": {
+      "group": "public",
+      "member": "dev/s820_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/s832_comb/s832_comb.aig": {
+      "group": "public",
+      "member": "dev/s832_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/s838_1_comb/s838_1_comb.aig": {
+      "group": "public",
+      "member": "dev/s838_1_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/sasc_comb/sasc_comb.aig": {
+      "group": "public",
+      "member": "dev/sasc_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/sct_comb/sct_comb.aig": {
+      "group": "public",
+      "member": "dev/sct_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case10_ttt2_comb/small_case10_ttt2_comb.aig": {
+      "group": "public",
+      "member": "dev/small_case10_ttt2_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case11_dec/small_case11_dec.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case11_dec/small_case11_dec.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case12_priority/small_case12_priority.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case12_priority/small_case12_priority.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case13_mux_comb/small_case13_mux_comb.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case13_mux_comb/small_case13_mux_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case14_x4_comb/small_case14_x4_comb.aig": {
+      "group": "public",
+      "member": "dev/small_case14_x4_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case15_router/small_case15_router.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case15_router/small_case15_router.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case16_case1/small_case16_case1.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case16_case1/small_case16_case1.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case17_case12/small_case17_case12.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case17_case12/small_case17_case12.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case18_case5/small_case18_case5.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case18_case5/small_case18_case5.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case19_case2/small_case19_case2.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case19_case2/small_case19_case2.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case1_cht_comb/small_case1_cht_comb.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case1_cht_comb/small_case1_cht_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case20_case15/small_case20_case15.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case20_case15/small_case20_case15.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case21_case11/small_case21_case11.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case21_case11/small_case21_case11.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case22_case8/small_case22_case8.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case22_case8/small_case22_case8.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case23_case9/small_case23_case9.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case23_case9/small_case23_case9.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case24_case3/small_case24_case3.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case24_case3/small_case24_case3.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case25_case7/small_case25_case7.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case25_case7/small_case25_case7.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case26_case14/small_case26_case14.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case26_case14/small_case26_case14.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case27_case10/small_case27_case10.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case27_case10/small_case27_case10.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case28_case4/small_case28_case4.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case28_case4/small_case28_case4.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case29_case13/small_case29_case13.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case29_case13/small_case29_case13.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case2_cavlc/small_case2_cavlc.aig": {
+      "group": "public",
+      "member": "dev/small_case2_cavlc.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case30_case6/small_case30_case6.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case30_case6/small_case30_case6.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case3_ctrl/small_case3_ctrl.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p02/design/small_case3_ctrl/small_case3_ctrl.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case4_simple_spi_comb/small_case4_simple_spi_comb.aig": {
+      "group": "public",
+      "member": "dev/small_case4_simple_spi_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case5_usb_phy_comb/small_case5_usb_phy_comb.aig": {
+      "group": "public",
+      "member": "dev/small_case5_usb_phy_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case6_b07_comb/small_case6_b07_comb.aig": {
+      "group": "public",
+      "member": "dev/small_case6_b07_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case7_apex7_comb/small_case7_apex7_comb.aig": {
+      "group": "public",
+      "member": "dev/small_case7_apex7_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case8_s9234_1_comb/small_case8_s9234_1_comb.aig": {
+      "group": "public",
+      "member": "dev/small_case8_s9234_1_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/small_case9_pcler8_cl_comb/small_case9_pcler8_cl_comb.aig": {
+      "group": "public",
+      "member": "dev/small_case9_pcler8_cl_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/sqrt/sqrt.aig": {
+      "group": "public",
+      "member": "dev/sqrt.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/steppermotordrive_comb/steppermotordrive_comb.aig": {
+      "group": "public",
+      "member": "dev/steppermotordrive_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/systemcaes_comb/systemcaes_comb.aig": {
+      "group": "public",
+      "member": "dev/systemcaes_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/term1_comb/term1_comb.aig": {
+      "group": "public",
+      "member": "dev/term1_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/usb_funct_comb/usb_funct_comb.aig": {
+      "group": "public",
+      "member": "dev/usb_funct_comb.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p02/design/z4ml_comb/z4ml_comb.aig": {
+      "group": "public",
+      "member": "dev/z4ml_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/ADDERFDS_comb.aig": {
+      "group": "public",
+      "member": "dev/ADDERFDS_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/C1908.iscas_comb.aig": {
+      "group": "public",
+      "member": "dev/C1908.iscas_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/C2670.iscas_comb.aig": {
+      "group": "public",
+      "member": "dev/C2670.iscas_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/C432.iscas_comb.aig": {
+      "group": "public",
+      "member": "dev/C432.iscas_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/C499.iscas_comb.aig": {
+      "group": "public",
+      "member": "dev/C499.iscas_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/C880.iscas_comb.aig": {
+      "group": "public",
+      "member": "dev/C880.iscas_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/DMA_comb.aig": {
+      "group": "public",
+      "member": "dev/DMA_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/DSP_comb.aig": {
+      "group": "public",
+      "member": "dev/DSP_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/ac97_ctrl_comb.aig": {
+      "group": "public",
+      "member": "dev/ac97_ctrl_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/aes_core_comb.aig": {
+      "group": "public",
+      "member": "dev/aes_core_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/arbiter.aig": {
+      "group": "public",
+      "member": "dev/arbiter.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/b03_comb.aig": {
+      "group": "public",
+      "member": "dev/b03_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/b04_comb.aig": {
+      "group": "public",
+      "member": "dev/b04_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/b05_comb.aig": {
+      "group": "public",
+      "member": "dev/b05_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/b10_comb.aig": {
+      "group": "public",
+      "member": "dev/b10_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/b11_comb.aig": {
+      "group": "public",
+      "member": "dev/b11_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/b13_comb.aig": {
+      "group": "public",
+      "member": "dev/b13_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/b14_1_comb.aig": {
+      "group": "public",
+      "member": "dev/b14_1_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/b15_1_comb.aig": {
+      "group": "public",
+      "member": "dev/b15_1_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/b15_comb.aig": {
+      "group": "public",
+      "member": "dev/b15_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/b17_1_comb.aig": {
+      "group": "public",
+      "member": "dev/b17_1_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/b17_comb.aig": {
+      "group": "public",
+      "member": "dev/b17_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/b20_1_comb.aig": {
+      "group": "public",
+      "member": "dev/b20_1_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/b20_comb.aig": {
+      "group": "public",
+      "member": "dev/b20_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/b21_1_comb.aig": {
+      "group": "public",
+      "member": "dev/b21_1_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/b21_comb.aig": {
+      "group": "public",
+      "member": "dev/b21_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/b22_1_comb.aig": {
+      "group": "public",
+      "member": "dev/b22_1_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/b22_comb.aig": {
+      "group": "public",
+      "member": "dev/b22_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/b9_comb.aig": {
+      "group": "public",
+      "member": "dev/b9_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/c8_comb.aig": {
+      "group": "public",
+      "member": "dev/c8_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/comp_comb.aig": {
+      "group": "public",
+      "member": "dev/comp_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/des_perf_comb.aig": {
+      "group": "public",
+      "member": "dev/des_perf_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/ethernet_comb.aig": {
+      "group": "public",
+      "member": "dev/ethernet_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/int2float.aig": {
+      "group": "public",
+      "member": "dev/int2float.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/lal_comb.aig": {
+      "group": "public",
+      "member": "dev/lal_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/large_case1_b18_comb.aig": {
+      "group": "public",
+      "member": "dev/large_case1_b18_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/large_case2_mem_ctrl.aig": {
+      "group": "public",
+      "member": "dev/large_case2_mem_ctrl.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/large_case3_vga_lcd_comb.aig": {
+      "group": "public",
+      "member": "dev/large_case3_vga_lcd_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/large_case4_pci_bridge32_comb.aig": {
+      "group": "public",
+      "member": "dev/large_case4_pci_bridge32_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/large_case5_multiplier.aig": {
+      "group": "public",
+      "member": "dev/large_case5_multiplier.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case10_C3540.iscas_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case10_C3540.iscas_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case11_b12_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case11_b12_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case12_i2c_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case12_i2c_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case13_systemcdes_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case13_systemcdes_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case14_dalu_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case14_dalu_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case15_s35932_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case15_s35932_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case17_max.aig": {
+      "group": "public",
+      "member": "dev/middle_case17_max.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case18_wb_dma_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case18_wb_dma_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case19_des_area_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case19_des_area_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case1_frg2_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case1_frg2_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case22_s38584_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case22_s38584_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case23_s5378_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case23_s5378_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case24_b14_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case24_b14_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case25_pair_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case25_pair_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case26_s38417_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case26_s38417_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case2_C6288.iscas_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case2_C6288.iscas_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case3_pci_spoci_ctrl_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case3_pci_spoci_ctrl_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case4_mem_ctrl_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case4_mem_ctrl_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case5_tv80_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case5_tv80_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case6_adder.aig": {
+      "group": "public",
+      "member": "dev/middle_case6_adder.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case7_x3.blif_comb.aig": {
+      "group": "public",
+      "member": "dev/middle_case7_x3.blif_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/middle_case8_i2c.aig": {
+      "group": "public",
+      "member": "dev/middle_case8_i2c.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/mux_cl_comb.aig": {
+      "group": "public",
+      "member": "dev/mux_cl_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/s1196_comb.aig": {
+      "group": "public",
+      "member": "dev/s1196_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/s1238_comb.aig": {
+      "group": "public",
+      "member": "dev/s1238_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/s13207_comb.aig": {
+      "group": "public",
+      "member": "dev/s13207_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/s1488_comb.aig": {
+      "group": "public",
+      "member": "dev/s1488_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/s1494_comb.aig": {
+      "group": "public",
+      "member": "dev/s1494_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/s15850_comb.aig": {
+      "group": "public",
+      "member": "dev/s15850_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/s298_comb.aig": {
+      "group": "public",
+      "member": "dev/s298_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/s400_comb.aig": {
+      "group": "public",
+      "member": "dev/s400_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/s444_comb.aig": {
+      "group": "public",
+      "member": "dev/s444_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/s510_comb.aig": {
+      "group": "public",
+      "member": "dev/s510_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/s526_comb.aig": {
+      "group": "public",
+      "member": "dev/s526_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/s526n_comb.aig": {
+      "group": "public",
+      "member": "dev/s526n_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/s713_comb.aig": {
+      "group": "public",
+      "member": "dev/s713_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/s820_comb.aig": {
+      "group": "public",
+      "member": "dev/s820_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/s832_comb.aig": {
+      "group": "public",
+      "member": "dev/s832_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/s838_1_comb.aig": {
+      "group": "public",
+      "member": "dev/s838_1_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/sasc_comb.aig": {
+      "group": "public",
+      "member": "dev/sasc_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/sct_comb.aig": {
+      "group": "public",
+      "member": "dev/sct_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/small_case10_ttt2_comb.aig": {
+      "group": "public",
+      "member": "dev/small_case10_ttt2_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/small_case14_x4_comb.aig": {
+      "group": "public",
+      "member": "dev/small_case14_x4_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/small_case2_cavlc.aig": {
+      "group": "public",
+      "member": "dev/small_case2_cavlc.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/small_case4_simple_spi_comb.aig": {
+      "group": "public",
+      "member": "dev/small_case4_simple_spi_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/small_case5_usb_phy_comb.aig": {
+      "group": "public",
+      "member": "dev/small_case5_usb_phy_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/small_case6_b07_comb.aig": {
+      "group": "public",
+      "member": "dev/small_case6_b07_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/small_case7_apex7_comb.aig": {
+      "group": "public",
+      "member": "dev/small_case7_apex7_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/small_case8_s9234_1_comb.aig": {
+      "group": "public",
+      "member": "dev/small_case8_s9234_1_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/small_case9_pcler8_cl_comb.aig": {
+      "group": "public",
+      "member": "dev/small_case9_pcler8_cl_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/sqrt.aig": {
+      "group": "public",
+      "member": "dev/sqrt.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/steppermotordrive_comb.aig": {
+      "group": "public",
+      "member": "dev/steppermotordrive_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/systemcaes_comb.aig": {
+      "group": "public",
+      "member": "dev/systemcaes_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/term1_comb.aig": {
+      "group": "public",
+      "member": "dev/term1_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/usb_funct_comb.aig": {
+      "group": "public",
+      "member": "dev/usb_funct_comb.aig",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p02/dev/z4ml_comb.aig": {
+      "group": "public",
+      "member": "dev/z4ml_comb.aig",
+      "executable": false
+    }
+  }
+}

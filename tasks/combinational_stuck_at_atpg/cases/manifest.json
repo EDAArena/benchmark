@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "task_id": "combinational_stuck_at_atpg",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/combinational_stuck_at_atpg/v1/public",
+      "manifest_sha256": "11b34a8036c3d8ab9a3cb5a87f0c48a295b69b256d5742a5aa3da70e151d4a8e",
+      "members": 2,
+      "uncompressed_bytes": 31452,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 5211,
+        "sha256": "5fb075e86951fcb371254a6fe681cdbc0e52a34da1e0a8b70d30d8de1f7fe934"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/combinational_stuck_at_atpg/v1/hidden",
+      "manifest_sha256": "8533e6d3b0bbd06bb6bef6e0038a736b75af77d2cfe312b3db3cd8b43b241ce6",
+      "members": 5,
+      "uncompressed_bytes": 353872,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 68181,
+        "sha256": "8afe43e72e502b653dbeff78e95909f4c504eb64458b8fdd206e411dbda2d6f7"
+      }
+    },
+    "judge": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/combinational_stuck_at_atpg/v1/judge",
+      "manifest_sha256": "28f06c29afa4201c24f0a2b76e8821fbc402905e0d13c5c073e3822e51151757",
+      "members": 5,
+      "uncompressed_bytes": 1034278,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 112237,
+        "sha256": "04b3cbc542cdcf3bb183bea9200b1d63cf56ca4d53a657005ebaaa6c613d4f64"
+      }
+    }
+  },
+  "public": [
+    "ctrl"
+  ],
+  "hidden": [
+    "adder",
+    "bar",
+    "int2float",
+    "router",
+    "max"
+  ],
+  "scored_cases": [
+    "adder",
+    "bar",
+    "int2float",
+    "router",
+    "max"
+  ],
+  "case_assets": {
+    "ctrl": {
+      "input_sources": [
+        "contest-assets/work/bench/epfl/ctrl.v"
+      ],
+      "protected_sources": []
+    },
+    "adder": {
+      "input_sources": [
+        "contest-assets/work/bench/epfl/adder.v"
+      ],
+      "protected_sources": []
+    },
+    "bar": {
+      "input_sources": [
+        "contest-assets/work/bench/epfl/bar.v"
+      ],
+      "protected_sources": []
+    },
+    "int2float": {
+      "input_sources": [
+        "contest-assets/work/bench/epfl/int2float.v"
+      ],
+      "protected_sources": []
+    },
+    "router": {
+      "input_sources": [
+        "contest-assets/work/bench/epfl/router.v"
+      ],
+      "protected_sources": []
+    },
+    "max": {
+      "input_sources": [
+        "contest-assets/work/bench/epfl/max.v"
+      ],
+      "protected_sources": []
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/benchmark/judges/combinational_stuck_at_atpg/fault_lists/adder.faults": {
+      "group": "judge",
+      "member": "contest-assets/benchmark/judges/combinational_stuck_at_atpg/fault_lists/adder.faults",
+      "executable": false
+    },
+    "contest-assets/benchmark/judges/combinational_stuck_at_atpg/fault_lists/bar.faults": {
+      "group": "judge",
+      "member": "contest-assets/benchmark/judges/combinational_stuck_at_atpg/fault_lists/bar.faults",
+      "executable": false
+    },
+    "contest-assets/benchmark/judges/combinational_stuck_at_atpg/fault_lists/ctrl.faults": {
+      "group": "public",
+      "member": "public-faults/ctrl.faults",
+      "executable": false
+    },
+    "contest-assets/benchmark/judges/combinational_stuck_at_atpg/fault_lists/int2float.faults": {
+      "group": "judge",
+      "member": "contest-assets/benchmark/judges/combinational_stuck_at_atpg/fault_lists/int2float.faults",
+      "executable": false
+    },
+    "contest-assets/benchmark/judges/combinational_stuck_at_atpg/fault_lists/max.faults": {
+      "group": "judge",
+      "member": "contest-assets/benchmark/judges/combinational_stuck_at_atpg/fault_lists/max.faults",
+      "executable": false
+    },
+    "contest-assets/benchmark/judges/combinational_stuck_at_atpg/fault_lists/router.faults": {
+      "group": "judge",
+      "member": "contest-assets/benchmark/judges/combinational_stuck_at_atpg/fault_lists/router.faults",
+      "executable": false
+    },
+    "contest-assets/work/bench/epfl/adder.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/epfl/adder.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/epfl/bar.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/epfl/bar.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/epfl/ctrl.v": {
+      "group": "public",
+      "member": "dev/ctrl.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/epfl/int2float.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/epfl/int2float.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/epfl/max.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/epfl/max.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/epfl/router.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/epfl/router.v",
+      "executable": false
+    },
+    "development/tasks/combinational_stuck_at_atpg/dev/ctrl.v": {
+      "group": "public",
+      "member": "dev/ctrl.v",
+      "executable": false
+    }
+  }
+}

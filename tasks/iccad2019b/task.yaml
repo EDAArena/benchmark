@@ -1,0 +1,142 @@
+task_id: iccad2019b
+name: 基于时分复用的多 FPGA 系统级布线
+name_en: System-Level FPGA Routing with Time-Division Multiplexing
+domain: routing
+task_family: fpga_tdm_routing
+source:
+  org: ICCAD
+  year: 2019
+  contest_task: Problem B
+language:
+- c
+- cpp
+- python
+objective:
+  name: max_group_tdm
+  direction: minimize
+  unit: tdm_ratio
+  contest_score_formula: max_group_tdm * (1 + 0.01 * log2(wall_time_s / median_wall_time_s))
+timed_cost: iccad2019b
+limits:
+  time_s: 14400
+  threads: 8
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: fpga_tdm.out
+cases:
+- id: synopsys01
+  certified_minimum:
+    metric: max_group_tdm
+    input_sha256: f849d962add615945de2147c3db199b76b2bce425f8f36b14bf7a917ae586d3f
+    value: 35236
+  basename: synopsys01.txt
+  input: work/bench/iccad2019b/synopsys01.txt
+- id: synopsys02
+  certified_minimum:
+    metric: max_group_tdm
+    input_sha256: e758bf3fa45493e88c7c84908936569ca1d20d8a71aa2577d75cd2d7025fa7c5
+    value: 28222290
+  basename: synopsys02.txt
+  input: work/bench/iccad2019b/synopsys02.txt
+- id: synopsys03
+  certified_minimum:
+    metric: max_group_tdm
+    input_sha256: 9b6d3d652219589cfaca5c33ed5cd622473c2a3b14a1185ed690d033df8b6240
+    value: 115284460
+  basename: synopsys03.txt
+  input: work/bench/iccad2019b/synopsys03.txt
+- id: synopsys04
+  certified_minimum:
+    metric: max_group_tdm
+    input_sha256: a61b8dc6bea7395b02737f690151670ccc6f6448f229a1a90575cdbec32a9d43
+    value: 3375080
+  basename: synopsys04.txt
+  input: work/bench/iccad2019b/synopsys04.txt
+- id: synopsys05
+  certified_minimum:
+    metric: max_group_tdm
+    input_sha256: 559bcc221aea154f616967d59cee6d622a0999ec4608506dac662160597dcde4
+    value: 2742556
+  basename: synopsys05.txt
+  input: work/bench/iccad2019b/synopsys05.txt
+- id: synopsys06
+  certified_minimum:
+    metric: max_group_tdm
+    input_sha256: 2218e49e8240fdfa5eebeaf1bdbc61b71cf93f865661ef21e8c86eb99bb721f6
+    value: 15600519586
+  basename: synopsys06.txt
+  input: work/bench/iccad2019b/synopsys06.txt
+- id: synopsyshidden01
+  certified_minimum:
+    metric: max_group_tdm
+    input_sha256: 442924c09d23755bedfe8921ea3c0e2d2aec2ec25e364506e5020526aa060a16
+    value: 404802566
+  basename: synopsyshidden01.txt
+  input: work/bench/iccad2019b/synopsyshidden01.txt
+- id: synopsyshidden02
+  certified_minimum:
+    metric: max_group_tdm
+    input_sha256: a8ab174c12216c1cb307ef2f0a06e25c3d4b969981102c854c68df0f35f9fbd6
+    value: 45768839996
+  basename: synopsyshidden02.txt
+  input: work/bench/iccad2019b/synopsyshidden02.txt
+- id: synopsyshidden03
+  certified_minimum:
+    metric: max_group_tdm
+    input_sha256: 4dd2d0401a70642cf7060751fec03e220ba51ed481e1a3a86c3cc4eb5e24410b
+    value: 4787930292
+  basename: synopsyshidden03.txt
+  input: work/bench/iccad2019b/synopsyshidden03.txt
+dev_cases:
+- synopsys01
+- synopsys02
+- synopsys03
+- synopsys04
+- synopsys05
+- synopsys06
+held_cases:
+- synopsyshidden01
+- synopsyshidden02
+- synopsyshidden03
+scoring:
+  adapter: adapters.iccad2019b
+  evaluator:
+    binary: work/bench/iccad2019b/evaluater_V3
+    invocation:
+    - '{input}'
+    - '{output}'
+  evaluator_redistributable: false
+contest_protocol:
+  groups:
+    public:
+    - synopsys01
+    - synopsys02
+    - synopsys03
+    - synopsys04
+    - synopsys05
+    - synopsys06
+    hidden:
+    - synopsyshidden01
+    - synopsyshidden02
+    - synopsyshidden03
+  official_final_groups:
+  - public
+  - hidden
+  official_final_count: 9
+  scoring_status: rule_verified
+  rule: On each of the nine cases (six public and three hidden), compute max_group_tdm * (1 + 0.01 * log2(wall_time_s
+    / median_wall_time_s)), then rank submissions by the unweighted mean over all nine cases. Lower is better.
+evaluation_cases:
+- synopsys01
+- synopsys02
+- synopsys03
+- synopsys04
+- synopsys05
+- synopsys06
+- synopsyshidden01
+- synopsyshidden02
+- synopsyshidden03
+scoring_method: iccad19b_timed_mean

@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "task_id": "cpipc2025_p03",
+  "roles": {
+    "agent": {
+      "image": "cpu",
+      "packages": [
+        "tasks/cpipc2025_p03/common"
+      ],
+      "mounts": [
+        "/dev-feedback",
+        "/devjudge",
+        "/devtask",
+        "/devtool",
+        "/feedback-client",
+        "/opt/eda-development-files",
+        "/smoke-client"
+      ],
+      "environment": {
+        "LD_LIBRARY_PATH": "/opt/edaarena/glib"
+      },
+      "bindings": {
+        "tools/glib": {
+          "lib": "/opt/edaarena/glib"
+        },
+        "tools/geometry": {
+          "site": "/opt/edaarena/geometry",
+          "site.pth": "/usr/local/lib/python3.11/site-packages/edaarena-geometry.pth"
+        }
+      }
+    },
+    "solver": {
+      "image": "cpu",
+      "packages": [],
+      "mounts": [
+        "/measure"
+      ],
+      "environment": {},
+      "bindings": {
+        "tools/geometry": {
+          "site": "/opt/edaarena/geometry",
+          "site.pth": "/usr/local/lib/python3.11/site-packages/edaarena-geometry.pth"
+        }
+      }
+    },
+    "judge": {
+      "image": "judge",
+      "packages": [
+        "tasks/cpipc2025_p03/common"
+      ],
+      "mounts": [
+        "/eda-blackbox.py",
+        "/opt/eda-benchmark"
+      ],
+      "environment": {
+        "PATH": "/eda-judge-tools/bin:/opt/eda-judge/venv/bin:/opt/openroad:/opt/ngspice:/usr/local/bin:/usr/bin:/bin",
+        "LD_LIBRARY_PATH": "/opt/edaarena/glib"
+      },
+      "bindings": {
+        "tools/glib": {
+          "lib": "/opt/edaarena/glib"
+        }
+      }
+    }
+  },
+  "layout_sha256": "8fe03dbf2658f95e9e1d157a7ca88acc57b71d27a6913af32cf1f8ad88fe2cea",
+  "development": {
+    "cpus": 8,
+    "memory_mib": 32768
+  },
+  "judging": {
+    "memory_gib": 128
+  }
+}

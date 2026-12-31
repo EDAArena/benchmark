@@ -1,0 +1,119 @@
+task_id: ispd2009_cts
+name: 时钟网络综合
+name_en: Clock Network Synthesis
+domain: clock_tree_synthesis
+task_family: clock_network_synthesis
+source:
+  org: ISPD
+  year: 2009
+  contest_task: Clock Network Synthesis Contest
+language:
+- c
+- cpp
+- python
+objective:
+  name: CLR
+  direction: minimize
+  unit: ps
+  contest_score_formula: null
+limits:
+  time_s: 86400
+  threads: 4
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output_dir}'
+  entry_output: clock.res
+cases:
+- id: s1r1
+  basename: s1r1
+  input: work/bench/ispd2009/s1r1
+- id: s2r1
+  basename: s2r1
+  input: work/bench/ispd2009/s2r1
+- id: s3r1
+  basename: s3r1
+  input: work/bench/ispd2009/s3r1
+- id: s4r3
+  basename: s4r3
+  input: work/bench/ispd2009/s4r3
+- id: ispd09f11
+  input: work/bench/ispd2009/ispd09f11
+  basename: ispd09f11
+- id: ispd09f12
+  input: work/bench/ispd2009/ispd09f12
+  basename: ispd09f12
+- id: ispd09f21
+  input: work/bench/ispd2009/ispd09f21
+  basename: ispd09f21
+- id: ispd09f22
+  input: work/bench/ispd2009/ispd09f22
+  basename: ispd09f22
+- id: ispd09f31
+  input: work/bench/ispd2009/ispd09f31
+  basename: ispd09f31
+- id: ispd09f32
+  input: work/bench/ispd2009/ispd09f32
+  basename: ispd09f32
+- id: ispd09fnb1
+  input: work/bench/ispd2009/ispd09fnb1
+  basename: ispd09fnb1
+dev_cases:
+- s1r1
+- s2r1
+- s3r1
+- s4r3
+held_cases:
+- ispd09f11
+- ispd09f12
+- ispd09f21
+- ispd09f22
+- ispd09f31
+- ispd09f32
+- ispd09fnb1
+scoring:
+  adapter: adapters.ispd2009_cts
+  evaluator:
+    binary: work/bench/ispd2009/eval2009v10.pl
+    invocation:
+    - '{input}/{basename}'
+    - '{output}'
+    - tuned_45nm_HP.pm
+    runtime: container
+  evaluator_redistributable: false
+  comparison: lexicographic
+  comparison_metrics:
+  - objective
+  - cap_fF
+  - solver_cpu_s
+contest_protocol:
+  groups:
+    sample:
+    - s1
+    - s1r1
+    - s2r1
+    - s3r1
+    - s4r3
+    final:
+    - ispd09f11
+    - ispd09f12
+    - ispd09f21
+    - ispd09f22
+    - ispd09f31
+    - ispd09f32
+    - ispd09fnb1
+  official_final_groups:
+  - final
+  scoring_status: full_scope_clr_ranks
+  rule: Sum CLR ranks across the seven final circuits. Capacitance and CPU time break ties.
+  official_final_count: 7
+evaluation_cases:
+- ispd09f11
+- ispd09f12
+- ispd09f21
+- ispd09f22
+- ispd09f31
+- ispd09f32
+- ispd09fnb1
+scoring_method: ispd09_clr_ranks

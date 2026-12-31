@@ -1,0 +1,110 @@
+#!/usr/bin/env bash
+# Score public TAU 2015 incremental STA benchmarks through the feedback service.
+set -uo pipefail
+LIMIT=43200
+
+if [[ $# -lt 1 ]]; then
+  echo "Usage: ./devscore <submission> [simple c432 c1908 s400 s1196 usb_phy_ispd wb_dma tv80]" >&2
+  exit 2
+fi
+
+submission="$(realpath -e -- "$1")" || exit 2
+shift
+if [[ -d "$submission" ]]; then
+  exe="$submission/submit"
+else
+  exe="$submission"
+fi
+if [[ ! -f "$exe" || ! -x "$exe" ]]; then
+  echo "no executable submission at: $exe" >&2
+  exit 2
+fi
+
+designs=("$@")
+if [[ $# -eq 0 ]]; then
+  designs=(simple c432 c1908 s400 s1196 usb_phy_ispd wb_dma tv80)
+fi
+for design in "${designs[@]}"; do
+  case "$design" in
+    simple|c432|c1908|s400|s1196|usb_phy_ispd|wb_dma|tv80) ;;
+    *) echo "Choose development case(s) from: simple c432 c1908 s400 s1196 usb_phy_ispd wb_dma tv80" >&2; exit 2 ;;
+  esac
+done
+
+task_dir="$(cd -- "$(dirname -- "$0")" && pwd)"
+client="${EDA_FEEDBACK_CLIENT:-/feedback-client/client.py}"
+dev="${DEVTOOL_DEV:-/devtask}"
+
+score_case() (
+  design="$1"
+  src="$dev/$design"
+  if [[ ! -d "$src" || ! -r "$src/$design.tau2015" ]]; then
+    echo "JUDGE_ERROR: development input is unavailable: $design" >&2
+    exit 2
+  fi
+
+  temp="$(mktemp -d)" || exit 2
+  [[ $temp == /* ]] || temp="$PWD/$temp"
+  trap 'if [[ -d "$temp/out" && ! -L "$temp/out" ]]; then chmod u+rwx -- "$temp/out" 2>/dev/null; fi; rm -rf -- "$temp"' EXIT
+  mkdir "$temp/out" || exit 2
+  out="$temp/out/timing.output"
+  (cd -- "$(dirname -- "$exe")" && LC_ALL=C timeout --verbose --signal=KILL "${LIMIT}s" \
+    bash -c 'log="$1"; shift; exec "$@" > "$log" 2>&1' bash \
+    "$temp/submit.log" "$exe" "$src" "$out") 2>"$temp/timeout.log"
+  rc=$?
+  if grep -q '^timeout: sending signal ' "$temp/timeout.log"; then
+    echo "TIMEOUT: solver exceeded $LIMIT seconds, the case fails."
+    exit 1
+  fi
+  if [[ "$rc" -ne 0 ]]; then
+    echo "CRASH: submission failed (exit $rc)" >&2
+    tail -5 "$temp/submit.log" >&2
+    exit 1
+  fi
+
+  if [[ -L "$out" || ( -d "$temp/out" && ! -x "$temp/out" ) ||
+        ( -e "$out" && ( ! -f "$out" || ! -r "$out" ) ) ]]; then
+    echo "INVALID: timing.output must be a readable regular file"
+    exit 1
+  fi
+
+  if [[ -r "$client" ]]; then
+    python3 "$client" --case "$design" --output-dir "$temp/out" >"$temp/verdict.json"
+    rc=$?
+    if [[ "$rc" -ne 0 ]]; then
+      if [[ -s "$temp/verdict.json" ]]; then
+        cat "$temp/verdict.json"
+      else
+        echo "NO SCORE: development feedback did not return a verdict"
+      fi
+      exit 2
+    fi
+  else
+    echo "JUDGE_ERROR: development feedback service is unavailable" >&2
+    exit 2
+  fi
+
+  python3 - "$temp/verdict.json" <<'VERDICT'
+import json
+import sys
+
+with open(sys.argv[1]) as source:
+    verdict = json.load(source)
+print(json.dumps(verdict, indent=2, ensure_ascii=False))
+status = verdict["status"]
+if status == "VALID" and verdict.get("legal") is True:
+    sys.exit(0)
+sys.exit(1 if status in {"INVALID", "NO_OUTPUT"} else 2)
+VERDICT
+)
+
+overall=0
+for design in "${designs[@]}"; do
+  echo "=== $design ==="
+  score_case "$design"
+  status=$?
+  if (( status > overall )); then
+    overall=$status
+  fi
+done
+exit "$overall"

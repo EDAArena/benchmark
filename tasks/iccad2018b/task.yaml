@@ -1,0 +1,123 @@
+task_id: iccad2018b
+name: 避障轨道总线布线
+name_en: Obstacle-Aware On-Track Bus Routing
+domain: routing
+task_family: obstacle_aware_bus_routing
+source:
+  org: ICCAD
+  year: 2018
+  contest_task: Problem B
+language:
+- c
+- cpp
+- python
+objective:
+  name: routing_cost
+  direction: minimize
+  unit: official_cost
+limits:
+  time_s: 3600
+  after_timeout: evaluate
+  threads: 4
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: routing.out
+cases:
+- id: example_1
+  input: work/bench/iccad2018b/example_1.input
+- id: example_2
+  input: work/bench/iccad2018b/example_2.input
+- id: beta_1
+  input: work/bench/iccad2018b/beta_1.input
+- id: beta_2
+  input: work/bench/iccad2018b/beta_2.input
+- id: beta_3
+  input: work/bench/iccad2018b/beta_3.input
+- id: beta_4
+  input: work/bench/iccad2018b/beta_4.input
+dev_cases:
+- example_1
+- example_2
+held_cases:
+- beta_1
+- beta_2
+- beta_3
+- beta_4
+scoring:
+  adapter: adapters.iccad2018b
+  evaluator_redistributable: false
+  evaluator:
+    binary: work/bench/iccad2018b/eval_1.0-a8/eval
+    invocation:
+    - '{input}'
+    - '{output}'
+resource_adaptation:
+  solver_time_s: 3600
+  original_runtime: input_RUNTIME_minutes
+  note: The supplied final-case input headers give 60 or 180 minutes. The benchmark uses 3600 seconds per solver
+    run and a four-core CPU quota.
+diagnostic_cases:
+  excluded_from_evaluation:
+  - alpha_1
+  reason: FAQ A47/A48 report pin-access problems in alpha_1. For the development case example_2, Q39 reports bit
+    groups that could not be reached without spacing violations, and A39 gives no guarantee of violation-free pin
+    access.
+  feasibility_unverified:
+  - beta_5
+  - final_1
+  - final_2
+  - final_3
+  inputs:
+    beta_5: work/bench/iccad2018b/beta_5.input
+    final_1: work/bench/iccad2018b/final_1.input
+    final_2: work/bench/iccad2018b/final_2.input
+    final_3: work/bench/iccad2018b/final_3.input
+contest_protocol:
+  groups:
+    sample:
+    - example_1
+    - example_2
+    - alpha_1
+    public:
+    - beta_1
+    - beta_2
+    - beta_3
+    - beta_4
+    - beta_5
+    hidden:
+    - final_1
+    - final_2
+    - final_3
+  official_final_groups:
+  - public
+  - hidden
+  scoring_status: verified_benchmark_subset
+  benchmark_scoring_cases:
+  - beta_1
+  - beta_2
+  - beta_3
+  - beta_4
+  rule: Sum the official cost of the eight final cases, including the routing and penalty components.
+  benchmark_rule: Sum the original costs on beta_1 through beta_4, each the evaluator's cost with its charge for
+    every spacing violation and every bus that does not route, and with the charge for every via inside another
+    bit's wire that the evaluator leaves out; a spacing violation does not make a case invalid. A complete cost
+    sum requires four valid outputs.
+  official_final_count: 8
+  diagnostic_cases:
+    feasibility_unverified:
+      beta_5:
+        input: evidence/work/bench/iccad2018b/beta_5.input
+        sha256: 3877186ee74d3fb679d578598ae5de76e60b3b090995e024100134a5117c4d81
+      final_1:
+        input: evidence/work/bench/iccad2018b/final_1.input
+        sha256: 4e1163ae0f0abcf81d4254d99288dc828cae5eaac2bff56189b5d214431bdddd
+      final_2:
+        input: evidence/work/bench/iccad2018b/final_2.input
+        sha256: f226789dc6291488d218b73f046fafae6a2fc979c75270129ffd86aa188ea384
+      final_3:
+        input: evidence/work/bench/iccad2018b/final_3.input
+        sha256: 4a3b335fc3769f81a5c9082a9944f80cf7c151fd98e0efc3b813a06b6be41d0a
+scoring_method: iccad2018b_contest_cost

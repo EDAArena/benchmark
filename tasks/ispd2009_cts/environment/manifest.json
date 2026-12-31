@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "task_id": "ispd2009_cts",
+  "roles": {
+    "agent": {
+      "image": "cpu",
+      "packages": [
+        "runtime/agent",
+        "runtime/common",
+        "tasks/ispd2009_cts/common",
+        "tools/native-common",
+        "tools/ngspice"
+      ],
+      "mounts": [
+        "/dev-feedback",
+        "/devtask",
+        "/devtool",
+        "/feedback-client",
+        "/opt/eda-development-files",
+        "/opt/ngspice",
+        "/smoke-client",
+        "/usr/local/bin/ngspice"
+      ],
+      "environment": {
+        "PATH": "/opt/ngspice:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "LD_LIBRARY_PATH": "/opt/ngspice/lib"
+      }
+    },
+    "solver": {
+      "image": "cpu",
+      "packages": [
+        "runtime/common",
+        "tools/native-common",
+        "tools/ngspice"
+      ],
+      "mounts": [
+        "/opt/eda-solver-files",
+        "/opt/ngspice"
+      ],
+      "environment": {
+        "PATH": "/opt/ngspice:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "LD_LIBRARY_PATH": "/opt/ngspice/lib"
+      }
+    },
+    "judge": {
+      "image": "judge",
+      "packages": [
+        "runtime/common",
+        "tasks/ispd2009_cts/common",
+        "tools/native-common",
+        "tools/ngspice"
+      ],
+      "mounts": [
+        "/eda-blackbox.py",
+        "/opt/eda-benchmark",
+        "/opt/ngspice"
+      ],
+      "environment": {
+        "PATH": "/eda-judge-tools/bin:/opt/eda-judge/venv/bin:/opt/openroad:/opt/ngspice:/usr/local/bin:/usr/bin:/bin",
+        "LD_LIBRARY_PATH": "/opt/ngspice/lib"
+      }
+    }
+  },
+  "layout_sha256": "bf4e9ca7a6430d1597f6cfd3d969c8b31ce143497501bd34a919c1ce5d6c284c",
+  "development": {
+    "cpus": 4,
+    "memory_mib": 32768
+  },
+  "judging": {
+    "memory_gib": 128
+  }
+}

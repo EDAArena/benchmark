@@ -1,0 +1,84 @@
+{
+  "method": "cost",
+  "unit": "RTL 表达式成本",
+  "rule": "通过等价验证且成本降低至少 70% 后，逐例比较 RTL 表达式成本，10 例等权。",
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "test21",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "RTLREX"
+    },
+    {
+      "name": "test22",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "WolFEx Fast"
+    },
+    {
+      "name": "test23",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "WolFEx Fast"
+    },
+    {
+      "name": "test24",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "RTLREX"
+    },
+    {
+      "name": "test25",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "RTLREX"
+    },
+    {
+      "name": "test26",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "RTLREX"
+    },
+    {
+      "name": "test27",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "RTLREX"
+    },
+    {
+      "name": "test28",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "RTLREX"
+    },
+    {
+      "name": "test29",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "RTLREX"
+    },
+    {
+      "name": "test30",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "RTLREX"
+    }
+  ],
+  "tieBreak": [
+    "valid",
+    "validGain"
+  ],
+  "reference": [
+    31,
+    25,
+    3,
+    86,
+    19,
+    46,
+    49,
+    27,
+    17,
+    18
+  ]
+}

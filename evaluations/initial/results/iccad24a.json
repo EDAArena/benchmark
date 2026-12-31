@@ -1,0 +1,1137 @@
+{
+  "metric": "成本优化积分",
+  "direction": "max",
+  "fields": {
+    "objective": "估价器成本 ↓"
+  },
+  "reference": {
+    "value": 472.72168554468396,
+    "rank": 9,
+    "samples": [
+      {
+        "case": "design2_e1",
+        "status": "VALID",
+        "values": [70.302068],
+        "seconds": null,
+        "gain": 0.0,
+        "gainValue": 70.302068,
+        "costRatio": 1.0,
+        "metricRank": 8
+      },
+      {
+        "case": "design3_e2",
+        "status": "VALID",
+        "values": [2.0],
+        "seconds": null,
+        "gain": 0.0,
+        "gainValue": 2.0,
+        "costRatio": 1.0,
+        "metricRank": 1
+      },
+      {
+        "case": "design4_e3",
+        "status": "VALID",
+        "values": [1.0],
+        "seconds": null,
+        "gain": 0.0,
+        "gainValue": 1.0,
+        "costRatio": 1.0,
+        "metricRank": 1
+      },
+      {
+        "case": "design5_e4",
+        "status": "VALID",
+        "values": [132.01821],
+        "seconds": null,
+        "gain": 0.0,
+        "gainValue": 132.01821,
+        "costRatio": 1.0,
+        "metricRank": 10
+      },
+      {
+        "case": "design6_e5",
+        "status": "VALID",
+        "values": [4.043053],
+        "seconds": null,
+        "gain": 0.0,
+        "gainValue": 4.043053,
+        "costRatio": 1.0,
+        "metricRank": 5
+      },
+      {
+        "case": "design2_e6",
+        "status": "VALID",
+        "values": [45.0],
+        "seconds": null,
+        "gain": 0.0,
+        "gainValue": 45.0,
+        "costRatio": 1.0,
+        "metricRank": 10
+      },
+      {
+        "case": "design3_e7",
+        "status": "VALID",
+        "values": [20590068.254446],
+        "seconds": null,
+        "gain": 0.0,
+        "gainValue": 20590068.254446,
+        "costRatio": 1.0,
+        "metricRank": 7
+      },
+      {
+        "case": "design4_e8",
+        "status": "VALID",
+        "values": [6.442959],
+        "seconds": null,
+        "gain": 0.0,
+        "gainValue": 6.442959,
+        "costRatio": 1.0,
+        "metricRank": 7
+      }
+    ]
+  },
+  "results": [
+    {
+      "task": "iccad24a",
+      "model": "gpt-6.3-astra",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 40.909789306914504,
+      "tieBreak": {
+        "valid": 8,
+        "validGain": 40.909789306914504
+      },
+      "valid": 8,
+      "cases": 8,
+      "measurements": {
+        "values": [45.125625, 2.0, 1.0, 58.918425, 3.356158, 1.0, 48.033199, 5.068775]
+      },
+      "solver_seconds": 1670.841777,
+      "development": {
+        "seconds": 3290.2307968065143,
+        "usage": {
+          "requests": 148,
+          "input_tokens": 15509669,
+          "cached_input_tokens": 15335346,
+          "cache_write_tokens": 172917,
+          "output_tokens": 101563,
+          "cost_usd": 11.9370764
+        }
+      },
+      "rank": 1,
+      "contest": {
+        "value": 800.0,
+        "rank": 1
+      },
+      "samples": [
+        {
+          "case": "design2_e1",
+          "status": "VALID",
+          "values": [45.125625],
+          "seconds": 145.116603,
+          "gain": 35.81180997406791,
+          "gainValue": 45.125625,
+          "costRatio": 0.6418819002593209,
+          "metricRank": 1
+        },
+        {
+          "case": "design3_e2",
+          "status": "VALID",
+          "values": [2.0],
+          "seconds": 120.1349,
+          "gain": 0.0,
+          "gainValue": 2.0,
+          "costRatio": 1.0,
+          "metricRank": 1
+        },
+        {
+          "case": "design4_e3",
+          "status": "VALID",
+          "values": [1.0],
+          "seconds": 255.106954,
+          "gain": 0.0,
+          "gainValue": 1.0,
+          "costRatio": 1.0,
+          "metricRank": 1
+        },
+        {
+          "case": "design5_e4",
+          "status": "VALID",
+          "values": [58.918425],
+          "seconds": 315.295938,
+          "gain": 55.37098632075076,
+          "gainValue": 58.918425,
+          "costRatio": 0.44629013679249246,
+          "metricRank": 1
+        },
+        {
+          "case": "design6_e5",
+          "status": "VALID",
+          "values": [3.356158],
+          "seconds": 430.759198,
+          "gain": 16.989512628204466,
+          "gainValue": 3.356158,
+          "costRatio": 0.8301048737179554,
+          "metricRank": 1
+        },
+        {
+          "case": "design2_e6",
+          "status": "VALID",
+          "values": [1.0],
+          "seconds": 113.967668,
+          "gain": 97.77777777777777,
+          "gainValue": 1.0,
+          "costRatio": 0.022222222222222223,
+          "metricRank": 1
+        },
+        {
+          "case": "design3_e7",
+          "status": "VALID",
+          "values": [48.033199],
+          "seconds": 110.879828,
+          "gain": 99.99976671665966,
+          "gainValue": 48.033199,
+          "costRatio": 2.332833403290357e-06,
+          "metricRank": 1
+        },
+        {
+          "case": "design4_e8",
+          "status": "VALID",
+          "values": [5.068775],
+          "seconds": 179.580688,
+          "gain": 21.32846103785544,
+          "gainValue": 5.068775,
+          "costRatio": 0.7867153896214456,
+          "metricRank": 1
+        }
+      ]
+    },
+    {
+      "task": "iccad24a",
+      "model": "claude-opus-5-5",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 38.20371048814377,
+      "tieBreak": {
+        "valid": 8,
+        "validGain": 38.20371048814377
+      },
+      "valid": 8,
+      "cases": 8,
+      "measurements": {
+        "values": [49.957813, 2.0, 1.0, 64.579321, 3.515756, 1.0, 53.082408, 5.490126]
+      },
+      "solver_seconds": 44320.417496,
+      "development": {
+        "seconds": 17572.089333862066,
+        "usage": {
+          "requests": 182,
+          "input_tokens": 28493255,
+          "cached_input_tokens": 23951466,
+          "cache_write_tokens": 4533984,
+          "output_tokens": 390917,
+          "cost_usd": 35.3097732
+        }
+      },
+      "rank": 2,
+      "contest": {
+        "value": 759.8354277283382,
+        "rank": 2
+      },
+      "samples": [
+        {
+          "case": "design2_e1",
+          "status": "VALID",
+          "values": [49.957813],
+          "seconds": 9305.341744,
+          "gain": 28.938345028484797,
+          "gainValue": 49.957813,
+          "costRatio": 0.710616549715152,
+          "metricRank": 3
+        },
+        {
+          "case": "design3_e2",
+          "status": "VALID",
+          "values": [2.0],
+          "seconds": 340.382778,
+          "gain": 0.0,
+          "gainValue": 2.0,
+          "costRatio": 1.0,
+          "metricRank": 1
+        },
+        {
+          "case": "design4_e3",
+          "status": "VALID",
+          "values": [1.0],
+          "seconds": 847.315074,
+          "gain": 0.0,
+          "gainValue": 1.0,
+          "costRatio": 1.0,
+          "metricRank": 1
+        },
+        {
+          "case": "design5_e4",
+          "status": "VALID",
+          "values": [64.579321],
+          "seconds": 8764.90232,
+          "gain": 51.083020289397965,
+          "gainValue": 64.579321,
+          "costRatio": 0.4891697971060204,
+          "metricRank": 3
+        },
+        {
+          "case": "design6_e5",
+          "status": "VALID",
+          "values": [3.515756],
+          "seconds": 5704.672136,
+          "gain": 13.042050153683354,
+          "gainValue": 3.515756,
+          "costRatio": 0.8695794984631664,
+          "metricRank": 2
+        },
+        {
+          "case": "design2_e6",
+          "status": "VALID",
+          "values": [1.0],
+          "seconds": 5645.388415,
+          "gain": 97.77777777777777,
+          "gainValue": 1.0,
+          "costRatio": 0.022222222222222223,
+          "metricRank": 1
+        },
+        {
+          "case": "design3_e7",
+          "status": "VALID",
+          "values": [53.082408],
+          "seconds": 7264.29728,
+          "gain": 99.99974219411347,
+          "gainValue": 53.082408,
+          "costRatio": 2.5780588652753955e-06,
+          "metricRank": 2
+        },
+        {
+          "case": "design4_e8",
+          "status": "VALID",
+          "values": [5.490126],
+          "seconds": 6448.117749,
+          "gain": 14.788748461692835,
+          "gainValue": 5.490126,
+          "costRatio": 0.8521125153830716,
+          "metricRank": 2
+        }
+      ]
+    },
+    {
+      "task": "iccad24a",
+      "model": "gemini-4-neon",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 36.37290043205427,
+      "tieBreak": {
+        "valid": 8,
+        "validGain": 36.37290043205427
+      },
+      "valid": 8,
+      "cases": 8,
+      "measurements": {
+        "values": [49.452071, 2.0, 1.0, 62.528458, 3.65714, 1.0, 56.273322, 6.354923]
+      },
+      "solver_seconds": 1215.9439830000001,
+      "development": {
+        "seconds": 5318.636495500803,
+        "usage": {
+          "requests": 114,
+          "input_tokens": 26463821,
+          "cached_input_tokens": 25496159,
+          "cache_write_tokens": 0,
+          "output_tokens": 307400,
+          "cost_usd": 11.33840985
+        }
+      },
+      "rank": 3,
+      "contest": {
+        "value": 742.3661818860209,
+        "rank": 3
+      },
+      "samples": [
+        {
+          "case": "design2_e1",
+          "status": "VALID",
+          "values": [49.452071],
+          "seconds": 71.477233,
+          "gain": 29.65772927191844,
+          "gainValue": 49.452071,
+          "costRatio": 0.7034227072808156,
+          "metricRank": 2
+        },
+        {
+          "case": "design3_e2",
+          "status": "VALID",
+          "values": [2.0],
+          "seconds": 4.318906,
+          "gain": 0.0,
+          "gainValue": 2.0,
+          "costRatio": 1.0,
+          "metricRank": 1
+        },
+        {
+          "case": "design4_e3",
+          "status": "VALID",
+          "values": [1.0],
+          "seconds": 14.883158,
+          "gain": 0.0,
+          "gainValue": 1.0,
+          "costRatio": 1.0,
+          "metricRank": 1
+        },
+        {
+          "case": "design5_e4",
+          "status": "VALID",
+          "values": [62.528458],
+          "seconds": 344.19323,
+          "gain": 52.6364900720893,
+          "gainValue": 62.528458,
+          "costRatio": 0.473635099279107,
+          "metricRank": 2
+        },
+        {
+          "case": "design6_e5",
+          "status": "VALID",
+          "values": [3.65714],
+          "seconds": 364.897825,
+          "gain": 9.545088822728754,
+          "gainValue": 3.65714,
+          "costRatio": 0.9045491117727125,
+          "metricRank": 3
+        },
+        {
+          "case": "design2_e6",
+          "status": "VALID",
+          "values": [1.0],
+          "seconds": 17.533642,
+          "gain": 97.77777777777777,
+          "gainValue": 1.0,
+          "costRatio": 0.022222222222222223,
+          "metricRank": 1
+        },
+        {
+          "case": "design3_e7",
+          "status": "VALID",
+          "values": [56.273322],
+          "seconds": 65.652993,
+          "gain": 99.99972669676805,
+          "gainValue": 56.273322,
+          "costRatio": 2.733032319494567e-06,
+          "metricRank": 5
+        },
+        {
+          "case": "design4_e8",
+          "status": "VALID",
+          "values": [6.354923],
+          "seconds": 332.986996,
+          "gain": 1.3663908151518547,
+          "gainValue": 6.354923,
+          "costRatio": 0.9863360918484815,
+          "metricRank": 3
+        }
+      ]
+    },
+    {
+      "task": "iccad24a",
+      "model": "gpt-6.2-sol",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 32.243664562756045,
+      "tieBreak": {
+        "valid": 8,
+        "validGain": 32.243664562756045
+      },
+      "valid": 8,
+      "cases": 8,
+      "measurements": {
+        "values": [50.892107, 2.0, 1.0, 66.495561, 4.497268, 4.0, 53.766971, 6.389352]
+      },
+      "solver_seconds": 16132.54205,
+      "development": {
+        "seconds": 1347.5578732341528,
+        "usage": {
+          "requests": 59,
+          "input_tokens": 4954640,
+          "cached_input_tokens": 4834863,
+          "cache_write_tokens": 119086,
+          "output_tokens": 87173,
+          "cost_usd": 1.6543133
+        }
+      },
+      "rank": 4,
+      "contest": {
+        "value": 645.5683287182331,
+        "rank": 4
+      },
+      "samples": [
+        {
+          "case": "design2_e1",
+          "status": "VALID",
+          "values": [50.892107],
+          "seconds": 2822.908448,
+          "gain": 27.609374165209484,
+          "gainValue": 50.892107,
+          "costRatio": 0.7239062583479052,
+          "metricRank": 4
+        },
+        {
+          "case": "design3_e2",
+          "status": "VALID",
+          "values": [2.0],
+          "seconds": 6.271056,
+          "gain": 0.0,
+          "gainValue": 2.0,
+          "costRatio": 1.0,
+          "metricRank": 1
+        },
+        {
+          "case": "design4_e3",
+          "status": "VALID",
+          "values": [1.0],
+          "seconds": 10.175519,
+          "gain": 0.0,
+          "gainValue": 1.0,
+          "costRatio": 1.0,
+          "metricRank": 1
+        },
+        {
+          "case": "design5_e4",
+          "status": "VALID",
+          "values": [66.495561],
+          "seconds": 3941.635367,
+          "gain": 49.63152356027249,
+          "gainValue": 66.495561,
+          "costRatio": 0.5036847643972752,
+          "metricRank": 5
+        },
+        {
+          "case": "design6_e5",
+          "status": "VALID",
+          "values": [4.497268],
+          "seconds": 3586.115781,
+          "gain": -11.234455744211132,
+          "gainValue": 4.497268,
+          "costRatio": 1.1123445574421114,
+          "metricRank": 6
+        },
+        {
+          "case": "design2_e6",
+          "status": "VALID",
+          "values": [4.0],
+          "seconds": 1083.200427,
+          "gain": 91.11111111111111,
+          "gainValue": 4.0,
+          "costRatio": 0.08888888888888889,
+          "metricRank": 4
+        },
+        {
+          "case": "design3_e7",
+          "status": "VALID",
+          "values": [53.766971],
+          "seconds": 1741.19857,
+          "gain": 99.99973886938919,
+          "gainValue": 53.766971,
+          "costRatio": 2.6113061081470737e-06,
+          "metricRank": 3
+        },
+        {
+          "case": "design4_e8",
+          "status": "VALID",
+          "values": [6.389352],
+          "seconds": 2941.036882,
+          "gain": 0.8320245402772298,
+          "gainValue": 6.389352,
+          "costRatio": 0.9916797545972277,
+          "metricRank": 5
+        }
+      ]
+    },
+    {
+      "task": "iccad24a",
+      "model": "deepseek-v4.1-flash-1214",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 20.550645754156008,
+      "tieBreak": {
+        "valid": 8,
+        "validGain": -1.1623631337747242
+      },
+      "valid": 8,
+      "cases": 8,
+      "measurements": {
+        "values": [56.431397, 2.0, 1.0, 66.79544, 14.726541, 7.0, 54.194175, 6.354979]
+      },
+      "solver_seconds": 62082.299986,
+      "development": {
+        "seconds": 3573.1220274195075,
+        "usage": {
+          "requests": 145,
+          "input_tokens": 32641320,
+          "cached_input_tokens": 32565760,
+          "cache_write_tokens": 0,
+          "output_tokens": 340112,
+          "cost_usd": 0.31309848
+        }
+      },
+      "rank": 5,
+      "contest": {
+        "value": 573.6406402673691,
+        "rank": 5
+      },
+      "samples": [
+        {
+          "case": "design2_e1",
+          "status": "VALID",
+          "values": [56.431397],
+          "seconds": 9999.22842,
+          "gain": 19.730103814300325,
+          "gainValue": 56.431397,
+          "costRatio": 0.8026989618569967,
+          "metricRank": 5
+        },
+        {
+          "case": "design3_e2",
+          "status": "VALID",
+          "values": [2.0],
+          "seconds": 22.412021,
+          "gain": 0.0,
+          "gainValue": 2.0,
+          "costRatio": 1.0,
+          "metricRank": 1
+        },
+        {
+          "case": "design4_e3",
+          "status": "VALID",
+          "values": [1.0],
+          "seconds": 1256.478778,
+          "gain": 0.0,
+          "gainValue": 1.0,
+          "costRatio": 1.0,
+          "metricRank": 1
+        },
+        {
+          "case": "design5_e4",
+          "status": "VALID",
+          "values": [66.79544],
+          "seconds": 10000.374395,
+          "gain": 49.40437383600339,
+          "gainValue": 66.79544,
+          "costRatio": 0.5059562616399661,
+          "metricRank": 6
+        },
+        {
+          "case": "design6_e5",
+          "status": "VALID",
+          "values": [14.726541],
+          "seconds": 10800.0,
+          "gain": -90.53901450537502,
+          "gainValue": 14.726541,
+          "costRatio": 3.642430856088209,
+          "metricRank": 10
+        },
+        {
+          "case": "design2_e6",
+          "status": "VALID",
+          "values": [7.0],
+          "seconds": 9999.847998,
+          "gain": 84.44444444444444,
+          "gainValue": 7.0,
+          "costRatio": 0.15555555555555556,
+          "metricRank": 8
+        },
+        {
+          "case": "design3_e7",
+          "status": "VALID",
+          "values": [54.194175],
+          "seconds": 9999.326176,
+          "gain": 99.99973679458304,
+          "gainValue": 54.194175,
+          "costRatio": 2.632054169528937e-06,
+          "metricRank": 4
+        },
+        {
+          "case": "design4_e8",
+          "status": "VALID",
+          "values": [6.354979],
+          "seconds": 10004.632198,
+          "gain": 1.3655216492918851,
+          "gainValue": 6.354979,
+          "costRatio": 0.9863447835070811,
+          "metricRank": 4
+        }
+      ]
+    },
+    {
+      "task": "iccad24a",
+      "model": "glm-5.4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 18.60069164960255,
+      "tieBreak": {
+        "valid": 8,
+        "validGain": 18.60069164960255
+      },
+      "valid": 8,
+      "cases": 8,
+      "measurements": {
+        "values": [61.217095, 2.0, 1.0, 64.828437, 4.026456, 4.0, 20546058.814008, 6.87766]
+      },
+      "solver_seconds": 60897.802864,
+      "development": {
+        "seconds": 10787.637759752572,
+        "usage": {
+          "requests": 211,
+          "input_tokens": 43373140,
+          "cached_input_tokens": 42709696,
+          "cache_write_tokens": 0,
+          "output_tokens": 244025,
+          "cost_usd": 13.10705256
+        }
+      },
+      "rank": 6,
+      "contest": {
+        "value": 546.6497134041501,
+        "rank": 6
+      },
+      "samples": [
+        {
+          "case": "design2_e1",
+          "status": "VALID",
+          "values": [61.217095],
+          "seconds": 10140.303323,
+          "gain": 12.922767791126718,
+          "gainValue": 61.217095,
+          "costRatio": 0.8707723220887328,
+          "metricRank": 7
+        },
+        {
+          "case": "design3_e2",
+          "status": "VALID",
+          "values": [2.0],
+          "seconds": 17.683163,
+          "gain": 0.0,
+          "gainValue": 2.0,
+          "costRatio": 1.0,
+          "metricRank": 1
+        },
+        {
+          "case": "design4_e3",
+          "status": "VALID",
+          "values": [1.0],
+          "seconds": 23.288527,
+          "gain": 0.0,
+          "gainValue": 1.0,
+          "costRatio": 1.0,
+          "metricRank": 1
+        },
+        {
+          "case": "design5_e4",
+          "status": "VALID",
+          "values": [64.828437],
+          "seconds": 10140.820431,
+          "gain": 50.894322078749596,
+          "gainValue": 64.828437,
+          "costRatio": 0.491056779212504,
+          "metricRank": 4
+        },
+        {
+          "case": "design6_e5",
+          "status": "VALID",
+          "values": [4.026456],
+          "seconds": 10153.720058,
+          "gain": 0.4105066146795497,
+          "gainValue": 4.026456,
+          "costRatio": 0.9958949338532045,
+          "metricRank": 4
+        },
+        {
+          "case": "design2_e6",
+          "status": "VALID",
+          "values": [4.0],
+          "seconds": 10140.259455,
+          "gain": 91.11111111111111,
+          "gainValue": 4.0,
+          "costRatio": 0.08888888888888889,
+          "metricRank": 4
+        },
+        {
+          "case": "design3_e7",
+          "status": "VALID",
+          "values": [20546058.814008],
+          "seconds": 10140.370163,
+          "gain": 0.21374111000577034,
+          "gainValue": 20546058.814008,
+          "costRatio": 0.9978625888999423,
+          "metricRank": 6
+        },
+        {
+          "case": "design4_e8",
+          "status": "VALID",
+          "values": [6.87766],
+          "seconds": 10141.357744,
+          "gain": -6.74691550885237,
+          "gainValue": 6.87766,
+          "costRatio": 1.0674691550885238,
+          "metricRank": 8
+        }
+      ]
+    },
+    {
+      "task": "iccad24a",
+      "model": "qwen4-max",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 9.365127052347473,
+      "tieBreak": {
+        "valid": 8,
+        "validGain": 9.365127052347473
+      },
+      "valid": 8,
+      "cases": 8,
+      "measurements": {
+        "values": [70.302068, 2.0, 1.0, 80.872329, 4.497268, 4.0, 20590068.254446, 9.25835]
+      },
+      "solver_seconds": 36278.89079,
+      "development": {
+        "seconds": 5177.506029076874,
+        "usage": {
+          "requests": 208,
+          "input_tokens": 29382241,
+          "cached_input_tokens": 28638589,
+          "cache_write_tokens": 741129,
+          "output_tokens": 152442,
+          "cost_usd": 4.22728455
+        }
+      },
+      "rank": 7,
+      "contest": {
+        "value": 491.4167922054766,
+        "rank": 7
+      },
+      "samples": [
+        {
+          "case": "design2_e1",
+          "status": "VALID",
+          "values": [70.302068],
+          "seconds": 2628.699589,
+          "gain": 0.0,
+          "gainValue": 70.302068,
+          "costRatio": 1.0,
+          "metricRank": 8
+        },
+        {
+          "case": "design3_e2",
+          "status": "VALID",
+          "values": [2.0],
+          "seconds": 7.022652,
+          "gain": 0.0,
+          "gainValue": 2.0,
+          "costRatio": 1.0,
+          "metricRank": 1
+        },
+        {
+          "case": "design4_e3",
+          "status": "VALID",
+          "values": [1.0],
+          "seconds": 149.253004,
+          "gain": 0.0,
+          "gainValue": 1.0,
+          "costRatio": 1.0,
+          "metricRank": 1
+        },
+        {
+          "case": "design5_e4",
+          "status": "VALID",
+          "values": [80.872329],
+          "seconds": 9032.951497,
+          "gain": 38.74153497460692,
+          "gainValue": 80.872329,
+          "costRatio": 0.6125846502539308,
+          "metricRank": 7
+        },
+        {
+          "case": "design6_e5",
+          "status": "VALID",
+          "values": [4.497268],
+          "seconds": 9082.135666,
+          "gain": -11.234455744211132,
+          "gainValue": 4.497268,
+          "costRatio": 1.1123445574421114,
+          "metricRank": 6
+        },
+        {
+          "case": "design2_e6",
+          "status": "VALID",
+          "values": [4.0],
+          "seconds": 3906.063894,
+          "gain": 91.11111111111111,
+          "gainValue": 4.0,
+          "costRatio": 0.08888888888888889,
+          "metricRank": 4
+        },
+        {
+          "case": "design3_e7",
+          "status": "VALID",
+          "values": [20590068.254446],
+          "seconds": 2421.811181,
+          "gain": 0.0,
+          "gainValue": 20590068.254446,
+          "costRatio": 1.0,
+          "metricRank": 7
+        },
+        {
+          "case": "design4_e8",
+          "status": "VALID",
+          "values": [9.25835],
+          "seconds": 9050.953307,
+          "gain": -43.69717392272712,
+          "gainValue": 9.25835,
+          "costRatio": 1.4369717392272712,
+          "metricRank": 10
+        }
+      ]
+    },
+    {
+      "task": "iccad24a",
+      "model": "minimax-m4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 8.45758016863256,
+      "tieBreak": {
+        "valid": 8,
+        "validGain": 8.45758016863256
+      },
+      "valid": 8,
+      "cases": 8,
+      "measurements": {
+        "values": [70.699683, 2.0, 1.0, 85.494532, 4.512934, 25.0, 20608068.404976, 6.426801]
+      },
+      "solver_seconds": 22993.78423,
+      "development": {
+        "seconds": 6551.920976661146,
+        "usage": {
+          "requests": 125,
+          "input_tokens": 19547262,
+          "cached_input_tokens": 11339401,
+          "cache_write_tokens": 0,
+          "output_tokens": 228399,
+          "cost_usd": 7.84129575
+        }
+      },
+      "rank": 8,
+      "contest": {
+        "value": 489.9791464406831,
+        "rank": 8
+      },
+      "samples": [
+        {
+          "case": "design2_e1",
+          "status": "VALID",
+          "values": [70.699683],
+          "seconds": 2098.272978,
+          "gain": -0.5655808019758217,
+          "gainValue": 70.699683,
+          "costRatio": 1.0056558080197582,
+          "metricRank": 10
+        },
+        {
+          "case": "design3_e2",
+          "status": "VALID",
+          "values": [2.0],
+          "seconds": 54.685528,
+          "gain": 0.0,
+          "gainValue": 2.0,
+          "costRatio": 1.0,
+          "metricRank": 1
+        },
+        {
+          "case": "design4_e3",
+          "status": "VALID",
+          "values": [1.0],
+          "seconds": 10.475864,
+          "gain": 0.0,
+          "gainValue": 1.0,
+          "costRatio": 1.0,
+          "metricRank": 1
+        },
+        {
+          "case": "design5_e4",
+          "status": "VALID",
+          "values": [85.494532],
+          "seconds": 5400.997355,
+          "gain": 35.24034903972717,
+          "gainValue": 85.494532,
+          "costRatio": 0.6475965096027283,
+          "metricRank": 8
+        },
+        {
+          "case": "design6_e5",
+          "status": "VALID",
+          "values": [4.512934],
+          "seconds": 5401.124933,
+          "gain": -11.621935205895149,
+          "gainValue": 4.512934,
+          "costRatio": 1.1162193520589514,
+          "metricRank": 8
+        },
+        {
+          "case": "design2_e6",
+          "status": "VALID",
+          "values": [25.0],
+          "seconds": 2175.933379,
+          "gain": 44.44444444444444,
+          "gainValue": 25.0,
+          "costRatio": 0.5555555555555556,
+          "metricRank": 9
+        },
+        {
+          "case": "design3_e7",
+          "status": "VALID",
+          "values": [20608068.404976],
+          "seconds": 2451.693037,
+          "gain": -0.08742151947996833,
+          "gainValue": 20608068.404976,
+          "costRatio": 1.0008742151947996,
+          "metricRank": 9
+        },
+        {
+          "case": "design4_e8",
+          "status": "VALID",
+          "values": [6.426801],
+          "seconds": 5400.601156,
+          "gain": 0.2507853922398062,
+          "gainValue": 6.426801,
+          "costRatio": 0.997492146077602,
+          "metricRank": 6
+        }
+      ]
+    },
+    {
+      "task": "iccad24a",
+      "model": "kimi-k3.1-pro",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -10.848795279444607,
+      "tieBreak": {
+        "valid": 7,
+        "validGain": -14.946395790446736
+      },
+      "valid": 7,
+      "cases": 8,
+      "measurements": {
+        "values": [60.445512, 2.0, 1.0, 91.143701, 12.998165, 4.0, null, 8.64452]
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 1301.089680224657,
+        "usage": {
+          "requests": 73,
+          "input_tokens": 4376325,
+          "cached_input_tokens": 4189184,
+          "cache_write_tokens": 26112,
+          "output_tokens": 58641,
+          "cost_usd": 1.7985288
+        }
+      },
+      "rank": 10,
+      "contest": {
+        "value": 448.75443459204496,
+        "rank": 10
+      },
+      "samples": [
+        {
+          "case": "design2_e1",
+          "status": "VALID",
+          "values": [60.445512],
+          "seconds": 10000.067135,
+          "gain": 14.02029311570181,
+          "gainValue": 60.445512,
+          "costRatio": 0.8597970688429819,
+          "metricRank": 6
+        },
+        {
+          "case": "design3_e2",
+          "status": "VALID",
+          "values": [2.0],
+          "seconds": 1.415432,
+          "gain": 0.0,
+          "gainValue": 2.0,
+          "costRatio": 1.0,
+          "metricRank": 1
+        },
+        {
+          "case": "design4_e3",
+          "status": "VALID",
+          "values": [1.0],
+          "seconds": 10.882339,
+          "gain": 0.0,
+          "gainValue": 1.0,
+          "costRatio": 1.0,
+          "metricRank": 1
+        },
+        {
+          "case": "design5_e4",
+          "status": "VALID",
+          "values": [91.143701],
+          "seconds": 10000.075738,
+          "gain": 30.961265873851808,
+          "gainValue": 91.143701,
+          "costRatio": 0.6903873412614819,
+          "metricRank": 9
+        },
+        {
+          "case": "design6_e5",
+          "status": "VALID",
+          "values": [12.998165],
+          "seconds": 10000.063717,
+          "gain": -88.71300269611369,
+          "gainValue": 12.998165,
+          "costRatio": 3.2149380678413073,
+          "metricRank": 9
+        },
+        {
+          "case": "design2_e6",
+          "status": "VALID",
+          "values": [4.0],
+          "seconds": 10000.102438,
+          "gain": 91.11111111111111,
+          "gainValue": 4.0,
+          "costRatio": 0.08888888888888889,
+          "metricRank": 4
+        },
+        {
+          "case": "design3_e7",
+          "status": "INVALID",
+          "values": [null],
+          "seconds": 10000.101201,
+          "gain": -100.0,
+          "metricRank": null
+        },
+        {
+          "case": "design4_e8",
+          "status": "VALID",
+          "values": [8.64452],
+          "seconds": 10000.037537,
+          "gain": -34.1700296401079,
+          "gainValue": 8.64452,
+          "costRatio": 1.3417002964010791,
+          "metricRank": 9
+        }
+      ]
+    }
+  ]
+}

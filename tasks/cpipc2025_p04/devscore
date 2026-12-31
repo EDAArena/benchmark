@@ -1,0 +1,128 @@
+#!/usr/bin/env bash
+# ./devscore <submission> [design]
+# Reports Yosys cost and equivalence feedback on the public designs.
+# The evaluation is waited for as long as it takes: the organiser states no limit on it.
+set -u
+# With `CDPATH` set in the caller's shell, `cd` prints the directory it went to
+# and a path read from it came out twice.
+unset CDPATH
+
+if [ $# -lt 1 ]; then
+  echo "usage: devscore <submission> [design]" >&2
+  exit 2
+fi
+sub="$1"
+if [ -d "$sub" ]; then exe="$(cd -- "$sub" && pwd)/submit"
+else exe="$(cd -- "$(dirname -- "$sub")" && pwd)/$(basename -- "$sub")"; fi
+if [ ! -x "$exe" ]; then
+  echo "no executable submission at: $exe" >&2
+  exit 2
+fi
+JUDGE=/devjudge/judge.py
+if [ ! -f "$JUDGE" ]; then JUDGE="$(cd -- "$(dirname -- "$0")" && pwd)/devjudge/judge.py"; fi
+if [ ! -f "$JUDGE" ]; then
+  echo "  JUDGE UNAVAILABLE: $JUDGE" >&2
+  exit 2
+fi
+
+if [ $# -ge 2 ]; then
+  case "$2" in
+    design_1|design_3|design_9|design_15|design_18|design_20|design_201|design_207) designs="$2" ;;
+    *) echo "select one of the eight public designs" >&2; exit 2 ;;
+  esac
+else designs="design_9 design_18 design_20 design_3"; fi
+
+# One private directory per design, wherever the caller stands. The solver works in
+# `cwd/` and writes its answer to `cwd/out/`; the wrapper's own files stay in
+# `admin/`, where nothing the solver writes under their names can take their place.
+rc_all=0
+run=""
+# The solver limit of the final scoring (`limits.time_s` of task.yaml), for a design as for a case there: a program
+# still running at it is killed and its case fails there, and so it does here. A program that withstood the first
+# signal is killed five seconds on.
+LIMIT=1800
+cleanup() { [ -n "$run" ] && rm -rf -- "$run"; }
+trap cleanup EXIT
+for d in $designs; do
+  net="/devtask/$d.v"
+  if [ ! -f "$net" ]; then echo "  no development design at: $net" >&2; exit 2; fi
+  run=$(mktemp -d) || exit 2
+  [[ $run == /* ]] || run="$PWD/$run"
+  mkdir -p "$run/cwd/out" "$run/admin"
+  # Time only the submission, on an integer nanosecond clock.
+  start=$(date +%s%N)
+  started=$(date +%s)
+  ( cd -- "$run/cwd" && timeout --kill-after=5s "${LIMIT}s" "$exe" "$net" "$run/cwd/out/design_syn.v" ) >"$run/admin/sub.log" 2>&1
+  rc=$?
+  solver_ms=$(( ($(date +%s%N) - start) / 1000000 ))
+  solver_s=$(python3 -I -c "print('%.1f' % ($solver_ms / 1000))")
+  if [ $rc -eq 124 ] || { [ $rc -eq 137 ] && [ $(( $(date +%s) - started )) -ge $((LIMIT + 3)) ]; }; then
+    echo "$d: TIMEOUT: the program was killed at the time limit of $LIMIT seconds: the case fails, as in the final evaluation"
+    rm -rf -- "$run"; run=""; rc_all=1; continue
+  fi
+  if [ $rc -ne 0 ]; then
+    echo "$d: submission failed (exit $rc)"
+    tail -5 "$run/admin/sub.log" | sed 's/^/    /'
+    rm -rf -- "$run"; run=""; rc_all=1; continue
+  fi
+  out="$run/cwd/out/design_syn.v"
+  # As the sealed delivery answers: a link at the answer (to something or to
+  # nothing), a special file, an unreadable file or a directory that cannot be
+  # searched are the submission's own refusal.
+  if [[ -L "$out" || ( -d "$run/cwd/out" && ! -x "$run/cwd/out" ) ||
+        ( -e "$out" && ( ! -f "$out" || ! -r "$out" ) ) ]]; then
+    echo "$d: REJECTED -- design_syn.v must be a readable regular file"
+    chmod u+rwx -- "$run/cwd/out" 2>/dev/null
+    rm -rf -- "$run"; run=""; rc_all=1; continue
+  fi
+  python3 -I "$JUDGE" --feedback --design "$net" --output "$out" \
+      --base "/devtask/${d}_base.txt" --result "$run/admin/r.json" \
+      >"$run/admin/judge.log" 2>&1
+  python3 -I - "$run/admin/r.json" "$d" "$solver_s" <<'PY'
+import json
+import sys
+
+path, design, seconds = sys.argv[1:]
+try:
+    with open(path, encoding="utf-8") as result:
+        row = json.load(result)
+except (OSError, ValueError):
+    print(f"{design}: NO VERDICT -- the judge did not produce one")
+    sys.exit(2)
+status, detail = row["status"], row["detail"]
+reason = detail.get("reason") if isinstance(detail, dict) else detail
+if status == "VALID":
+    m = detail["official_metrics"]
+    print(f"{design}: ACCEPTED")
+    print(f"    cost       {m['cost']}   (base {m['base_cost']}, ratio {m['ratio']:.4f})")
+    print(f"    levels {m['max_level']}   luts {m['num_of_luts']}   pins {m['num_of_pins']}")
+    print(f"    equivalent: yes   solver {seconds}s")
+    sys.exit(0)
+if status == "NO_OUTPUT":
+    print(f"{design}: NO OUTPUT -- {reason}")
+    sys.exit(1)
+if status == "INVALID":
+    print(f"{design}: REJECTED -- {reason}")
+    c = detail.get("counterexample")
+    if c:
+        print(f"    input {c['source_value']}, output {c['output_value']} at {c['point']}"
+              f" (with {c['leaves_set_to_1']} input and register outputs set to 1)")
+    for message in (detail.get("map_failed") or [])[:4]:
+        print(f"    {message}")
+    if detail.get("unproven") is not None:
+        print(f"    unproven points: {detail['unproven']}")
+        for point in (detail.get("unproven_points") or [])[:4]:
+            print(f"      {point}")
+    errors = detail.get("tool_error")
+    for error in errors if isinstance(errors, list) else [errors]:
+        if error:
+            print(f"    {error}")
+    sys.exit(1)
+print(f"{design}: NO VERDICT -- {status}: {reason}")
+sys.exit(2)
+PY
+  j=$?
+  if [ "$j" -eq 1 ] || { [ "$j" -eq 2 ] && [ "$rc_all" -eq 0 ]; }; then rc_all=$j; fi
+  rm -rf -- "$run"; run=""
+done
+exit $rc_all

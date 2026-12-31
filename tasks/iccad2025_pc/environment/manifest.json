@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "task_id": "iccad2025_pc",
+  "roles": {
+    "agent": {
+      "image": "cpu",
+      "packages": [
+        "runtime/agent",
+        "tasks/iccad2025_pc/agent",
+        "tools/openroad-iccad2025_pc",
+        "tools/platform-common",
+        "tools/platform-iccad2025_pc"
+      ],
+      "mounts": [
+        "/dev-feedback",
+        "/devplatform",
+        "/devtask",
+        "/devtool",
+        "/feedback-client",
+        "/opt/eda-development-files",
+        "/opt/openroad",
+        "/smoke-client",
+        "/usr/local/bin/openroad"
+      ],
+      "environment": {
+        "PATH": "/opt/openroad:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      }
+    },
+    "solver": {
+      "image": "cpu",
+      "packages": [
+        "tools/openroad-iccad2025_pc",
+        "tools/platform-common",
+        "tools/platform-iccad2025_pc"
+      ],
+      "mounts": [
+        "/devplatform",
+        "/opt/openroad"
+      ],
+      "environment": {
+        "PATH": "/opt/openroad:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      }
+    },
+    "judge": {
+      "image": "judge",
+      "packages": [
+        "tasks/iccad2025_pc/judge",
+        "tools/openroad-iccad2025_pc",
+        "tools/platform-common",
+        "tools/platform-iccad2025_pc"
+      ],
+      "mounts": [
+        "/eda-blackbox.py",
+        "/opt/eda-benchmark",
+        "/opt/openroad"
+      ],
+      "environment": {
+        "PATH": "/eda-judge-tools/bin:/opt/eda-judge/venv/bin:/opt/openroad:/opt/ngspice:/usr/local/bin:/usr/bin:/bin"
+      }
+    }
+  },
+  "layout_sha256": "1e45c58bc54775af3cdedd2dfc88538467ae6496d8abd596c286407e3c7396eb",
+  "development": {
+    "cpus": 8,
+    "memory_mib": 32768
+  },
+  "judging": {
+    "memory_gib": 32
+  }
+}

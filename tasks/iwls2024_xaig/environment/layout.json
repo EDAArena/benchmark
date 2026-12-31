@@ -1,0 +1,1690 @@
+{
+  "solver": {
+    "ex00": {
+      "files": {
+        "ex00.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex00.truth"
+      },
+      "arguments": {
+        "input": "/in/ex00.truth"
+      }
+    },
+    "ex01": {
+      "files": {
+        "ex01.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex01.truth"
+      },
+      "arguments": {
+        "input": "/in/ex01.truth"
+      }
+    },
+    "ex02": {
+      "files": {
+        "ex02.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex02.truth"
+      },
+      "arguments": {
+        "input": "/in/ex02.truth"
+      }
+    },
+    "ex03": {
+      "files": {
+        "ex03.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex03.truth"
+      },
+      "arguments": {
+        "input": "/in/ex03.truth"
+      }
+    },
+    "ex04": {
+      "files": {
+        "ex04.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex04.truth"
+      },
+      "arguments": {
+        "input": "/in/ex04.truth"
+      }
+    },
+    "ex05": {
+      "files": {
+        "ex05.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex05.truth"
+      },
+      "arguments": {
+        "input": "/in/ex05.truth"
+      }
+    },
+    "ex06": {
+      "files": {
+        "ex06.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex06.truth"
+      },
+      "arguments": {
+        "input": "/in/ex06.truth"
+      }
+    },
+    "ex07": {
+      "files": {
+        "ex07.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex07.truth"
+      },
+      "arguments": {
+        "input": "/in/ex07.truth"
+      }
+    },
+    "ex08": {
+      "files": {
+        "ex08.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex08.truth"
+      },
+      "arguments": {
+        "input": "/in/ex08.truth"
+      }
+    },
+    "ex09": {
+      "files": {
+        "ex09.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex09.truth"
+      },
+      "arguments": {
+        "input": "/in/ex09.truth"
+      }
+    },
+    "ex10": {
+      "files": {
+        "ex10.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex10.truth"
+      },
+      "arguments": {
+        "input": "/in/ex10.truth"
+      }
+    },
+    "ex11": {
+      "files": {
+        "ex11.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex11.truth"
+      },
+      "arguments": {
+        "input": "/in/ex11.truth"
+      }
+    },
+    "ex12": {
+      "files": {
+        "ex12.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex12.truth"
+      },
+      "arguments": {
+        "input": "/in/ex12.truth"
+      }
+    },
+    "ex13": {
+      "files": {
+        "ex13.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex13.truth"
+      },
+      "arguments": {
+        "input": "/in/ex13.truth"
+      }
+    },
+    "ex14": {
+      "files": {
+        "ex14.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex14.truth"
+      },
+      "arguments": {
+        "input": "/in/ex14.truth"
+      }
+    },
+    "ex15": {
+      "files": {
+        "ex15.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex15.truth"
+      },
+      "arguments": {
+        "input": "/in/ex15.truth"
+      }
+    },
+    "ex16": {
+      "files": {
+        "ex16.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex16.truth"
+      },
+      "arguments": {
+        "input": "/in/ex16.truth"
+      }
+    },
+    "ex17": {
+      "files": {
+        "ex17.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex17.truth"
+      },
+      "arguments": {
+        "input": "/in/ex17.truth"
+      }
+    },
+    "ex18": {
+      "files": {
+        "ex18.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex18.truth"
+      },
+      "arguments": {
+        "input": "/in/ex18.truth"
+      }
+    },
+    "ex19": {
+      "files": {
+        "ex19.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex19.truth"
+      },
+      "arguments": {
+        "input": "/in/ex19.truth"
+      }
+    },
+    "ex20": {
+      "files": {
+        "ex20.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex20.truth"
+      },
+      "arguments": {
+        "input": "/in/ex20.truth"
+      }
+    },
+    "ex21": {
+      "files": {
+        "ex21.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex21.truth"
+      },
+      "arguments": {
+        "input": "/in/ex21.truth"
+      }
+    },
+    "ex22": {
+      "files": {
+        "ex22.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex22.truth"
+      },
+      "arguments": {
+        "input": "/in/ex22.truth"
+      }
+    },
+    "ex23": {
+      "files": {
+        "ex23.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex23.truth"
+      },
+      "arguments": {
+        "input": "/in/ex23.truth"
+      }
+    },
+    "ex24": {
+      "files": {
+        "ex24.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex24.truth"
+      },
+      "arguments": {
+        "input": "/in/ex24.truth"
+      }
+    },
+    "ex25": {
+      "files": {
+        "ex25.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex25.truth"
+      },
+      "arguments": {
+        "input": "/in/ex25.truth"
+      }
+    },
+    "ex26": {
+      "files": {
+        "ex26.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex26.truth"
+      },
+      "arguments": {
+        "input": "/in/ex26.truth"
+      }
+    },
+    "ex27": {
+      "files": {
+        "ex27.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex27.truth"
+      },
+      "arguments": {
+        "input": "/in/ex27.truth"
+      }
+    },
+    "ex28": {
+      "files": {
+        "ex28.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex28.truth"
+      },
+      "arguments": {
+        "input": "/in/ex28.truth"
+      }
+    },
+    "ex29": {
+      "files": {
+        "ex29.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex29.truth"
+      },
+      "arguments": {
+        "input": "/in/ex29.truth"
+      }
+    },
+    "ex30": {
+      "files": {
+        "ex30.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex30.truth"
+      },
+      "arguments": {
+        "input": "/in/ex30.truth"
+      }
+    },
+    "ex31": {
+      "files": {
+        "ex31.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex31.truth"
+      },
+      "arguments": {
+        "input": "/in/ex31.truth"
+      }
+    },
+    "ex32": {
+      "files": {
+        "ex32.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex32.truth"
+      },
+      "arguments": {
+        "input": "/in/ex32.truth"
+      }
+    },
+    "ex33": {
+      "files": {
+        "ex33.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex33.truth"
+      },
+      "arguments": {
+        "input": "/in/ex33.truth"
+      }
+    },
+    "ex34": {
+      "files": {
+        "ex34.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex34.truth"
+      },
+      "arguments": {
+        "input": "/in/ex34.truth"
+      }
+    },
+    "ex35": {
+      "files": {
+        "ex35.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex35.truth"
+      },
+      "arguments": {
+        "input": "/in/ex35.truth"
+      }
+    },
+    "ex36": {
+      "files": {
+        "ex36.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex36.truth"
+      },
+      "arguments": {
+        "input": "/in/ex36.truth"
+      }
+    },
+    "ex37": {
+      "files": {
+        "ex37.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex37.truth"
+      },
+      "arguments": {
+        "input": "/in/ex37.truth"
+      }
+    },
+    "ex38": {
+      "files": {
+        "ex38.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex38.truth"
+      },
+      "arguments": {
+        "input": "/in/ex38.truth"
+      }
+    },
+    "ex39": {
+      "files": {
+        "ex39.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex39.truth"
+      },
+      "arguments": {
+        "input": "/in/ex39.truth"
+      }
+    },
+    "ex40": {
+      "files": {
+        "ex40.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex40.truth"
+      },
+      "arguments": {
+        "input": "/in/ex40.truth"
+      }
+    },
+    "ex41": {
+      "files": {
+        "ex41.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex41.truth"
+      },
+      "arguments": {
+        "input": "/in/ex41.truth"
+      }
+    },
+    "ex42": {
+      "files": {
+        "ex42.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex42.truth"
+      },
+      "arguments": {
+        "input": "/in/ex42.truth"
+      }
+    },
+    "ex43": {
+      "files": {
+        "ex43.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex43.truth"
+      },
+      "arguments": {
+        "input": "/in/ex43.truth"
+      }
+    },
+    "ex44": {
+      "files": {
+        "ex44.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex44.truth"
+      },
+      "arguments": {
+        "input": "/in/ex44.truth"
+      }
+    },
+    "ex45": {
+      "files": {
+        "ex45.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex45.truth"
+      },
+      "arguments": {
+        "input": "/in/ex45.truth"
+      }
+    },
+    "ex46": {
+      "files": {
+        "ex46.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex46.truth"
+      },
+      "arguments": {
+        "input": "/in/ex46.truth"
+      }
+    },
+    "ex47": {
+      "files": {
+        "ex47.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex47.truth"
+      },
+      "arguments": {
+        "input": "/in/ex47.truth"
+      }
+    },
+    "ex48": {
+      "files": {
+        "ex48.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex48.truth"
+      },
+      "arguments": {
+        "input": "/in/ex48.truth"
+      }
+    },
+    "ex49": {
+      "files": {
+        "ex49.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex49.truth"
+      },
+      "arguments": {
+        "input": "/in/ex49.truth"
+      }
+    },
+    "ex50": {
+      "files": {
+        "ex50.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex50.truth"
+      },
+      "arguments": {
+        "input": "/in/ex50.truth"
+      }
+    },
+    "ex51": {
+      "files": {
+        "ex51.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex51.truth"
+      },
+      "arguments": {
+        "input": "/in/ex51.truth"
+      }
+    },
+    "ex52": {
+      "files": {
+        "ex52.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex52.truth"
+      },
+      "arguments": {
+        "input": "/in/ex52.truth"
+      }
+    },
+    "ex53": {
+      "files": {
+        "ex53.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex53.truth"
+      },
+      "arguments": {
+        "input": "/in/ex53.truth"
+      }
+    },
+    "ex54": {
+      "files": {
+        "ex54.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex54.truth"
+      },
+      "arguments": {
+        "input": "/in/ex54.truth"
+      }
+    },
+    "ex55": {
+      "files": {
+        "ex55.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex55.truth"
+      },
+      "arguments": {
+        "input": "/in/ex55.truth"
+      }
+    },
+    "ex56": {
+      "files": {
+        "ex56.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex56.truth"
+      },
+      "arguments": {
+        "input": "/in/ex56.truth"
+      }
+    },
+    "ex57": {
+      "files": {
+        "ex57.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex57.truth"
+      },
+      "arguments": {
+        "input": "/in/ex57.truth"
+      }
+    },
+    "ex58": {
+      "files": {
+        "ex58.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex58.truth"
+      },
+      "arguments": {
+        "input": "/in/ex58.truth"
+      }
+    },
+    "ex59": {
+      "files": {
+        "ex59.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex59.truth"
+      },
+      "arguments": {
+        "input": "/in/ex59.truth"
+      }
+    },
+    "ex60": {
+      "files": {
+        "ex60.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex60.truth"
+      },
+      "arguments": {
+        "input": "/in/ex60.truth"
+      }
+    },
+    "ex61": {
+      "files": {
+        "ex61.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex61.truth"
+      },
+      "arguments": {
+        "input": "/in/ex61.truth"
+      }
+    },
+    "ex62": {
+      "files": {
+        "ex62.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex62.truth"
+      },
+      "arguments": {
+        "input": "/in/ex62.truth"
+      }
+    },
+    "ex63": {
+      "files": {
+        "ex63.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex63.truth"
+      },
+      "arguments": {
+        "input": "/in/ex63.truth"
+      }
+    },
+    "ex64": {
+      "files": {
+        "ex64.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex64.truth"
+      },
+      "arguments": {
+        "input": "/in/ex64.truth"
+      }
+    },
+    "ex65": {
+      "files": {
+        "ex65.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex65.truth"
+      },
+      "arguments": {
+        "input": "/in/ex65.truth"
+      }
+    },
+    "ex66": {
+      "files": {
+        "ex66.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex66.truth"
+      },
+      "arguments": {
+        "input": "/in/ex66.truth"
+      }
+    },
+    "ex67": {
+      "files": {
+        "ex67.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex67.truth"
+      },
+      "arguments": {
+        "input": "/in/ex67.truth"
+      }
+    },
+    "ex68": {
+      "files": {
+        "ex68.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex68.truth"
+      },
+      "arguments": {
+        "input": "/in/ex68.truth"
+      }
+    },
+    "ex69": {
+      "files": {
+        "ex69.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex69.truth"
+      },
+      "arguments": {
+        "input": "/in/ex69.truth"
+      }
+    },
+    "ex70": {
+      "files": {
+        "ex70.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex70.truth"
+      },
+      "arguments": {
+        "input": "/in/ex70.truth"
+      }
+    },
+    "ex71": {
+      "files": {
+        "ex71.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex71.truth"
+      },
+      "arguments": {
+        "input": "/in/ex71.truth"
+      }
+    },
+    "ex72": {
+      "files": {
+        "ex72.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex72.truth"
+      },
+      "arguments": {
+        "input": "/in/ex72.truth"
+      }
+    },
+    "ex73": {
+      "files": {
+        "ex73.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex73.truth"
+      },
+      "arguments": {
+        "input": "/in/ex73.truth"
+      }
+    },
+    "ex74": {
+      "files": {
+        "ex74.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex74.truth"
+      },
+      "arguments": {
+        "input": "/in/ex74.truth"
+      }
+    },
+    "ex75": {
+      "files": {
+        "ex75.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex75.truth"
+      },
+      "arguments": {
+        "input": "/in/ex75.truth"
+      }
+    },
+    "ex76": {
+      "files": {
+        "ex76.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex76.truth"
+      },
+      "arguments": {
+        "input": "/in/ex76.truth"
+      }
+    },
+    "ex77": {
+      "files": {
+        "ex77.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex77.truth"
+      },
+      "arguments": {
+        "input": "/in/ex77.truth"
+      }
+    },
+    "ex78": {
+      "files": {
+        "ex78.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex78.truth"
+      },
+      "arguments": {
+        "input": "/in/ex78.truth"
+      }
+    },
+    "ex79": {
+      "files": {
+        "ex79.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex79.truth"
+      },
+      "arguments": {
+        "input": "/in/ex79.truth"
+      }
+    },
+    "ex80": {
+      "files": {
+        "ex80.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex80.truth"
+      },
+      "arguments": {
+        "input": "/in/ex80.truth"
+      }
+    },
+    "ex81": {
+      "files": {
+        "ex81.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex81.truth"
+      },
+      "arguments": {
+        "input": "/in/ex81.truth"
+      }
+    },
+    "ex82": {
+      "files": {
+        "ex82.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex82.truth"
+      },
+      "arguments": {
+        "input": "/in/ex82.truth"
+      }
+    },
+    "ex83": {
+      "files": {
+        "ex83.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex83.truth"
+      },
+      "arguments": {
+        "input": "/in/ex83.truth"
+      }
+    },
+    "ex84": {
+      "files": {
+        "ex84.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex84.truth"
+      },
+      "arguments": {
+        "input": "/in/ex84.truth"
+      }
+    },
+    "ex85": {
+      "files": {
+        "ex85.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex85.truth"
+      },
+      "arguments": {
+        "input": "/in/ex85.truth"
+      }
+    },
+    "ex86": {
+      "files": {
+        "ex86.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex86.truth"
+      },
+      "arguments": {
+        "input": "/in/ex86.truth"
+      }
+    },
+    "ex87": {
+      "files": {
+        "ex87.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex87.truth"
+      },
+      "arguments": {
+        "input": "/in/ex87.truth"
+      }
+    },
+    "ex88": {
+      "files": {
+        "ex88.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex88.truth"
+      },
+      "arguments": {
+        "input": "/in/ex88.truth"
+      }
+    },
+    "ex89": {
+      "files": {
+        "ex89.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex89.truth"
+      },
+      "arguments": {
+        "input": "/in/ex89.truth"
+      }
+    },
+    "ex90": {
+      "files": {
+        "ex90.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex90.truth"
+      },
+      "arguments": {
+        "input": "/in/ex90.truth"
+      }
+    },
+    "ex91": {
+      "files": {
+        "ex91.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex91.truth"
+      },
+      "arguments": {
+        "input": "/in/ex91.truth"
+      }
+    },
+    "ex92": {
+      "files": {
+        "ex92.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex92.truth"
+      },
+      "arguments": {
+        "input": "/in/ex92.truth"
+      }
+    },
+    "ex93": {
+      "files": {
+        "ex93.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex93.truth"
+      },
+      "arguments": {
+        "input": "/in/ex93.truth"
+      }
+    },
+    "ex94": {
+      "files": {
+        "ex94.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex94.truth"
+      },
+      "arguments": {
+        "input": "/in/ex94.truth"
+      }
+    },
+    "ex95": {
+      "files": {
+        "ex95.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex95.truth"
+      },
+      "arguments": {
+        "input": "/in/ex95.truth"
+      }
+    },
+    "ex96": {
+      "files": {
+        "ex96.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex96.truth"
+      },
+      "arguments": {
+        "input": "/in/ex96.truth"
+      }
+    },
+    "ex97": {
+      "files": {
+        "ex97.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex97.truth"
+      },
+      "arguments": {
+        "input": "/in/ex97.truth"
+      }
+    },
+    "ex98": {
+      "files": {
+        "ex98.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex98.truth"
+      },
+      "arguments": {
+        "input": "/in/ex98.truth"
+      }
+    },
+    "ex99": {
+      "files": {
+        "ex99.truth": "contest-assets/work/bench/iwls2024_xaig/truth/ex99.truth"
+      },
+      "arguments": {
+        "input": "/in/ex99.truth"
+      }
+    }
+  },
+  "anonymous": false,
+  "corrections": {},
+  "feedback": [
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex00.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex01.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex02.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex03.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex04.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex05.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex06.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex07.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex08.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex09.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex10.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex11.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex12.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex13.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex14.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex15.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex16.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex17.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex18.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex19.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex20.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex21.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex22.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex23.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex24.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex25.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex26.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex27.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex28.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex29.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex30.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex31.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex32.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex33.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex34.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex35.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex36.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex37.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex38.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex39.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex40.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex41.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex42.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex43.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex44.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex45.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex46.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex47.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex48.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex49.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex50.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex51.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex52.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex53.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex54.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex55.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex56.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex57.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex58.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex59.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex60.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex61.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex62.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex63.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex64.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex65.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex66.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex67.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex68.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex69.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex70.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex71.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex72.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex73.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex74.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex75.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex76.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex77.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex78.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex79.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex80.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex81.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex82.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex83.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex84.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex85.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex86.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex87.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex88.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex89.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex90.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex91.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex92.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex93.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex94.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex95.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex96.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex97.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex98.truth",
+    "contest-assets/work/bench/iwls2024_xaig/truth/ex99.truth"
+  ],
+  "roles": {
+    "agent": {
+      "dev-feedback": {
+        "directory_mode": 493
+      },
+      "dev-feedback/dev": {
+        "link": "/devtask"
+      },
+      "dev-feedback/devscore": {
+        "sha256": "72c74fbd5cc114ea7236de16c162276836ccff3da93e1be24011638b10bafbce",
+        "mode": 493,
+        "source": "tasks/iwls2024_xaig/devscore"
+      },
+      "devtask": {
+        "directory_mode": 493
+      },
+      "devtask/ex00.truth": {
+        "link": "/case-development/dev/ex00.truth"
+      },
+      "devtask/ex01.truth": {
+        "link": "/case-development/dev/ex01.truth"
+      },
+      "devtask/ex02.truth": {
+        "link": "/case-development/dev/ex02.truth"
+      },
+      "devtask/ex03.truth": {
+        "link": "/case-development/dev/ex03.truth"
+      },
+      "devtask/ex04.truth": {
+        "link": "/case-development/dev/ex04.truth"
+      },
+      "devtask/ex05.truth": {
+        "link": "/case-development/dev/ex05.truth"
+      },
+      "devtask/ex06.truth": {
+        "link": "/case-development/dev/ex06.truth"
+      },
+      "devtask/ex07.truth": {
+        "link": "/case-development/dev/ex07.truth"
+      },
+      "devtask/ex08.truth": {
+        "link": "/case-development/dev/ex08.truth"
+      },
+      "devtask/ex09.truth": {
+        "link": "/case-development/dev/ex09.truth"
+      },
+      "devtask/ex10.truth": {
+        "link": "/case-development/dev/ex10.truth"
+      },
+      "devtask/ex11.truth": {
+        "link": "/case-development/dev/ex11.truth"
+      },
+      "devtask/ex12.truth": {
+        "link": "/case-development/dev/ex12.truth"
+      },
+      "devtask/ex13.truth": {
+        "link": "/case-development/dev/ex13.truth"
+      },
+      "devtask/ex14.truth": {
+        "link": "/case-development/dev/ex14.truth"
+      },
+      "devtask/ex15.truth": {
+        "link": "/case-development/dev/ex15.truth"
+      },
+      "devtask/ex16.truth": {
+        "link": "/case-development/dev/ex16.truth"
+      },
+      "devtask/ex17.truth": {
+        "link": "/case-development/dev/ex17.truth"
+      },
+      "devtask/ex18.truth": {
+        "link": "/case-development/dev/ex18.truth"
+      },
+      "devtask/ex19.truth": {
+        "link": "/case-development/dev/ex19.truth"
+      },
+      "devtask/ex20.truth": {
+        "link": "/case-development/dev/ex20.truth"
+      },
+      "devtask/ex21.truth": {
+        "link": "/case-development/dev/ex21.truth"
+      },
+      "devtask/ex22.truth": {
+        "link": "/case-development/dev/ex22.truth"
+      },
+      "devtask/ex23.truth": {
+        "link": "/case-development/dev/ex23.truth"
+      },
+      "devtask/ex24.truth": {
+        "link": "/case-development/dev/ex24.truth"
+      },
+      "devtask/ex25.truth": {
+        "link": "/case-development/dev/ex25.truth"
+      },
+      "devtask/ex26.truth": {
+        "link": "/case-development/dev/ex26.truth"
+      },
+      "devtask/ex27.truth": {
+        "link": "/case-development/dev/ex27.truth"
+      },
+      "devtask/ex28.truth": {
+        "link": "/case-development/dev/ex28.truth"
+      },
+      "devtask/ex29.truth": {
+        "link": "/case-development/dev/ex29.truth"
+      },
+      "devtask/ex30.truth": {
+        "link": "/case-development/dev/ex30.truth"
+      },
+      "devtask/ex31.truth": {
+        "link": "/case-development/dev/ex31.truth"
+      },
+      "devtask/ex32.truth": {
+        "link": "/case-development/dev/ex32.truth"
+      },
+      "devtask/ex33.truth": {
+        "link": "/case-development/dev/ex33.truth"
+      },
+      "devtask/ex34.truth": {
+        "link": "/case-development/dev/ex34.truth"
+      },
+      "devtask/ex35.truth": {
+        "link": "/case-development/dev/ex35.truth"
+      },
+      "devtask/ex36.truth": {
+        "link": "/case-development/dev/ex36.truth"
+      },
+      "devtask/ex37.truth": {
+        "link": "/case-development/dev/ex37.truth"
+      },
+      "devtask/ex38.truth": {
+        "link": "/case-development/dev/ex38.truth"
+      },
+      "devtask/ex39.truth": {
+        "link": "/case-development/dev/ex39.truth"
+      },
+      "devtask/ex40.truth": {
+        "link": "/case-development/dev/ex40.truth"
+      },
+      "devtask/ex41.truth": {
+        "link": "/case-development/dev/ex41.truth"
+      },
+      "devtask/ex42.truth": {
+        "link": "/case-development/dev/ex42.truth"
+      },
+      "devtask/ex43.truth": {
+        "link": "/case-development/dev/ex43.truth"
+      },
+      "devtask/ex44.truth": {
+        "link": "/case-development/dev/ex44.truth"
+      },
+      "devtask/ex45.truth": {
+        "link": "/case-development/dev/ex45.truth"
+      },
+      "devtask/ex46.truth": {
+        "link": "/case-development/dev/ex46.truth"
+      },
+      "devtask/ex47.truth": {
+        "link": "/case-development/dev/ex47.truth"
+      },
+      "devtask/ex48.truth": {
+        "link": "/case-development/dev/ex48.truth"
+      },
+      "devtask/ex49.truth": {
+        "link": "/case-development/dev/ex49.truth"
+      },
+      "devtask/ex50.truth": {
+        "link": "/case-development/dev/ex50.truth"
+      },
+      "devtask/ex51.truth": {
+        "link": "/case-development/dev/ex51.truth"
+      },
+      "devtask/ex52.truth": {
+        "link": "/case-development/dev/ex52.truth"
+      },
+      "devtask/ex53.truth": {
+        "link": "/case-development/dev/ex53.truth"
+      },
+      "devtask/ex54.truth": {
+        "link": "/case-development/dev/ex54.truth"
+      },
+      "devtask/ex55.truth": {
+        "link": "/case-development/dev/ex55.truth"
+      },
+      "devtask/ex56.truth": {
+        "link": "/case-development/dev/ex56.truth"
+      },
+      "devtask/ex57.truth": {
+        "link": "/case-development/dev/ex57.truth"
+      },
+      "devtask/ex58.truth": {
+        "link": "/case-development/dev/ex58.truth"
+      },
+      "devtask/ex59.truth": {
+        "link": "/case-development/dev/ex59.truth"
+      },
+      "devtask/ex60.truth": {
+        "link": "/case-development/dev/ex60.truth"
+      },
+      "devtask/ex61.truth": {
+        "link": "/case-development/dev/ex61.truth"
+      },
+      "devtask/ex62.truth": {
+        "link": "/case-development/dev/ex62.truth"
+      },
+      "devtask/ex63.truth": {
+        "link": "/case-development/dev/ex63.truth"
+      },
+      "devtask/ex64.truth": {
+        "link": "/case-development/dev/ex64.truth"
+      },
+      "devtask/ex65.truth": {
+        "link": "/case-development/dev/ex65.truth"
+      },
+      "devtask/ex66.truth": {
+        "link": "/case-development/dev/ex66.truth"
+      },
+      "devtask/ex67.truth": {
+        "link": "/case-development/dev/ex67.truth"
+      },
+      "devtask/ex68.truth": {
+        "link": "/case-development/dev/ex68.truth"
+      },
+      "devtask/ex69.truth": {
+        "link": "/case-development/dev/ex69.truth"
+      },
+      "devtask/ex70.truth": {
+        "link": "/case-development/dev/ex70.truth"
+      },
+      "devtask/ex71.truth": {
+        "link": "/case-development/dev/ex71.truth"
+      },
+      "devtask/ex72.truth": {
+        "link": "/case-development/dev/ex72.truth"
+      },
+      "devtask/ex73.truth": {
+        "link": "/case-development/dev/ex73.truth"
+      },
+      "devtask/ex74.truth": {
+        "link": "/case-development/dev/ex74.truth"
+      },
+      "devtask/ex75.truth": {
+        "link": "/case-development/dev/ex75.truth"
+      },
+      "devtask/ex76.truth": {
+        "link": "/case-development/dev/ex76.truth"
+      },
+      "devtask/ex77.truth": {
+        "link": "/case-development/dev/ex77.truth"
+      },
+      "devtask/ex78.truth": {
+        "link": "/case-development/dev/ex78.truth"
+      },
+      "devtask/ex79.truth": {
+        "link": "/case-development/dev/ex79.truth"
+      },
+      "devtask/ex80.truth": {
+        "link": "/case-development/dev/ex80.truth"
+      },
+      "devtask/ex81.truth": {
+        "link": "/case-development/dev/ex81.truth"
+      },
+      "devtask/ex82.truth": {
+        "link": "/case-development/dev/ex82.truth"
+      },
+      "devtask/ex83.truth": {
+        "link": "/case-development/dev/ex83.truth"
+      },
+      "devtask/ex84.truth": {
+        "link": "/case-development/dev/ex84.truth"
+      },
+      "devtask/ex85.truth": {
+        "link": "/case-development/dev/ex85.truth"
+      },
+      "devtask/ex86.truth": {
+        "link": "/case-development/dev/ex86.truth"
+      },
+      "devtask/ex87.truth": {
+        "link": "/case-development/dev/ex87.truth"
+      },
+      "devtask/ex88.truth": {
+        "link": "/case-development/dev/ex88.truth"
+      },
+      "devtask/ex89.truth": {
+        "link": "/case-development/dev/ex89.truth"
+      },
+      "devtask/ex90.truth": {
+        "link": "/case-development/dev/ex90.truth"
+      },
+      "devtask/ex91.truth": {
+        "link": "/case-development/dev/ex91.truth"
+      },
+      "devtask/ex92.truth": {
+        "link": "/case-development/dev/ex92.truth"
+      },
+      "devtask/ex93.truth": {
+        "link": "/case-development/dev/ex93.truth"
+      },
+      "devtask/ex94.truth": {
+        "link": "/case-development/dev/ex94.truth"
+      },
+      "devtask/ex95.truth": {
+        "link": "/case-development/dev/ex95.truth"
+      },
+      "devtask/ex96.truth": {
+        "link": "/case-development/dev/ex96.truth"
+      },
+      "devtask/ex97.truth": {
+        "link": "/case-development/dev/ex97.truth"
+      },
+      "devtask/ex98.truth": {
+        "link": "/case-development/dev/ex98.truth"
+      },
+      "devtask/ex99.truth": {
+        "link": "/case-development/dev/ex99.truth"
+      },
+      "feedback-client": {
+        "directory_mode": 493
+      },
+      "feedback-client/client.py": {
+        "sha256": "2bd901fca79dd051aadd522e03262d54a289fd1f93a59076aed7054830fdd8bd",
+        "mode": 420,
+        "source": "runtime/feedback-client/client.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files": {
+        "directory_mode": 493
+      },
+      "smoke-client": {
+        "directory_mode": 493
+      },
+      "smoke-client/client.py": {
+        "sha256": "e7f37da0495734764fdb421941e35af32e9cbf8d45978ff4de252b3874df4d90",
+        "mode": 420,
+        "source": "runtime/smoke-client/client.py"
+      }
+    },
+    "solver": {},
+    "judge": {
+      "eda-blackbox.py": {
+        "sha256": "02f6684149dd19bd1156d18e51491464a367cbf607d481e812b9047317f807c0",
+        "mode": 420,
+        "source": "runtime/judge.py"
+      },
+      "eda-judge-tools": {
+        "directory_mode": 493
+      },
+      "eda-judge-tools/bin": {
+        "directory_mode": 493
+      },
+      "eda-judge-tools/bin/ld-linux-x86-64.so.2": {
+        "sha256": "5fc0940888e9d2e1a00e66d6b1a559c36364ee867683652e1074fa576952cc3f",
+        "mode": 493
+      },
+      "eda-judge-tools/bin/yosys-abc": {
+        "sha256": "48803367752da5315ddb86034a15cbf1b22f292f3a35d5f10174803d048a3fc0",
+        "mode": 493
+      },
+      "eda-judge-tools/lib": {
+        "directory_mode": 493
+      },
+      "eda-judge-tools/lib/libbz2.so.1.0": {
+        "sha256": "cc08c9f50a8009ffd6391e0116a100369b11ca9238fa52392c019e6645b122a1",
+        "mode": 420
+      },
+      "eda-judge-tools/lib/libc.so.6": {
+        "sha256": "755a371e86cc9f564ab54f66140747700fb0a103f698f659f2060f707897e09a",
+        "mode": 493
+      },
+      "eda-judge-tools/lib/libffi.so.8": {
+        "sha256": "00f593fe192f2851b8ce23b25cec2488d769beb5a8f63e8c9e563071e1075153",
+        "mode": 420
+      },
+      "eda-judge-tools/lib/libgcc_s.so.1": {
+        "sha256": "d93224d2b0dab4247598be683adca02f5cf00586f99c187579cd7e92058fb7cb",
+        "mode": 420
+      },
+      "eda-judge-tools/lib/libm.so.6": {
+        "sha256": "5dcc4d25466e29ca390ed6fabb371c69b65dff6fa4e91c34561057a020d6994a",
+        "mode": 420
+      },
+      "eda-judge-tools/lib/libreadline.so.8": {
+        "sha256": "0a079f958147699f7bb5bf228406a5d878dc2387fe9cdc5cce6f3e35e20380fc",
+        "mode": 420
+      },
+      "eda-judge-tools/lib/libstdc++.so.6": {
+        "sha256": "1fd75fe70354a416d75aef22bcae68c47bd25d20e2d0568c30b1a9838cf62f11",
+        "mode": 420
+      },
+      "eda-judge-tools/lib/libtcl8.6.so": {
+        "sha256": "2d072235d4a518cb02fd8c6a2dd052119545a9a4406cb69e8cdeef156571dec2",
+        "mode": 420
+      },
+      "eda-judge-tools/lib/libtinfo.so.6": {
+        "sha256": "e6089d7bb95eee5b545f3770dd69095b0bca47d26701cad145af429561d16306",
+        "mode": 420
+      },
+      "eda-judge-tools/lib/libz.so.1": {
+        "sha256": "cc9ca6258f4a6eaa4a130a9f79074d413a0d91cb1adafe0c439abbe35c9b8010",
+        "mode": 420
+      },
+      "eda-judge-tools/libexec": {
+        "directory_mode": 493
+      },
+      "eda-judge-tools/libexec/yosys-abc": {
+        "sha256": "001a99fb8648794076dd238e42f3bd8c5112a4b8bd89660883325a7e0d006043",
+        "mode": 493
+      },
+      "eda-judge-tools/manifest.json": {
+        "sha256": "ce53da9ac685fa1027ae6073a145aee9e4198201a693c580ff1f159cea484c9d",
+        "mode": 436
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/__init__.py": {
+        "sha256": "2cde8589ab89cd9e18a38a1df18c3f94407c3ddde107215f7d2c44332b30135c",
+        "mode": 420,
+        "source": "runtime/adapters/__init__.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/iwls2024_xaig.py": {
+        "sha256": "6dd949499cb205de43371a9b40c95b0800a7a5fa89ee10774c384eba84875307",
+        "mode": 420,
+        "source": "tasks/iwls2024_xaig/judge/iwls2024_xaig.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/evaluation": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/iwls2024_xaig": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/iwls2024_xaig/iwls_cost.py": {
+        "sha256": "e8958855bdf1f866f23119b7699f904a3f897924c667729be9d067f7945b5bdd",
+        "mode": 420,
+        "source": "tasks/iwls2024_xaig/judge/iwls_cost.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/iwls2024_xaig/judge.py": {
+        "sha256": "ea5e51e9df440b096c57a9a4a151beec481e67aa5f25f4bb0ba50cb8749d6d3c",
+        "mode": 420,
+        "source": "tasks/iwls2024_xaig/judge/judge.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/iwls2024_xaig/score.py": {
+        "sha256": "eb6af281058229491dbf4ad5d501874746720a7581075126505185c37e13b600",
+        "mode": 420,
+        "source": "tasks/iwls2024_xaig/judge/score.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/runner.py": {
+        "sha256": "49601f9e3c5e8dfec9d585687be007aeb255d54ad5164d78e45f2eb8aa249860",
+        "mode": 420,
+        "source": "runtime/inputs.py"
+      },
+      "opt/eda-benchmark/evidence/work": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex00.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex00.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex01.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex01.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex02.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex02.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex03.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex03.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex04.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex04.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex05.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex05.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex06.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex06.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex07.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex07.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex08.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex08.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex09.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex09.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex10.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex10.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex11.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex11.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex12.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex12.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex13.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex13.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex14.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex14.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex15.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex15.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex16.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex16.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex17.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex17.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex18.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex18.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex19.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex19.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex20.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex20.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex21.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex21.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex22.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex22.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex23.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex23.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex24.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex24.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex25.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex25.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex26.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex26.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex27.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex27.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex28.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex28.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex29.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex29.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex30.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex30.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex31.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex31.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex32.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex32.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex33.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex33.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex34.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex34.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex35.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex35.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex36.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex36.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex37.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex37.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex38.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex38.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex39.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex39.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex40.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex40.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex41.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex41.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex42.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex42.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex43.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex43.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex44.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex44.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex45.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex45.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex46.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex46.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex47.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex47.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex48.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex48.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex49.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex49.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex50.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex50.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex51.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex51.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex52.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex52.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex53.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex53.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex54.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex54.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex55.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex55.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex56.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex56.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex57.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex57.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex58.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex58.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex59.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex59.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex60.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex60.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex61.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex61.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex62.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex62.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex63.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex63.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex64.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex64.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex65.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex65.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex66.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex66.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex67.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex67.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex68.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex68.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex69.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex69.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex70.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex70.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex71.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex71.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex72.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex72.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex73.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex73.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex74.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex74.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex75.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex75.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex76.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex76.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex77.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex77.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex78.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex78.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex79.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex79.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex80.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex80.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex81.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex81.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex82.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex82.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex83.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex83.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex84.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex84.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex85.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex85.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex86.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex86.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex87.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex87.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex88.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex88.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex89.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex89.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex90.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex90.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex91.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex91.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex92.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex92.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex93.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex93.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex94.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex94.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex95.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex95.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex96.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex96.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex97.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex97.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex98.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex98.truth"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iwls2024_xaig/truth/ex99.truth": {
+        "link": "/case-data/evidence/work/bench/iwls2024_xaig/truth/ex99.truth"
+      }
+    }
+  }
+}

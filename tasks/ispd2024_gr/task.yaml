@@ -1,0 +1,158 @@
+task_id: ispd2024_gr
+name: 大规模全局布线
+name_en: GPU/ML-Enhanced Large-Scale Global Routing
+domain: routing
+task_family: global_routing
+source:
+  org: ISPD
+  year: 2024
+  contest_task: GPU/ML-Enhanced Large-Scale Global Routing
+language:
+- c
+- cpp
+objective:
+  name: total_cost
+  direction: minimize
+  unit: cost
+limits:
+  memory_bytes: 200000000000
+  memory_gb: 200
+  threads: 8
+run:
+  command:
+  - ./submit
+  - '{input_cap}'
+  - '{input_net}'
+  - '{output}'
+  entry_output: PR_output
+scoring:
+  adapter: adapters.ispd2024_gr
+  evaluator:
+    binary: work/bench/ispd2024/ev/evaluator
+    invocation:
+    - '{input_cap}'
+    - '{input_net}'
+    - '{output}'
+  evaluator_redistributable: true
+cases:
+- id: ariane133_51
+  time_s: 30
+  input_cap: sources/ispd/2024/simple_inputs/ariane133_51.cap
+  input_net: sources/ispd/2024/simple_inputs/ariane133_51.net
+- id: ariane133_68
+  time_s: 30
+  input_cap: sources/ispd/2024/simple_inputs/ariane133_68.cap
+  input_net: sources/ispd/2024/simple_inputs/ariane133_68.net
+- id: mempool_tile
+  time_s: 30
+  input_cap: sources/ispd/2024/simple_inputs/mempool_tile.cap
+  input_net: sources/ispd/2024/simple_inputs/mempool_tile.net
+- id: bsg_chip
+  time_s: 300
+  input_cap: sources/ispd/2024/simple_inputs/bsg_chip.cap
+  input_net: sources/ispd/2024/simple_inputs/bsg_chip.net
+- id: nvdla
+  time_s: 30
+  input_cap: sources/ispd/2024/simple_inputs/nvdla.cap
+  input_net: sources/ispd/2024/simple_inputs/nvdla.net
+- id: mempool_group
+  time_s: 1000
+  input_cap: sources/ispd/2024/simple_inputs/mempool_group.cap
+  input_net: sources/ispd/2024/simple_inputs/mempool_group.net
+- id: mempool_cluster
+  time_s: 10000
+  input_cap: sources/ispd/2024/simple_inputs/mempool_cluster.cap
+  input_net: sources/ispd/2024/simple_inputs/mempool_cluster.net
+- id: tera_cluster
+  time_s: 50000
+  input_cap: sources/ispd/2024/simple_inputs/tera_cluster.cap
+  input_net: sources/ispd/2024/simple_inputs/tera_cluster.net
+- id: ariane_68_rank
+  time_s: 30
+  input_cap: sources/ispd/2024/simple_inputs/ariane_68_rank.cap
+  input_net: sources/ispd/2024/simple_inputs/ariane_68_rank.net
+- id: bsg_chip_rank
+  time_s: 300
+  input_cap: sources/ispd/2024/simple_inputs/bsg_chip_rank.cap
+  input_net: sources/ispd/2024/simple_inputs/bsg_chip_rank.net
+- id: nvdla_rank
+  time_s: 30
+  input_cap: sources/ispd/2024/simple_inputs/nvdla_rank.cap
+  input_net: sources/ispd/2024/simple_inputs/nvdla_rank.net
+- id: mempool_tile_rank
+  time_s: 30
+  input_cap: sources/ispd/2024/simple_inputs/mempool_tile_rank.cap
+  input_net: sources/ispd/2024/simple_inputs/mempool_tile_rank.net
+- id: mempool_group_rank
+  time_s: 1000
+  input_cap: sources/ispd/2024/simple_inputs/mempool_group_rank.cap
+  input_net: sources/ispd/2024/simple_inputs/mempool_group_rank.net
+- id: mempool_cluster_ranking
+  time_s: 10000
+  input_cap: sources/ispd/2024/simple_inputs/mempool_cluster_ranking.cap
+  input_net: sources/ispd/2024/simple_inputs/mempool_cluster_ranking.net
+- id: tera_cluster_rank
+  time_s: 50000
+  input_cap: sources/ispd/2024/simple_inputs/tera_cluster_rank.cap
+  input_net: sources/ispd/2024/simple_inputs/tera_cluster_rank.net
+dev_cases:
+- ariane133_51
+- ariane133_68
+- mempool_tile
+- bsg_chip
+- nvdla
+- mempool_group
+- mempool_cluster
+- tera_cluster
+held_cases:
+- ariane_68_rank
+- bsg_chip_rank
+- nvdla_rank
+- mempool_tile_rank
+- mempool_group_rank
+- mempool_cluster_ranking
+- tera_cluster_rank
+contest_protocol:
+  groups:
+    public:
+    - ariane133_51
+    - ariane133_68
+    - mempool_tile
+    - bsg_chip
+    - nvdla
+    - mempool_group
+    - mempool_cluster
+    - tera_cluster
+    hidden:
+    - ariane_68_rank
+    - bsg_chip_rank
+    - nvdla_rank
+    - mempool_tile_rank
+    - mempool_group_rank
+    - mempool_cluster_ranking
+    - tera_cluster_rank
+  official_final_groups:
+  - hidden
+  official_final_count: 7
+  scoring_status: evaluator_v3_runtime_scaled_ranks
+  rule: Rank the seven blind layouts per case and combine their ranks using weights proportional to the cube root
+    of the net count. Require explicit wire edges and via transitions for connectivity. Use the evaluator_v3
+    costs and the published time adjustment. The contest np term is undefined.
+  case_weights:
+    ariane_68_rank: 0.05
+    bsg_chip_rank: 0.09
+    nvdla_rank: 0.05
+    mempool_tile_rank: 0.05
+    mempool_group_rank: 0.15
+    mempool_cluster_ranking: 0.22
+    tera_cluster_rank: 0.39
+scoring_method: ispd24_gr_weighted_ranks
+evaluation_cases:
+- ariane_68_rank
+- bsg_chip_rank
+- nvdla_rank
+- mempool_tile_rank
+- mempool_group_rank
+- mempool_cluster_ranking
+- tera_cluster_rank
+timed_cost: ispd24_gr

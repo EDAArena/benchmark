@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "task_id": "iccad2026c",
+  "roles": {
+    "agent": {
+      "image": "cpu",
+      "packages": [],
+      "mounts": [
+        "/dev-feedback",
+        "/devtask",
+        "/feedback-client",
+        "/opt/eda-development-files",
+        "/smoke-client"
+      ],
+      "environment": {}
+    },
+    "solver": {
+      "image": "cpu",
+      "packages": [],
+      "mounts": [],
+      "environment": {}
+    },
+    "judge": {
+      "image": "judge",
+      "packages": [],
+      "mounts": [
+        "/eda-blackbox.py",
+        "/opt/eda-benchmark"
+      ],
+      "environment": {
+        "PATH": "/eda-judge-tools/bin:/opt/eda-judge/venv/bin:/opt/openroad:/opt/ngspice:/usr/local/bin:/usr/bin:/bin"
+      },
+      "bindings": {
+        "tools/geometry": {
+          "site": "/opt/edaarena/geometry",
+          "site.pth": "/opt/eda-judge/venv/lib/python3.11/site-packages/edaarena-geometry.pth"
+        },
+        "tools/floorset": {
+          "site": "/opt/edaarena/floorset",
+          "site.pth": "/opt/eda-judge/venv/lib/python3.11/site-packages/edaarena-floorset.pth"
+        }
+      }
+    }
+  },
+  "layout_sha256": "cf5bf7c57f6baa85aae7c6677bee2caa10b33c1111768c2683daf552008cdbdb",
+  "development": {
+    "cpus": 8,
+    "memory_mib": 16384
+  },
+  "judging": {
+    "memory_gib": 128
+  }
+}

@@ -1,0 +1,160 @@
+task_id: ispd2008_gr
+name: 三维全局布线
+name_en: ISPD 2008 3D Global Routing Contest
+domain: routing
+task_family: global_routing_3d
+source:
+  org: ISPD
+  year: 2008
+  contest_task: Global Routing Contest (3D)
+language:
+- c
+- cpp
+- python
+objective:
+  name: total_overflow
+  direction: minimize
+  unit: capacity
+  contest_score_formula: Compare total overflow, then max overflow, then timed wirelength only at zero overflow
+timed_cost: ispd2008_gr
+limits:
+  time_s: 86400
+  threads: 4
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: routing.out
+cases:
+- id: adaptec1
+  basename: adaptec1.3d.gr
+  input: work/bench/ispd2008_gr/adaptec1.3d.gr
+- id: adaptec2
+  basename: adaptec2.3d.gr
+  input: work/bench/ispd2008_gr/adaptec2.3d.gr
+- id: adaptec3
+  basename: adaptec3.3d.gr
+  input: work/bench/ispd2008_gr/adaptec3.3d.gr
+- id: adaptec4
+  basename: adaptec4.3d.gr
+  input: work/bench/ispd2008_gr/adaptec4.3d.gr
+- id: adaptec5
+  basename: adaptec5.3d.gr
+  input: work/bench/ispd2008_gr/adaptec5.3d.gr
+- id: newblue1
+  basename: newblue1.3d.gr
+  input: work/bench/ispd2008_gr/newblue1.3d.gr
+- id: newblue2
+  basename: newblue2.3d.gr
+  input: work/bench/ispd2008_gr/newblue2.3d.gr
+- id: newblue3
+  basename: newblue3.3d.gr
+  input: work/bench/ispd2008_gr/newblue3.3d.gr
+- id: bigblue1
+  basename: bigblue1.3d.gr
+  input: work/bench/ispd2008_gr/bigblue1.3d.gr
+- id: bigblue2
+  basename: bigblue2.3d.gr
+  input: work/bench/ispd2008_gr/bigblue2.3d.gr
+- id: bigblue3
+  basename: bigblue3.3d.gr
+  input: work/bench/ispd2008_gr/bigblue3.3d.gr
+- id: bigblue4
+  basename: bigblue4.3d.gr
+  input: work/bench/ispd2008_gr/bigblue4.3d.gr
+- id: newblue4
+  basename: newblue4.3d.gr
+  input: work/bench/ispd2008_gr/newblue4.3d.gr
+- id: newblue5
+  basename: newblue5.3d.gr
+  input: work/bench/ispd2008_gr/newblue5.3d.gr
+- id: newblue6
+  basename: newblue6.3d.gr
+  input: work/bench/ispd2008_gr/newblue6.3d.gr
+- id: newblue7
+  basename: newblue7.3d.gr
+  input: work/bench/ispd2008_gr/newblue7.3d.gr
+dev_cases:
+- adaptec1
+- adaptec2
+- adaptec3
+- adaptec4
+- adaptec5
+- newblue1
+- newblue2
+- newblue3
+held_cases:
+- bigblue1
+- bigblue2
+- bigblue3
+- bigblue4
+- newblue4
+- newblue5
+- newblue6
+- newblue7
+scoring:
+  comparison: lexicographic
+  comparison_metrics:
+  - total_overflow
+  - max_overflow
+  - wirelength
+  decides_only_when:
+    wirelength:
+      total_overflow: 0
+      max_overflow: 0
+  adapter: adapters.ispd2008_gr
+  evaluator:
+    binary: work/bench/ispd2008_gr/eval2008.pl
+    invocation:
+    - -H
+    - '{input}'
+    - '{output}'
+  evaluator_redistributable: true
+contest_protocol:
+  groups:
+    public:
+    - adaptec1
+    - adaptec2
+    - adaptec3
+    - adaptec4
+    - adaptec5
+    - newblue1
+    - newblue2
+    - newblue3
+    hidden:
+    - bigblue1
+    - bigblue2
+    - bigblue3
+    - bigblue4
+    - newblue4
+    - newblue5
+    - newblue6
+    - newblue7
+  official_final_groups:
+  - public
+  - hidden
+  official_final_count: 16
+  scoring_status: rule_verified
+  rule: Rank each of the 16 3D circuits lexicographically by (total_overflow, max_overflow, timed_wirelength) with
+    the last term applied only for zero overflow. Use timed_wirelength = WL * (1 + clamp(0.04 * log2(wall_time_s
+    / median_wall_time_s), -0.1, 0.1)) and via cost k = 1, then sum ranks across all 16 circuits. Lower rank sum
+    wins.
+evaluation_cases:
+- adaptec1
+- adaptec2
+- adaptec3
+- adaptec4
+- adaptec5
+- newblue1
+- newblue2
+- newblue3
+- bigblue1
+- bigblue2
+- bigblue3
+- bigblue4
+- newblue4
+- newblue5
+- newblue6
+- newblue7
+scoring_method: ispd08_lexicographic_ranks

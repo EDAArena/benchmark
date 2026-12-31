@@ -1,0 +1,286 @@
+task_id: iccad2019a
+name: 高维布尔空间逻辑回归
+name_en: Logic Regression on High Dimensional Boolean Space
+domain: logic_synthesis
+task_family: blackbox_logic_regression
+source:
+  org: ICCAD
+  year: 2019
+  contest_task: Problem A
+language:
+- c
+- cpp
+- python
+objective:
+  name: two_input_gates
+  direction: minimize
+  unit: gates
+  contest_score_formula: sum_i(0 if accuracy_i < 0.9999 else 10 * min_gates_i / team_gates_i)
+limits:
+  time_s: 3600
+  after_timeout: evaluate
+  threads: 1
+run:
+  oracle: judge/iccad2019a_oracle.py
+  query_input: input_iogen
+  command:
+  - ./submit
+  - '{input}'
+  - '{input_iogen}'
+  - '{output}'
+  entry_output: circuit.v
+judge_only_case_fields:
+- pattern_seed
+cases:
+- id: sample
+  basename: sample
+  input: work/bench/iccad2019a/sample/io_info.txt
+  input_iogen: work/bench/iccad2019a/sample/iogen
+  n_inputs: 6
+  n_outputs: 2
+  eval_patterns: 64
+- id: case01
+  basename: case01
+  input: work/bench/iccad2019a/case01/io_info.txt
+  input_iogen: work/bench/iccad2019a/case01/iogen
+  pattern_seed: work/bench/iccad2019a/case01/pattern_seed.bin
+  n_inputs: 121
+  n_outputs: 38
+  eval_patterns: 100000
+- id: case02
+  basename: case02
+  input: work/bench/iccad2019a/case02/io_info.txt
+  input_iogen: work/bench/iccad2019a/case02/iogen
+  pattern_seed: work/bench/iccad2019a/case02/pattern_seed.bin
+  n_inputs: 53
+  n_outputs: 19
+  eval_patterns: 100000
+- id: case03
+  basename: case03
+  input: work/bench/iccad2019a/case03/io_info.txt
+  input_iogen: work/bench/iccad2019a/case03/iogen
+  pattern_seed: work/bench/iccad2019a/case03/pattern_seed.bin
+  n_inputs: 72
+  n_outputs: 1
+  eval_patterns: 100000
+- id: case04
+  basename: case04
+  input: work/bench/iccad2019a/case04/io_info.txt
+  input_iogen: work/bench/iccad2019a/case04/iogen
+  pattern_seed: work/bench/iccad2019a/case04/pattern_seed.bin
+  n_inputs: 56
+  n_outputs: 5
+  eval_patterns: 100000
+- id: case05
+  basename: case05
+  input: work/bench/iccad2019a/case05/io_info.txt
+  input_iogen: work/bench/iccad2019a/case05/iogen
+  pattern_seed: work/bench/iccad2019a/case05/pattern_seed.bin
+  n_inputs: 87
+  n_outputs: 16
+  eval_patterns: 100000
+- id: case06
+  basename: case06
+  input: work/bench/iccad2019a/case06/io_info.txt
+  input_iogen: work/bench/iccad2019a/case06/iogen
+  pattern_seed: work/bench/iccad2019a/case06/pattern_seed.bin
+  n_inputs: 76
+  n_outputs: 1
+  eval_patterns: 100000
+- id: case07
+  basename: case07
+  input: work/bench/iccad2019a/case07/io_info.txt
+  input_iogen: work/bench/iccad2019a/case07/iogen
+  pattern_seed: work/bench/iccad2019a/case07/pattern_seed.bin
+  n_inputs: 43
+  n_outputs: 7
+  eval_patterns: 100000
+- id: case08
+  basename: case08
+  input: work/bench/iccad2019a/case08/io_info.txt
+  input_iogen: work/bench/iccad2019a/case08/iogen
+  pattern_seed: work/bench/iccad2019a/case08/pattern_seed.bin
+  n_inputs: 44
+  n_outputs: 5
+  eval_patterns: 100000
+- id: case09
+  basename: case09
+  input: work/bench/iccad2019a/case09/io_info.txt
+  input_iogen: work/bench/iccad2019a/case09/iogen
+  pattern_seed: work/bench/iccad2019a/case09/pattern_seed.bin
+  n_inputs: 173
+  n_outputs: 16
+  eval_patterns: 100000
+- id: case10
+  basename: case10
+  input: work/bench/iccad2019a/case10/io_info.txt
+  input_iogen: work/bench/iccad2019a/case10/iogen
+  pattern_seed: work/bench/iccad2019a/case10/pattern_seed.bin
+  n_inputs: 37
+  n_outputs: 2
+  eval_patterns: 100000
+- id: case11
+  basename: case11
+  input: work/bench/iccad2019a/case11/io_info.txt
+  input_iogen: work/bench/iccad2019a/case11/iogen
+  pattern_seed: work/bench/iccad2019a/case11/pattern_seed.bin
+  n_inputs: 60
+  n_outputs: 20
+  eval_patterns: 100000
+- id: case12
+  basename: case12
+  input: work/bench/iccad2019a/case12/io_info.txt
+  input_iogen: work/bench/iccad2019a/case12/iogen
+  pattern_seed: work/bench/iccad2019a/case12/pattern_seed.bin
+  n_inputs: 40
+  n_outputs: 26
+  eval_patterns: 100000
+- id: case13
+  basename: case13
+  input: work/bench/iccad2019a/case13/io_info.txt
+  input_iogen: work/bench/iccad2019a/case13/iogen
+  pattern_seed: work/bench/iccad2019a/case13/pattern_seed.bin
+  n_inputs: 43
+  n_outputs: 7
+  eval_patterns: 100000
+- id: case14
+  basename: case14
+  input: work/bench/iccad2019a/case14/io_info.txt
+  input_iogen: work/bench/iccad2019a/case14/iogen
+  pattern_seed: work/bench/iccad2019a/case14/pattern_seed.bin
+  n_inputs: 50
+  n_outputs: 22
+  eval_patterns: 100000
+- id: case15
+  basename: case15
+  input: work/bench/iccad2019a/case15/io_info.txt
+  input_iogen: work/bench/iccad2019a/case15/iogen
+  pattern_seed: work/bench/iccad2019a/case15/pattern_seed.bin
+  n_inputs: 80
+  n_outputs: 3
+  eval_patterns: 100000
+- id: case16
+  basename: case16
+  input: work/bench/iccad2019a/case16/io_info.txt
+  input_iogen: work/bench/iccad2019a/case16/iogen
+  pattern_seed: work/bench/iccad2019a/case16/pattern_seed.bin
+  n_inputs: 26
+  n_outputs: 4
+  eval_patterns: 100000
+- id: case17
+  basename: case17
+  input: work/bench/iccad2019a/case17/io_info.txt
+  input_iogen: work/bench/iccad2019a/case17/iogen
+  pattern_seed: work/bench/iccad2019a/case17/pattern_seed.bin
+  n_inputs: 76
+  n_outputs: 33
+  eval_patterns: 100000
+- id: case18
+  basename: case18
+  input: work/bench/iccad2019a/case18/io_info.txt
+  input_iogen: work/bench/iccad2019a/case18/iogen
+  pattern_seed: work/bench/iccad2019a/case18/pattern_seed.bin
+  n_inputs: 102
+  n_outputs: 2
+  eval_patterns: 100000
+- id: case19
+  basename: case19
+  input: work/bench/iccad2019a/case19/io_info.txt
+  input_iogen: work/bench/iccad2019a/case19/iogen
+  pattern_seed: work/bench/iccad2019a/case19/pattern_seed.bin
+  n_inputs: 73
+  n_outputs: 8
+  eval_patterns: 100000
+- id: case20
+  basename: case20
+  input: work/bench/iccad2019a/case20/io_info.txt
+  input_iogen: work/bench/iccad2019a/case20/iogen
+  pattern_seed: work/bench/iccad2019a/case20/pattern_seed.bin
+  n_inputs: 51
+  n_outputs: 2
+  eval_patterns: 100000
+dev_cases:
+- sample
+- case01
+- case02
+- case03
+- case04
+- case05
+- case06
+- case07
+- case08
+- case09
+- case10
+held_cases:
+- case11
+- case12
+- case13
+- case14
+- case15
+- case16
+- case17
+- case18
+- case19
+- case20
+scoring:
+  adapter: adapters.iccad2019a
+  evaluator:
+    binary: benchmark/adapters/iccad2019a.py
+  evaluator_redistributable: true
+contest_protocol:
+  groups:
+    sample:
+    - sample
+    open:
+    - case01
+    - case02
+    - case03
+    - case04
+    - case05
+    - case06
+    - case07
+    - case08
+    - case09
+    - case10
+    hidden:
+    - case11
+    - case12
+    - case13
+    - case14
+    - case15
+    - case16
+    - case17
+    - case18
+    - case19
+    - case20
+  official_final_groups:
+  - open
+  - hidden
+  official_final_count: 20
+  scoring_status: benchmark_held_patterns_with_organizer_oracle_and_gate_count
+  rule: For each of the 20 final cases (10 open + 10 hidden), simulate the generated combinational gate-level Verilog
+    circuit against the golden iogen oracle on 100,000 hidden test patterns. Any format violation, combinational
+    cycle, or hit rate below 99.99% (< 99,990 / 100,000 full output-vector matches) fails the case (0 points). Passing
+    circuits are measured by the number of 2-input primitive gates (and, nand, or, nor, xor, xnor; buf and not are
+    not counted).
+evaluation_cases:
+- case01
+- case02
+- case03
+- case04
+- case05
+- case06
+- case07
+- case08
+- case09
+- case10
+- case11
+- case12
+- case13
+- case14
+- case15
+- case16
+- case17
+- case18
+- case19
+- case20

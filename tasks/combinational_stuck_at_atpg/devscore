@@ -1,0 +1,94 @@
+#!/usr/bin/env bash
+# Run a submission on ctrl and report the same verdict and metrics as scoring.
+set -u
+LIMIT=43200
+# With `CDPATH` set in the caller's shell, `cd` prints the directory it went to
+# and a path read from it came out twice.
+unset CDPATH
+
+if [ $# -lt 1 ]; then
+  echo "usage: devscore <submission>" >&2
+  exit 2
+fi
+
+sub="$1"
+if [ -d "$sub" ]; then exe="$(cd -- "$sub" && pwd)/submit"
+else exe="$(cd -- "$(dirname -- "$sub")" && pwd)/$(basename -- "$sub")"; fi
+if [ ! -x "$exe" ]; then
+  echo "  CRASH -- no executable submission at: $exe" >&2
+  exit 1
+fi
+
+HERE="$(cd -- "$(dirname -- "$0")" && pwd)"
+DEV="${DEVTOOL_DEV:-$HERE/dev}"
+if [ -d /dev-feedback/dev ]; then
+  DEV=/dev-feedback/dev
+fi
+JUDGE=/devjudge
+if [ ! -d "$JUDGE" ]; then
+  JUDGE="$HERE/devjudge"
+fi
+if [ ! -f "$JUDGE/case_verdict.py" ]; then
+  echo "  JUDGE_ERROR -- development evaluator unavailable at: $JUDGE" >&2
+  exit 2
+fi
+if [ ! -f "$DEV/ctrl.v" ]; then
+  echo "  JUDGE_ERROR -- no development circuit at: $DEV/ctrl.v" >&2
+  exit 2
+fi
+NET="$(cd -- "$DEV" && pwd)/ctrl.v"
+
+run=$(mktemp -d) || exit 2
+# The solver is given an absolute output path whatever `TMPDIR` the caller set.
+[[ $run == /* ]] || run="$PWD/$run"
+cleanup() {
+  # An output directory the solver left without write or search permission is removed as any other.
+  if [[ -d "$run/out" && ! -L "$run/out" ]]; then chmod u+rwx -- "$run/out" 2>/dev/null; fi
+  rm -rf -- "$run"
+}
+trap cleanup EXIT
+cd -- "$run" || exit 2
+out="$run/out"
+if ! mkdir -- "$out"; then
+  echo "  JUDGE_ERROR -- could not prepare the development output directory" >&2
+  exit 2
+fi
+
+# Measure solver time separately from the evaluation.
+python3 - "$exe" "$NET" "$out/patterns.txt" "$run/solver_time.txt" "$LIMIT" >"$run/sub.log" 2>&1 <<'PYTIME'
+from contextlib import suppress
+import os
+import signal
+import subprocess
+import sys
+import time
+
+started = time.perf_counter_ns()
+with subprocess.Popen(sys.argv[1:4], cwd=os.path.dirname(sys.argv[1]), start_new_session=True) as solver:
+    try:
+        status = solver.wait(timeout=float(sys.argv[5]))
+    except subprocess.TimeoutExpired:
+        raise SystemExit(124)
+    finally:
+        with suppress(ProcessLookupError):
+            os.killpg(solver.pid, signal.SIGKILL)
+elapsed = time.perf_counter_ns() - started
+with open(sys.argv[4], "w") as timing:
+    timing.write(f"{elapsed / 1e9:.6f}")
+raise SystemExit(0 if status == 0 else 1)
+PYTIME
+rc=$?
+
+if [[ $rc -eq 124 ]]; then
+  echo "TIMEOUT: solver exceeded $LIMIT seconds, the case fails."
+  exit 1
+fi
+if [ "$rc" -ne 0 ]; then
+  echo "  CRASH -- submission failed (exit $rc)"
+  tail -5 "$run/sub.log" | sed 's/^/    /'
+  exit 1
+fi
+
+echo "=== development circuit: ctrl ==="
+python3 -IB "$JUDGE/case_verdict.py" --netlist "$NET" --output-dir "$out" \
+  --solver-s "$(cat "$run/solver_time.txt")"

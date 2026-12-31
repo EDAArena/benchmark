@@ -1,0 +1,94 @@
+task_id: iccad2023_pB
+name: 混合尺寸 3D 布局
+name_en: 3D placement with macros
+domain: placement
+task_family: 3d_placement
+source:
+  org: ICCAD
+  year: 2023
+  contest_task: Problem B
+language:
+- c
+- cpp
+- python
+objective:
+  name: total_score
+  direction: minimize
+  unit: 'HPWL + #terminals x terminal_cost'
+  contest_score_formula: null
+limits:
+  time_s: 5400
+  threads: 8
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: placement.txt
+cases:
+- id: case1
+  input: work/bench/iccad2023_pB/ProblemB_case1_0522.txt
+- id: case2
+  input: work/bench/iccad2023_pB/ProblemB_case2.txt
+- id: case3
+  input: work/bench/iccad2023_pB/ProblemB_case3_20230816.txt
+- id: case4
+  input: work/bench/iccad2023_pB/ProblemB_case4_20230816.txt
+- id: case2_hidden_v1
+  input: work/bench/iccad2023_pB/ProblemB_case2_h_v1.txt
+- id: case2_hidden_v2
+  input: work/bench/iccad2023_pB/ProblemB_case2_h_v2.txt
+- id: case3_hidden
+  input: work/bench/iccad2023_pB/ProblemB_case3_h.txt
+- id: case4_hidden
+  input: work/bench/iccad2023_pB/ProblemB_case4_h.txt
+dev_cases:
+- case1
+- case2
+- case3
+- case4
+held_cases:
+- case2_hidden_v1
+- case2_hidden_v2
+- case3_hidden
+- case4_hidden
+scoring:
+  adapter: adapters.iccad2023_pB
+  evaluator:
+    binary: work/bench/iccad2023_pB/ProblemB_evaluator_20230418
+    invocation:
+    - '{input}'
+    - '{output}'
+  evaluator_redistributable: false
+contest_protocol:
+  groups:
+    public:
+    - case1
+    - case2
+    - case3
+    - case4
+    hidden:
+    - case2_hidden_v1
+    - case2_hidden_v2
+    - case3_hidden
+    - case4_hidden
+  official_final_groups:
+  - public
+  - hidden
+  official_final_count: 8
+  scoring_status: full_scope_verified_timed_sum
+  rule: Organizer Q&A A6 and A25 sum the eight final case costs without group discounts or normalization. Lower
+    totals are better.
+  benchmark_rule: Multiply each legal cost by the official capped runtime factor using same-case legal solver times
+    in the frozen cohort for each repeat. A complete sum requires eight legal timed results for that model.
+evaluation_cases:
+- case1
+- case2
+- case3
+- case4
+- case2_hidden_v1
+- case2_hidden_v2
+- case3_hidden
+- case4_hidden
+scoring_method: iccad23b_timed_sum
+timed_cost: iccad23b

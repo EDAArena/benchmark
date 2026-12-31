@@ -1,0 +1,976 @@
+{
+  "method": "cost",
+  "unit": "计时布局成本",
+  "rule": "线长和面积分别除以同一份 FloorSet 标签布局的对应值，取等权平均，计入软约束罚项和相对历史用时中位数的时间修正。不可行布局的成本为 10，该例记 −100 分。80 个留出设计按 exp（模块数 / 12）加权。",
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "n022",
+      "weight": 2.729968604578003e-05,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n023",
+      "weight": 2.96721393138165e-05,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n024",
+      "weight": 3.2250768378145214e-05,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n025",
+      "weight": 3.505349075037723e-05,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n027",
+      "weight": 4.1410806305247746e-05,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n028",
+      "weight": 4.500957306711302e-05,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n029",
+      "weight": 4.8921087233866765e-05,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n030",
+      "weight": 5.3172527821471085e-05,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n032",
+      "weight": 6.281591942028313e-05,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n033",
+      "weight": 6.827487719230494e-05,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n034",
+      "weight": 7.420824050088085e-05,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n035",
+      "weight": 8.065723710825263e-05,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n037",
+      "weight": 9.528526693080766e-05,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n038",
+      "weight": 0.00010356594248680605,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n039",
+      "weight": 0.0001125662422813922,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n040",
+      "weight": 0.000122348704575033,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n042",
+      "weight": 0.00014453791615033786,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n043",
+      "weight": 0.0001570988463731621,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n044",
+      "weight": 0.00017075137229810325,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n045",
+      "weight": 0.00018559035801211544,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n047",
+      "weight": 0.0002192491019650757,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n048",
+      "weight": 0.00023830273677973363,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n049",
+      "weight": 0.0002590122096178839,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n050",
+      "weight": 0.00028152141950911957,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n052",
+      "weight": 0.00033257826038181603,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n053",
+      "weight": 0.0003614806579917217,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n054",
+      "weight": 0.0003928947909948006,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n055",
+      "weight": 0.0004270389393680455,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n057",
+      "weight": 0.000504486897721542,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n058",
+      "weight": 0.0005483288520639458,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n059",
+      "weight": 0.00059598084977763,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n060",
+      "weight": 0.0006477739990604089,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n062",
+      "weight": 0.0007652545589736355,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n063",
+      "weight": 0.0008317582790630262,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n064",
+      "weight": 0.0009040414417364113,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n065",
+      "weight": 0.0009826063039583162,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n067",
+      "weight": 0.001160812188928582,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n068",
+      "weight": 0.0012616914688800785,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n069",
+      "weight": 0.0013713375667721444,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n070",
+      "weight": 0.0014905123545852319,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n072",
+      "weight": 0.001760832290594156,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n073",
+      "weight": 0.0019138557471745292,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n074",
+      "weight": 0.0020801775618034743,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n075",
+      "weight": 0.0022609534156473915,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n077",
+      "weight": 0.0026710008605791958,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n078",
+      "weight": 0.0029031216516382146,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n079",
+      "weight": 0.003155414679418333,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n080",
+      "weight": 0.003429632992978518,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n082",
+      "weight": 0.004051632648562741,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n083",
+      "weight": 0.004403735932895268,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n084",
+      "weight": 0.004786438418486011,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n085",
+      "weight": 0.005202399299836432,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n087",
+      "weight": 0.006145908584746716,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n088",
+      "weight": 0.006680012928748488,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n089",
+      "weight": 0.0072605331031109,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n090",
+      "weight": 0.00789150283145417,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n092",
+      "weight": 0.009322709043097115,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n093",
+      "weight": 0.010132890211450432,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n094",
+      "weight": 0.011013479404179492,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n095",
+      "weight": 0.011970595363721347,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n097",
+      "weight": 0.014141587481133444,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n098",
+      "weight": 0.015370548699902637,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n099",
+      "weight": 0.016706311625287445,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n100",
+      "weight": 0.01815815775808852,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n102",
+      "weight": 0.02145132874597497,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n103",
+      "weight": 0.023315536081611354,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n104",
+      "weight": 0.02534175058386168,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n105",
+      "weight": 0.02754405133155624,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n107",
+      "weight": 0.0325394518530398,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n108",
+      "weight": 0.035367261988270046,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n109",
+      "weight": 0.038440820275528954,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n110",
+      "weight": 0.04178148322439014,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n112",
+      "weight": 0.04935899027210466,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n113",
+      "weight": 0.053648486407029426,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n114",
+      "weight": 0.05831075712648493,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n115",
+      "weight": 0.06337819805142536,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n117",
+      "weight": 0.07487249421671249,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n118",
+      "weight": 0.08137921716189966,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n119",
+      "weight": 0.08845140068013611,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    },
+    {
+      "name": "n120",
+      "weight": 0.09613818558506479,
+      "visible": false,
+      "solution": "Alpha-FloorPlan"
+    }
+  ],
+  "tieBreak": [
+    "valid"
+  ],
+  "resources": {
+    "n022": {
+      "medianSeconds": 2.7299805000000004,
+      "hpwl": 4.203044242254691,
+      "area": 9639.0
+    },
+    "n023": {
+      "medianSeconds": 2.668024,
+      "hpwl": 7.319643902941607,
+      "area": 9078.0
+    },
+    "n024": {
+      "medianSeconds": 2.893135,
+      "hpwl": 2.7067777018237393,
+      "area": 8378.0
+    },
+    "n025": {
+      "medianSeconds": 2.943152,
+      "hpwl": 10.280011468275916,
+      "area": 7303.0
+    },
+    "n027": {
+      "medianSeconds": 2.6925465,
+      "hpwl": 9.794658187805908,
+      "area": 6675.0
+    },
+    "n028": {
+      "medianSeconds": 2.8424305000000003,
+      "hpwl": 33.46553689951543,
+      "area": 10400.0
+    },
+    "n029": {
+      "medianSeconds": 2.7007649999999996,
+      "hpwl": 13.919586412928766,
+      "area": 8736.0
+    },
+    "n030": {
+      "medianSeconds": 3.06781,
+      "hpwl": 17.86042501864722,
+      "area": 9880.0
+    },
+    "n032": {
+      "medianSeconds": 3.0936525,
+      "hpwl": 8.369615143310511,
+      "area": 9682.0
+    },
+    "n033": {
+      "medianSeconds": 2.8423745,
+      "hpwl": 13.02326255774824,
+      "area": 10010.0
+    },
+    "n034": {
+      "medianSeconds": 2.742763,
+      "hpwl": 14.403503733861726,
+      "area": 9600.0
+    },
+    "n035": {
+      "medianSeconds": 2.818252,
+      "hpwl": 19.46352663374273,
+      "area": 8262.0
+    },
+    "n037": {
+      "medianSeconds": 3.2038065,
+      "hpwl": 25.827972374507226,
+      "area": 11543.0
+    },
+    "n038": {
+      "medianSeconds": 3.093568,
+      "hpwl": 10.85956345795421,
+      "area": 15872.0
+    },
+    "n039": {
+      "medianSeconds": 2.9437789999999997,
+      "hpwl": 9.376220542791998,
+      "area": 11500.0
+    },
+    "n040": {
+      "medianSeconds": 2.792147,
+      "hpwl": 17.971855184732703,
+      "area": 12650.0
+    },
+    "n042": {
+      "medianSeconds": 2.993408,
+      "hpwl": 18.659391170862364,
+      "area": 13184.0
+    },
+    "n043": {
+      "medianSeconds": 3.0935105,
+      "hpwl": 24.05341746218619,
+      "area": 13802.0
+    },
+    "n044": {
+      "medianSeconds": 3.019371,
+      "hpwl": 92.31591019569896,
+      "area": 11532.0
+    },
+    "n045": {
+      "medianSeconds": 3.1941935,
+      "hpwl": 24.383113101124763,
+      "area": 13482.0
+    },
+    "n047": {
+      "medianSeconds": 3.068906,
+      "hpwl": 26.75043070918764,
+      "area": 18088.0
+    },
+    "n048": {
+      "medianSeconds": 3.24337,
+      "hpwl": 29.07036170322681,
+      "area": 15875.0
+    },
+    "n049": {
+      "medianSeconds": 3.26949,
+      "hpwl": 21.063182151614456,
+      "area": 15544.0
+    },
+    "n050": {
+      "medianSeconds": 3.193982,
+      "hpwl": 18.953474942885805,
+      "area": 19710.0
+    },
+    "n052": {
+      "medianSeconds": 3.2937505,
+      "hpwl": 70.35037330928026,
+      "area": 17272.0
+    },
+    "n053": {
+      "medianSeconds": 3.349535,
+      "hpwl": 35.59161388457869,
+      "area": 16200.0
+    },
+    "n054": {
+      "medianSeconds": 3.3192985,
+      "hpwl": 36.75330259060138,
+      "area": 17920.0
+    },
+    "n055": {
+      "medianSeconds": 3.3289334999999998,
+      "hpwl": 26.562033213791437,
+      "area": 16416.0
+    },
+    "n057": {
+      "medianSeconds": 3.150785,
+      "hpwl": 48.86099938050029,
+      "area": 19468.0
+    },
+    "n058": {
+      "medianSeconds": 3.068879,
+      "hpwl": 55.18811013305094,
+      "area": 16758.0
+    },
+    "n059": {
+      "medianSeconds": 3.444071,
+      "hpwl": 76.70390557681094,
+      "area": 17760.0
+    },
+    "n060": {
+      "medianSeconds": 3.1935179999999996,
+      "hpwl": 94.90005706812371,
+      "area": 17584.0
+    },
+    "n062": {
+      "medianSeconds": 3.143809,
+      "hpwl": 52.13325658967369,
+      "area": 21504.0
+    },
+    "n063": {
+      "medianSeconds": 3.4940819999999997,
+      "hpwl": 25.330844298528973,
+      "area": 17856.0
+    },
+    "n064": {
+      "medianSeconds": 3.3193375,
+      "hpwl": 63.408385707763955,
+      "area": 20538.0
+    },
+    "n065": {
+      "medianSeconds": 3.2185034999999997,
+      "hpwl": 108.7929348226171,
+      "area": 19344.0
+    },
+    "n067": {
+      "medianSeconds": 3.3743655,
+      "hpwl": 58.070074844756164,
+      "area": 23056.0
+    },
+    "n068": {
+      "medianSeconds": 3.428927,
+      "hpwl": 42.3354391992616,
+      "area": 23373.0
+    },
+    "n069": {
+      "medianSeconds": 3.644006,
+      "hpwl": 94.13239514490124,
+      "area": 23858.0
+    },
+    "n070": {
+      "medianSeconds": 3.5449575,
+      "hpwl": 71.9793220742722,
+      "area": 22218.0
+    },
+    "n072": {
+      "medianSeconds": 3.7040405,
+      "hpwl": 75.41585321252933,
+      "area": 23688.0
+    },
+    "n073": {
+      "medianSeconds": 3.522789,
+      "hpwl": 72.19385393190896,
+      "area": 19239.0
+    },
+    "n074": {
+      "medianSeconds": 3.5946065000000003,
+      "hpwl": 160.2510045528761,
+      "area": 24393.0
+    },
+    "n075": {
+      "medianSeconds": 3.7454725,
+      "hpwl": 47.23721991441562,
+      "area": 26508.0
+    },
+    "n077": {
+      "medianSeconds": 3.5765115,
+      "hpwl": 47.76680056893383,
+      "area": 26224.0
+    },
+    "n078": {
+      "medianSeconds": 3.5942190000000003,
+      "hpwl": 186.39661104680272,
+      "area": 24528.0
+    },
+    "n079": {
+      "medianSeconds": 3.6441905,
+      "hpwl": 55.74727149849059,
+      "area": 23829.0
+    },
+    "n080": {
+      "medianSeconds": 4.0274465,
+      "hpwl": 407.95806898438605,
+      "area": 24957.0
+    },
+    "n082": {
+      "medianSeconds": 3.9195295,
+      "hpwl": 66.4801839593274,
+      "area": 22080.0
+    },
+    "n083": {
+      "medianSeconds": 3.719695,
+      "hpwl": 194.5011479446257,
+      "area": 24616.0
+    },
+    "n084": {
+      "medianSeconds": 3.670019,
+      "hpwl": 112.39431315954425,
+      "area": 25920.0
+    },
+    "n085": {
+      "medianSeconds": 3.9950270000000003,
+      "hpwl": 143.1694430470816,
+      "area": 27354.0
+    },
+    "n087": {
+      "medianSeconds": 3.8455315,
+      "hpwl": 80.49023513667635,
+      "area": 28341.0
+    },
+    "n088": {
+      "medianSeconds": 3.7934215,
+      "hpwl": 58.62578962533735,
+      "area": 27811.0
+    },
+    "n089": {
+      "medianSeconds": 3.9500045,
+      "hpwl": 100.36042510732659,
+      "area": 28560.0
+    },
+    "n090": {
+      "medianSeconds": 3.744877,
+      "hpwl": 246.7527275994944,
+      "area": 28684.0
+    },
+    "n092": {
+      "medianSeconds": 3.9440135,
+      "hpwl": 285.3288336522237,
+      "area": 29346.0
+    },
+    "n093": {
+      "medianSeconds": 4.2694595,
+      "hpwl": 316.1840890789463,
+      "area": 31889.0
+    },
+    "n094": {
+      "medianSeconds": 4.0947585,
+      "hpwl": 315.01895425852854,
+      "area": 28152.0
+    },
+    "n095": {
+      "medianSeconds": 4.0941184999999995,
+      "hpwl": 101.32797269450384,
+      "area": 29636.0
+    },
+    "n097": {
+      "medianSeconds": 4.0696375,
+      "hpwl": 149.06662870914442,
+      "area": 28855.0
+    },
+    "n098": {
+      "medianSeconds": 4.6963345,
+      "hpwl": 668.5985043201945,
+      "area": 28764.0
+    },
+    "n099": {
+      "medianSeconds": 4.527412,
+      "hpwl": 822.2041907259845,
+      "area": 30514.0
+    },
+    "n100": {
+      "medianSeconds": 3.97314,
+      "hpwl": 104.688971563417,
+      "area": 29394.0
+    },
+    "n102": {
+      "medianSeconds": 3.9699655,
+      "hpwl": 327.01780462203897,
+      "area": 28672.0
+    },
+    "n103": {
+      "medianSeconds": 4.5465355,
+      "hpwl": 408.2495690075448,
+      "area": 30772.0
+    },
+    "n104": {
+      "medianSeconds": 4.094920999999999,
+      "hpwl": 181.7929346029996,
+      "area": 30200.0
+    },
+    "n105": {
+      "medianSeconds": 3.9957785,
+      "hpwl": 186.42446820958867,
+      "area": 30492.0
+    },
+    "n107": {
+      "medianSeconds": 4.621569,
+      "hpwl": 454.8029862580006,
+      "area": 36120.0
+    },
+    "n108": {
+      "medianSeconds": 4.120045,
+      "hpwl": 223.10367538029095,
+      "area": 34128.0
+    },
+    "n109": {
+      "medianSeconds": 4.1479255,
+      "hpwl": 267.4474431731214,
+      "area": 37380.0
+    },
+    "n110": {
+      "medianSeconds": 4.4945305,
+      "hpwl": 295.21309593648766,
+      "area": 30316.0
+    },
+    "n112": {
+      "medianSeconds": 5.0207345,
+      "hpwl": 1102.4192957078048,
+      "area": 33250.0
+    },
+    "n113": {
+      "medianSeconds": 4.5209795,
+      "hpwl": 144.0947727651801,
+      "area": 32469.0
+    },
+    "n114": {
+      "medianSeconds": 4.4559165,
+      "hpwl": 227.8742095256457,
+      "area": 35457.0
+    },
+    "n115": {
+      "medianSeconds": 4.6709965,
+      "hpwl": 193.97041972901206,
+      "area": 36654.0
+    },
+    "n117": {
+      "medianSeconds": 5.296001,
+      "hpwl": 1100.563466429594,
+      "area": 37100.0
+    },
+    "n118": {
+      "medianSeconds": 4.921412500000001,
+      "hpwl": 551.3836868718499,
+      "area": 37380.0
+    },
+    "n119": {
+      "medianSeconds": 4.623298999999999,
+      "hpwl": 307.851234044123,
+      "area": 36068.0
+    },
+    "n120": {
+      "medianSeconds": 5.7972090000000005,
+      "hpwl": 1356.995976099599,
+      "area": 34715.0
+    }
+  },
+  "reference": [
+    1.257534361056139,
+    1.3355499313363142,
+    1.3607880597622064,
+    1.5535524453470266,
+    1.392289009369302,
+    1.4116920781611928,
+    1.222792838131744,
+    1.5244115314658646,
+    1.5572073969181943,
+    1.4455369170527994,
+    1.3636424051628326,
+    1.29887005868602,
+    1.3869168002157792,
+    1.3386663908554817,
+    1.353206381626864,
+    1.310522153886448,
+    1.2850816840773704,
+    1.3614653816743691,
+    1.282048370767996,
+    1.6107836862845102,
+    1.260061087637775,
+    1.4342564129708997,
+    1.4356144403516022,
+    1.2293856925889672,
+    1.401061101744009,
+    1.266734345390247,
+    1.790380184907227,
+    1.6804745389343696,
+    1.3233621748673838,
+    1.2626502806911666,
+    1.4918547443770438,
+    1.2992868886880178,
+    1.2718942665488226,
+    1.6832128845354544,
+    1.2466627245021193,
+    1.243271827879715,
+    1.2368845838949878,
+    1.4152668384008134,
+    1.6368501174001497,
+    1.3457639804327926,
+    1.2893720799236186,
+    1.2742490136915579,
+    1.3460853458870232,
+    1.7004918855240192,
+    1.3370333382490203,
+    1.264226721750303,
+    1.463283342365613,
+    1.2336362906960192,
+    1.4514509978327979,
+    1.194403604510883,
+    1.2154631272908893,
+    1.453766801424254,
+    1.3921096949561977,
+    1.2917197062741832,
+    1.6037812274421708,
+    1.3539750260697074,
+    1.138087372381872,
+    1.161354244084231,
+    1.2512347314784413,
+    1.3184493133323958,
+    1.256629763477705,
+    1.1750850414080238,
+    1.1972958433301053,
+    1.8221690042986285,
+    1.2705874969211983,
+    1.170940533250126,
+    1.2270847910787566,
+    1.2149268952213386,
+    1.1943459210952507,
+    1.1281079915113321,
+    1.2951788667161102,
+    1.273176683309052,
+    1.1339957964316743,
+    1.3461920032704136,
+    1.2088818941674417,
+    1.1353212809694886,
+    1.3035825060244002,
+    1.125818515257017,
+    1.3054774907151647,
+    1.242582790473357
+  ],
+  "failureCost": 10
+}

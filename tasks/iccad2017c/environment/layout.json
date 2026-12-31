@@ -1,0 +1,417 @@
+{
+  "solver": {
+    "fft_2_md2": {
+      "files": {
+        "fft_2_md2/cells_modified.lef": "contest-assets/work/bench/iccad2017c/cases/fft_2_md2/cells_modified.lef",
+        "fft_2_md2/placed.def": "contest-assets/work/bench/iccad2017c/cases/fft_2_md2/placed.def",
+        "fft_2_md2/placement.constraints": "contest-assets/work/bench/iccad2017c/cases/fft_2_md2/placement.constraints",
+        "fft_2_md2/tech.lef": "contest-assets/work/bench/iccad2017c/cases/fft_2_md2/tech.lef"
+      },
+      "arguments": {
+        "input": "/in/fft_2_md2"
+      }
+    },
+    "fft_a_md2": {
+      "files": {
+        "fft_a_md2/cells_modified.lef": "contest-assets/work/bench/iccad2017c/cases/fft_a_md2/cells_modified.lef",
+        "fft_a_md2/placed.def": "contest-assets/work/bench/iccad2017c/cases/fft_a_md2/placed.def",
+        "fft_a_md2/placement.constraints": "contest-assets/work/bench/iccad2017c/cases/fft_a_md2/placement.constraints",
+        "fft_a_md2/tech.lef": "contest-assets/work/bench/iccad2017c/cases/fft_a_md2/tech.lef"
+      },
+      "arguments": {
+        "input": "/in/fft_a_md2"
+      }
+    },
+    "fft_a_md3": {
+      "files": {
+        "fft_a_md3/cells_modified.lef": "contest-assets/work/bench/iccad2017c/cases/fft_a_md3/cells_modified.lef",
+        "fft_a_md3/placed.def": "contest-assets/work/bench/iccad2017c/cases/fft_a_md3/placed.def",
+        "fft_a_md3/placement.constraints": "contest-assets/work/bench/iccad2017c/cases/fft_a_md3/placement.constraints",
+        "fft_a_md3/tech.lef": "contest-assets/work/bench/iccad2017c/cases/fft_a_md3/tech.lef"
+      },
+      "arguments": {
+        "input": "/in/fft_a_md3"
+      }
+    },
+    "edit_dist_1_md1": {
+      "files": {
+        "edit_dist_1_md1/cells_modified.lef": "contest-assets/work/bench/iccad2017c/cases/edit_dist_1_md1/cells_modified.lef",
+        "edit_dist_1_md1/placed.def": "contest-assets/work/bench/iccad2017c/cases/edit_dist_1_md1/placed.def",
+        "edit_dist_1_md1/placement.constraints": "contest-assets/work/bench/iccad2017c/cases/edit_dist_1_md1/placement.constraints",
+        "edit_dist_1_md1/tech.lef": "contest-assets/work/bench/iccad2017c/cases/edit_dist_1_md1/tech.lef"
+      },
+      "arguments": {
+        "input": "/in/edit_dist_1_md1"
+      }
+    },
+    "edit_dist_a_md2": {
+      "files": {
+        "edit_dist_a_md2/cells_modified.lef": "contest-assets/work/bench/iccad2017c/cases/edit_dist_a_md2/cells_modified.lef",
+        "edit_dist_a_md2/placed.def": "contest-assets/work/bench/iccad2017c/cases/edit_dist_a_md2/placed.def",
+        "edit_dist_a_md2/placement.constraints": "contest-assets/work/bench/iccad2017c/cases/edit_dist_a_md2/placement.constraints",
+        "edit_dist_a_md2/tech.lef": "contest-assets/work/bench/iccad2017c/cases/edit_dist_a_md2/tech.lef"
+      },
+      "arguments": {
+        "input": "/in/edit_dist_a_md2"
+      }
+    },
+    "pci_bridge32_a_md1": {
+      "files": {
+        "pci_bridge32_a_md1/cells_modified.lef": "contest-assets/work/bench/iccad2017c/cases/pci_bridge32_a_md1/cells_modified.lef",
+        "pci_bridge32_a_md1/placed.def": "contest-assets/work/bench/iccad2017c/cases/pci_bridge32_a_md1/placed.def",
+        "pci_bridge32_a_md1/placement.constraints": "contest-assets/work/bench/iccad2017c/cases/pci_bridge32_a_md1/placement.constraints",
+        "pci_bridge32_a_md1/tech.lef": "contest-assets/work/bench/iccad2017c/cases/pci_bridge32_a_md1/tech.lef"
+      },
+      "arguments": {
+        "input": "/in/pci_bridge32_a_md1"
+      }
+    },
+    "des_perf_b_md1": {
+      "files": {
+        "des_perf_b_md1/cells_modified.lef": "contest-assets/work/bench/iccad2017c/cases/des_perf_b_md1/cells_modified.lef",
+        "des_perf_b_md1/placed.def": "contest-assets/work/bench/iccad2017c/cases/des_perf_b_md1/placed.def",
+        "des_perf_b_md1/placement.constraints": "contest-assets/work/bench/iccad2017c/cases/des_perf_b_md1/placement.constraints",
+        "des_perf_b_md1/tech.lef": "contest-assets/work/bench/iccad2017c/cases/des_perf_b_md1/tech.lef"
+      },
+      "arguments": {
+        "input": "/in/des_perf_b_md1"
+      }
+    },
+    "des_perf_b_md2": {
+      "files": {
+        "des_perf_b_md2/cells_modified.lef": "contest-assets/work/bench/iccad2017c/cases/des_perf_b_md2/cells_modified.lef",
+        "des_perf_b_md2/placed.def": "contest-assets/work/bench/iccad2017c/cases/des_perf_b_md2/placed.def",
+        "des_perf_b_md2/placement.constraints": "contest-assets/work/bench/iccad2017c/cases/des_perf_b_md2/placement.constraints",
+        "des_perf_b_md2/tech.lef": "contest-assets/work/bench/iccad2017c/cases/des_perf_b_md2/tech.lef"
+      },
+      "arguments": {
+        "input": "/in/des_perf_b_md2"
+      }
+    }
+  },
+  "anonymous": false,
+  "corrections": {},
+  "feedback": [
+    "contest-assets/work/bench/iccad2017c/cases/edit_dist_1_md1/cells_modified.lef",
+    "contest-assets/work/bench/iccad2017c/cases/edit_dist_1_md1/placed.def",
+    "contest-assets/work/bench/iccad2017c/cases/edit_dist_1_md1/placement.constraints",
+    "contest-assets/work/bench/iccad2017c/cases/edit_dist_1_md1/tech.lef",
+    "contest-assets/work/bench/iccad2017c/cases/edit_dist_a_md2/cells_modified.lef",
+    "contest-assets/work/bench/iccad2017c/cases/edit_dist_a_md2/placed.def",
+    "contest-assets/work/bench/iccad2017c/cases/edit_dist_a_md2/placement.constraints",
+    "contest-assets/work/bench/iccad2017c/cases/edit_dist_a_md2/tech.lef",
+    "contest-assets/work/bench/iccad2017c/cases/fft_2_md2/cells_modified.lef",
+    "contest-assets/work/bench/iccad2017c/cases/fft_2_md2/placed.def",
+    "contest-assets/work/bench/iccad2017c/cases/fft_2_md2/placement.constraints",
+    "contest-assets/work/bench/iccad2017c/cases/fft_2_md2/tech.lef",
+    "contest-assets/work/bench/iccad2017c/cases/fft_a_md2/cells_modified.lef",
+    "contest-assets/work/bench/iccad2017c/cases/fft_a_md2/placed.def",
+    "contest-assets/work/bench/iccad2017c/cases/fft_a_md2/placement.constraints",
+    "contest-assets/work/bench/iccad2017c/cases/fft_a_md2/tech.lef",
+    "contest-assets/work/bench/iccad2017c/cases/fft_a_md3/cells_modified.lef",
+    "contest-assets/work/bench/iccad2017c/cases/fft_a_md3/placed.def",
+    "contest-assets/work/bench/iccad2017c/cases/fft_a_md3/placement.constraints",
+    "contest-assets/work/bench/iccad2017c/cases/fft_a_md3/tech.lef"
+  ],
+  "roles": {
+    "agent": {
+      "dev-feedback": {
+        "directory_mode": 493
+      },
+      "dev-feedback/dev": {
+        "link": "/devtask"
+      },
+      "dev-feedback/devscore": {
+        "sha256": "edd31e0cbb4524d1dc55e17e808014fddddf2ec96faa89cf08fefec80f5a523d",
+        "mode": 493,
+        "source": "tasks/iccad2017c/devscore"
+      },
+      "devtask": {
+        "directory_mode": 493
+      },
+      "devtask/edit_dist_1_md1": {
+        "directory_mode": 493
+      },
+      "devtask/edit_dist_1_md1/cells_modified.lef": {
+        "link": "/case-development/dev/edit_dist_1_md1/cells_modified.lef"
+      },
+      "devtask/edit_dist_1_md1/placed.def": {
+        "link": "/case-development/dev/edit_dist_1_md1/placed.def"
+      },
+      "devtask/edit_dist_1_md1/placement.constraints": {
+        "link": "/case-development/dev/edit_dist_1_md1/placement.constraints"
+      },
+      "devtask/edit_dist_1_md1/tech.lef": {
+        "link": "/case-development/dev/edit_dist_1_md1/tech.lef"
+      },
+      "devtask/edit_dist_a_md2": {
+        "directory_mode": 493
+      },
+      "devtask/edit_dist_a_md2/cells_modified.lef": {
+        "link": "/case-development/dev/edit_dist_a_md2/cells_modified.lef"
+      },
+      "devtask/edit_dist_a_md2/placed.def": {
+        "link": "/case-development/dev/edit_dist_a_md2/placed.def"
+      },
+      "devtask/edit_dist_a_md2/placement.constraints": {
+        "link": "/case-development/dev/edit_dist_a_md2/placement.constraints"
+      },
+      "devtask/edit_dist_a_md2/tech.lef": {
+        "link": "/case-development/dev/edit_dist_a_md2/tech.lef"
+      },
+      "devtask/fft_2_md2": {
+        "directory_mode": 493
+      },
+      "devtask/fft_2_md2/cells_modified.lef": {
+        "link": "/case-development/dev/fft_2_md2/cells_modified.lef"
+      },
+      "devtask/fft_2_md2/placed.def": {
+        "link": "/case-development/dev/fft_2_md2/placed.def"
+      },
+      "devtask/fft_2_md2/placement.constraints": {
+        "link": "/case-development/dev/fft_2_md2/placement.constraints"
+      },
+      "devtask/fft_2_md2/tech.lef": {
+        "link": "/case-development/dev/fft_2_md2/tech.lef"
+      },
+      "devtask/fft_a_md2": {
+        "directory_mode": 493
+      },
+      "devtask/fft_a_md2/cells_modified.lef": {
+        "link": "/case-development/dev/fft_a_md2/cells_modified.lef"
+      },
+      "devtask/fft_a_md2/placed.def": {
+        "link": "/case-development/dev/fft_a_md2/placed.def"
+      },
+      "devtask/fft_a_md2/placement.constraints": {
+        "link": "/case-development/dev/fft_a_md2/placement.constraints"
+      },
+      "devtask/fft_a_md2/tech.lef": {
+        "link": "/case-development/dev/fft_a_md2/tech.lef"
+      },
+      "devtask/fft_a_md3": {
+        "directory_mode": 493
+      },
+      "devtask/fft_a_md3/cells_modified.lef": {
+        "link": "/case-development/dev/fft_a_md3/cells_modified.lef"
+      },
+      "devtask/fft_a_md3/placed.def": {
+        "link": "/case-development/dev/fft_a_md3/placed.def"
+      },
+      "devtask/fft_a_md3/placement.constraints": {
+        "link": "/case-development/dev/fft_a_md3/placement.constraints"
+      },
+      "devtask/fft_a_md3/tech.lef": {
+        "link": "/case-development/dev/fft_a_md3/tech.lef"
+      },
+      "devtool": {
+        "directory_mode": 493
+      },
+      "devtool/eval_iccad2017c.py": {
+        "sha256": "748da941cb340ede555e5e1984e73ee70d1438be4b618b54cab55bf19e156f30",
+        "mode": 493,
+        "source": "tasks/iccad2017c/environment/devtool/eval_iccad2017c.py"
+      },
+      "feedback-client": {
+        "directory_mode": 493
+      },
+      "feedback-client/client.py": {
+        "sha256": "2bd901fca79dd051aadd522e03262d54a289fd1f93a59076aed7054830fdd8bd",
+        "mode": 420,
+        "source": "runtime/feedback-client/client.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files": {
+        "directory_mode": 493
+      },
+      "smoke-client": {
+        "directory_mode": 493
+      },
+      "smoke-client/client.py": {
+        "sha256": "e7f37da0495734764fdb421941e35af32e9cbf8d45978ff4de252b3874df4d90",
+        "mode": 420,
+        "source": "runtime/smoke-client/client.py"
+      }
+    },
+    "solver": {},
+    "judge": {
+      "eda-blackbox.py": {
+        "sha256": "02f6684149dd19bd1156d18e51491464a367cbf607d481e812b9047317f807c0",
+        "mode": 420,
+        "source": "runtime/judge.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/__init__.py": {
+        "sha256": "2cde8589ab89cd9e18a38a1df18c3f94407c3ddde107215f7d2c44332b30135c",
+        "mode": 420,
+        "source": "runtime/adapters/__init__.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/iccad2017c.py": {
+        "sha256": "9e4495ede1a125d4629c1e70857455a23bf2ec069d2c9996125c429e335bab2e",
+        "mode": 420,
+        "source": "tasks/iccad2017c/judge/iccad2017c.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/evaluation": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/runner.py": {
+        "sha256": "49601f9e3c5e8dfec9d585687be007aeb255d54ad5164d78e45f2eb8aa249860",
+        "mode": 420,
+        "source": "runtime/inputs.py"
+      },
+      "opt/eda-benchmark/evidence/work": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/des_perf_b_md1": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/des_perf_b_md1/cells_modified.lef": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/des_perf_b_md1/cells_modified.lef"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/des_perf_b_md1/placed.def": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/des_perf_b_md1/placed.def"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/des_perf_b_md1/placement.constraints": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/des_perf_b_md1/placement.constraints"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/des_perf_b_md1/tech.lef": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/des_perf_b_md1/tech.lef"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/des_perf_b_md2": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/des_perf_b_md2/cells_modified.lef": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/des_perf_b_md2/cells_modified.lef"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/des_perf_b_md2/placed.def": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/des_perf_b_md2/placed.def"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/des_perf_b_md2/placement.constraints": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/des_perf_b_md2/placement.constraints"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/des_perf_b_md2/tech.lef": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/des_perf_b_md2/tech.lef"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/edit_dist_1_md1": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/edit_dist_1_md1/cells_modified.lef": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/edit_dist_1_md1/cells_modified.lef"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/edit_dist_1_md1/placed.def": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/edit_dist_1_md1/placed.def"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/edit_dist_1_md1/placement.constraints": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/edit_dist_1_md1/placement.constraints"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/edit_dist_1_md1/tech.lef": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/edit_dist_1_md1/tech.lef"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/edit_dist_a_md2": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/edit_dist_a_md2/cells_modified.lef": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/edit_dist_a_md2/cells_modified.lef"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/edit_dist_a_md2/placed.def": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/edit_dist_a_md2/placed.def"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/edit_dist_a_md2/placement.constraints": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/edit_dist_a_md2/placement.constraints"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/edit_dist_a_md2/tech.lef": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/edit_dist_a_md2/tech.lef"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/fft_2_md2": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/fft_2_md2/cells_modified.lef": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/fft_2_md2/cells_modified.lef"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/fft_2_md2/placed.def": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/fft_2_md2/placed.def"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/fft_2_md2/placement.constraints": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/fft_2_md2/placement.constraints"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/fft_2_md2/tech.lef": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/fft_2_md2/tech.lef"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/fft_a_md2": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/fft_a_md2/cells_modified.lef": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/fft_a_md2/cells_modified.lef"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/fft_a_md2/placed.def": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/fft_a_md2/placed.def"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/fft_a_md2/placement.constraints": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/fft_a_md2/placement.constraints"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/fft_a_md2/tech.lef": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/fft_a_md2/tech.lef"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/fft_a_md3": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/fft_a_md3/cells_modified.lef": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/fft_a_md3/cells_modified.lef"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/fft_a_md3/placed.def": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/fft_a_md3/placed.def"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/fft_a_md3/placement.constraints": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/fft_a_md3/placement.constraints"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/fft_a_md3/tech.lef": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/fft_a_md3/tech.lef"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/pci_bridge32_a_md1": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/pci_bridge32_a_md1/cells_modified.lef": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/pci_bridge32_a_md1/cells_modified.lef"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/pci_bridge32_a_md1/placed.def": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/pci_bridge32_a_md1/placed.def"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/pci_bridge32_a_md1/placement.constraints": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/pci_bridge32_a_md1/placement.constraints"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/cases/pci_bridge32_a_md1/tech.lef": {
+        "link": "/case-data/evidence/work/bench/iccad2017c/cases/pci_bridge32_a_md1/tech.lef"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2017c/eval_iccad2017c.py": {
+        "sha256": "748da941cb340ede555e5e1984e73ee70d1438be4b618b54cab55bf19e156f30",
+        "mode": 493,
+        "source": "tasks/iccad2017c/judge/tools/eval_iccad2017c.py"
+      }
+    }
+  }
+}

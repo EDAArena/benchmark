@@ -1,0 +1,106 @@
+{
+  "method": "totalCost",
+  "unit": "时分复用计时成本均值",
+  "rule": "以各例历史用时中位数修正时分复用成本，再比较 9 例的计时成本均值。缺少任一有效结果，整题相对得分记 −100。",
+  "requireAll": true,
+  "cases": [
+    {
+      "name": "synopsys01",
+      "weight": 0.1111111111111111,
+      "visible": true,
+      "solution": "cada0090"
+    },
+    {
+      "name": "synopsys02",
+      "weight": 0.1111111111111111,
+      "visible": true,
+      "solution": "cada0056"
+    },
+    {
+      "name": "synopsys03",
+      "weight": 0.1111111111111111,
+      "visible": true,
+      "solution": "cada0056"
+    },
+    {
+      "name": "synopsys04",
+      "weight": 0.1111111111111111,
+      "visible": true,
+      "solution": "cada0024"
+    },
+    {
+      "name": "synopsys05",
+      "weight": 0.1111111111111111,
+      "visible": true,
+      "solution": "cada0024"
+    },
+    {
+      "name": "synopsys06",
+      "weight": 0.1111111111111111,
+      "visible": true,
+      "solution": "cada0056"
+    },
+    {
+      "name": "synopsyshidden01",
+      "weight": 0.1111111111111111,
+      "visible": false,
+      "solution": "cada0054"
+    },
+    {
+      "name": "synopsyshidden02",
+      "weight": 0.1111111111111111,
+      "visible": false,
+      "solution": "cada0054"
+    },
+    {
+      "name": "synopsyshidden03",
+      "weight": 0.1111111111111111,
+      "visible": false,
+      "solution": "cada0090"
+    }
+  ],
+  "tieBreak": [
+    "valid",
+    "costRatio"
+  ],
+  "resources": {
+    "synopsys01": {
+      "medianSeconds": 3.161
+    },
+    "synopsys02": {
+      "medianSeconds": 5.981
+    },
+    "synopsys03": {
+      "medianSeconds": 72.037
+    },
+    "synopsys04": {
+      "medianSeconds": 159.348
+    },
+    "synopsys05": {
+      "medianSeconds": 289.571
+    },
+    "synopsys06": {
+      "medianSeconds": 796.857
+    },
+    "synopsyshidden01": {
+      "medianSeconds": 16.351
+    },
+    "synopsyshidden02": {
+      "medianSeconds": 361.565
+    },
+    "synopsyshidden03": {
+      "medianSeconds": 830.2785
+    }
+  },
+  "reference": [
+    37632.85308267646,
+    31187288.400922485,
+    125102952.71305665,
+    6303735.57014986,
+    4599621.815960692,
+    15353519849.01284,
+    397687371.60072094,
+    44724157061.150505,
+    4751864176.681578
+  ]
+}

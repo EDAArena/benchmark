@@ -1,0 +1,94 @@
+{
+  "method": "savings",
+  "unit": "加权线长总节省量",
+  "rule": "逐例将加权线长的负节省量归零。模型与基准解的总节省量之差除以基准总节省量，再乘 100。",
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "case1",
+      "weight": 0.1,
+      "visible": true,
+      "solution": "决赛逐例最佳"
+    },
+    {
+      "name": "case2",
+      "weight": 0.1,
+      "visible": true,
+      "solution": "决赛逐例最佳"
+    },
+    {
+      "name": "case3",
+      "weight": 0.1,
+      "visible": true,
+      "solution": "cada0136"
+    },
+    {
+      "name": "case4",
+      "weight": 0.1,
+      "visible": true,
+      "solution": "cada0136"
+    },
+    {
+      "name": "case5",
+      "weight": 0.1,
+      "visible": true,
+      "solution": "cada0136"
+    },
+    {
+      "name": "case6",
+      "weight": 0.1,
+      "visible": true,
+      "solution": "cada0136"
+    },
+    {
+      "name": "case3B",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "cada0136"
+    },
+    {
+      "name": "case4B",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "cada0136"
+    },
+    {
+      "name": "case5B",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "cada0136"
+    },
+    {
+      "name": "case6B",
+      "weight": 0.1,
+      "visible": false,
+      "solution": "cada0136"
+    }
+  ],
+  "initial": [
+    101.0,
+    38.58,
+    29706.6,
+    1529270.0,
+    3671190.0,
+    5602310.0,
+    30073.8,
+    1590850.0,
+    3665610.0,
+    5554350.0
+  ],
+  "reference": [
+    53.6,
+    13.34,
+    9900.6,
+    584771.0,
+    1252540.0,
+    1207500.0,
+    10123.6,
+    610719.0,
+    1252670.0,
+    1186130.0
+  ],
+  "denominator": 6114421.14,
+  "caseFloor": 0
+}

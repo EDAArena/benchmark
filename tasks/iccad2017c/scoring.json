@@ -1,0 +1,52 @@
+{
+  "method": "cost",
+  "unit": "计时合法化成本",
+  "rule": "按各例历史用时中位数修正位移与线长成本。逐例计算降幅，以该例基准成本占基准总成本的比例加权。每例最低 −100 分。无效例记 −100 分，有效例的正负得分均计入加权平均。含无效例时，整题最高 0 分。",
+  "requireAll": true,
+  "cases": [
+    {
+      "name": "pci_bridge32_a_md1",
+      "weight": 0.3333333333333333,
+      "visible": false,
+      "solution": "cada041"
+    },
+    {
+      "name": "des_perf_b_md1",
+      "weight": 0.3333333333333333,
+      "visible": false,
+      "solution": "cada041"
+    },
+    {
+      "name": "des_perf_b_md2",
+      "weight": 0.3333333333333333,
+      "visible": false,
+      "solution": "cada041"
+    }
+  ],
+  "partialCredit": true,
+  "tieBreak": [
+    "valid",
+    "validGain"
+  ],
+  "resources": {
+    "pci_bridge32_a_md1": {
+      "medianSeconds": 0.710228
+    },
+    "des_perf_b_md1": {
+      "medianSeconds": 2.816182
+    },
+    "des_perf_b_md2": {
+      "medianSeconds": 5.332796
+    }
+  },
+  "reference": [
+    1.639332,
+    1.488505,
+    1.307384
+  ],
+  "caseWeights": [
+    0.3696167564141674,
+    0.33561010826743465,
+    0.2947731353183979
+  ]
+}

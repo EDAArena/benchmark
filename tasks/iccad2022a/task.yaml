@@ -1,0 +1,233 @@
+task_id: iccad2022a
+name: 门级网表算术数据通路学习与RTL提取
+name_en: Learning Arithmetic Operations from Gate-Level Circuit
+domain: formal_verification
+task_family: datapath_extraction
+source:
+  org: ICCAD
+  year: 2022
+  contest_task: Problem A
+language:
+- c
+- cpp
+- python
+objective:
+  name: rtl_cost
+  direction: minimize
+  unit: cost
+  comparable: relative_only
+  comparable_note: the contest awards 100 * min(rtl_cost)/rtl_cost across valid submissions with reduction_rate
+    >= 70%
+  contest_score_formula: sum_i(100 * min_cost_i / rtl_cost_i if reduction_rate_i >= 70% else 0)
+limits:
+  time_s: 28800
+  threads: 1
+run:
+  command:
+  - ./submit
+  - -input
+  - '{input}'
+  - -output
+  - '{output}'
+  entry_output: top_rtl.v
+cases:
+- id: test01
+  basename: test01.v
+  input: work/bench/iccad2022a/test01.v
+  baseline_cost: 65
+- id: test02
+  basename: test02.v
+  input: work/bench/iccad2022a/test02.v
+  baseline_cost: 81
+- id: test03
+  basename: test03.v
+  input: work/bench/iccad2022a/test03.v
+  baseline_cost: 453
+- id: test04
+  basename: test04.v
+  input: work/bench/iccad2022a/test04.v
+  baseline_cost: 8196
+- id: test05
+  basename: test05.v
+  input: work/bench/iccad2022a/test05.v
+  baseline_cost: 1724
+- id: test06
+  basename: test06.v
+  input: work/bench/iccad2022a/test06.v
+  baseline_cost: 5310
+- id: test07
+  basename: test07.v
+  input: work/bench/iccad2022a/test07.v
+  baseline_cost: 2961
+- id: test08
+  basename: test08.v
+  input: work/bench/iccad2022a/test08.v
+  baseline_cost: 3302
+- id: test09
+  basename: test09.v
+  input: work/bench/iccad2022a/test09.v
+  baseline_cost: 7988
+- id: test10
+  basename: test10.v
+  input: work/bench/iccad2022a/test10.v
+  baseline_cost: 3029
+- id: test11
+  basename: test11.v
+  input: work/bench/iccad2022a/test11.v
+  baseline_cost: 2003
+- id: test12
+  basename: test12.v
+  input: work/bench/iccad2022a/test12.v
+  baseline_cost: 13290
+- id: test13
+  basename: test13.v
+  input: work/bench/iccad2022a/test13.v
+  baseline_cost: 1067
+- id: test14
+  basename: test14.v
+  input: work/bench/iccad2022a/test14.v
+  baseline_cost: 107
+- id: test15
+  basename: test15.v
+  input: work/bench/iccad2022a/test15.v
+  baseline_cost: 4231
+- id: test16
+  basename: test16.v
+  input: work/bench/iccad2022a/test16.v
+  baseline_cost: 999
+- id: test17
+  basename: test17.v
+  input: work/bench/iccad2022a/test17.v
+  baseline_cost: 1365
+- id: test18
+  basename: test18.v
+  input: work/bench/iccad2022a/test18.v
+  baseline_cost: 174
+- id: test19
+  basename: test19.v
+  input: work/bench/iccad2022a/test19.v
+  baseline_cost: 2379
+- id: test20
+  basename: test20.v
+  input: work/bench/iccad2022a/test20.v
+  baseline_cost: 5104
+- id: test21
+  basename: test21.v
+  input: work/bench/iccad2022a/test21.v
+  baseline_cost: 2074
+- id: test22
+  basename: test22.v
+  input: work/bench/iccad2022a/test22.v
+  baseline_cost: 107253
+- id: test23
+  basename: test23.v
+  input: work/bench/iccad2022a/test23.v
+  baseline_cost: 504
+- id: test24
+  basename: test24.v
+  input: work/bench/iccad2022a/test24.v
+  baseline_cost: 18230
+- id: test25
+  basename: test25.v
+  input: work/bench/iccad2022a/test25.v
+  baseline_cost: 357
+- id: test26
+  basename: test26.v
+  input: work/bench/iccad2022a/test26.v
+  baseline_cost: 17621
+- id: test27
+  basename: test27.v
+  input: work/bench/iccad2022a/test27.v
+  baseline_cost: 3539
+- id: test28
+  basename: test28.v
+  input: work/bench/iccad2022a/test28.v
+  baseline_cost: 8970
+- id: test29
+  basename: test29.v
+  input: work/bench/iccad2022a/test29.v
+  baseline_cost: 842
+- id: test30
+  basename: test30.v
+  input: work/bench/iccad2022a/test30.v
+  baseline_cost: 16525
+dev_cases:
+- test01
+- test02
+- test03
+- test04
+- test05
+- test06
+- test07
+- test08
+- test09
+- test10
+- test11
+- test12
+- test13
+- test14
+- test15
+- test16
+- test17
+- test18
+- test19
+- test20
+held_cases:
+- test21
+- test22
+- test23
+- test24
+- test25
+- test26
+- test27
+- test28
+- test29
+- test30
+scoring:
+  adapter: adapters.iccad2022a
+  evaluator:
+    binary: benchmark/adapters/iccad2022a.py
+  evaluator_redistributable: true
+contest_protocol:
+  groups:
+    public:
+    - test01
+    - test02
+    - test03
+    - test04
+    - test05
+    - test06
+    - test07
+    - test08
+    - test09
+    - test10
+    - test11
+    - test12
+    - test13
+    - test14
+    - test15
+    - test16
+    - test17
+    - test18
+    - test19
+    - test20
+    hidden:
+    - test21
+    - test22
+    - test23
+    - test24
+    - test25
+    - test26
+    - test27
+    - test28
+    - test29
+    - test30
+  official_final_groups:
+  - hidden
+  official_final_count: 10
+  scoring_status: released_hidden_subset_beta_cost
+  scope_note: Q&A A12 gives a tentative hidden fraction. The benchmark uses the ten released hidden designs and
+    reserves the twenty public ones for development.
+  rule: Verify synthesizable combinational 2-value equivalence against top_primitive.v via Yosys and exact polynomial
+    identity or ABC CEC. Charge module_cost(top) per Appendix A & B and Q&A A1-A15. Require 10 * rtl_cost <= 3 *
+    baseline_cost where baseline_cost counts gates and selections. Compare passing RTL by lower cost.

@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "task_id": "iccad2018b",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/iccad2018b/v1/public",
+      "manifest_sha256": "3c2676f8d1014903aaf2c5ddca1f23429d786228ea44aed33b9948193c6004f8",
+      "members": 2,
+      "uncompressed_bytes": 298602,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 20880,
+        "sha256": "c79a1d21c3d48daaef82d14689576077458603476fe45167bb259e4f6a449ba4"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/iccad2018b/v1/hidden",
+      "manifest_sha256": "72e8712b55ec99e8f88dc9abfa3d091e87befa0d27b2520125171a67d025bd1c",
+      "members": 4,
+      "uncompressed_bytes": 27561439,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 1782762,
+        "sha256": "30291a0f07ebe89b0036df2193a22fe40e43baad115cbcf865bb305035dd1539"
+      }
+    },
+    "judge": null
+  },
+  "public": [
+    "example_1",
+    "example_2"
+  ],
+  "hidden": [
+    "beta_1",
+    "beta_2",
+    "beta_3",
+    "beta_4"
+  ],
+  "scored_cases": [
+    "beta_1",
+    "beta_2",
+    "beta_3",
+    "beta_4"
+  ],
+  "case_assets": {
+    "example_1": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2018b/example_1.input"
+      ],
+      "protected_sources": []
+    },
+    "example_2": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2018b/example_2.input"
+      ],
+      "protected_sources": []
+    },
+    "beta_1": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2018b/beta_1.input"
+      ],
+      "protected_sources": []
+    },
+    "beta_2": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2018b/beta_2.input"
+      ],
+      "protected_sources": []
+    },
+    "beta_3": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2018b/beta_3.input"
+      ],
+      "protected_sources": []
+    },
+    "beta_4": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2018b/beta_4.input"
+      ],
+      "protected_sources": []
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/iccad2018b/beta_1.input": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2018b/beta_1.input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2018b/beta_2.input": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2018b/beta_2.input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2018b/beta_3.input": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2018b/beta_3.input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2018b/beta_4.input": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2018b/beta_4.input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2018b/example_1.input": {
+      "group": "public",
+      "member": "dev/example_1.input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2018b/example_2.input": {
+      "group": "public",
+      "member": "dev/example_2.input",
+      "executable": false
+    },
+    "development/tasks/iccad2018b/dev/example_1.input": {
+      "group": "public",
+      "member": "dev/example_1.input",
+      "executable": false
+    },
+    "development/tasks/iccad2018b/dev/example_2.input": {
+      "group": "public",
+      "member": "dev/example_2.input",
+      "executable": false
+    }
+  }
+}

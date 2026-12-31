@@ -1,0 +1,1760 @@
+{
+  "schema_version": 1,
+  "task_id": "tau2015_sta",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/tau2015_sta/v1/public",
+      "manifest_sha256": "c29c18c5473d097456e1e04e490516813774cad2500e532c515596fb0e9ca2dd",
+      "members": 108,
+      "uncompressed_bytes": 151006544,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 17089294,
+        "sha256": "c2a1d3ceabf22d5e301e0b3926d50c00f1511bc377e2bba9a4b2e96a27b244a6"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/tau2015_sta/v1/hidden",
+      "manifest_sha256": "2ba6cd8b23526ded015f23bc549e52e88fca1b649330bb8da9c087c8e9e8f7af",
+      "members": 55,
+      "uncompressed_bytes": 471542571,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 79596466,
+        "sha256": "74c9dd6175b934d3e8b22ac23e7829bcddf73f6d0f95fab20747fa506a554fcb"
+      }
+    },
+    "judge": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/tau2015_sta/v1/judge",
+      "manifest_sha256": "18ab7f1e8b8b8d8b6249f937003cda6c09f175a19b7e9006b492bf4cb34c932e",
+      "members": 14,
+      "uncompressed_bytes": 237136118,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 21353810,
+        "sha256": "a240d1259b7624670cb29f7a6c6c9f4b77affe4c3e5bb8e7d38b3d832d3da822"
+      }
+    }
+  },
+  "public": [
+    "simple",
+    "c432",
+    "c1908",
+    "s400",
+    "s1196",
+    "usb_phy_ispd",
+    "wb_dma",
+    "tv80"
+  ],
+  "hidden": [
+    "crc32d16N_eval",
+    "cordic_core_eval",
+    "softusb_navre_eval",
+    "tip_master_eval",
+    "fft_ispd_eval",
+    "cordic_ispd_eval"
+  ],
+  "scored_cases": [
+    "crc32d16N_eval",
+    "cordic_core_eval",
+    "softusb_navre_eval",
+    "tip_master_eval",
+    "fft_ispd_eval",
+    "cordic_ispd_eval"
+  ],
+  "case_assets": {
+    "simple": {
+      "input_sources": [
+        "contest-assets/work/bench/tau2015_sta/cases/simple/change1.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/simple/change2.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/simple/simple.ops",
+        "contest-assets/work/bench/tau2015_sta/cases/simple/simple.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/simple/simple.tau2015",
+        "contest-assets/work/bench/tau2015_sta/cases/simple/simple.timing",
+        "contest-assets/work/bench/tau2015_sta/cases/simple/simple.v",
+        "contest-assets/work/bench/tau2015_sta/cases/simple/simple_Early.lib",
+        "contest-assets/work/bench/tau2015_sta/cases/simple/simple_Late.lib"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/tau2015_sta/golden/simple.output"
+      ]
+    },
+    "c432": {
+      "input_sources": [
+        "contest-assets/work/bench/tau2015_sta/cases/c432/c432.ops",
+        "contest-assets/work/bench/tau2015_sta/cases/c432/c432.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/c432/c432.tau2015",
+        "contest-assets/work/bench/tau2015_sta/cases/c432/c432.timing",
+        "contest-assets/work/bench/tau2015_sta/cases/c432/c432.v",
+        "contest-assets/work/bench/tau2015_sta/cases/c432/c432_Early.lib",
+        "contest-assets/work/bench/tau2015_sta/cases/c432/c432_Late.lib",
+        "contest-assets/work/bench/tau2015_sta/cases/c432/change_1.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/c432/change_2.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/c432/change_3.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/c432/change_4.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/c432/change_5.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/c432/change_6.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/c432/change_7.spef"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/tau2015_sta/golden/c432.output"
+      ]
+    },
+    "c1908": {
+      "input_sources": [
+        "contest-assets/work/bench/tau2015_sta/cases/c1908/c1908.ops",
+        "contest-assets/work/bench/tau2015_sta/cases/c1908/c1908.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/c1908/c1908.tau2015",
+        "contest-assets/work/bench/tau2015_sta/cases/c1908/c1908.timing",
+        "contest-assets/work/bench/tau2015_sta/cases/c1908/c1908.v",
+        "contest-assets/work/bench/tau2015_sta/cases/c1908/c1908_Early.lib",
+        "contest-assets/work/bench/tau2015_sta/cases/c1908/c1908_Late.lib",
+        "contest-assets/work/bench/tau2015_sta/cases/c1908/change_1.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/c1908/change_2.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/c1908/change_3.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/c1908/change_4.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/c1908/change_5.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/c1908/change_6.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/c1908/change_7.spef"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/tau2015_sta/golden/c1908.output"
+      ]
+    },
+    "s400": {
+      "input_sources": [
+        "contest-assets/work/bench/tau2015_sta/cases/s400/change_1.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/s400/change_2.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/s400/change_3.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/s400/change_4.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/s400/change_5.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/s400/change_6.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/s400/change_7.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/s400/s400.ops",
+        "contest-assets/work/bench/tau2015_sta/cases/s400/s400.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/s400/s400.tau2015",
+        "contest-assets/work/bench/tau2015_sta/cases/s400/s400.timing",
+        "contest-assets/work/bench/tau2015_sta/cases/s400/s400.v",
+        "contest-assets/work/bench/tau2015_sta/cases/s400/s400_Early.lib",
+        "contest-assets/work/bench/tau2015_sta/cases/s400/s400_Late.lib"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/tau2015_sta/golden/s400.output"
+      ]
+    },
+    "s1196": {
+      "input_sources": [
+        "contest-assets/work/bench/tau2015_sta/cases/s1196/change_1.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/s1196/change_2.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/s1196/change_3.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/s1196/change_4.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/s1196/change_5.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/s1196/change_6.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/s1196/change_7.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/s1196/s1196.ops",
+        "contest-assets/work/bench/tau2015_sta/cases/s1196/s1196.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/s1196/s1196.tau2015",
+        "contest-assets/work/bench/tau2015_sta/cases/s1196/s1196.timing",
+        "contest-assets/work/bench/tau2015_sta/cases/s1196/s1196.v",
+        "contest-assets/work/bench/tau2015_sta/cases/s1196/s1196_Early.lib",
+        "contest-assets/work/bench/tau2015_sta/cases/s1196/s1196_Late.lib"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/tau2015_sta/golden/s1196.output"
+      ]
+    },
+    "usb_phy_ispd": {
+      "input_sources": [
+        "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/change_1.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/change_2.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/change_3.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/change_4.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/change_5.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/change_6.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/change_7.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/usb_phy_ispd.ops",
+        "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/usb_phy_ispd.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/usb_phy_ispd.tau2015",
+        "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/usb_phy_ispd.timing",
+        "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/usb_phy_ispd.v",
+        "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/usb_phy_ispd_Early.lib",
+        "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/usb_phy_ispd_Late.lib"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/tau2015_sta/golden/usb_phy_ispd.output"
+      ]
+    },
+    "wb_dma": {
+      "input_sources": [
+        "contest-assets/work/bench/tau2015_sta/cases/wb_dma/change_1.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/wb_dma/change_2.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/wb_dma/change_3.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/wb_dma/change_4.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/wb_dma/change_5.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/wb_dma/change_6.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/wb_dma/change_7.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/wb_dma/wb_dma.ops",
+        "contest-assets/work/bench/tau2015_sta/cases/wb_dma/wb_dma.ops.back",
+        "contest-assets/work/bench/tau2015_sta/cases/wb_dma/wb_dma.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/wb_dma/wb_dma.tau2015",
+        "contest-assets/work/bench/tau2015_sta/cases/wb_dma/wb_dma.timing",
+        "contest-assets/work/bench/tau2015_sta/cases/wb_dma/wb_dma.v",
+        "contest-assets/work/bench/tau2015_sta/cases/wb_dma/wb_dma_Early.lib",
+        "contest-assets/work/bench/tau2015_sta/cases/wb_dma/wb_dma_Late.lib"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/tau2015_sta/golden/wb_dma.output"
+      ]
+    },
+    "tv80": {
+      "input_sources": [
+        "contest-assets/work/bench/tau2015_sta/cases/tv80/change_1.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/tv80/change_2.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/tv80/change_3.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/tv80/change_4.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/tv80/change_5.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/tv80/change_6.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/tv80/change_7.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/tv80/tv80.ops",
+        "contest-assets/work/bench/tau2015_sta/cases/tv80/tv80.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/tv80/tv80.tau2015",
+        "contest-assets/work/bench/tau2015_sta/cases/tv80/tv80.timing",
+        "contest-assets/work/bench/tau2015_sta/cases/tv80/tv80.v",
+        "contest-assets/work/bench/tau2015_sta/cases/tv80/tv80_Early.lib",
+        "contest-assets/work/bench/tau2015_sta/cases/tv80/tv80_Late.lib"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/tau2015_sta/golden/tv80.output"
+      ]
+    },
+    "crc32d16N_eval": {
+      "input_sources": [
+        "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/change_1.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/change_2.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N.ops",
+        "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N.tau2015",
+        "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N.timing",
+        "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N.v",
+        "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N_Early.lib",
+        "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N_Late.lib"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/tau2015_sta/golden/crc32d16N_eval.output"
+      ]
+    },
+    "cordic_core_eval": {
+      "input_sources": [
+        "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/change_1.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/change_2.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/design_stats.txt",
+        "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core.ops",
+        "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core.tau2015",
+        "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core.timing",
+        "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core.v",
+        "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core_Early.lib",
+        "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core_Late.lib"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/tau2015_sta/golden/cordic_core_eval.output"
+      ]
+    },
+    "softusb_navre_eval": {
+      "input_sources": [
+        "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/change_1.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/change_2.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre.ops",
+        "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre.tau2015",
+        "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre.timing",
+        "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre.v",
+        "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre_Early.lib",
+        "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre_Late.lib"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/tau2015_sta/golden/softusb_navre_eval.output"
+      ]
+    },
+    "tip_master_eval": {
+      "input_sources": [
+        "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/change_1.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/change_2.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master.ops",
+        "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master.tau2015",
+        "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master.timing",
+        "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master.v",
+        "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master_Early.lib",
+        "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master_Late.lib"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/tau2015_sta/golden/tip_master_eval.output"
+      ]
+    },
+    "fft_ispd_eval": {
+      "input_sources": [
+        "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/change_1.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/change_2.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd.ops",
+        "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd.tau2015",
+        "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd.timing",
+        "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd.v",
+        "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd_Early.lib",
+        "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd_Late.lib"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/tau2015_sta/golden/fft_ispd_eval.output"
+      ]
+    },
+    "cordic_ispd_eval": {
+      "input_sources": [
+        "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/change_1.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/change_2.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd.ops",
+        "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd.spef",
+        "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd.tau2015",
+        "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd.timing",
+        "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd.v",
+        "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd_Early.lib",
+        "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd_Late.lib"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/tau2015_sta/golden/cordic_ispd_eval.output"
+      ]
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/tau2015_sta/cases/c1908/c1908.ops": {
+      "group": "public",
+      "member": "dev/c1908/c1908.ops",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c1908/c1908.spef": {
+      "group": "public",
+      "member": "dev/c1908/c1908.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c1908/c1908.tau2015": {
+      "group": "public",
+      "member": "dev/c1908/c1908.tau2015",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c1908/c1908.timing": {
+      "group": "public",
+      "member": "dev/c1908/c1908.timing",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c1908/c1908.v": {
+      "group": "public",
+      "member": "dev/c1908/c1908.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c1908/c1908_Early.lib": {
+      "group": "public",
+      "member": "dev/c1908/c1908_Early.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c1908/c1908_Late.lib": {
+      "group": "public",
+      "member": "dev/c1908/c1908_Late.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c1908/change_1.spef": {
+      "group": "public",
+      "member": "dev/c1908/change_1.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c1908/change_2.spef": {
+      "group": "public",
+      "member": "dev/c1908/change_2.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c1908/change_3.spef": {
+      "group": "public",
+      "member": "dev/c1908/change_3.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c1908/change_4.spef": {
+      "group": "public",
+      "member": "dev/c1908/change_4.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c1908/change_5.spef": {
+      "group": "public",
+      "member": "dev/c1908/change_5.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c1908/change_6.spef": {
+      "group": "public",
+      "member": "dev/c1908/change_6.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c1908/change_7.spef": {
+      "group": "public",
+      "member": "dev/c1908/change_7.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c432/c432.ops": {
+      "group": "public",
+      "member": "dev/c432/c432.ops",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c432/c432.spef": {
+      "group": "public",
+      "member": "dev/c432/c432.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c432/c432.tau2015": {
+      "group": "public",
+      "member": "dev/c432/c432.tau2015",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c432/c432.timing": {
+      "group": "public",
+      "member": "dev/c432/c432.timing",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c432/c432.v": {
+      "group": "public",
+      "member": "dev/c432/c432.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c432/c432_Early.lib": {
+      "group": "public",
+      "member": "dev/c432/c432_Early.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c432/c432_Late.lib": {
+      "group": "public",
+      "member": "dev/c432/c432_Late.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c432/change_1.spef": {
+      "group": "public",
+      "member": "dev/c432/change_1.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c432/change_2.spef": {
+      "group": "public",
+      "member": "dev/c432/change_2.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c432/change_3.spef": {
+      "group": "public",
+      "member": "dev/c432/change_3.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c432/change_4.spef": {
+      "group": "public",
+      "member": "dev/c432/change_4.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c432/change_5.spef": {
+      "group": "public",
+      "member": "dev/c432/change_5.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c432/change_6.spef": {
+      "group": "public",
+      "member": "dev/c432/change_6.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/c432/change_7.spef": {
+      "group": "public",
+      "member": "dev/c432/change_7.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/change_1.spef": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/change_1.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/change_2.spef": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/change_2.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/design_stats.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/design_stats.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core.ops": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core.ops",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core.spef": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core.tau2015": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core.tau2015",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core.timing": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core.timing",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core_Early.lib": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core_Early.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core_Late.lib": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/cordic_core_eval/tau2015_cordic_core_Late.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/change_1.spef": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/change_1.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/change_2.spef": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/change_2.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd.ops": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd.ops",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd.spef": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd.tau2015": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd.tau2015",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd.timing": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd.timing",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd_Early.lib": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd_Early.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd_Late.lib": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/cordic_ispd_eval/cordic_ispd_Late.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/change_1.spef": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/change_1.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/change_2.spef": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/change_2.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N.ops": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N.ops",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N.spef": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N.tau2015": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N.tau2015",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N.timing": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N.timing",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N_Early.lib": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N_Early.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N_Late.lib": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/crc32d16N_eval/tau2015_crc32d16N_Late.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/change_1.spef": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/change_1.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/change_2.spef": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/change_2.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd.ops": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd.ops",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd.spef": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd.tau2015": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd.tau2015",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd.timing": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd.timing",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd_Early.lib": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd_Early.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd_Late.lib": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/fft_ispd_eval/fft_ispd_Late.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s1196/change_1.spef": {
+      "group": "public",
+      "member": "dev/s1196/change_1.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s1196/change_2.spef": {
+      "group": "public",
+      "member": "dev/s1196/change_2.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s1196/change_3.spef": {
+      "group": "public",
+      "member": "dev/s1196/change_3.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s1196/change_4.spef": {
+      "group": "public",
+      "member": "dev/s1196/change_4.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s1196/change_5.spef": {
+      "group": "public",
+      "member": "dev/s1196/change_5.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s1196/change_6.spef": {
+      "group": "public",
+      "member": "dev/s1196/change_6.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s1196/change_7.spef": {
+      "group": "public",
+      "member": "dev/s1196/change_7.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s1196/s1196.ops": {
+      "group": "public",
+      "member": "dev/s1196/s1196.ops",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s1196/s1196.spef": {
+      "group": "public",
+      "member": "dev/s1196/s1196.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s1196/s1196.tau2015": {
+      "group": "public",
+      "member": "dev/s1196/s1196.tau2015",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s1196/s1196.timing": {
+      "group": "public",
+      "member": "dev/s1196/s1196.timing",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s1196/s1196.v": {
+      "group": "public",
+      "member": "dev/s1196/s1196.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s1196/s1196_Early.lib": {
+      "group": "public",
+      "member": "dev/s1196/s1196_Early.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s1196/s1196_Late.lib": {
+      "group": "public",
+      "member": "dev/s1196/s1196_Late.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s400/change_1.spef": {
+      "group": "public",
+      "member": "dev/s400/change_1.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s400/change_2.spef": {
+      "group": "public",
+      "member": "dev/s400/change_2.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s400/change_3.spef": {
+      "group": "public",
+      "member": "dev/s400/change_3.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s400/change_4.spef": {
+      "group": "public",
+      "member": "dev/s400/change_4.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s400/change_5.spef": {
+      "group": "public",
+      "member": "dev/s400/change_5.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s400/change_6.spef": {
+      "group": "public",
+      "member": "dev/s400/change_6.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s400/change_7.spef": {
+      "group": "public",
+      "member": "dev/s400/change_7.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s400/s400.ops": {
+      "group": "public",
+      "member": "dev/s400/s400.ops",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s400/s400.spef": {
+      "group": "public",
+      "member": "dev/s400/s400.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s400/s400.tau2015": {
+      "group": "public",
+      "member": "dev/s400/s400.tau2015",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s400/s400.timing": {
+      "group": "public",
+      "member": "dev/s400/s400.timing",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s400/s400.v": {
+      "group": "public",
+      "member": "dev/s400/s400.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s400/s400_Early.lib": {
+      "group": "public",
+      "member": "dev/s400/s400_Early.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/s400/s400_Late.lib": {
+      "group": "public",
+      "member": "dev/s400/s400_Late.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/simple/change1.spef": {
+      "group": "public",
+      "member": "dev/simple/change1.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/simple/change2.spef": {
+      "group": "public",
+      "member": "dev/simple/change2.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/simple/simple.ops": {
+      "group": "public",
+      "member": "dev/simple/simple.ops",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/simple/simple.spef": {
+      "group": "public",
+      "member": "dev/simple/simple.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/simple/simple.tau2015": {
+      "group": "public",
+      "member": "dev/simple/simple.tau2015",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/simple/simple.timing": {
+      "group": "public",
+      "member": "dev/simple/simple.timing",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/simple/simple.v": {
+      "group": "public",
+      "member": "dev/simple/simple.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/simple/simple_Early.lib": {
+      "group": "public",
+      "member": "dev/simple/simple_Early.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/simple/simple_Late.lib": {
+      "group": "public",
+      "member": "dev/simple/simple_Late.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/change_1.spef": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/change_1.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/change_2.spef": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/change_2.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre.ops": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre.ops",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre.spef": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre.tau2015": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre.tau2015",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre.timing": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre.timing",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre_Early.lib": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre_Early.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre_Late.lib": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/softusb_navre_eval/tau2015_softusb_navre_Late.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/change_1.spef": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/change_1.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/change_2.spef": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/change_2.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master.ops": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master.ops",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master.spef": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master.tau2015": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master.tau2015",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master.timing": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master.timing",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master_Early.lib": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master_Early.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master_Late.lib": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/tau2015_sta/cases/tip_master_eval/tau2015_tip_master_Late.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tv80/change_1.spef": {
+      "group": "public",
+      "member": "dev/tv80/change_1.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tv80/change_2.spef": {
+      "group": "public",
+      "member": "dev/tv80/change_2.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tv80/change_3.spef": {
+      "group": "public",
+      "member": "dev/tv80/change_3.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tv80/change_4.spef": {
+      "group": "public",
+      "member": "dev/tv80/change_4.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tv80/change_5.spef": {
+      "group": "public",
+      "member": "dev/tv80/change_5.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tv80/change_6.spef": {
+      "group": "public",
+      "member": "dev/tv80/change_6.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tv80/change_7.spef": {
+      "group": "public",
+      "member": "dev/tv80/change_7.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tv80/tv80.ops": {
+      "group": "public",
+      "member": "dev/tv80/tv80.ops",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tv80/tv80.spef": {
+      "group": "public",
+      "member": "dev/tv80/tv80.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tv80/tv80.tau2015": {
+      "group": "public",
+      "member": "dev/tv80/tv80.tau2015",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tv80/tv80.timing": {
+      "group": "public",
+      "member": "dev/tv80/tv80.timing",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tv80/tv80.v": {
+      "group": "public",
+      "member": "dev/tv80/tv80.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tv80/tv80_Early.lib": {
+      "group": "public",
+      "member": "dev/tv80/tv80_Early.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/tv80/tv80_Late.lib": {
+      "group": "public",
+      "member": "dev/tv80/tv80_Late.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/change_1.spef": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/change_1.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/change_2.spef": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/change_2.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/change_3.spef": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/change_3.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/change_4.spef": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/change_4.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/change_5.spef": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/change_5.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/change_6.spef": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/change_6.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/change_7.spef": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/change_7.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/usb_phy_ispd.ops": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/usb_phy_ispd.ops",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/usb_phy_ispd.spef": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/usb_phy_ispd.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/usb_phy_ispd.tau2015": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/usb_phy_ispd.tau2015",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/usb_phy_ispd.timing": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/usb_phy_ispd.timing",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/usb_phy_ispd.v": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/usb_phy_ispd.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/usb_phy_ispd_Early.lib": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/usb_phy_ispd_Early.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/usb_phy_ispd/usb_phy_ispd_Late.lib": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/usb_phy_ispd_Late.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/wb_dma/change_1.spef": {
+      "group": "public",
+      "member": "dev/wb_dma/change_1.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/wb_dma/change_2.spef": {
+      "group": "public",
+      "member": "dev/wb_dma/change_2.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/wb_dma/change_3.spef": {
+      "group": "public",
+      "member": "dev/wb_dma/change_3.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/wb_dma/change_4.spef": {
+      "group": "public",
+      "member": "dev/wb_dma/change_4.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/wb_dma/change_5.spef": {
+      "group": "public",
+      "member": "dev/wb_dma/change_5.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/wb_dma/change_6.spef": {
+      "group": "public",
+      "member": "dev/wb_dma/change_6.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/wb_dma/change_7.spef": {
+      "group": "public",
+      "member": "dev/wb_dma/change_7.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/wb_dma/wb_dma.ops": {
+      "group": "public",
+      "member": "dev/wb_dma/wb_dma.ops.back",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/wb_dma/wb_dma.ops.back": {
+      "group": "public",
+      "member": "dev/wb_dma/wb_dma.ops.back",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/wb_dma/wb_dma.spef": {
+      "group": "public",
+      "member": "dev/wb_dma/wb_dma.spef",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/wb_dma/wb_dma.tau2015": {
+      "group": "public",
+      "member": "dev/wb_dma/wb_dma.tau2015",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/wb_dma/wb_dma.timing": {
+      "group": "public",
+      "member": "dev/wb_dma/wb_dma.timing",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/wb_dma/wb_dma.v": {
+      "group": "public",
+      "member": "dev/wb_dma/wb_dma.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/wb_dma/wb_dma_Early.lib": {
+      "group": "public",
+      "member": "dev/wb_dma/wb_dma_Early.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/cases/wb_dma/wb_dma_Late.lib": {
+      "group": "public",
+      "member": "dev/wb_dma/wb_dma_Late.lib",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/golden/c1908.output": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/tau2015_sta/golden/c1908.output",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/golden/c432.output": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/tau2015_sta/golden/c432.output",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/golden/cordic_core_eval.output": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/tau2015_sta/golden/cordic_core_eval.output",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/golden/cordic_ispd_eval.output": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/tau2015_sta/golden/cordic_ispd_eval.output",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/golden/crc32d16N_eval.output": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/tau2015_sta/golden/crc32d16N_eval.output",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/golden/fft_ispd_eval.output": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/tau2015_sta/golden/fft_ispd_eval.output",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/golden/s1196.output": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/tau2015_sta/golden/s1196.output",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/golden/s400.output": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/tau2015_sta/golden/s400.output",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/golden/simple.output": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/tau2015_sta/golden/simple.output",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/golden/softusb_navre_eval.output": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/tau2015_sta/golden/softusb_navre_eval.output",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/golden/tip_master_eval.output": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/tau2015_sta/golden/tip_master_eval.output",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/golden/tv80.output": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/tau2015_sta/golden/tv80.output",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/golden/usb_phy_ispd.output": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/tau2015_sta/golden/usb_phy_ispd.output",
+      "executable": false
+    },
+    "contest-assets/work/bench/tau2015_sta/golden/wb_dma.output": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/tau2015_sta/golden/wb_dma.output",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c1908/c1908.ops": {
+      "group": "public",
+      "member": "dev/c1908/c1908.ops",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c1908/c1908.spef": {
+      "group": "public",
+      "member": "dev/c1908/c1908.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c1908/c1908.tau2015": {
+      "group": "public",
+      "member": "dev/c1908/c1908.tau2015",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c1908/c1908.timing": {
+      "group": "public",
+      "member": "dev/c1908/c1908.timing",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c1908/c1908.v": {
+      "group": "public",
+      "member": "dev/c1908/c1908.v",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c1908/c1908_Early.lib": {
+      "group": "public",
+      "member": "dev/c1908/c1908_Early.lib",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c1908/c1908_Late.lib": {
+      "group": "public",
+      "member": "dev/c1908/c1908_Late.lib",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c1908/change_1.spef": {
+      "group": "public",
+      "member": "dev/c1908/change_1.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c1908/change_2.spef": {
+      "group": "public",
+      "member": "dev/c1908/change_2.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c1908/change_3.spef": {
+      "group": "public",
+      "member": "dev/c1908/change_3.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c1908/change_4.spef": {
+      "group": "public",
+      "member": "dev/c1908/change_4.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c1908/change_5.spef": {
+      "group": "public",
+      "member": "dev/c1908/change_5.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c1908/change_6.spef": {
+      "group": "public",
+      "member": "dev/c1908/change_6.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c1908/change_7.spef": {
+      "group": "public",
+      "member": "dev/c1908/change_7.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c432/c432.ops": {
+      "group": "public",
+      "member": "dev/c432/c432.ops",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c432/c432.spef": {
+      "group": "public",
+      "member": "dev/c432/c432.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c432/c432.tau2015": {
+      "group": "public",
+      "member": "dev/c432/c432.tau2015",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c432/c432.timing": {
+      "group": "public",
+      "member": "dev/c432/c432.timing",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c432/c432.v": {
+      "group": "public",
+      "member": "dev/c432/c432.v",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c432/c432_Early.lib": {
+      "group": "public",
+      "member": "dev/c432/c432_Early.lib",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c432/c432_Late.lib": {
+      "group": "public",
+      "member": "dev/c432/c432_Late.lib",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c432/change_1.spef": {
+      "group": "public",
+      "member": "dev/c432/change_1.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c432/change_2.spef": {
+      "group": "public",
+      "member": "dev/c432/change_2.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c432/change_3.spef": {
+      "group": "public",
+      "member": "dev/c432/change_3.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c432/change_4.spef": {
+      "group": "public",
+      "member": "dev/c432/change_4.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c432/change_5.spef": {
+      "group": "public",
+      "member": "dev/c432/change_5.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c432/change_6.spef": {
+      "group": "public",
+      "member": "dev/c432/change_6.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/c432/change_7.spef": {
+      "group": "public",
+      "member": "dev/c432/change_7.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s1196/change_1.spef": {
+      "group": "public",
+      "member": "dev/s1196/change_1.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s1196/change_2.spef": {
+      "group": "public",
+      "member": "dev/s1196/change_2.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s1196/change_3.spef": {
+      "group": "public",
+      "member": "dev/s1196/change_3.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s1196/change_4.spef": {
+      "group": "public",
+      "member": "dev/s1196/change_4.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s1196/change_5.spef": {
+      "group": "public",
+      "member": "dev/s1196/change_5.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s1196/change_6.spef": {
+      "group": "public",
+      "member": "dev/s1196/change_6.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s1196/change_7.spef": {
+      "group": "public",
+      "member": "dev/s1196/change_7.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s1196/s1196.ops": {
+      "group": "public",
+      "member": "dev/s1196/s1196.ops",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s1196/s1196.spef": {
+      "group": "public",
+      "member": "dev/s1196/s1196.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s1196/s1196.tau2015": {
+      "group": "public",
+      "member": "dev/s1196/s1196.tau2015",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s1196/s1196.timing": {
+      "group": "public",
+      "member": "dev/s1196/s1196.timing",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s1196/s1196.v": {
+      "group": "public",
+      "member": "dev/s1196/s1196.v",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s1196/s1196_Early.lib": {
+      "group": "public",
+      "member": "dev/s1196/s1196_Early.lib",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s1196/s1196_Late.lib": {
+      "group": "public",
+      "member": "dev/s1196/s1196_Late.lib",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s400/change_1.spef": {
+      "group": "public",
+      "member": "dev/s400/change_1.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s400/change_2.spef": {
+      "group": "public",
+      "member": "dev/s400/change_2.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s400/change_3.spef": {
+      "group": "public",
+      "member": "dev/s400/change_3.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s400/change_4.spef": {
+      "group": "public",
+      "member": "dev/s400/change_4.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s400/change_5.spef": {
+      "group": "public",
+      "member": "dev/s400/change_5.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s400/change_6.spef": {
+      "group": "public",
+      "member": "dev/s400/change_6.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s400/change_7.spef": {
+      "group": "public",
+      "member": "dev/s400/change_7.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s400/s400.ops": {
+      "group": "public",
+      "member": "dev/s400/s400.ops",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s400/s400.spef": {
+      "group": "public",
+      "member": "dev/s400/s400.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s400/s400.tau2015": {
+      "group": "public",
+      "member": "dev/s400/s400.tau2015",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s400/s400.timing": {
+      "group": "public",
+      "member": "dev/s400/s400.timing",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s400/s400.v": {
+      "group": "public",
+      "member": "dev/s400/s400.v",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s400/s400_Early.lib": {
+      "group": "public",
+      "member": "dev/s400/s400_Early.lib",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/s400/s400_Late.lib": {
+      "group": "public",
+      "member": "dev/s400/s400_Late.lib",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/simple/change1.spef": {
+      "group": "public",
+      "member": "dev/simple/change1.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/simple/change2.spef": {
+      "group": "public",
+      "member": "dev/simple/change2.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/simple/simple.ops": {
+      "group": "public",
+      "member": "dev/simple/simple.ops",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/simple/simple.spef": {
+      "group": "public",
+      "member": "dev/simple/simple.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/simple/simple.tau2015": {
+      "group": "public",
+      "member": "dev/simple/simple.tau2015",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/simple/simple.timing": {
+      "group": "public",
+      "member": "dev/simple/simple.timing",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/simple/simple.v": {
+      "group": "public",
+      "member": "dev/simple/simple.v",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/simple/simple_Early.lib": {
+      "group": "public",
+      "member": "dev/simple/simple_Early.lib",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/simple/simple_Late.lib": {
+      "group": "public",
+      "member": "dev/simple/simple_Late.lib",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/tv80/change_1.spef": {
+      "group": "public",
+      "member": "dev/tv80/change_1.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/tv80/change_2.spef": {
+      "group": "public",
+      "member": "dev/tv80/change_2.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/tv80/change_3.spef": {
+      "group": "public",
+      "member": "dev/tv80/change_3.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/tv80/change_4.spef": {
+      "group": "public",
+      "member": "dev/tv80/change_4.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/tv80/change_5.spef": {
+      "group": "public",
+      "member": "dev/tv80/change_5.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/tv80/change_6.spef": {
+      "group": "public",
+      "member": "dev/tv80/change_6.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/tv80/change_7.spef": {
+      "group": "public",
+      "member": "dev/tv80/change_7.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/tv80/tv80.ops": {
+      "group": "public",
+      "member": "dev/tv80/tv80.ops",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/tv80/tv80.spef": {
+      "group": "public",
+      "member": "dev/tv80/tv80.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/tv80/tv80.tau2015": {
+      "group": "public",
+      "member": "dev/tv80/tv80.tau2015",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/tv80/tv80.timing": {
+      "group": "public",
+      "member": "dev/tv80/tv80.timing",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/tv80/tv80.v": {
+      "group": "public",
+      "member": "dev/tv80/tv80.v",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/tv80/tv80_Early.lib": {
+      "group": "public",
+      "member": "dev/tv80/tv80_Early.lib",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/tv80/tv80_Late.lib": {
+      "group": "public",
+      "member": "dev/tv80/tv80_Late.lib",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/usb_phy_ispd/change_1.spef": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/change_1.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/usb_phy_ispd/change_2.spef": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/change_2.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/usb_phy_ispd/change_3.spef": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/change_3.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/usb_phy_ispd/change_4.spef": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/change_4.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/usb_phy_ispd/change_5.spef": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/change_5.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/usb_phy_ispd/change_6.spef": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/change_6.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/usb_phy_ispd/change_7.spef": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/change_7.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/usb_phy_ispd/usb_phy_ispd.ops": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/usb_phy_ispd.ops",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/usb_phy_ispd/usb_phy_ispd.spef": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/usb_phy_ispd.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/usb_phy_ispd/usb_phy_ispd.tau2015": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/usb_phy_ispd.tau2015",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/usb_phy_ispd/usb_phy_ispd.timing": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/usb_phy_ispd.timing",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/usb_phy_ispd/usb_phy_ispd.v": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/usb_phy_ispd.v",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/usb_phy_ispd/usb_phy_ispd_Early.lib": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/usb_phy_ispd_Early.lib",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/usb_phy_ispd/usb_phy_ispd_Late.lib": {
+      "group": "public",
+      "member": "dev/usb_phy_ispd/usb_phy_ispd_Late.lib",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/wb_dma/change_1.spef": {
+      "group": "public",
+      "member": "dev/wb_dma/change_1.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/wb_dma/change_2.spef": {
+      "group": "public",
+      "member": "dev/wb_dma/change_2.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/wb_dma/change_3.spef": {
+      "group": "public",
+      "member": "dev/wb_dma/change_3.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/wb_dma/change_4.spef": {
+      "group": "public",
+      "member": "dev/wb_dma/change_4.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/wb_dma/change_5.spef": {
+      "group": "public",
+      "member": "dev/wb_dma/change_5.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/wb_dma/change_6.spef": {
+      "group": "public",
+      "member": "dev/wb_dma/change_6.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/wb_dma/change_7.spef": {
+      "group": "public",
+      "member": "dev/wb_dma/change_7.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/wb_dma/wb_dma.ops": {
+      "group": "public",
+      "member": "dev/wb_dma/wb_dma.ops",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/wb_dma/wb_dma.ops.back": {
+      "group": "public",
+      "member": "dev/wb_dma/wb_dma.ops.back",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/wb_dma/wb_dma.spef": {
+      "group": "public",
+      "member": "dev/wb_dma/wb_dma.spef",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/wb_dma/wb_dma.tau2015": {
+      "group": "public",
+      "member": "dev/wb_dma/wb_dma.tau2015",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/wb_dma/wb_dma.timing": {
+      "group": "public",
+      "member": "dev/wb_dma/wb_dma.timing",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/wb_dma/wb_dma.v": {
+      "group": "public",
+      "member": "dev/wb_dma/wb_dma.v",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/wb_dma/wb_dma_Early.lib": {
+      "group": "public",
+      "member": "dev/wb_dma/wb_dma_Early.lib",
+      "executable": false
+    },
+    "development/tasks/tau2015_sta/dev/wb_dma/wb_dma_Late.lib": {
+      "group": "public",
+      "member": "dev/wb_dma/wb_dma_Late.lib",
+      "executable": false
+    }
+  }
+}

@@ -1,0 +1,438 @@
+{
+  "solver": {
+    "ariane133_51": {
+      "files": {
+        "ariane133_51.cap": "contest-assets/sources/ispd/2024/simple_inputs/ariane133_51.cap",
+        "ariane133_51.net": "contest-assets/sources/ispd/2024/simple_inputs/ariane133_51.net"
+      },
+      "arguments": {
+        "input_cap": "/in/ariane133_51.cap",
+        "input_net": "/in/ariane133_51.net"
+      }
+    },
+    "ariane133_68": {
+      "files": {
+        "ariane133_68.cap": "contest-assets/sources/ispd/2024/simple_inputs/ariane133_68.cap",
+        "ariane133_68.net": "contest-assets/sources/ispd/2024/simple_inputs/ariane133_68.net"
+      },
+      "arguments": {
+        "input_cap": "/in/ariane133_68.cap",
+        "input_net": "/in/ariane133_68.net"
+      }
+    },
+    "mempool_tile": {
+      "files": {
+        "mempool_tile.cap": "contest-assets/sources/ispd/2024/simple_inputs/mempool_tile.cap",
+        "mempool_tile.net": "contest-assets/sources/ispd/2024/simple_inputs/mempool_tile.net"
+      },
+      "arguments": {
+        "input_cap": "/in/mempool_tile.cap",
+        "input_net": "/in/mempool_tile.net"
+      }
+    },
+    "bsg_chip": {
+      "files": {
+        "bsg_chip.cap": "contest-assets/sources/ispd/2024/simple_inputs/bsg_chip.cap",
+        "bsg_chip.net": "contest-assets/sources/ispd/2024/simple_inputs/bsg_chip.net"
+      },
+      "arguments": {
+        "input_cap": "/in/bsg_chip.cap",
+        "input_net": "/in/bsg_chip.net"
+      }
+    },
+    "nvdla": {
+      "files": {
+        "nvdla.cap": "contest-assets/sources/ispd/2024/simple_inputs/nvdla.cap",
+        "nvdla.net": "contest-assets/sources/ispd/2024/simple_inputs/nvdla.net"
+      },
+      "arguments": {
+        "input_cap": "/in/nvdla.cap",
+        "input_net": "/in/nvdla.net"
+      }
+    },
+    "mempool_group": {
+      "files": {
+        "mempool_group.cap": "contest-assets/sources/ispd/2024/simple_inputs/mempool_group.cap",
+        "mempool_group.net": "contest-assets/sources/ispd/2024/simple_inputs/mempool_group.net"
+      },
+      "arguments": {
+        "input_cap": "/in/mempool_group.cap",
+        "input_net": "/in/mempool_group.net"
+      }
+    },
+    "mempool_cluster": {
+      "files": {
+        "mempool_cluster.cap": "contest-assets/sources/ispd/2024/simple_inputs/mempool_cluster.cap",
+        "mempool_cluster.net": "contest-assets/sources/ispd/2024/simple_inputs/mempool_cluster.net"
+      },
+      "arguments": {
+        "input_cap": "/in/mempool_cluster.cap",
+        "input_net": "/in/mempool_cluster.net"
+      }
+    },
+    "tera_cluster": {
+      "files": {
+        "tera_cluster.cap": "contest-assets/sources/ispd/2024/simple_inputs/tera_cluster.cap",
+        "tera_cluster.net": "contest-assets/sources/ispd/2024/simple_inputs/tera_cluster.net"
+      },
+      "arguments": {
+        "input_cap": "/in/tera_cluster.cap",
+        "input_net": "/in/tera_cluster.net"
+      }
+    },
+    "ariane_68_rank": {
+      "files": {
+        "ariane_68_rank.cap": "contest-assets/sources/ispd/2024/simple_inputs/ariane_68_rank.cap",
+        "ariane_68_rank.net": "contest-assets/sources/ispd/2024/simple_inputs/ariane_68_rank.net"
+      },
+      "arguments": {
+        "input_cap": "/in/ariane_68_rank.cap",
+        "input_net": "/in/ariane_68_rank.net"
+      }
+    },
+    "bsg_chip_rank": {
+      "files": {
+        "bsg_chip_rank.cap": "contest-assets/sources/ispd/2024/simple_inputs/bsg_chip_rank.cap",
+        "bsg_chip_rank.net": "contest-assets/sources/ispd/2024/simple_inputs/bsg_chip_rank.net"
+      },
+      "arguments": {
+        "input_cap": "/in/bsg_chip_rank.cap",
+        "input_net": "/in/bsg_chip_rank.net"
+      }
+    },
+    "nvdla_rank": {
+      "files": {
+        "nvdla_rank.cap": "contest-assets/sources/ispd/2024/simple_inputs/nvdla_rank.cap",
+        "nvdla_rank.net": "contest-assets/sources/ispd/2024/simple_inputs/nvdla_rank.net"
+      },
+      "arguments": {
+        "input_cap": "/in/nvdla_rank.cap",
+        "input_net": "/in/nvdla_rank.net"
+      }
+    },
+    "mempool_tile_rank": {
+      "files": {
+        "mempool_tile_rank.cap": "contest-assets/sources/ispd/2024/simple_inputs/mempool_tile_rank.cap",
+        "mempool_tile_rank.net": "contest-assets/sources/ispd/2024/simple_inputs/mempool_tile_rank.net"
+      },
+      "arguments": {
+        "input_cap": "/in/mempool_tile_rank.cap",
+        "input_net": "/in/mempool_tile_rank.net"
+      }
+    },
+    "mempool_group_rank": {
+      "files": {
+        "mempool_group_rank.cap": "contest-assets/sources/ispd/2024/simple_inputs/mempool_group_rank.cap",
+        "mempool_group_rank.net": "contest-assets/sources/ispd/2024/simple_inputs/mempool_group_rank.net"
+      },
+      "arguments": {
+        "input_cap": "/in/mempool_group_rank.cap",
+        "input_net": "/in/mempool_group_rank.net"
+      }
+    },
+    "mempool_cluster_ranking": {
+      "files": {
+        "mempool_cluster_ranking.cap": "contest-assets/sources/ispd/2024/simple_inputs/mempool_cluster_ranking.cap",
+        "mempool_cluster_ranking.net": "contest-assets/sources/ispd/2024/simple_inputs/mempool_cluster_ranking.net"
+      },
+      "arguments": {
+        "input_cap": "/in/mempool_cluster_ranking.cap",
+        "input_net": "/in/mempool_cluster_ranking.net"
+      }
+    },
+    "tera_cluster_rank": {
+      "files": {
+        "tera_cluster_rank.cap": "contest-assets/sources/ispd/2024/simple_inputs/tera_cluster_rank.cap",
+        "tera_cluster_rank.net": "contest-assets/sources/ispd/2024/simple_inputs/tera_cluster_rank.net"
+      },
+      "arguments": {
+        "input_cap": "/in/tera_cluster_rank.cap",
+        "input_net": "/in/tera_cluster_rank.net"
+      }
+    }
+  },
+  "anonymous": false,
+  "corrections": {},
+  "feedback": [
+    "contest-assets/sources/ispd/2024/simple_inputs/ariane133_51.cap",
+    "contest-assets/sources/ispd/2024/simple_inputs/ariane133_51.net",
+    "contest-assets/sources/ispd/2024/simple_inputs/ariane133_68.cap",
+    "contest-assets/sources/ispd/2024/simple_inputs/ariane133_68.net",
+    "contest-assets/sources/ispd/2024/simple_inputs/bsg_chip.cap",
+    "contest-assets/sources/ispd/2024/simple_inputs/bsg_chip.net",
+    "contest-assets/sources/ispd/2024/simple_inputs/mempool_cluster.cap",
+    "contest-assets/sources/ispd/2024/simple_inputs/mempool_cluster.net",
+    "contest-assets/sources/ispd/2024/simple_inputs/mempool_group.cap",
+    "contest-assets/sources/ispd/2024/simple_inputs/mempool_group.net",
+    "contest-assets/sources/ispd/2024/simple_inputs/mempool_tile.cap",
+    "contest-assets/sources/ispd/2024/simple_inputs/mempool_tile.net",
+    "contest-assets/sources/ispd/2024/simple_inputs/nvdla.cap",
+    "contest-assets/sources/ispd/2024/simple_inputs/nvdla.net",
+    "contest-assets/sources/ispd/2024/simple_inputs/tera_cluster.cap",
+    "contest-assets/sources/ispd/2024/simple_inputs/tera_cluster.net"
+  ],
+  "roles": {
+    "agent": {
+      "dev-feedback": {
+        "directory_mode": 493
+      },
+      "dev-feedback/dev": {
+        "link": "/devtask"
+      },
+      "dev-feedback/devscore": {
+        "sha256": "875453c7565516c02f7cf1c560cd9da1d27ffb181a8f1485e5ecfe26f04aa373",
+        "mode": 493,
+        "source": "tasks/ispd2024_gr/devscore"
+      },
+      "dev-feedback/solver-limits.json": {
+        "sha256": "015529f99da1c83d86f3d68442cddb02412d49869b81e8eed6744e030ac16134",
+        "mode": 420,
+        "source": "tasks/ispd2024_gr/environment/solver-limits.json"
+      },
+      "devtask": {
+        "directory_mode": 493
+      },
+      "devtask/ariane133_51.cap": {
+        "link": "/case-development/dev/ariane133_51.cap"
+      },
+      "devtask/ariane133_51.net": {
+        "link": "/case-development/dev/ariane133_51.net"
+      },
+      "devtask/ariane133_68.cap": {
+        "link": "/case-development/dev/ariane133_68.cap"
+      },
+      "devtask/ariane133_68.net": {
+        "link": "/case-development/dev/ariane133_68.net"
+      },
+      "devtask/bsg_chip.cap": {
+        "link": "/case-development/dev/bsg_chip.cap"
+      },
+      "devtask/bsg_chip.net": {
+        "link": "/case-development/dev/bsg_chip.net"
+      },
+      "devtask/mempool_cluster.cap": {
+        "link": "/case-development/dev/mempool_cluster.cap"
+      },
+      "devtask/mempool_cluster.net": {
+        "link": "/case-development/dev/mempool_cluster.net"
+      },
+      "devtask/mempool_group.cap": {
+        "link": "/case-development/dev/mempool_group.cap"
+      },
+      "devtask/mempool_group.net": {
+        "link": "/case-development/dev/mempool_group.net"
+      },
+      "devtask/mempool_tile.cap": {
+        "link": "/case-development/dev/mempool_tile.cap"
+      },
+      "devtask/mempool_tile.net": {
+        "link": "/case-development/dev/mempool_tile.net"
+      },
+      "devtask/nvdla.cap": {
+        "link": "/case-development/dev/nvdla.cap"
+      },
+      "devtask/nvdla.net": {
+        "link": "/case-development/dev/nvdla.net"
+      },
+      "devtask/tera_cluster.cap": {
+        "link": "/case-development/dev/tera_cluster.cap"
+      },
+      "devtask/tera_cluster.net": {
+        "link": "/case-development/dev/tera_cluster.net"
+      },
+      "devtool": {
+        "directory_mode": 493
+      },
+      "devtool/evaluator": {
+        "sha256": "26627e5428ce47a5b2c85bb84dd63dc5be09312efbcdd38eb0312557dfc050de",
+        "mode": 493
+      },
+      "feedback-client": {
+        "directory_mode": 493
+      },
+      "feedback-client/client.py": {
+        "sha256": "2bd901fca79dd051aadd522e03262d54a289fd1f93a59076aed7054830fdd8bd",
+        "mode": 420,
+        "source": "runtime/feedback-client/client.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files": {
+        "directory_mode": 493
+      },
+      "smoke-client": {
+        "directory_mode": 493
+      },
+      "smoke-client/client.py": {
+        "sha256": "e7f37da0495734764fdb421941e35af32e9cbf8d45978ff4de252b3874df4d90",
+        "mode": 420,
+        "source": "runtime/smoke-client/client.py"
+      }
+    },
+    "solver": {},
+    "judge": {
+      "eda-blackbox.py": {
+        "sha256": "02f6684149dd19bd1156d18e51491464a367cbf607d481e812b9047317f807c0",
+        "mode": 420,
+        "source": "runtime/judge.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/__init__.py": {
+        "sha256": "2cde8589ab89cd9e18a38a1df18c3f94407c3ddde107215f7d2c44332b30135c",
+        "mode": 420,
+        "source": "runtime/adapters/__init__.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/ispd2024_gr.py": {
+        "sha256": "6039b165358c2e47ce97a112077000f7ca9a41c8879ff632095d2405d94ee471",
+        "mode": 420,
+        "source": "tasks/ispd2024_gr/judge/ispd2024_gr.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/ispd2024_gr_cost.py": {
+        "sha256": "ca3c58748738364a25939cc138f2c42a49d6126ed9ce7b25f2d453813d731865",
+        "mode": 420,
+        "source": "tasks/ispd2024_gr/judge/ispd2024_gr_cost.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/evaluation": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/runner.py": {
+        "sha256": "49601f9e3c5e8dfec9d585687be007aeb255d54ad5164d78e45f2eb8aa249860",
+        "mode": 420,
+        "source": "runtime/inputs.py"
+      },
+      "opt/eda-benchmark/evidence/sources": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/sources/ispd": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/ariane133_51.cap": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/ariane133_51.cap"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/ariane133_51.net": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/ariane133_51.net"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/ariane133_68.cap": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/ariane133_68.cap"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/ariane133_68.net": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/ariane133_68.net"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/ariane_68_rank.cap": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/ariane_68_rank.cap"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/ariane_68_rank.net": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/ariane_68_rank.net"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/bsg_chip.cap": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/bsg_chip.cap"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/bsg_chip.net": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/bsg_chip.net"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/bsg_chip_rank.cap": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/bsg_chip_rank.cap"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/bsg_chip_rank.net": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/bsg_chip_rank.net"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/mempool_cluster.cap": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/mempool_cluster.cap"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/mempool_cluster.net": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/mempool_cluster.net"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/mempool_cluster_ranking.cap": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/mempool_cluster_ranking.cap"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/mempool_cluster_ranking.net": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/mempool_cluster_ranking.net"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/mempool_group.cap": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/mempool_group.cap"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/mempool_group.net": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/mempool_group.net"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/mempool_group_rank.cap": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/mempool_group_rank.cap"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/mempool_group_rank.net": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/mempool_group_rank.net"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/mempool_tile.cap": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/mempool_tile.cap"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/mempool_tile.net": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/mempool_tile.net"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/mempool_tile_rank.cap": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/mempool_tile_rank.cap"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/mempool_tile_rank.net": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/mempool_tile_rank.net"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/nvdla.cap": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/nvdla.cap"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/nvdla.net": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/nvdla.net"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/nvdla_rank.cap": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/nvdla_rank.cap"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/nvdla_rank.net": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/nvdla_rank.net"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/tera_cluster.cap": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/tera_cluster.cap"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/tera_cluster.net": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/tera_cluster.net"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/tera_cluster_rank.cap": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/tera_cluster_rank.cap"
+      },
+      "opt/eda-benchmark/evidence/sources/ispd/2024/simple_inputs/tera_cluster_rank.net": {
+        "link": "/case-data/evidence/sources/ispd/2024/simple_inputs/tera_cluster_rank.net"
+      },
+      "opt/eda-benchmark/evidence/work": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2024": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2024/ev": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2024/ev/evaluator": {
+        "sha256": "26627e5428ce47a5b2c85bb84dd63dc5be09312efbcdd38eb0312557dfc050de",
+        "mode": 493
+      }
+    }
+  }
+}

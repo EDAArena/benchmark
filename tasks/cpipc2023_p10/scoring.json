@@ -1,0 +1,77 @@
+{
+  "method": "points",
+  "unit": "图形匹配正确性",
+  "rule": "比较六个用例的八线程正确性积分，总分差除以 60 后乘 100。同分依次比较双模式均正确、输出一致且有计时的例数，单线程用时降幅和合规并行效率。各合格例的单线程降幅相加后除以 6。六例均合格且效率大于 60%、不超过 100% 时才比较效率。",
+  "denominator": 60,
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "hidden_lib1_exact",
+      "weight": 0.16666666666666666,
+      "visible": false,
+      "solution": "MLPM-GHT · CPU"
+    },
+    {
+      "name": "hidden_lib1_rot_mir",
+      "weight": 0.16666666666666666,
+      "visible": false,
+      "solution": "MLPM-GHT · CPU"
+    },
+    {
+      "name": "hidden_lib2_exact",
+      "weight": 0.16666666666666666,
+      "visible": false,
+      "solution": "MLPM-GHT · CPU"
+    },
+    {
+      "name": "hidden_lib2_rot_mir",
+      "weight": 0.16666666666666666,
+      "visible": false,
+      "solution": "MLPM-GHT · CPU"
+    },
+    {
+      "name": "hidden_lib3_exact",
+      "weight": 0.16666666666666666,
+      "visible": false,
+      "solution": "MLPM-GHT · CPU"
+    },
+    {
+      "name": "hidden_lib3_rot_mir",
+      "weight": 0.16666666666666666,
+      "visible": false,
+      "solution": "MLPM-GHT · CPU"
+    }
+  ],
+  "tieBreak": [
+    "matched",
+    "serialGain",
+    "efficiency"
+  ],
+  "reference": 60.0,
+  "pairedTimes": [
+    [
+      1.533064,
+      1.275276
+    ],
+    [
+      1.596281,
+      1.3812
+    ],
+    [
+      2.222204,
+      1.618652
+    ],
+    [
+      2.513778,
+      1.857471
+    ],
+    [
+      2.150529,
+      1.494409
+    ],
+    [
+      2.355895,
+      1.803452
+    ]
+  ]
+}

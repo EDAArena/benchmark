@@ -1,0 +1,111 @@
+#!/usr/bin/env bash
+# Development feedback for ICCAD 2019 Problem A (Logic Regression).
+#
+#   ./devscore <submission> [--case sample|case01..case10]
+set -u
+
+case_id="case02"
+sub=""
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --case)
+      shift
+      [ $# -gt 0 ] || { echo "missing value after --case" >&2; exit 2; }
+      case_id="$1"
+      ;;
+    -*)
+      echo "unknown option: $1" >&2
+      exit 2
+      ;;
+    *)
+      [ -z "$sub" ] || { echo "usage: devscore <submission> [--case sample|case01..case10]" >&2; exit 2; }
+      sub="$1"
+      ;;
+  esac
+  shift
+done
+
+if [ -z "$sub" ]; then
+  echo "usage: devscore <submission> [--case sample|case01..case10]" >&2
+  exit 2
+fi
+
+case "$case_id" in
+  sample|case0[1-9]|case10) ;;
+  *)
+    echo "unknown or held-out case: $case_id (expected sample or case01..case10)" >&2
+    exit 2
+    ;;
+esac
+
+if [ -d "$sub" ]; then exe="$(CDPATH= cd -- "$sub" && pwd)/submit"
+else exe="$(CDPATH= cd -- "$(dirname -- "$sub")" && pwd)/$(basename -- "$sub")"; fi
+if [ ! -x "$exe" ]; then
+  echo "no executable submission at: $exe" >&2
+  exit 2
+fi
+
+TASK_DIR="$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)"
+DEV_ROOT="/devtask"
+IO_INFO="$DEV_ROOT/$case_id/io_info.txt"
+IOGEN="$DEV_ROOT/$case_id/iogen"
+if [ ! -f "$IO_INFO" ] || [ ! -x "$IOGEN" ]; then
+  echo "missing development inputs for $case_id under $DEV_ROOT" >&2
+  exit 2
+fi
+
+run=$(mktemp -d) || exit 2
+run=$(CDPATH= cd -- "$run" && pwd) || exit 2
+cleanup() {
+  if [[ -d "$run/out" && ! -L "$run/out" ]]; then chmod u+rwx -- "$run/out" 2>/dev/null; fi
+  rm -rf -- "$run"
+}
+trap cleanup EXIT
+mkdir -p "$run/out"
+OUT="$run/out/circuit.v"
+
+LIMIT=3600
+started=$(date +%s%N)
+(
+  cd -- "$(dirname -- "$exe")" || exit 1
+  timeout --signal=KILL "${LIMIT}s" "$exe" "$IO_INFO" "$IOGEN" "$OUT"
+) >"$run/sub.log" 2>&1
+rc=$?
+if [[ $rc -eq 137 || $rc -eq 124 ]] && (( $(date +%s%N) - started >= LIMIT * 1000000000 )); then
+  echo "KILLED AT THE TIME LIMIT ($LIMIT s): the output written by then is evaluated" >&2
+elif [ $rc -ne 0 ]; then
+  echo "submission failed (exit $rc):"
+  tail -5 "$run/sub.log"
+  exit 1
+fi
+
+if [[ -L "$OUT" || ( -d "$run/out" && ! -x "$run/out" ) ||
+      ( -e "$OUT" && ( ! -f "$OUT" || ! -r "$OUT" ) ) ]]; then
+  echo "INVALID: circuit.v must be a readable regular file"
+  exit 1
+fi
+if [ ! -e "$OUT" ]; then
+  echo "NO OUTPUT: your program did not write $OUT"
+  tail -5 "$run/sub.log"
+  exit 1
+fi
+
+if [ -f /feedback-client/client.py ]; then
+  mkdir "$run/feedback" && { ln -- "$OUT" "$run/feedback/" || cp -- "$OUT" "$run/feedback/"; } || exit 2
+  python3 /feedback-client/client.py --case "$case_id" --output-dir "$run/feedback" >"$run/verdict.json" || {
+    cat "$run/verdict.json"
+    exit 2
+  }
+else
+  echo 'Development feedback is unavailable' >&2
+  exit 2
+fi
+
+python3 - "$run/verdict.json" <<'PY'
+import json, sys
+with open(sys.argv[1], encoding="utf-8") as stream:
+    row = json.load(stream)
+print(json.dumps(row, indent=2))
+status = row["status"]
+raise SystemExit(0 if status == "VALID" else 1 if status in ("INVALID", "NO_OUTPUT") else 2)
+PY

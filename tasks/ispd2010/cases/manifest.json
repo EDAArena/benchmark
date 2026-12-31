@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "task_id": "ispd2010",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/ispd2010/v1/public",
+      "manifest_sha256": "4b2a239e1c20aa94b30da64cb5fde040e22fa0d3138e93ecec16baee4a256a13",
+      "members": 1,
+      "uncompressed_bytes": 608,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 359,
+        "sha256": "9a97f54cded03cd619e7474f251ccb4f5b2204cf13323a75a42be7643883beee"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/ispd2010/v1/hidden",
+      "manifest_sha256": "4f1959339ca3187b662f503719f993ef7d48aacd822ceaefff3f02217e44a0cf",
+      "members": 8,
+      "uncompressed_bytes": 286287,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 115112,
+        "sha256": "f5fe7a85d6c8cbe92949b37f0f1eb8992c38e11f93633d636baf9729acf48f93"
+      }
+    },
+    "judge": null
+  },
+  "public": [
+    "sample"
+  ],
+  "hidden": [
+    "ispd10cns01",
+    "ispd10cns02",
+    "ispd10cns03",
+    "ispd10cns04",
+    "ispd10cns05",
+    "ispd10cns06",
+    "ispd10cns07",
+    "ispd10cns08"
+  ],
+  "scored_cases": [
+    "ispd10cns01",
+    "ispd10cns02",
+    "ispd10cns03",
+    "ispd10cns04",
+    "ispd10cns05",
+    "ispd10cns06",
+    "ispd10cns07",
+    "ispd10cns08"
+  ],
+  "case_assets": {
+    "sample": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2010/sample/sample"
+      ],
+      "protected_sources": []
+    },
+    "ispd10cns01": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2010/ispd10cns01/ispd10cns01"
+      ],
+      "protected_sources": []
+    },
+    "ispd10cns02": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2010/ispd10cns02/ispd10cns02"
+      ],
+      "protected_sources": []
+    },
+    "ispd10cns03": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2010/ispd10cns03/ispd10cns03"
+      ],
+      "protected_sources": []
+    },
+    "ispd10cns04": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2010/ispd10cns04/ispd10cns04"
+      ],
+      "protected_sources": []
+    },
+    "ispd10cns05": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2010/ispd10cns05/ispd10cns05"
+      ],
+      "protected_sources": []
+    },
+    "ispd10cns06": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2010/ispd10cns06/ispd10cns06"
+      ],
+      "protected_sources": []
+    },
+    "ispd10cns07": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2010/ispd10cns07/ispd10cns07"
+      ],
+      "protected_sources": []
+    },
+    "ispd10cns08": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2010/ispd10cns08/ispd10cns08"
+      ],
+      "protected_sources": []
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/ispd2010/ispd10cns01/ispd10cns01": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2010/ispd10cns01/ispd10cns01",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2010/ispd10cns02/ispd10cns02": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2010/ispd10cns02/ispd10cns02",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2010/ispd10cns03/ispd10cns03": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2010/ispd10cns03/ispd10cns03",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2010/ispd10cns04/ispd10cns04": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2010/ispd10cns04/ispd10cns04",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2010/ispd10cns05/ispd10cns05": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2010/ispd10cns05/ispd10cns05",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2010/ispd10cns06/ispd10cns06": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2010/ispd10cns06/ispd10cns06",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2010/ispd10cns07/ispd10cns07": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2010/ispd10cns07/ispd10cns07",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2010/ispd10cns08/ispd10cns08": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2010/ispd10cns08/ispd10cns08",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2010/sample/sample": {
+      "group": "public",
+      "member": "dev/sample/sample",
+      "executable": false
+    },
+    "development/tasks/ispd2010/dev/sample/sample": {
+      "group": "public",
+      "member": "dev/sample/sample",
+      "executable": false
+    }
+  }
+}

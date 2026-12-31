@@ -1,0 +1,111 @@
+task_id: iccad2021b
+name: 考虑电压域与加权线长的布线与单元移动联合优化
+name_en: Routing with Cell Movement Advanced
+domain: routing
+task_family: routing_with_cell_movement_va
+source:
+  org: ICCAD
+  year: 2021
+  contest_task: Problem B
+language:
+- c
+- cpp
+- python
+objective:
+  name: weighted_gcell_reduction
+  direction: maximize
+  unit: weighted_gcell_length
+limits:
+  time_s: 3600
+  threads: 8
+  after_timeout: evaluate
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: cell_move_router.out
+cases:
+- id: case1
+  basename: case1.txt
+  input: work/bench/iccad2021b/case1.txt
+- id: case2
+  basename: case2.txt
+  input: work/bench/iccad2021b/case2.txt
+- id: case3
+  basename: case3.txt
+  input: work/bench/iccad2021b/case3.txt
+- id: case4
+  basename: case4.txt
+  input: work/bench/iccad2021b/case4.txt
+- id: case5
+  basename: case5.txt
+  input: work/bench/iccad2021b/case5.txt
+- id: case6
+  basename: case6.txt
+  input: work/bench/iccad2021b/case6.txt
+- id: case3B
+  basename: case3B.txt
+  input: work/bench/iccad2021b/case3B.txt
+- id: case4B
+  basename: case4B.txt
+  input: work/bench/iccad2021b/case4B.txt
+- id: case5B
+  basename: case5B.txt
+  input: work/bench/iccad2021b/case5B.txt
+- id: case6B
+  basename: case6B.txt
+  input: work/bench/iccad2021b/case6B.txt
+dev_cases:
+- case1
+- case2
+- case3
+- case4
+- case5
+- case6
+held_cases:
+- case3B
+- case4B
+- case5B
+- case6B
+scoring:
+  adapter: adapters.iccad2021b
+  evaluator:
+    binary: work/bench/iccad2021b/evaluator
+    invocation:
+    - '{input}'
+    - '{output}'
+  evaluator_redistributable: false
+contest_protocol:
+  groups:
+    public:
+    - case1
+    - case2
+    - case3
+    - case4
+    - case5
+    - case6
+    hidden:
+    - case3B
+    - case4B
+    - case5B
+    - case6B
+  official_final_groups:
+  - public
+  - hidden
+  official_final_count: 10
+  scoring_status: rule_verified
+  rule: Sum the evaluator's weighted gGrid length reductions over all six public and four hidden cases. Legal outputs
+    longer than the initial routing and invalid or missing outputs score zero.
+evaluation_cases:
+- case1
+- case2
+- case3
+- case4
+- case5
+- case6
+- case3B
+- case4B
+- case5B
+- case6B
+scoring_method: iccad2021b_weighted_reduction_sum

@@ -1,0 +1,1831 @@
+{
+  "schema_version": 1,
+  "task_id": "iwls2023_synth",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/iwls2023_synth/v1/public",
+      "manifest_sha256": "a93131a82f6679cde3a878337dc07f852ce06887bbb9c998cf40eaf32709d845",
+      "members": 100,
+      "uncompressed_bytes": 31932748,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 469673,
+        "sha256": "7654906e1f21192345a373a516d418a1682d892488a241b634e1055828436f9f"
+      }
+    },
+    "hidden": null,
+    "judge": null
+  },
+  "public": [
+    "ex00",
+    "ex01",
+    "ex02",
+    "ex03",
+    "ex04",
+    "ex05",
+    "ex06",
+    "ex07",
+    "ex08",
+    "ex09",
+    "ex10",
+    "ex11",
+    "ex12",
+    "ex13",
+    "ex14",
+    "ex15",
+    "ex16",
+    "ex17",
+    "ex18",
+    "ex19",
+    "ex20",
+    "ex21",
+    "ex22",
+    "ex23",
+    "ex24",
+    "ex25",
+    "ex26",
+    "ex27",
+    "ex28",
+    "ex29",
+    "ex30",
+    "ex31",
+    "ex32",
+    "ex33",
+    "ex34",
+    "ex35",
+    "ex36",
+    "ex37",
+    "ex38",
+    "ex39",
+    "ex40",
+    "ex41",
+    "ex42",
+    "ex43",
+    "ex44",
+    "ex45",
+    "ex46",
+    "ex47",
+    "ex48",
+    "ex49",
+    "ex50",
+    "ex51",
+    "ex52",
+    "ex53",
+    "ex54",
+    "ex55",
+    "ex56",
+    "ex57",
+    "ex58",
+    "ex59",
+    "ex60",
+    "ex61",
+    "ex62",
+    "ex63",
+    "ex64",
+    "ex65",
+    "ex66",
+    "ex67",
+    "ex68",
+    "ex69",
+    "ex70",
+    "ex71",
+    "ex72",
+    "ex73",
+    "ex74",
+    "ex75",
+    "ex76",
+    "ex77",
+    "ex78",
+    "ex79",
+    "ex80",
+    "ex81",
+    "ex82",
+    "ex83",
+    "ex84",
+    "ex85",
+    "ex86",
+    "ex87",
+    "ex88",
+    "ex89",
+    "ex90",
+    "ex91",
+    "ex92",
+    "ex93",
+    "ex94",
+    "ex95",
+    "ex96",
+    "ex97",
+    "ex98",
+    "ex99"
+  ],
+  "hidden": [],
+  "scored_cases": [
+    "ex00",
+    "ex01",
+    "ex02",
+    "ex03",
+    "ex04",
+    "ex05",
+    "ex06",
+    "ex07",
+    "ex08",
+    "ex09",
+    "ex10",
+    "ex11",
+    "ex12",
+    "ex13",
+    "ex14",
+    "ex15",
+    "ex16",
+    "ex17",
+    "ex18",
+    "ex19",
+    "ex20",
+    "ex21",
+    "ex22",
+    "ex23",
+    "ex24",
+    "ex25",
+    "ex26",
+    "ex27",
+    "ex28",
+    "ex29",
+    "ex30",
+    "ex31",
+    "ex32",
+    "ex33",
+    "ex34",
+    "ex35",
+    "ex36",
+    "ex37",
+    "ex38",
+    "ex39",
+    "ex40",
+    "ex41",
+    "ex42",
+    "ex43",
+    "ex44",
+    "ex45",
+    "ex46",
+    "ex47",
+    "ex48",
+    "ex49",
+    "ex50",
+    "ex51",
+    "ex52",
+    "ex53",
+    "ex54",
+    "ex55",
+    "ex56",
+    "ex57",
+    "ex58",
+    "ex59",
+    "ex60",
+    "ex61",
+    "ex62",
+    "ex63",
+    "ex64",
+    "ex65",
+    "ex66",
+    "ex67",
+    "ex68",
+    "ex69",
+    "ex70",
+    "ex71",
+    "ex72",
+    "ex73",
+    "ex74",
+    "ex75",
+    "ex76",
+    "ex77",
+    "ex78",
+    "ex79",
+    "ex80",
+    "ex81",
+    "ex82",
+    "ex83",
+    "ex84",
+    "ex85",
+    "ex86",
+    "ex87",
+    "ex88",
+    "ex89",
+    "ex90",
+    "ex91",
+    "ex92",
+    "ex93",
+    "ex94",
+    "ex95",
+    "ex96",
+    "ex97",
+    "ex98",
+    "ex99"
+  ],
+  "case_assets": {
+    "ex00": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex00.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex01": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex01.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex02": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex02.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex03": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex03.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex04": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex04.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex05": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex05.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex06": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex06.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex07": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex07.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex08": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex08.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex09": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex09.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex10": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex10.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex11": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex11.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex12": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex12.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex13": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex13.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex14": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex14.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex15": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex15.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex16": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex16.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex17": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex17.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex18": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex18.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex19": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex19.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex20": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex20.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex21": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex21.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex22": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex22.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex23": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex23.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex24": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex24.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex25": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex25.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex26": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex26.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex27": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex27.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex28": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex28.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex29": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex29.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex30": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex30.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex31": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex31.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex32": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex32.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex33": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex33.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex34": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex34.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex35": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex35.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex36": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex36.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex37": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex37.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex38": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex38.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex39": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex39.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex40": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex40.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex41": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex41.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex42": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex42.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex43": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex43.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex44": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex44.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex45": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex45.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex46": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex46.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex47": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex47.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex48": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex48.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex49": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex49.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex50": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex50.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex51": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex51.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex52": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex52.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex53": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex53.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex54": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex54.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex55": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex55.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex56": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex56.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex57": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex57.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex58": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex58.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex59": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex59.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex60": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex60.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex61": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex61.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex62": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex62.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex63": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex63.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex64": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex64.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex65": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex65.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex66": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex66.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex67": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex67.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex68": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex68.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex69": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex69.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex70": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex70.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex71": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex71.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex72": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex72.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex73": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex73.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex74": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex74.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex75": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex75.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex76": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex76.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex77": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex77.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex78": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex78.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex79": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex79.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex80": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex80.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex81": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex81.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex82": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex82.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex83": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex83.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex84": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex84.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex85": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex85.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex86": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex86.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex87": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex87.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex88": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex88.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex89": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex89.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex90": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex90.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex91": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex91.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex92": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex92.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex93": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex93.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex94": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex94.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex95": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex95.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex96": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex96.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex97": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex97.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex98": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex98.truth"
+      ],
+      "protected_sources": []
+    },
+    "ex99": {
+      "input_sources": [
+        "contest-assets/work/bench/iwls2023_synth/truth/ex99.truth"
+      ],
+      "protected_sources": []
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/iwls2023_synth/truth/ex00.truth": {
+      "group": "public",
+      "member": "dev/ex00.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex01.truth": {
+      "group": "public",
+      "member": "dev/ex01.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex02.truth": {
+      "group": "public",
+      "member": "dev/ex02.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex03.truth": {
+      "group": "public",
+      "member": "dev/ex03.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex04.truth": {
+      "group": "public",
+      "member": "dev/ex04.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex05.truth": {
+      "group": "public",
+      "member": "dev/ex05.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex06.truth": {
+      "group": "public",
+      "member": "dev/ex06.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex07.truth": {
+      "group": "public",
+      "member": "dev/ex07.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex08.truth": {
+      "group": "public",
+      "member": "dev/ex08.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex09.truth": {
+      "group": "public",
+      "member": "dev/ex09.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex10.truth": {
+      "group": "public",
+      "member": "dev/ex10.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex11.truth": {
+      "group": "public",
+      "member": "dev/ex11.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex12.truth": {
+      "group": "public",
+      "member": "dev/ex12.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex13.truth": {
+      "group": "public",
+      "member": "dev/ex13.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex14.truth": {
+      "group": "public",
+      "member": "dev/ex14.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex15.truth": {
+      "group": "public",
+      "member": "dev/ex15.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex16.truth": {
+      "group": "public",
+      "member": "dev/ex16.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex17.truth": {
+      "group": "public",
+      "member": "dev/ex17.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex18.truth": {
+      "group": "public",
+      "member": "dev/ex18.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex19.truth": {
+      "group": "public",
+      "member": "dev/ex19.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex20.truth": {
+      "group": "public",
+      "member": "dev/ex20.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex21.truth": {
+      "group": "public",
+      "member": "dev/ex21.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex22.truth": {
+      "group": "public",
+      "member": "dev/ex22.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex23.truth": {
+      "group": "public",
+      "member": "dev/ex23.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex24.truth": {
+      "group": "public",
+      "member": "dev/ex24.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex25.truth": {
+      "group": "public",
+      "member": "dev/ex25.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex26.truth": {
+      "group": "public",
+      "member": "dev/ex26.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex27.truth": {
+      "group": "public",
+      "member": "dev/ex27.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex28.truth": {
+      "group": "public",
+      "member": "dev/ex28.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex29.truth": {
+      "group": "public",
+      "member": "dev/ex29.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex30.truth": {
+      "group": "public",
+      "member": "dev/ex30.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex31.truth": {
+      "group": "public",
+      "member": "dev/ex31.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex32.truth": {
+      "group": "public",
+      "member": "dev/ex32.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex33.truth": {
+      "group": "public",
+      "member": "dev/ex33.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex34.truth": {
+      "group": "public",
+      "member": "dev/ex34.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex35.truth": {
+      "group": "public",
+      "member": "dev/ex35.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex36.truth": {
+      "group": "public",
+      "member": "dev/ex36.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex37.truth": {
+      "group": "public",
+      "member": "dev/ex37.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex38.truth": {
+      "group": "public",
+      "member": "dev/ex38.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex39.truth": {
+      "group": "public",
+      "member": "dev/ex39.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex40.truth": {
+      "group": "public",
+      "member": "dev/ex40.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex41.truth": {
+      "group": "public",
+      "member": "dev/ex41.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex42.truth": {
+      "group": "public",
+      "member": "dev/ex42.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex43.truth": {
+      "group": "public",
+      "member": "dev/ex43.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex44.truth": {
+      "group": "public",
+      "member": "dev/ex44.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex45.truth": {
+      "group": "public",
+      "member": "dev/ex45.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex46.truth": {
+      "group": "public",
+      "member": "dev/ex46.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex47.truth": {
+      "group": "public",
+      "member": "dev/ex47.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex48.truth": {
+      "group": "public",
+      "member": "dev/ex48.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex49.truth": {
+      "group": "public",
+      "member": "dev/ex49.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex50.truth": {
+      "group": "public",
+      "member": "dev/ex50.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex51.truth": {
+      "group": "public",
+      "member": "dev/ex51.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex52.truth": {
+      "group": "public",
+      "member": "dev/ex52.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex53.truth": {
+      "group": "public",
+      "member": "dev/ex53.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex54.truth": {
+      "group": "public",
+      "member": "dev/ex54.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex55.truth": {
+      "group": "public",
+      "member": "dev/ex55.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex56.truth": {
+      "group": "public",
+      "member": "dev/ex56.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex57.truth": {
+      "group": "public",
+      "member": "dev/ex57.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex58.truth": {
+      "group": "public",
+      "member": "dev/ex58.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex59.truth": {
+      "group": "public",
+      "member": "dev/ex59.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex60.truth": {
+      "group": "public",
+      "member": "dev/ex60.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex61.truth": {
+      "group": "public",
+      "member": "dev/ex61.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex62.truth": {
+      "group": "public",
+      "member": "dev/ex62.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex63.truth": {
+      "group": "public",
+      "member": "dev/ex63.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex64.truth": {
+      "group": "public",
+      "member": "dev/ex64.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex65.truth": {
+      "group": "public",
+      "member": "dev/ex65.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex66.truth": {
+      "group": "public",
+      "member": "dev/ex66.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex67.truth": {
+      "group": "public",
+      "member": "dev/ex67.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex68.truth": {
+      "group": "public",
+      "member": "dev/ex68.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex69.truth": {
+      "group": "public",
+      "member": "dev/ex69.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex70.truth": {
+      "group": "public",
+      "member": "dev/ex70.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex71.truth": {
+      "group": "public",
+      "member": "dev/ex71.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex72.truth": {
+      "group": "public",
+      "member": "dev/ex72.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex73.truth": {
+      "group": "public",
+      "member": "dev/ex73.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex74.truth": {
+      "group": "public",
+      "member": "dev/ex74.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex75.truth": {
+      "group": "public",
+      "member": "dev/ex75.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex76.truth": {
+      "group": "public",
+      "member": "dev/ex76.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex77.truth": {
+      "group": "public",
+      "member": "dev/ex77.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex78.truth": {
+      "group": "public",
+      "member": "dev/ex78.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex79.truth": {
+      "group": "public",
+      "member": "dev/ex79.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex80.truth": {
+      "group": "public",
+      "member": "dev/ex80.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex81.truth": {
+      "group": "public",
+      "member": "dev/ex81.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex82.truth": {
+      "group": "public",
+      "member": "dev/ex82.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex83.truth": {
+      "group": "public",
+      "member": "dev/ex83.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex84.truth": {
+      "group": "public",
+      "member": "dev/ex84.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex85.truth": {
+      "group": "public",
+      "member": "dev/ex85.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex86.truth": {
+      "group": "public",
+      "member": "dev/ex86.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex87.truth": {
+      "group": "public",
+      "member": "dev/ex87.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex88.truth": {
+      "group": "public",
+      "member": "dev/ex88.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex89.truth": {
+      "group": "public",
+      "member": "dev/ex89.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex90.truth": {
+      "group": "public",
+      "member": "dev/ex90.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex91.truth": {
+      "group": "public",
+      "member": "dev/ex91.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex92.truth": {
+      "group": "public",
+      "member": "dev/ex92.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex93.truth": {
+      "group": "public",
+      "member": "dev/ex93.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex94.truth": {
+      "group": "public",
+      "member": "dev/ex94.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex95.truth": {
+      "group": "public",
+      "member": "dev/ex95.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex96.truth": {
+      "group": "public",
+      "member": "dev/ex96.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex97.truth": {
+      "group": "public",
+      "member": "dev/ex97.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex98.truth": {
+      "group": "public",
+      "member": "dev/ex98.truth",
+      "executable": false
+    },
+    "contest-assets/work/bench/iwls2023_synth/truth/ex99.truth": {
+      "group": "public",
+      "member": "dev/ex99.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex00.truth": {
+      "group": "public",
+      "member": "dev/ex00.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex01.truth": {
+      "group": "public",
+      "member": "dev/ex01.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex02.truth": {
+      "group": "public",
+      "member": "dev/ex02.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex03.truth": {
+      "group": "public",
+      "member": "dev/ex03.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex04.truth": {
+      "group": "public",
+      "member": "dev/ex04.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex05.truth": {
+      "group": "public",
+      "member": "dev/ex05.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex06.truth": {
+      "group": "public",
+      "member": "dev/ex06.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex07.truth": {
+      "group": "public",
+      "member": "dev/ex07.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex08.truth": {
+      "group": "public",
+      "member": "dev/ex08.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex09.truth": {
+      "group": "public",
+      "member": "dev/ex09.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex10.truth": {
+      "group": "public",
+      "member": "dev/ex10.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex11.truth": {
+      "group": "public",
+      "member": "dev/ex11.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex12.truth": {
+      "group": "public",
+      "member": "dev/ex12.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex13.truth": {
+      "group": "public",
+      "member": "dev/ex13.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex14.truth": {
+      "group": "public",
+      "member": "dev/ex14.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex15.truth": {
+      "group": "public",
+      "member": "dev/ex15.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex16.truth": {
+      "group": "public",
+      "member": "dev/ex16.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex17.truth": {
+      "group": "public",
+      "member": "dev/ex17.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex18.truth": {
+      "group": "public",
+      "member": "dev/ex18.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex19.truth": {
+      "group": "public",
+      "member": "dev/ex19.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex20.truth": {
+      "group": "public",
+      "member": "dev/ex20.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex21.truth": {
+      "group": "public",
+      "member": "dev/ex21.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex22.truth": {
+      "group": "public",
+      "member": "dev/ex22.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex23.truth": {
+      "group": "public",
+      "member": "dev/ex23.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex24.truth": {
+      "group": "public",
+      "member": "dev/ex24.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex25.truth": {
+      "group": "public",
+      "member": "dev/ex25.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex26.truth": {
+      "group": "public",
+      "member": "dev/ex26.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex27.truth": {
+      "group": "public",
+      "member": "dev/ex27.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex28.truth": {
+      "group": "public",
+      "member": "dev/ex28.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex29.truth": {
+      "group": "public",
+      "member": "dev/ex29.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex30.truth": {
+      "group": "public",
+      "member": "dev/ex30.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex31.truth": {
+      "group": "public",
+      "member": "dev/ex31.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex32.truth": {
+      "group": "public",
+      "member": "dev/ex32.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex33.truth": {
+      "group": "public",
+      "member": "dev/ex33.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex34.truth": {
+      "group": "public",
+      "member": "dev/ex34.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex35.truth": {
+      "group": "public",
+      "member": "dev/ex35.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex36.truth": {
+      "group": "public",
+      "member": "dev/ex36.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex37.truth": {
+      "group": "public",
+      "member": "dev/ex37.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex38.truth": {
+      "group": "public",
+      "member": "dev/ex38.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex39.truth": {
+      "group": "public",
+      "member": "dev/ex39.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex40.truth": {
+      "group": "public",
+      "member": "dev/ex40.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex41.truth": {
+      "group": "public",
+      "member": "dev/ex41.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex42.truth": {
+      "group": "public",
+      "member": "dev/ex42.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex43.truth": {
+      "group": "public",
+      "member": "dev/ex43.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex44.truth": {
+      "group": "public",
+      "member": "dev/ex44.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex45.truth": {
+      "group": "public",
+      "member": "dev/ex45.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex46.truth": {
+      "group": "public",
+      "member": "dev/ex46.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex47.truth": {
+      "group": "public",
+      "member": "dev/ex47.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex48.truth": {
+      "group": "public",
+      "member": "dev/ex48.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex49.truth": {
+      "group": "public",
+      "member": "dev/ex49.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex50.truth": {
+      "group": "public",
+      "member": "dev/ex50.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex51.truth": {
+      "group": "public",
+      "member": "dev/ex51.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex52.truth": {
+      "group": "public",
+      "member": "dev/ex52.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex53.truth": {
+      "group": "public",
+      "member": "dev/ex53.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex54.truth": {
+      "group": "public",
+      "member": "dev/ex54.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex55.truth": {
+      "group": "public",
+      "member": "dev/ex55.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex56.truth": {
+      "group": "public",
+      "member": "dev/ex56.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex57.truth": {
+      "group": "public",
+      "member": "dev/ex57.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex58.truth": {
+      "group": "public",
+      "member": "dev/ex58.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex59.truth": {
+      "group": "public",
+      "member": "dev/ex59.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex60.truth": {
+      "group": "public",
+      "member": "dev/ex60.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex61.truth": {
+      "group": "public",
+      "member": "dev/ex61.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex62.truth": {
+      "group": "public",
+      "member": "dev/ex62.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex63.truth": {
+      "group": "public",
+      "member": "dev/ex63.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex64.truth": {
+      "group": "public",
+      "member": "dev/ex64.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex65.truth": {
+      "group": "public",
+      "member": "dev/ex65.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex66.truth": {
+      "group": "public",
+      "member": "dev/ex66.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex67.truth": {
+      "group": "public",
+      "member": "dev/ex67.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex68.truth": {
+      "group": "public",
+      "member": "dev/ex68.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex69.truth": {
+      "group": "public",
+      "member": "dev/ex69.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex70.truth": {
+      "group": "public",
+      "member": "dev/ex70.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex71.truth": {
+      "group": "public",
+      "member": "dev/ex71.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex72.truth": {
+      "group": "public",
+      "member": "dev/ex72.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex73.truth": {
+      "group": "public",
+      "member": "dev/ex73.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex74.truth": {
+      "group": "public",
+      "member": "dev/ex74.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex75.truth": {
+      "group": "public",
+      "member": "dev/ex75.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex76.truth": {
+      "group": "public",
+      "member": "dev/ex76.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex77.truth": {
+      "group": "public",
+      "member": "dev/ex77.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex78.truth": {
+      "group": "public",
+      "member": "dev/ex78.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex79.truth": {
+      "group": "public",
+      "member": "dev/ex79.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex80.truth": {
+      "group": "public",
+      "member": "dev/ex80.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex81.truth": {
+      "group": "public",
+      "member": "dev/ex81.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex82.truth": {
+      "group": "public",
+      "member": "dev/ex82.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex83.truth": {
+      "group": "public",
+      "member": "dev/ex83.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex84.truth": {
+      "group": "public",
+      "member": "dev/ex84.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex85.truth": {
+      "group": "public",
+      "member": "dev/ex85.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex86.truth": {
+      "group": "public",
+      "member": "dev/ex86.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex87.truth": {
+      "group": "public",
+      "member": "dev/ex87.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex88.truth": {
+      "group": "public",
+      "member": "dev/ex88.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex89.truth": {
+      "group": "public",
+      "member": "dev/ex89.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex90.truth": {
+      "group": "public",
+      "member": "dev/ex90.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex91.truth": {
+      "group": "public",
+      "member": "dev/ex91.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex92.truth": {
+      "group": "public",
+      "member": "dev/ex92.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex93.truth": {
+      "group": "public",
+      "member": "dev/ex93.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex94.truth": {
+      "group": "public",
+      "member": "dev/ex94.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex95.truth": {
+      "group": "public",
+      "member": "dev/ex95.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex96.truth": {
+      "group": "public",
+      "member": "dev/ex96.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex97.truth": {
+      "group": "public",
+      "member": "dev/ex97.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex98.truth": {
+      "group": "public",
+      "member": "dev/ex98.truth",
+      "executable": false
+    },
+    "development/tasks/iwls2023_synth/dev/ex99.truth": {
+      "group": "public",
+      "member": "dev/ex99.truth",
+      "executable": false
+    }
+  }
+}

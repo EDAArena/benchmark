@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "task_id": "iccad2024b",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/iccad2024b/v1/public",
+      "manifest_sha256": "7466973b7fc48f9f2f3c3a66b1dc18b69e0a2888882a9c61949b58b2e57a9cb0",
+      "members": 4,
+      "uncompressed_bytes": 50841479,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 12827024,
+        "sha256": "87942fd28ffaf1af7b8b5cdfcb11dab5da5a66dba28fa903f62c23c6482d4ed0"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/iccad2024b/v1/hidden",
+      "manifest_sha256": "79336a2f9b45d63c802050aa1d3c172b5ff5677df0d9661ade78d492e84960f1",
+      "members": 4,
+      "uncompressed_bytes": 56095781,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 13960507,
+        "sha256": "c06361b95841f260a2adf2d63667a673b55af52442ce0633024f17e46cbf1a5b"
+      }
+    },
+    "judge": null
+  },
+  "public": [
+    "testcase1_0614",
+    "testcase1_0812",
+    "testcase2_0812",
+    "testcase3"
+  ],
+  "hidden": [
+    "hidden1",
+    "hidden2",
+    "hidden3",
+    "hidden4"
+  ],
+  "scored_cases": [
+    "testcase1_0812",
+    "testcase2_0812",
+    "testcase3",
+    "hidden1",
+    "hidden2",
+    "hidden3",
+    "hidden4"
+  ],
+  "case_assets": {
+    "testcase1_0614": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2024b/testcase1_0614.txt"
+      ],
+      "protected_sources": []
+    },
+    "testcase1_0812": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2024b/testcase1_0812.txt"
+      ],
+      "protected_sources": []
+    },
+    "testcase2_0812": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2024b/testcase2_0812.txt"
+      ],
+      "protected_sources": []
+    },
+    "testcase3": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2024b/testcase3.txt"
+      ],
+      "protected_sources": []
+    },
+    "hidden1": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2024b/hiddencase01.txt"
+      ],
+      "protected_sources": []
+    },
+    "hidden2": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2024b/hiddencase02.txt"
+      ],
+      "protected_sources": []
+    },
+    "hidden3": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2024b/hiddencase03.txt"
+      ],
+      "protected_sources": []
+    },
+    "hidden4": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2024b/hiddencase04.txt"
+      ],
+      "protected_sources": []
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/iccad2024b/hiddencase01.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2024b/hiddencase01.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024b/hiddencase02.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2024b/hiddencase02.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024b/hiddencase03.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2024b/hiddencase03.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024b/hiddencase04.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2024b/hiddencase04.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024b/testcase1_0614.txt": {
+      "group": "public",
+      "member": "dev/testcase1_0614.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024b/testcase1_0812.txt": {
+      "group": "public",
+      "member": "dev/testcase1_0812.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024b/testcase2_0812.txt": {
+      "group": "public",
+      "member": "dev/testcase2_0812.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2024b/testcase3.txt": {
+      "group": "public",
+      "member": "dev/testcase3.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2024b/dev/testcase1_0614.txt": {
+      "group": "public",
+      "member": "dev/testcase1_0614.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2024b/dev/testcase1_0812.txt": {
+      "group": "public",
+      "member": "dev/testcase1_0812.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2024b/dev/testcase2_0812.txt": {
+      "group": "public",
+      "member": "dev/testcase2_0812.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2024b/dev/testcase3.txt": {
+      "group": "public",
+      "member": "dev/testcase3.txt",
+      "executable": false
+    }
+  }
+}

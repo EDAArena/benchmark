@@ -1,0 +1,10 @@
+{
+  "ariane133_51": 30,
+  "ariane133_68": 30,
+  "mempool_tile": 30,
+  "bsg_chip": 300,
+  "nvdla": 30,
+  "mempool_group": 1000,
+  "mempool_cluster": 10000,
+  "tera_cluster": 50000
+}

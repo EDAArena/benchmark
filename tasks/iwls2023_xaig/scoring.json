@@ -1,0 +1,714 @@
+{
+  "method": "cost",
+  "unit": "XAIG 门数",
+  "rule": "通过等价验证后逐函数比较 AND 与 XOR 的总数，对 100 个函数等权平均。",
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "ex00",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex01",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex02",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex03",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex04",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex05",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex06",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex07",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex08",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex09",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex10",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex11",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex12",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex13",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex14",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex15",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex16",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex17",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex18",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex19",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex20",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex21",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex22",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex23",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex24",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex25",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex26",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex27",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex28",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex29",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex30",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex31",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex32",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex33",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex34",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex35",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex36",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex37",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex38",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex39",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex40",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex41",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex42",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex43",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex44",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex45",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex46",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex47",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex48",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex49",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex50",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex51",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex52",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex53",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex54",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex55",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex56",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex57",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex58",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex59",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex60",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex61",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex62",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex63",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex64",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex65",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex66",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex67",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex68",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex69",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex70",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex71",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex72",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex73",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex74",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex75",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex76",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex77",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex78",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex79",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex80",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex81",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex82",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex83",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex84",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex85",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex86",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex87",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex88",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex89",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex90",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex91",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex92",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex93",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex94",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex95",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex96",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Google"
+    },
+    {
+      "name": "ex97",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex98",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex99",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    }
+  ],
+  "tieBreak": [
+    "valid",
+    "validGain"
+  ],
+  "reference": [
+    51,
+    170,
+    306,
+    52,
+    24,
+    565,
+    38,
+    11,
+    999,
+    398,
+    34,
+    161,
+    9,
+    20,
+    24,
+    1381,
+    125,
+    14,
+    5311,
+    66,
+    162,
+    28,
+    415,
+    18,
+    135,
+    107,
+    168,
+    300,
+    398,
+    644,
+    16,
+    172,
+    18,
+    132,
+    1284,
+    16,
+    77,
+    99,
+    64,
+    25,
+    56,
+    16,
+    72,
+    79,
+    32,
+    53,
+    30,
+    105,
+    1096,
+    40,
+    226,
+    122,
+    27,
+    24,
+    426,
+    28,
+    114,
+    29,
+    283,
+    134,
+    165,
+    64,
+    15,
+    47,
+    257,
+    64,
+    1158,
+    185,
+    43,
+    90,
+    220,
+    27,
+    83,
+    124,
+    52,
+    111,
+    109,
+    167,
+    414,
+    23,
+    211,
+    21,
+    62,
+    38,
+    30,
+    75,
+    226,
+    207,
+    200,
+    10,
+    18,
+    54,
+    142,
+    44,
+    175,
+    28,
+    12,
+    30,
+    68,
+    21
+  ]
+}

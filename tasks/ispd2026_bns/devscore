@@ -1,0 +1,97 @@
+#!/usr/bin/env bash
+# Solver execution stays in the agent container. Only declared outputs cross
+# the narrow development-case-only feedback bridge; no host command is run.
+set -u
+unset CDPATH
+if [[ $# -ne 1 && ( $# -ne 3 || ${2:-} != --case ) ]]; then
+  echo "usage: devscore <submission> [--case <public-case>]" >&2; exit 2
+fi
+sub="$1"
+if [ -d "$sub" ]; then
+  workdir=$(cd -- "$sub" && pwd) || exit 2
+  exe="$workdir/submit"
+else
+  workdir=$(cd -- "$(dirname -- "$sub")" && pwd) || exit 2
+  exe="$workdir/$(basename -- "$sub")"
+fi
+[ -x "$exe" ] || { echo "no executable submission at: $exe" >&2; exit 2; }
+CLIENT="${EDA_FEEDBACK_CLIENT:-/feedback-client/client.py}"
+[ -r "$CLIENT" ] || { echo "INFRA_ERROR: development feedback service is not mounted" >&2; exit 2; }
+DEV="${DEVTOOL_DEV:-/devtask}"
+PLATFORM="${DEV_PLATFORM:-/devplatform}"
+[ -d "$DEV" ] && [ -d "$PLATFORM" ] || { echo "INFRA_ERROR: development input/platform missing" >&2; exit 2; }
+DEV=$(cd -- "$DEV" && pwd) || exit 2
+PLATFORM=$(cd -- "$PLATFORM" && pwd) || exit 2
+CASE=${3:-aes_cipher_top}
+case "$CASE" in
+  aes_cipher_top|aes_cipher_top_v2|ariane|ariane_v2|bsg_chip|bsg_chip_v2|jpeg_encoder|jpeg_encoder_v2) ;;
+  *) echo "Choose an official public case" >&2; exit 2;;
+esac
+DESIGN=${CASE%_v2}
+DEV="$DEV/$CASE"
+for file in contest.def contest.v contest.sdc required_lefs.txt; do
+  [ -r "$DEV/$file" ] || { echo "INFRA_ERROR: development input missing: $file" >&2; exit 2; }
+done
+run=$(mktemp -d) || exit 2
+cleanup() {
+  if [[ -d "$run/out" && ! -L "$run/out" ]]; then
+    chmod u+w -- "$run/out"
+  fi
+  rm -rf -- "$run"
+}
+trap cleanup EXIT
+run_abs=$(cd -- "$run" && pwd) || exit 2
+run=$run_abs
+mkdir -p "$run/out" "$run/feedback" || exit 2
+# The solver limit of the final scoring (`limits.time_s` of task.yaml): a program still running at it is killed and
+# its case fails there, and so it does here. A program that withstood the first signal is killed five seconds on.
+LIMIT=18000
+started=$(date +%s)
+(cd -- "$workdir" && timeout --kill-after=5s "${LIMIT}s" "$exe" "$DEV" "$PLATFORM" "$run/out" "$DESIGN") >"$run/sub.log" 2>&1
+rc=$?
+if [[ $rc -eq 124 || ( $rc -eq 137 && $(( $(date +%s) - started )) -ge $((LIMIT + 3)) ) ]]; then
+  echo "TIMEOUT: the program was killed at the time limit of $LIMIT seconds: the case fails, as in the final evaluation"
+  exit 1
+fi
+if [ "$rc" -ne 0 ]; then
+  echo "submission FAILED (exit $rc):"; tail -8 "$run/sub.log"; exit 1
+fi
+if [[ ! -e "$run/out/contest.def" && ! -L "$run/out/contest.def" ]]; then
+  echo "NO_OUTPUT: contest.def"; exit 1
+fi
+for file in contest.def contest.v; do
+  artifact="$run/out/$file"
+  if [[ -L "$artifact" || ( -e "$artifact" && ( ! -f "$artifact" || ! -r "$artifact" ) ) ]]; then
+    echo "INVALID: $file must be a readable regular file"; exit 1
+  fi
+  if [[ -e "$artifact" ]]; then
+    ln -- "$artifact" "$run/feedback/$file" 2>/dev/null ||
+      cp --reflink=auto -- "$artifact" "$run/feedback/$file" || exit 2
+  fi
+done
+echo "=== development design: $CASE ==="
+# The verdict is waited for as long as the evaluation takes: the organiser limits a flow to five hours and states
+# no shorter one. Judging the two bsg cases takes about 83 minutes.
+python3 "$CLIENT" --case "$CASE" --output-dir "$run/feedback" >"$run/feedback.json" 2>"$run/client.err"
+rc=$?
+if [ "$rc" -ne 0 ]; then
+  cat "$run/client.err" >&2
+  if grep -q '^NO SCORE: the output is larger than ' "$run/client.err"; then
+    exit 1
+  fi
+  if [ -s "$run/feedback.json" ]; then
+    cat "$run/feedback.json"
+  else
+    echo "INFRA_ERROR: no development verdict (client exit $rc)" >&2
+  fi
+  exit 2
+fi
+python3 - "$run/feedback.json" <<'PY'
+import json, sys
+r = json.load(open(sys.argv[1]))
+print(json.dumps(r, indent=2, ensure_ascii=False))
+print("S_PPA is higher-is-better and requires both legality and equivalence.")
+s = r.get("status")
+sys.exit(0 if s in ("VALID", "SCORED") and r.get("legal") is not False
+         else 1 if s in ("INVALID", "NO_OUTPUT", "CRASH", "TIMEOUT") else 2)
+PY

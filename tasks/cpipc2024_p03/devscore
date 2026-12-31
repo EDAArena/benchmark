@@ -1,0 +1,76 @@
+#!/usr/bin/env bash
+# Score the development placement with the same evaluator as final scoring.
+set -u
+if [[ $# -ne 1 && ( $# -ne 3 || ${2:-} != --case ) ]]; then
+  echo "usage: devscore <submission> [--case case01|case02|case03|case04]" >&2
+  exit 2
+fi
+case_id=${3:-case01}
+if [[ $case_id != case0[1-4] ]]; then echo "Only public cases case01–case04 are available" >&2; exit 2; fi
+exe=$1
+if [[ -d $exe ]]; then exe="$exe/submit"; fi
+[[ $exe = /* ]] || exe="$PWD/$exe"
+[[ -f $exe && -x $exe ]] || { echo "no executable submission at: $exe" >&2; exit 2; }
+client="${EDA_FEEDBACK_CLIENT:-/feedback-client/client.py}"
+[ -r "$client" ] || { echo "INFRA_ERROR: development feedback service is not mounted" >&2; exit 2; }
+run=$(mktemp -d) || exit 2
+[[ $run = /* ]] || run="$PWD/$run"       # TMPDIR may be relative, and the solver runs from another directory
+cleanup() {
+  if [[ ! -L $run/out && -d $run/out && ( ! -w $run/out || ! -x $run/out ) ]]; then
+    chmod u+rwx -- "$run/out"
+  fi
+  rm -rf -- "$run"
+}
+trap cleanup EXIT
+mkdir -p "$run/in" "$run/out" || exit 2
+dev="${DEVTOOL_DEV:-/devtask}"
+cp "$dev/$case_id"/design.* "$run/in/" || exit 2
+entry="$run/out/design.fpga.out"
+# The solver limit of the final scoring (`limits.time_s` of task.yaml): a program still running at it is killed and
+# its case fails there, and so it does here. A program that withstood the first signal is killed five seconds on.
+LIMIT=3600
+# As the sealed judge runs the solver: from the directory that holds it, with absolute paths.
+started=$(date +%s)
+(cd -- "$(dirname -- "$exe")" && timeout --kill-after=5s "${LIMIT}s" "$exe" "$run/in" "$entry") >"$run/submit.log" 2>&1
+rc=$?
+if [[ $rc -eq 124 || ( $rc -eq 137 && $(( $(date +%s) - started )) -ge $((LIMIT + 3)) ) ]]; then
+  echo "TIMEOUT: the program was killed at the time limit of $LIMIT seconds: the case fails, as in the final evaluation"
+  exit 1
+fi
+if [[ $rc -ne 0 ]]; then
+  echo "CRASH: submission exited unsuccessfully"
+  tail -8 "$run/submit.log"
+  exit 1
+fi
+# Match sealed delivery for missing, linked, special and unreadable entries.
+if [[ -d $run/out && ! -x $run/out ]]; then
+  echo "INVALID: cannot read design.fpga.out: Permission denied"
+  exit 1
+fi
+if [[ ! -L $entry && ! -e $entry ]]; then
+  echo "NO_OUTPUT: declared entry output not produced: design.fpga.out"
+  exit 1
+fi
+if [[ -L $entry || ! -f $entry ]]; then
+  echo "INVALID: declared entry output cannot be delivered: design.fpga.out is not a regular file"
+  exit 1
+fi
+[ -r "$entry" ] || { echo "INVALID: cannot read design.fpga.out: Permission denied"; exit 1; }
+# The judge reads the entry output alone: a scratch file beside it is not sent.
+mkdir "$run/feedback" || exit 2
+ln -s "$entry" "$run/feedback/design.fpga.out" || exit 2
+python3 "$client" --case "$case_id" --output-dir "$run/feedback" >"$run/feedback.json" || {
+  echo "INFRA_ERROR: no development verdict" >&2
+  exit 2
+}
+python3 - "$run/feedback.json" <<'VERDICT'
+import json
+import sys
+with open(sys.argv[1]) as source:
+    result = json.load(source)
+print(json.dumps(result, indent=2, ensure_ascii=False))
+status = result["status"]
+if status == "VALID" and result.get("legal") is True:
+    sys.exit(0)
+sys.exit(1 if status in {"INVALID", "NO_OUTPUT", "CRASH", "TIMEOUT"} else 2)
+VERDICT

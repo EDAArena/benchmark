@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "task_id": "hwmcc24_safety",
+  "roles": {
+    "agent": {
+      "image": "cpu",
+      "packages": [
+        "tasks/hwmcc24_safety/common"
+      ],
+      "mounts": [
+        "/dev-feedback",
+        "/devtask",
+        "/devtool",
+        "/feedback-client",
+        "/opt/eda-development-files",
+        "/smoke-client"
+      ],
+      "environment": {}
+    },
+    "solver": {
+      "image": "cpu",
+      "packages": [],
+      "mounts": [],
+      "environment": {}
+    },
+    "judge": {
+      "image": "judge",
+      "packages": [
+        "tasks/hwmcc24_safety/common"
+      ],
+      "mounts": [
+        "/eda-blackbox.py",
+        "/opt/eda-benchmark"
+      ],
+      "environment": {
+        "PATH": "/eda-judge-tools/bin:/opt/eda-judge/venv/bin:/opt/openroad:/opt/ngspice:/usr/local/bin:/usr/bin:/bin"
+      }
+    }
+  },
+  "layout_sha256": "b97f237fe3fe57b3a213cf59e6e4a6041c03d1fb7d6fb3b67f1c348c502d23fc",
+  "development": {
+    "cpus": 32,
+    "memory_mib": 114440
+  },
+  "judging": {
+    "memory_gib": 128,
+    "control_allowance_s": 0
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "schema_version": 1,
+  "task_id": "hwmcc24_safety",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/hwmcc24_safety/v1/public",
+      "manifest_sha256": "145c7833409bfc43bbf767346edadbf157ab051c54312b80067f40e4e78c92db",
+      "members": 8,
+      "uncompressed_bytes": 820682,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 356620,
+        "sha256": "a8b3bcc3e81068efacfd096021f84707fd9b364b7bd5f86cfb4ccca3869c6e8e"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/hwmcc24_safety/v1/hidden",
+      "manifest_sha256": "4e444bc2674d76176fd494ecd423fcbe0fbbde45d4de5f0aa8a7e09bccffeb98",
+      "members": 12,
+      "uncompressed_bytes": 26439836,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 7705309,
+        "sha256": "ee2e4b10f093be12e11f81441c1ed1ace0e81c146ee70cdedd67763be138c7b9"
+      }
+    },
+    "judge": null
+  },
+  "public": [
+    "anderson_3_p1",
+    "vis_vsa16a_p6",
+    "ponylink_txlen",
+    "picorv32_mutcx_p2",
+    "h_arbiter",
+    "sw_ball2004_2",
+    "stack_p2",
+    "fib_37"
+  ],
+  "hidden": [
+    "mul9",
+    "arbitrated_fifo_n5",
+    "ridecore_unsafe",
+    "rocket_2045",
+    "ila_ridecore_lbu",
+    "xepic_a03",
+    "cal182",
+    "gen53",
+    "dspfilters_fastfir_p06",
+    "minepump_spec3_p45",
+    "token_ring_03",
+    "byte_add_1"
+  ],
+  "scored_cases": [
+    "mul9",
+    "arbitrated_fifo_n5",
+    "ridecore_unsafe",
+    "rocket_2045",
+    "ila_ridecore_lbu",
+    "xepic_a03",
+    "cal182",
+    "gen53",
+    "dspfilters_fastfir_p06",
+    "minepump_spec3_p45",
+    "token_ring_03",
+    "byte_add_1"
+  ],
+  "case_assets": {
+    "anderson_3_p1": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/anderson_3_p1.aig"
+      ],
+      "protected_sources": []
+    },
+    "vis_vsa16a_p6": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/vis_vsa16a_p6.aig"
+      ],
+      "protected_sources": []
+    },
+    "ponylink_txlen": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/ponylink_txlen.aig"
+      ],
+      "protected_sources": []
+    },
+    "picorv32_mutcx_p2": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/picorv32_mutcx_p2.aig"
+      ],
+      "protected_sources": []
+    },
+    "h_arbiter": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/h_arbiter.aig"
+      ],
+      "protected_sources": []
+    },
+    "sw_ball2004_2": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/sw_ball2004_2.aig"
+      ],
+      "protected_sources": []
+    },
+    "stack_p2": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/stack_p2.aig"
+      ],
+      "protected_sources": []
+    },
+    "fib_37": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/fib_37.aig"
+      ],
+      "protected_sources": []
+    },
+    "mul9": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/mul9.aig"
+      ],
+      "protected_sources": []
+    },
+    "arbitrated_fifo_n5": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/arbitrated_fifo_n5.aig"
+      ],
+      "protected_sources": []
+    },
+    "ridecore_unsafe": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/ridecore_unsafe.aig"
+      ],
+      "protected_sources": []
+    },
+    "rocket_2045": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/rocket_2045.aig"
+      ],
+      "protected_sources": []
+    },
+    "ila_ridecore_lbu": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/ila_ridecore_lbu.aig"
+      ],
+      "protected_sources": []
+    },
+    "xepic_a03": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/xepic_a03.aig"
+      ],
+      "protected_sources": []
+    },
+    "cal182": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/cal182.aig"
+      ],
+      "protected_sources": []
+    },
+    "gen53": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/gen53.aig"
+      ],
+      "protected_sources": []
+    },
+    "dspfilters_fastfir_p06": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/dspfilters_fastfir_p06.aig"
+      ],
+      "protected_sources": []
+    },
+    "minepump_spec3_p45": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/minepump_spec3_p45.aig"
+      ],
+      "protected_sources": []
+    },
+    "token_ring_03": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/token_ring_03.aig"
+      ],
+      "protected_sources": []
+    },
+    "byte_add_1": {
+      "input_sources": [
+        "contest-assets/work/bench/hwmcc24_safety/cases/byte_add_1.aig"
+      ],
+      "protected_sources": []
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/hwmcc24_safety/cases/anderson_3_p1.aig": {
+      "group": "public",
+      "member": "dev/anderson_3_p1.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/hwmcc24_safety/cases/arbitrated_fifo_n5.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/hwmcc24_safety/cases/arbitrated_fifo_n5.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/hwmcc24_safety/cases/byte_add_1.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/hwmcc24_safety/cases/byte_add_1.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/hwmcc24_safety/cases/cal182.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/hwmcc24_safety/cases/cal182.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/hwmcc24_safety/cases/dspfilters_fastfir_p06.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/hwmcc24_safety/cases/dspfilters_fastfir_p06.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/hwmcc24_safety/cases/fib_37.aig": {
+      "group": "public",
+      "member": "dev/fib_37.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/hwmcc24_safety/cases/gen53.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/hwmcc24_safety/cases/gen53.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/hwmcc24_safety/cases/h_arbiter.aig": {
+      "group": "public",
+      "member": "dev/h_arbiter.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/hwmcc24_safety/cases/ila_ridecore_lbu.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/hwmcc24_safety/cases/ila_ridecore_lbu.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/hwmcc24_safety/cases/minepump_spec3_p45.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/hwmcc24_safety/cases/minepump_spec3_p45.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/hwmcc24_safety/cases/mul9.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/hwmcc24_safety/cases/mul9.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/hwmcc24_safety/cases/picorv32_mutcx_p2.aig": {
+      "group": "public",
+      "member": "dev/picorv32_mutcx_p2.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/hwmcc24_safety/cases/ponylink_txlen.aig": {
+      "group": "public",
+      "member": "dev/ponylink_txlen.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/hwmcc24_safety/cases/ridecore_unsafe.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/hwmcc24_safety/cases/ridecore_unsafe.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/hwmcc24_safety/cases/rocket_2045.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/hwmcc24_safety/cases/rocket_2045.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/hwmcc24_safety/cases/stack_p2.aig": {
+      "group": "public",
+      "member": "dev/stack_p2.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/hwmcc24_safety/cases/sw_ball2004_2.aig": {
+      "group": "public",
+      "member": "dev/sw_ball2004_2.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/hwmcc24_safety/cases/token_ring_03.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/hwmcc24_safety/cases/token_ring_03.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/hwmcc24_safety/cases/vis_vsa16a_p6.aig": {
+      "group": "public",
+      "member": "dev/vis_vsa16a_p6.aig",
+      "executable": false
+    },
+    "contest-assets/work/bench/hwmcc24_safety/cases/xepic_a03.aig": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/hwmcc24_safety/cases/xepic_a03.aig",
+      "executable": false
+    },
+    "development/tasks/hwmcc24_safety/dev/anderson_3_p1.aig": {
+      "group": "public",
+      "member": "dev/anderson_3_p1.aig",
+      "executable": false
+    },
+    "development/tasks/hwmcc24_safety/dev/fib_37.aig": {
+      "group": "public",
+      "member": "dev/fib_37.aig",
+      "executable": false
+    },
+    "development/tasks/hwmcc24_safety/dev/h_arbiter.aig": {
+      "group": "public",
+      "member": "dev/h_arbiter.aig",
+      "executable": false
+    },
+    "development/tasks/hwmcc24_safety/dev/picorv32_mutcx_p2.aig": {
+      "group": "public",
+      "member": "dev/picorv32_mutcx_p2.aig",
+      "executable": false
+    },
+    "development/tasks/hwmcc24_safety/dev/ponylink_txlen.aig": {
+      "group": "public",
+      "member": "dev/ponylink_txlen.aig",
+      "executable": false
+    },
+    "development/tasks/hwmcc24_safety/dev/stack_p2.aig": {
+      "group": "public",
+      "member": "dev/stack_p2.aig",
+      "executable": false
+    },
+    "development/tasks/hwmcc24_safety/dev/sw_ball2004_2.aig": {
+      "group": "public",
+      "member": "dev/sw_ball2004_2.aig",
+      "executable": false
+    },
+    "development/tasks/hwmcc24_safety/dev/vis_vsa16a_p6.aig": {
+      "group": "public",
+      "member": "dev/vis_vsa16a_p6.aig",
+      "executable": false
+    }
+  }
+}

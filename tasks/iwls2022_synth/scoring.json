@@ -1,0 +1,714 @@
+{
+  "method": "cost",
+  "unit": "AIG 门数",
+  "rule": "通过等价验证后逐函数比较 AND 数，对 100 个函数等权平均。",
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "ex00",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex01",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex02",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCLA · 2025"
+    },
+    {
+      "name": "ex03",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex04",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex05",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex06",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex07",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex08",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL · 2025"
+    },
+    {
+      "name": "ex09",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL · 2025"
+    },
+    {
+      "name": "ex10",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex11",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex12",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex13",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex14",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex15",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex16",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex17",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex18",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex19",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex20",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex21",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex22",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex23",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex24",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex25",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL · 2025"
+    },
+    {
+      "name": "ex26",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex27",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex28",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex29",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex30",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex31",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL · 2025"
+    },
+    {
+      "name": "ex32",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex33",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex34",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex35",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NTU"
+    },
+    {
+      "name": "ex36",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL · 2025"
+    },
+    {
+      "name": "ex37",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex38",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex39",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex40",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex41",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex42",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex43",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex44",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex45",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL · 2025"
+    },
+    {
+      "name": "ex46",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex47",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex48",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL · 2025"
+    },
+    {
+      "name": "ex49",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex50",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex51",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex52",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex53",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex54",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TUW"
+    },
+    {
+      "name": "ex55",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCLA · 2025"
+    },
+    {
+      "name": "ex56",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex57",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex58",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex59",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex60",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex61",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex62",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex63",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex64",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex65",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex66",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex67",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex68",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex69",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex70",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex71",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex72",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex73",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex74",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex75",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex76",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex77",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex78",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex79",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex80",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL · 2025"
+    },
+    {
+      "name": "ex81",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex82",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCLA · 2025"
+    },
+    {
+      "name": "ex83",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UF & UL · 2025"
+    },
+    {
+      "name": "ex84",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCLA · 2025"
+    },
+    {
+      "name": "ex85",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex86",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex87",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex88",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex89",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex90",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex91",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex92",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex93",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex94",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex95",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex96",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex97",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP & JetBrains · 2025"
+    },
+    {
+      "name": "ex98",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCB & NTU · 2025"
+    },
+    {
+      "name": "ex99",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "UCLA · 2025"
+    }
+  ],
+  "tieBreak": [
+    "valid",
+    "validGain"
+  ],
+  "reference": [
+    21,
+    23,
+    60,
+    24,
+    249,
+    36,
+    895,
+    101,
+    468,
+    452,
+    10,
+    20,
+    30,
+    40,
+    52,
+    66,
+    18,
+    24,
+    32,
+    38,
+    46,
+    56,
+    63,
+    72,
+    78,
+    89,
+    95,
+    105,
+    39,
+    35,
+    68,
+    1152,
+    44,
+    67,
+    44,
+    15,
+    1192,
+    130,
+    27,
+    152,
+    171,
+    17,
+    28,
+    37,
+    48,
+    172,
+    31,
+    25,
+    399,
+    39,
+    18,
+    26,
+    18,
+    33,
+    12,
+    99,
+    29,
+    79,
+    66,
+    118,
+    51,
+    372,
+    40,
+    167,
+    165,
+    239,
+    161,
+    4643,
+    106,
+    101,
+    91,
+    118,
+    132,
+    87,
+    140,
+    135,
+    144,
+    192,
+    269,
+    163,
+    398,
+    184,
+    474,
+    485,
+    97,
+    144,
+    125,
+    255,
+    229,
+    143,
+    385,
+    183,
+    28,
+    39,
+    33,
+    56,
+    64,
+    55,
+    118,
+    69
+  ]
+}

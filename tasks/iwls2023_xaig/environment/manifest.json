@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "task_id": "iwls2023_xaig",
+  "roles": {
+    "agent": {
+      "image": "cpu",
+      "packages": [],
+      "mounts": [
+        "/dev-feedback",
+        "/devtask",
+        "/feedback-client",
+        "/opt/eda-development-files",
+        "/smoke-client"
+      ],
+      "environment": {}
+    },
+    "solver": {
+      "image": "cpu",
+      "packages": [],
+      "mounts": [],
+      "environment": {}
+    },
+    "judge": {
+      "image": "judge",
+      "packages": [
+        "tools/abc",
+        "tools/native-common"
+      ],
+      "mounts": [
+        "/eda-blackbox.py",
+        "/eda-judge-tools",
+        "/opt/eda-benchmark"
+      ],
+      "environment": {
+        "PATH": "/eda-judge-tools/bin:/opt/eda-judge/venv/bin:/opt/openroad:/opt/ngspice:/usr/local/bin:/usr/bin:/bin"
+      }
+    }
+  },
+  "layout_sha256": "62b5e392daf467de7fb317e6ff65d407cd28d4d15f18aab2f5cbb61ffee8431e",
+  "development": {
+    "cpus": 8,
+    "memory_mib": 32768
+  },
+  "judging": {
+    "memory_gib": 128,
+    "control_allowance_s": 0
+  }
+}

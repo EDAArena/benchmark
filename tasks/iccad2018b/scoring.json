@@ -1,0 +1,42 @@
+{
+  "method": "totalCost",
+  "unit": "总线布线总成本",
+  "rule": "将四例成本相加，与基准总成本比较后计分。间距惩罚包含过孔与其他信号位导线重叠的罚价。任一用例无效，整题记 −100 分。",
+  "requireAll": true,
+  "cases": [
+    {
+      "name": "beta_1",
+      "weight": 0.25,
+      "visible": false,
+      "solution": "DAG"
+    },
+    {
+      "name": "beta_2",
+      "weight": 0.25,
+      "visible": false,
+      "solution": "DAG"
+    },
+    {
+      "name": "beta_3",
+      "weight": 0.25,
+      "visible": false,
+      "solution": "DAG"
+    },
+    {
+      "name": "beta_4",
+      "weight": 0.25,
+      "visible": false,
+      "solution": "DAG"
+    }
+  ],
+  "tieBreak": [
+    "valid",
+    "costRatio"
+  ],
+  "reference": [
+    685.76,
+    521.82,
+    1929.77,
+    2176.9
+  ]
+}

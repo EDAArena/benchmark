@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "edition": "1.0",
+  "track": "cpu",
+  "platform": "linux/amd64",
+  "repository": "ghcr.io/edaarena/base",
+  "base_images": {
+    "cpu": {
+      "tag": "cpu-1.0",
+      "digest": "sha256:95642e220519baf55880d2715ffff95344a062e92b29b5cf00f7ef9d93bae6b6",
+      "config_digest": "sha256:4b21eea3c3bc568f27eca4e256096b082527b75a4bb8f6faf18852d5fd50687c",
+      "layers": 7,
+      "layer_bytes": 151178651
+    },
+    "judge": {
+      "tag": "judge-1.0",
+      "digest": "sha256:4448faabb42c4b2996f0272d885fd58471c6d804896c0e79347b70b4a5ff9473",
+      "config_digest": "sha256:de1bcca5a0a11d7c7e66120bc5b4d686d44f673a14f088e5d1b637e69108eee7",
+      "layers": 8,
+      "layer_bytes": 159795852
+    }
+  },
+  "local_archive": {
+    "path": "images/edaarena-base.oci.tar",
+    "size": 265410560,
+    "sha256": "182d2ecbc18511e0e016c17f483816de2aa89036d089f2eb4b5e55f0e20cbec2"
+  },
+  "task_profiles": {
+    "combinational_stuck_at_atpg": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "cpipc2023_p02": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "cpipc2023_p10": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "cpipc2024_p03": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "cpipc2025_p01": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "cpipc2025_p03": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "cpipc2025_p04": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "hwmcc24_safety": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iccad2017c": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iccad2018a": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iccad2018b": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iccad2019a": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iccad2019b": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iccad2020b": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iccad2021a": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iccad2021b": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iccad2022a": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iccad2022b": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iccad2023_pB": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iccad2023a": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iccad2024b": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iccad2024c": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iccad2025_pc": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iccad2025a": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iccad2026c": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iccad2026d": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iccad24a": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "ispd2005": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "ispd2006": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "ispd2008_gr": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "ispd2009_cts": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "ispd2010": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "ispd2024_gr": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "ispd2026_bns": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iwls2022_synth": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iwls2023_synth": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iwls2023_xaig": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iwls2024_synth": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iwls2024_xaig": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iwls2025_synth": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "iwls2026_synth": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    },
+    "tau2015_sta": {
+      "agent": "cpu",
+      "judge": "judge",
+      "solver": "cpu"
+    }
+  }
+}

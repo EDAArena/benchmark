@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "task_id": "iccad2026d",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/iccad2026d/v1/public",
+      "manifest_sha256": "5d14b1a1ce9b048c8f86776928b883f153dd9ba82ee7b3a2e821b8dfe5e5d7bf",
+      "members": 15,
+      "uncompressed_bytes": 27841044,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 5806396,
+        "sha256": "db395425b581f79fe727b23a47555a98cf1268a1a7d8f59b8ae9cd6b2554713c"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/iccad2026d/v1/hidden",
+      "manifest_sha256": "66f7478db5120598dd7f3ae5e835eb3e73e640749e8f7d391d99c5b05320bee9",
+      "members": 24,
+      "uncompressed_bytes": 1538827449,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 362368829,
+        "sha256": "8197d5ac2a5f768694c20275ad6b36a52998f44f3f2a2bbbe04e4a8d603d1e06"
+      }
+    },
+    "judge": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/iccad2026d/v1/judge",
+      "manifest_sha256": "8c5884984af7c42ca72d037123c54f11bf9b5394e9244308e5b3029de3658120",
+      "members": 3,
+      "uncompressed_bytes": 1634594,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 243974,
+        "sha256": "09aeae68a9bcbb5b0f7d2108311fca1ec787ac9c8888fe1f167f36c133f994bb"
+      }
+    }
+  },
+  "public": [
+    "testcase0",
+    "testcase1",
+    "testcase2",
+    "testcase3",
+    "testcase4"
+  ],
+  "hidden": [
+    "benchmark3",
+    "benchmark7",
+    "benchmark13",
+    "benchmark16",
+    "benchmark17",
+    "benchmark18",
+    "benchmark19",
+    "benchmark20"
+  ],
+  "scored_cases": [
+    "benchmark3",
+    "benchmark7",
+    "benchmark13",
+    "benchmark16",
+    "benchmark17",
+    "benchmark18",
+    "benchmark19",
+    "benchmark20"
+  ],
+  "case_assets": {
+    "testcase0": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2026d/released_0904/testcase0/FF_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/testcase0/SS_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/testcase0/clk_tree.structure"
+      ],
+      "protected_sources": []
+    },
+    "testcase1": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2026d/released_0904/testcase1/FF_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/testcase1/SS_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/testcase1/clk_tree.structure"
+      ],
+      "protected_sources": []
+    },
+    "testcase2": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2026d/released_0904/testcase2/FF_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/testcase2/SS_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/testcase2/clk_tree.structure"
+      ],
+      "protected_sources": []
+    },
+    "testcase3": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2026d/released_0904/testcase3/FF_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/testcase3/SS_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/testcase3/clk_tree.structure"
+      ],
+      "protected_sources": []
+    },
+    "testcase4": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2026d/released_0904/testcase4/FF_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/testcase4/SS_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/testcase4/clk_tree.structure"
+      ],
+      "protected_sources": []
+    },
+    "benchmark3": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark3/FF_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark3/SS_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark3/clk_tree.structure"
+      ],
+      "protected_sources": []
+    },
+    "benchmark7": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark7/FF_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark7/SS_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark7/clk_tree.structure"
+      ],
+      "protected_sources": []
+    },
+    "benchmark13": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark13/FF_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark13/SS_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark13/clk_tree.structure"
+      ],
+      "protected_sources": []
+    },
+    "benchmark16": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark16/FF_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark16/SS_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark16/clk_tree.structure"
+      ],
+      "protected_sources": []
+    },
+    "benchmark17": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark17/FF_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark17/SS_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark17/clk_tree.structure"
+      ],
+      "protected_sources": []
+    },
+    "benchmark18": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark18/FF_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark18/SS_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark18/clk_tree.structure"
+      ],
+      "protected_sources": []
+    },
+    "benchmark19": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark19/FF_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark19/SS_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark19/clk_tree.structure"
+      ],
+      "protected_sources": []
+    },
+    "benchmark20": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark20/FF_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark20/SS_delay.rpt",
+        "contest-assets/work/bench/iccad2026d/released_0904/benchmark20/clk_tree.structure"
+      ],
+      "protected_sources": []
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/iccad2026d/benchmark13/FF_delay.rpt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2026d/benchmark13/FF_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/benchmark13/SS_delay.rpt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2026d/benchmark13/SS_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/benchmark13/clk_tree.structure": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2026d/benchmark13/clk_tree.structure",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark13/FF_delay.rpt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark13/FF_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark13/SS_delay.rpt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark13/SS_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark13/clk_tree.structure": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark13/clk_tree.structure",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark16/FF_delay.rpt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark16/FF_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark16/SS_delay.rpt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark16/SS_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark16/clk_tree.structure": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark16/clk_tree.structure",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark17/FF_delay.rpt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark17/FF_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark17/SS_delay.rpt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark17/SS_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark17/clk_tree.structure": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark17/clk_tree.structure",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark18/FF_delay.rpt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark18/FF_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark18/SS_delay.rpt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark18/SS_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark18/clk_tree.structure": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark18/clk_tree.structure",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark19/FF_delay.rpt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark19/FF_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark19/SS_delay.rpt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark19/SS_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark19/clk_tree.structure": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark19/clk_tree.structure",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark20/FF_delay.rpt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark20/FF_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark20/SS_delay.rpt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark20/SS_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark20/clk_tree.structure": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark20/clk_tree.structure",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark3/FF_delay.rpt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark3/FF_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark3/SS_delay.rpt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark3/SS_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark3/clk_tree.structure": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark3/clk_tree.structure",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark7/FF_delay.rpt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark7/FF_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark7/SS_delay.rpt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark7/SS_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/benchmark7/clk_tree.structure": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2026d/released_0904/benchmark7/clk_tree.structure",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase0/FF_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase0/FF_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase0/SS_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase0/SS_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase0/clk_tree.structure": {
+      "group": "public",
+      "member": "dev/testcase0/clk_tree.structure",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase1/FF_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase1/FF_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase1/SS_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase1/SS_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase1/clk_tree.structure": {
+      "group": "public",
+      "member": "dev/testcase1/clk_tree.structure",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase2/FF_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase2/FF_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase2/SS_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase2/SS_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase2/clk_tree.structure": {
+      "group": "public",
+      "member": "dev/testcase2/clk_tree.structure",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase3/FF_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase3/FF_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase3/SS_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase3/SS_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase3/clk_tree.structure": {
+      "group": "public",
+      "member": "dev/testcase3/clk_tree.structure",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase4/FF_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase4/FF_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase4/SS_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase4/SS_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/released_0904/testcase4/clk_tree.structure": {
+      "group": "public",
+      "member": "dev/testcase4/clk_tree.structure",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/testcase1/FF_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase1/FF_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/testcase1/SS_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase1/SS_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/testcase1/clk_tree.structure": {
+      "group": "public",
+      "member": "dev/testcase1/clk_tree.structure",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/testcase2/FF_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase2/FF_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/testcase2/SS_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase2/SS_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/testcase2/clk_tree.structure": {
+      "group": "public",
+      "member": "dev/testcase2/clk_tree.structure",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/testcase3/FF_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase3/FF_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/testcase3/SS_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase3/SS_delay.rpt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2026d/testcase3/clk_tree.structure": {
+      "group": "public",
+      "member": "dev/testcase3/clk_tree.structure",
+      "executable": false
+    },
+    "development/tasks/iccad2026d/dev/testcase0/FF_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase0/FF_delay.rpt",
+      "executable": false
+    },
+    "development/tasks/iccad2026d/dev/testcase0/SS_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase0/SS_delay.rpt",
+      "executable": false
+    },
+    "development/tasks/iccad2026d/dev/testcase0/clk_tree.structure": {
+      "group": "public",
+      "member": "dev/testcase0/clk_tree.structure",
+      "executable": false
+    },
+    "development/tasks/iccad2026d/dev/testcase1/FF_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase1/FF_delay.rpt",
+      "executable": false
+    },
+    "development/tasks/iccad2026d/dev/testcase1/SS_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase1/SS_delay.rpt",
+      "executable": false
+    },
+    "development/tasks/iccad2026d/dev/testcase1/clk_tree.structure": {
+      "group": "public",
+      "member": "dev/testcase1/clk_tree.structure",
+      "executable": false
+    },
+    "development/tasks/iccad2026d/dev/testcase2/FF_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase2/FF_delay.rpt",
+      "executable": false
+    },
+    "development/tasks/iccad2026d/dev/testcase2/SS_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase2/SS_delay.rpt",
+      "executable": false
+    },
+    "development/tasks/iccad2026d/dev/testcase2/clk_tree.structure": {
+      "group": "public",
+      "member": "dev/testcase2/clk_tree.structure",
+      "executable": false
+    },
+    "development/tasks/iccad2026d/dev/testcase3/FF_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase3/FF_delay.rpt",
+      "executable": false
+    },
+    "development/tasks/iccad2026d/dev/testcase3/SS_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase3/SS_delay.rpt",
+      "executable": false
+    },
+    "development/tasks/iccad2026d/dev/testcase3/clk_tree.structure": {
+      "group": "public",
+      "member": "dev/testcase3/clk_tree.structure",
+      "executable": false
+    },
+    "development/tasks/iccad2026d/dev/testcase4/FF_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase4/FF_delay.rpt",
+      "executable": false
+    },
+    "development/tasks/iccad2026d/dev/testcase4/SS_delay.rpt": {
+      "group": "public",
+      "member": "dev/testcase4/SS_delay.rpt",
+      "executable": false
+    },
+    "development/tasks/iccad2026d/dev/testcase4/clk_tree.structure": {
+      "group": "public",
+      "member": "dev/testcase4/clk_tree.structure",
+      "executable": false
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "method": "cost",
+  "unit": "达标电路的双输入门数",
+  "rule": "命中率达到 99.99% 后比较双输入门数。6 例基准解均未达标，模型达标记 +100，双方均未达标记 0。20 例等权。",
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "case01",
+      "weight": 0.05,
+      "visible": true,
+      "solution": "决赛第 14 页方案"
+    },
+    {
+      "name": "case02",
+      "weight": 0.05,
+      "visible": true,
+      "solution": "决赛第 16 页方案"
+    },
+    {
+      "name": "case03",
+      "weight": 0.05,
+      "visible": true,
+      "solution": "决赛第 16 页方案"
+    },
+    {
+      "name": "case04",
+      "weight": 0.05,
+      "visible": true,
+      "solution": "决赛第 16 页方案"
+    },
+    {
+      "name": "case05",
+      "weight": 0.05,
+      "visible": true,
+      "solution": "原赛逐例最佳"
+    },
+    {
+      "name": "case06",
+      "weight": 0.05,
+      "visible": true,
+      "solution": "决赛第 16 页方案"
+    },
+    {
+      "name": "case07",
+      "weight": 0.05,
+      "visible": true,
+      "solution": "决赛第 16 页方案"
+    },
+    {
+      "name": "case08",
+      "weight": 0.05,
+      "visible": true,
+      "solution": "决赛第 16 页方案"
+    },
+    {
+      "name": "case09",
+      "weight": 0.05,
+      "visible": true,
+      "solution": "决赛第 16 页方案"
+    },
+    {
+      "name": "case10",
+      "weight": 0.05,
+      "visible": true,
+      "solution": "决赛第 16 页方案"
+    },
+    {
+      "name": "case11",
+      "weight": 0.05,
+      "visible": false,
+      "solution": "决赛第 16 页方案"
+    },
+    {
+      "name": "case12",
+      "weight": 0.05,
+      "visible": false,
+      "solution": "决赛第 16 页方案"
+    },
+    {
+      "name": "case13",
+      "weight": 0.05,
+      "visible": false,
+      "solution": "决赛第 16 页方案"
+    },
+    {
+      "name": "case14",
+      "weight": 0.05,
+      "visible": false,
+      "solution": "决赛第 16 页方案"
+    },
+    {
+      "name": "case15",
+      "weight": 0.05,
+      "visible": false,
+      "solution": "决赛第 14 页方案"
+    },
+    {
+      "name": "case16",
+      "weight": 0.05,
+      "visible": false,
+      "solution": "决赛第 14 页方案"
+    },
+    {
+      "name": "case17",
+      "weight": 0.05,
+      "visible": false,
+      "solution": "决赛第 16 页方案"
+    },
+    {
+      "name": "case18",
+      "weight": 0.05,
+      "visible": false,
+      "solution": "决赛第 16 页方案"
+    },
+    {
+      "name": "case19",
+      "weight": 0.05,
+      "visible": false,
+      "solution": "决赛第 16 页方案"
+    },
+    {
+      "name": "case20",
+      "weight": 0.05,
+      "visible": false,
+      "solution": "决赛第 16 页方案"
+    }
+  ],
+  "tieBreak": [
+    "valid"
+  ],
+  "reference": [
+    165,
+    186,
+    71,
+    1298,
+    8144,
+    93,
+    40,
+    63,
+    null,
+    23,
+    null,
+    79,
+    27,
+    null,
+    181,
+    22,
+    null,
+    null,
+    null,
+    74
+  ]
+}

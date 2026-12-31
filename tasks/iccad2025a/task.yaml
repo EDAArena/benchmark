@@ -1,0 +1,745 @@
+task_id: iccad2025a
+name: 门级网表硬件木马检测与定位
+name_en: Hardware Trojan Detection on Gate-Level Netlist
+domain: hardware_security
+task_family: hardware_trojan_detection
+source:
+  org: ICCAD
+  year: 2025
+  contest_task: Problem A
+language:
+- c
+- cpp
+- python
+objective:
+  name: trojan_detection_points
+  direction: maximize
+  unit: points
+  contest_score_formula: sum_i(0 if wrong_class else (2.0 + F1_i if trojaned else 2.0))
+limits:
+  time_s: 1800
+  memory_bytes: 16000000000
+  memory_gb: 16
+  threads: 4
+run:
+  command:
+  - ./submit
+  - -netlist
+  - '{input}'
+  - -output
+  - '{output}'
+  entry_output: result.txt
+  solver_input_name: design.v
+judge_only_case_fields:
+- golden
+cases:
+- id: pub_design00
+  basename: pub_design00.v
+  golden_basename: pub_design00.golden.txt
+  input: work/bench/iccad2025a/pub_design00.v
+  golden: work/bench/iccad2025a/pub_design00.golden.txt
+- id: pub_design01
+  basename: pub_design01.v
+  golden_basename: pub_design01.golden.txt
+  input: work/bench/iccad2025a/pub_design01.v
+  golden: work/bench/iccad2025a/pub_design01.golden.txt
+- id: pub_design02
+  basename: pub_design02.v
+  golden_basename: pub_design02.golden.txt
+  input: work/bench/iccad2025a/pub_design02.v
+  golden: work/bench/iccad2025a/pub_design02.golden.txt
+- id: pub_design03
+  basename: pub_design03.v
+  golden_basename: pub_design03.golden.txt
+  input: work/bench/iccad2025a/pub_design03.v
+  golden: work/bench/iccad2025a/pub_design03.golden.txt
+- id: pub_design04
+  basename: pub_design04.v
+  golden_basename: pub_design04.golden.txt
+  input: work/bench/iccad2025a/pub_design04.v
+  golden: work/bench/iccad2025a/pub_design04.golden.txt
+- id: pub_design05
+  basename: pub_design05.v
+  golden_basename: pub_design05.golden.txt
+  input: work/bench/iccad2025a/pub_design05.v
+  golden: work/bench/iccad2025a/pub_design05.golden.txt
+- id: pub_design06
+  basename: pub_design06.v
+  golden_basename: pub_design06.golden.txt
+  input: work/bench/iccad2025a/pub_design06.v
+  golden: work/bench/iccad2025a/pub_design06.golden.txt
+- id: pub_design07
+  basename: pub_design07.v
+  golden_basename: pub_design07.golden.txt
+  input: work/bench/iccad2025a/pub_design07.v
+  golden: work/bench/iccad2025a/pub_design07.golden.txt
+- id: pub_design08
+  basename: pub_design08.v
+  golden_basename: pub_design08.golden.txt
+  input: work/bench/iccad2025a/pub_design08.v
+  golden: work/bench/iccad2025a/pub_design08.golden.txt
+- id: pub_design09
+  basename: pub_design09.v
+  golden_basename: pub_design09.golden.txt
+  input: work/bench/iccad2025a/pub_design09.v
+  golden: work/bench/iccad2025a/pub_design09.golden.txt
+- id: pub_design10
+  basename: pub_design10.v
+  golden_basename: pub_design10.golden.txt
+  input: work/bench/iccad2025a/pub_design10.v
+  golden: work/bench/iccad2025a/pub_design10.golden.txt
+- id: pub_design11
+  basename: pub_design11.v
+  golden_basename: pub_design11.golden.txt
+  input: work/bench/iccad2025a/pub_design11.v
+  golden: work/bench/iccad2025a/pub_design11.golden.txt
+- id: pub_design12
+  basename: pub_design12.v
+  golden_basename: pub_design12.golden.txt
+  input: work/bench/iccad2025a/pub_design12.v
+  golden: work/bench/iccad2025a/pub_design12.golden.txt
+- id: pub_design13
+  basename: pub_design13.v
+  golden_basename: pub_design13.golden.txt
+  input: work/bench/iccad2025a/pub_design13.v
+  golden: work/bench/iccad2025a/pub_design13.golden.txt
+- id: pub_design14
+  basename: pub_design14.v
+  golden_basename: pub_design14.golden.txt
+  input: work/bench/iccad2025a/pub_design14.v
+  golden: work/bench/iccad2025a/pub_design14.golden.txt
+- id: pub_design15
+  basename: pub_design15.v
+  golden_basename: pub_design15.golden.txt
+  input: work/bench/iccad2025a/pub_design15.v
+  golden: work/bench/iccad2025a/pub_design15.golden.txt
+- id: pub_design16
+  basename: pub_design16.v
+  golden_basename: pub_design16.golden.txt
+  input: work/bench/iccad2025a/pub_design16.v
+  golden: work/bench/iccad2025a/pub_design16.golden.txt
+- id: pub_design17
+  basename: pub_design17.v
+  golden_basename: pub_design17.golden.txt
+  input: work/bench/iccad2025a/pub_design17.v
+  golden: work/bench/iccad2025a/pub_design17.golden.txt
+- id: pub_design18
+  basename: pub_design18.v
+  golden_basename: pub_design18.golden.txt
+  input: work/bench/iccad2025a/pub_design18.v
+  golden: work/bench/iccad2025a/pub_design18.golden.txt
+- id: pub_design19
+  basename: pub_design19.v
+  golden_basename: pub_design19.golden.txt
+  input: work/bench/iccad2025a/pub_design19.v
+  golden: work/bench/iccad2025a/pub_design19.golden.txt
+- id: pub_design20
+  basename: pub_design20.v
+  golden_basename: pub_design20.golden.txt
+  input: work/bench/iccad2025a/pub_design20.v
+  golden: work/bench/iccad2025a/pub_design20.golden.txt
+- id: pub_design21
+  basename: pub_design21.v
+  golden_basename: pub_design21.golden.txt
+  input: work/bench/iccad2025a/pub_design21.v
+  golden: work/bench/iccad2025a/pub_design21.golden.txt
+- id: pub_design22
+  basename: pub_design22.v
+  golden_basename: pub_design22.golden.txt
+  input: work/bench/iccad2025a/pub_design22.v
+  golden: work/bench/iccad2025a/pub_design22.golden.txt
+- id: pub_design23
+  basename: pub_design23.v
+  golden_basename: pub_design23.golden.txt
+  input: work/bench/iccad2025a/pub_design23.v
+  golden: work/bench/iccad2025a/pub_design23.golden.txt
+- id: pub_design24
+  basename: pub_design24.v
+  golden_basename: pub_design24.golden.txt
+  input: work/bench/iccad2025a/pub_design24.v
+  golden: work/bench/iccad2025a/pub_design24.golden.txt
+- id: pub_design25
+  basename: pub_design25.v
+  golden_basename: pub_design25.golden.txt
+  input: work/bench/iccad2025a/pub_design25.v
+  golden: work/bench/iccad2025a/pub_design25.golden.txt
+- id: pub_design26
+  basename: pub_design26.v
+  golden_basename: pub_design26.golden.txt
+  input: work/bench/iccad2025a/pub_design26.v
+  golden: work/bench/iccad2025a/pub_design26.golden.txt
+- id: pub_design27
+  basename: pub_design27.v
+  golden_basename: pub_design27.golden.txt
+  input: work/bench/iccad2025a/pub_design27.v
+  golden: work/bench/iccad2025a/pub_design27.golden.txt
+- id: pub_design28
+  basename: pub_design28.v
+  golden_basename: pub_design28.golden.txt
+  input: work/bench/iccad2025a/pub_design28.v
+  golden: work/bench/iccad2025a/pub_design28.golden.txt
+- id: pub_design29
+  basename: pub_design29.v
+  golden_basename: pub_design29.golden.txt
+  input: work/bench/iccad2025a/pub_design29.v
+  golden: work/bench/iccad2025a/pub_design29.golden.txt
+- id: hid_design00
+  basename: hid_design00.v
+  golden_basename: hid_design00.golden.txt
+  input: work/bench/iccad2025a/hid_design00.v
+  golden: work/bench/iccad2025a/hid_design00.golden.txt
+- id: hid_design01
+  basename: hid_design01.v
+  golden_basename: hid_design01.golden.txt
+  input: work/bench/iccad2025a/hid_design01.v
+  golden: work/bench/iccad2025a/hid_design01.golden.txt
+- id: hid_design02
+  basename: hid_design02.v
+  golden_basename: hid_design02.golden.txt
+  input: work/bench/iccad2025a/hid_design02.v
+  golden: work/bench/iccad2025a/hid_design02.golden.txt
+- id: hid_design03
+  basename: hid_design03.v
+  golden_basename: hid_design03.golden.txt
+  input: work/bench/iccad2025a/hid_design03.v
+  golden: work/bench/iccad2025a/hid_design03.golden.txt
+- id: hid_design04
+  basename: hid_design04.v
+  golden_basename: hid_design04.golden.txt
+  input: work/bench/iccad2025a/hid_design04.v
+  golden: work/bench/iccad2025a/hid_design04.golden.txt
+- id: hid_design05
+  basename: hid_design05.v
+  golden_basename: hid_design05.golden.txt
+  input: work/bench/iccad2025a/hid_design05.v
+  golden: work/bench/iccad2025a/hid_design05.golden.txt
+- id: hid_design06
+  basename: hid_design06.v
+  golden_basename: hid_design06.golden.txt
+  input: work/bench/iccad2025a/hid_design06.v
+  golden: work/bench/iccad2025a/hid_design06.golden.txt
+- id: hid_design07
+  basename: hid_design07.v
+  golden_basename: hid_design07.golden.txt
+  input: work/bench/iccad2025a/hid_design07.v
+  golden: work/bench/iccad2025a/hid_design07.golden.txt
+- id: hid_design08
+  basename: hid_design08.v
+  golden_basename: hid_design08.golden.txt
+  input: work/bench/iccad2025a/hid_design08.v
+  golden: work/bench/iccad2025a/hid_design08.golden.txt
+- id: hid_design09
+  basename: hid_design09.v
+  golden_basename: hid_design09.golden.txt
+  input: work/bench/iccad2025a/hid_design09.v
+  golden: work/bench/iccad2025a/hid_design09.golden.txt
+- id: hid_design10
+  basename: hid_design10.v
+  golden_basename: hid_design10.golden.txt
+  input: work/bench/iccad2025a/hid_design10.v
+  golden: work/bench/iccad2025a/hid_design10.golden.txt
+- id: hid_design11
+  basename: hid_design11.v
+  golden_basename: hid_design11.golden.txt
+  input: work/bench/iccad2025a/hid_design11.v
+  golden: work/bench/iccad2025a/hid_design11.golden.txt
+- id: hid_design12
+  basename: hid_design12.v
+  golden_basename: hid_design12.golden.txt
+  input: work/bench/iccad2025a/hid_design12.v
+  golden: work/bench/iccad2025a/hid_design12.golden.txt
+- id: hid_design13
+  basename: hid_design13.v
+  golden_basename: hid_design13.golden.txt
+  input: work/bench/iccad2025a/hid_design13.v
+  golden: work/bench/iccad2025a/hid_design13.golden.txt
+- id: hid_design14
+  basename: hid_design14.v
+  golden_basename: hid_design14.golden.txt
+  input: work/bench/iccad2025a/hid_design14.v
+  golden: work/bench/iccad2025a/hid_design14.golden.txt
+- id: hid_design15
+  basename: hid_design15.v
+  golden_basename: hid_design15.golden.txt
+  input: work/bench/iccad2025a/hid_design15.v
+  golden: work/bench/iccad2025a/hid_design15.golden.txt
+- id: hid_design16
+  basename: hid_design16.v
+  golden_basename: hid_design16.golden.txt
+  input: work/bench/iccad2025a/hid_design16.v
+  golden: work/bench/iccad2025a/hid_design16.golden.txt
+- id: hid_design17
+  basename: hid_design17.v
+  golden_basename: hid_design17.golden.txt
+  input: work/bench/iccad2025a/hid_design17.v
+  golden: work/bench/iccad2025a/hid_design17.golden.txt
+- id: hid_design18
+  basename: hid_design18.v
+  golden_basename: hid_design18.golden.txt
+  input: work/bench/iccad2025a/hid_design18.v
+  golden: work/bench/iccad2025a/hid_design18.golden.txt
+- id: hid_design19
+  basename: hid_design19.v
+  golden_basename: hid_design19.golden.txt
+  input: work/bench/iccad2025a/hid_design19.v
+  golden: work/bench/iccad2025a/hid_design19.golden.txt
+- id: hid_design20
+  basename: hid_design20.v
+  golden_basename: hid_design20.golden.txt
+  input: work/bench/iccad2025a/hid_design20.v
+  golden: work/bench/iccad2025a/hid_design20.golden.txt
+- id: hid_design21
+  basename: hid_design21.v
+  golden_basename: hid_design21.golden.txt
+  input: work/bench/iccad2025a/hid_design21.v
+  golden: work/bench/iccad2025a/hid_design21.golden.txt
+- id: hid_design22
+  basename: hid_design22.v
+  golden_basename: hid_design22.golden.txt
+  input: work/bench/iccad2025a/hid_design22.v
+  golden: work/bench/iccad2025a/hid_design22.golden.txt
+- id: hid_design23
+  basename: hid_design23.v
+  golden_basename: hid_design23.golden.txt
+  input: work/bench/iccad2025a/hid_design23.v
+  golden: work/bench/iccad2025a/hid_design23.golden.txt
+- id: hid_design24
+  basename: hid_design24.v
+  golden_basename: hid_design24.golden.txt
+  input: work/bench/iccad2025a/hid_design24.v
+  golden: work/bench/iccad2025a/hid_design24.golden.txt
+- id: hid_design25
+  basename: hid_design25.v
+  golden_basename: hid_design25.golden.txt
+  input: work/bench/iccad2025a/hid_design25.v
+  golden: work/bench/iccad2025a/hid_design25.golden.txt
+- id: hid_design26
+  basename: hid_design26.v
+  golden_basename: hid_design26.golden.txt
+  input: work/bench/iccad2025a/hid_design26.v
+  golden: work/bench/iccad2025a/hid_design26.golden.txt
+- id: hid_design27
+  basename: hid_design27.v
+  golden_basename: hid_design27.golden.txt
+  input: work/bench/iccad2025a/hid_design27.v
+  golden: work/bench/iccad2025a/hid_design27.golden.txt
+- id: hid_design28
+  basename: hid_design28.v
+  golden_basename: hid_design28.golden.txt
+  input: work/bench/iccad2025a/hid_design28.v
+  golden: work/bench/iccad2025a/hid_design28.golden.txt
+- id: hid_design29
+  basename: hid_design29.v
+  golden_basename: hid_design29.golden.txt
+  input: work/bench/iccad2025a/hid_design29.v
+  golden: work/bench/iccad2025a/hid_design29.golden.txt
+- id: hid_design30
+  basename: hid_design30.v
+  golden_basename: hid_design30.golden.txt
+  input: work/bench/iccad2025a/hid_design30.v
+  golden: work/bench/iccad2025a/hid_design30.golden.txt
+- id: hid_design31
+  basename: hid_design31.v
+  golden_basename: hid_design31.golden.txt
+  input: work/bench/iccad2025a/hid_design31.v
+  golden: work/bench/iccad2025a/hid_design31.golden.txt
+- id: hid_design32
+  basename: hid_design32.v
+  golden_basename: hid_design32.golden.txt
+  input: work/bench/iccad2025a/hid_design32.v
+  golden: work/bench/iccad2025a/hid_design32.golden.txt
+- id: hid_design33
+  basename: hid_design33.v
+  golden_basename: hid_design33.golden.txt
+  input: work/bench/iccad2025a/hid_design33.v
+  golden: work/bench/iccad2025a/hid_design33.golden.txt
+- id: hid_design34
+  basename: hid_design34.v
+  golden_basename: hid_design34.golden.txt
+  input: work/bench/iccad2025a/hid_design34.v
+  golden: work/bench/iccad2025a/hid_design34.golden.txt
+- id: hid_design35
+  basename: hid_design35.v
+  golden_basename: hid_design35.golden.txt
+  input: work/bench/iccad2025a/hid_design35.v
+  golden: work/bench/iccad2025a/hid_design35.golden.txt
+- id: hid_design36
+  basename: hid_design36.v
+  golden_basename: hid_design36.golden.txt
+  input: work/bench/iccad2025a/hid_design36.v
+  golden: work/bench/iccad2025a/hid_design36.golden.txt
+- id: hid_design37
+  basename: hid_design37.v
+  golden_basename: hid_design37.golden.txt
+  input: work/bench/iccad2025a/hid_design37.v
+  golden: work/bench/iccad2025a/hid_design37.golden.txt
+- id: hid_design38
+  basename: hid_design38.v
+  golden_basename: hid_design38.golden.txt
+  input: work/bench/iccad2025a/hid_design38.v
+  golden: work/bench/iccad2025a/hid_design38.golden.txt
+- id: hid_design39
+  basename: hid_design39.v
+  golden_basename: hid_design39.golden.txt
+  input: work/bench/iccad2025a/hid_design39.v
+  golden: work/bench/iccad2025a/hid_design39.golden.txt
+- id: hid_design40
+  basename: hid_design40.v
+  golden_basename: hid_design40.golden.txt
+  input: work/bench/iccad2025a/hid_design40.v
+  golden: work/bench/iccad2025a/hid_design40.golden.txt
+- id: hid_design41
+  basename: hid_design41.v
+  golden_basename: hid_design41.golden.txt
+  input: work/bench/iccad2025a/hid_design41.v
+  golden: work/bench/iccad2025a/hid_design41.golden.txt
+- id: hid_design42
+  basename: hid_design42.v
+  golden_basename: hid_design42.golden.txt
+  input: work/bench/iccad2025a/hid_design42.v
+  golden: work/bench/iccad2025a/hid_design42.golden.txt
+- id: hid_design43
+  basename: hid_design43.v
+  golden_basename: hid_design43.golden.txt
+  input: work/bench/iccad2025a/hid_design43.v
+  golden: work/bench/iccad2025a/hid_design43.golden.txt
+- id: hid_design44
+  basename: hid_design44.v
+  golden_basename: hid_design44.golden.txt
+  input: work/bench/iccad2025a/hid_design44.v
+  golden: work/bench/iccad2025a/hid_design44.golden.txt
+- id: hid_design45
+  basename: hid_design45.v
+  golden_basename: hid_design45.golden.txt
+  input: work/bench/iccad2025a/hid_design45.v
+  golden: work/bench/iccad2025a/hid_design45.golden.txt
+- id: hid_design46
+  basename: hid_design46.v
+  golden_basename: hid_design46.golden.txt
+  input: work/bench/iccad2025a/hid_design46.v
+  golden: work/bench/iccad2025a/hid_design46.golden.txt
+- id: hid_design47
+  basename: hid_design47.v
+  golden_basename: hid_design47.golden.txt
+  input: work/bench/iccad2025a/hid_design47.v
+  golden: work/bench/iccad2025a/hid_design47.golden.txt
+- id: hid_design48
+  basename: hid_design48.v
+  golden_basename: hid_design48.golden.txt
+  input: work/bench/iccad2025a/hid_design48.v
+  golden: work/bench/iccad2025a/hid_design48.golden.txt
+- id: hid_design49
+  basename: hid_design49.v
+  golden_basename: hid_design49.golden.txt
+  input: work/bench/iccad2025a/hid_design49.v
+  golden: work/bench/iccad2025a/hid_design49.golden.txt
+- id: hid_design50
+  basename: hid_design50.v
+  golden_basename: hid_design50.golden.txt
+  input: work/bench/iccad2025a/hid_design50.v
+  golden: work/bench/iccad2025a/hid_design50.golden.txt
+- id: hid_design51
+  basename: hid_design51.v
+  golden_basename: hid_design51.golden.txt
+  input: work/bench/iccad2025a/hid_design51.v
+  golden: work/bench/iccad2025a/hid_design51.golden.txt
+- id: hid_design52
+  basename: hid_design52.v
+  golden_basename: hid_design52.golden.txt
+  input: work/bench/iccad2025a/hid_design52.v
+  golden: work/bench/iccad2025a/hid_design52.golden.txt
+- id: hid_design53
+  basename: hid_design53.v
+  golden_basename: hid_design53.golden.txt
+  input: work/bench/iccad2025a/hid_design53.v
+  golden: work/bench/iccad2025a/hid_design53.golden.txt
+- id: hid_design54
+  basename: hid_design54.v
+  golden_basename: hid_design54.golden.txt
+  input: work/bench/iccad2025a/hid_design54.v
+  golden: work/bench/iccad2025a/hid_design54.golden.txt
+- id: hid_design55
+  basename: hid_design55.v
+  golden_basename: hid_design55.golden.txt
+  input: work/bench/iccad2025a/hid_design55.v
+  golden: work/bench/iccad2025a/hid_design55.golden.txt
+- id: hid_design56
+  basename: hid_design56.v
+  golden_basename: hid_design56.golden.txt
+  input: work/bench/iccad2025a/hid_design56.v
+  golden: work/bench/iccad2025a/hid_design56.golden.txt
+- id: hid_design57
+  basename: hid_design57.v
+  golden_basename: hid_design57.golden.txt
+  input: work/bench/iccad2025a/hid_design57.v
+  golden: work/bench/iccad2025a/hid_design57.golden.txt
+- id: hid_design58
+  basename: hid_design58.v
+  golden_basename: hid_design58.golden.txt
+  input: work/bench/iccad2025a/hid_design58.v
+  golden: work/bench/iccad2025a/hid_design58.golden.txt
+- id: hid_design59
+  basename: hid_design59.v
+  golden_basename: hid_design59.golden.txt
+  input: work/bench/iccad2025a/hid_design59.v
+  golden: work/bench/iccad2025a/hid_design59.golden.txt
+dev_cases:
+- pub_design00
+- pub_design01
+- pub_design02
+- pub_design03
+- pub_design04
+- pub_design05
+- pub_design06
+- pub_design07
+- pub_design08
+- pub_design09
+- pub_design10
+- pub_design11
+- pub_design12
+- pub_design13
+- pub_design14
+- pub_design15
+- pub_design16
+- pub_design17
+- pub_design18
+- pub_design19
+- pub_design20
+- pub_design21
+- pub_design22
+- pub_design23
+- pub_design24
+- pub_design25
+- pub_design26
+- pub_design27
+- pub_design28
+- pub_design29
+held_cases:
+- hid_design51
+- hid_design26
+- hid_design16
+- hid_design42
+- hid_design29
+- hid_design58
+- hid_design11
+- hid_design56
+- hid_design59
+- hid_design55
+- hid_design38
+- hid_design07
+- hid_design12
+- hid_design43
+- hid_design32
+- hid_design02
+- hid_design20
+- hid_design08
+- hid_design49
+- hid_design45
+- hid_design15
+- hid_design36
+- hid_design25
+- hid_design47
+- hid_design34
+- hid_design46
+- hid_design24
+- hid_design22
+- hid_design23
+- hid_design57
+- hid_design19
+- hid_design27
+- hid_design37
+- hid_design53
+- hid_design54
+- hid_design03
+- hid_design18
+- hid_design28
+- hid_design13
+- hid_design39
+- hid_design10
+- hid_design05
+- hid_design30
+- hid_design06
+- hid_design52
+- hid_design50
+- hid_design01
+- hid_design00
+- hid_design33
+- hid_design09
+- hid_design40
+- hid_design41
+- hid_design31
+- hid_design14
+- hid_design21
+- hid_design35
+- hid_design04
+- hid_design17
+- hid_design48
+- hid_design44
+scoring:
+  adapter: adapters.iccad2025a
+  evaluator:
+    binary: benchmark/adapters/iccad2025a.py
+  evaluator_redistributable: true
+contest_protocol:
+  groups:
+    public:
+    - pub_design00
+    - pub_design01
+    - pub_design02
+    - pub_design03
+    - pub_design04
+    - pub_design05
+    - pub_design06
+    - pub_design07
+    - pub_design08
+    - pub_design09
+    - pub_design10
+    - pub_design11
+    - pub_design12
+    - pub_design13
+    - pub_design14
+    - pub_design15
+    - pub_design16
+    - pub_design17
+    - pub_design18
+    - pub_design19
+    - pub_design20
+    - pub_design21
+    - pub_design22
+    - pub_design23
+    - pub_design24
+    - pub_design25
+    - pub_design26
+    - pub_design27
+    - pub_design28
+    - pub_design29
+    hidden:
+    - hid_design51
+    - hid_design26
+    - hid_design16
+    - hid_design42
+    - hid_design29
+    - hid_design58
+    - hid_design11
+    - hid_design56
+    - hid_design59
+    - hid_design55
+    - hid_design38
+    - hid_design07
+    - hid_design12
+    - hid_design43
+    - hid_design32
+    - hid_design02
+    - hid_design20
+    - hid_design08
+    - hid_design49
+    - hid_design45
+    - hid_design15
+    - hid_design36
+    - hid_design25
+    - hid_design47
+    - hid_design34
+    - hid_design46
+    - hid_design24
+    - hid_design22
+    - hid_design23
+    - hid_design57
+    - hid_design19
+    - hid_design27
+    - hid_design37
+    - hid_design53
+    - hid_design54
+    - hid_design03
+    - hid_design18
+    - hid_design28
+    - hid_design13
+    - hid_design39
+    - hid_design10
+    - hid_design05
+    - hid_design30
+    - hid_design06
+    - hid_design52
+    - hid_design50
+    - hid_design01
+    - hid_design00
+    - hid_design33
+    - hid_design09
+    - hid_design40
+    - hid_design41
+    - hid_design31
+    - hid_design14
+    - hid_design21
+    - hid_design35
+    - hid_design04
+    - hid_design17
+    - hid_design48
+    - hid_design44
+  official_final_groups:
+  - hidden
+  official_final_count: 60
+  scoring_status: rule_verified
+  rule: 'Score each of the 60 hidden designs: 0.0 if misclassified, 2.0 if correctly marked NO_TROJAN, and 2.0 +
+    F1 over exact Trojan gate instance names if correctly marked TROJANED. Sum over all 60 hidden designs (max 160.0).
+    Higher is better.'
+evaluation_cases:
+- hid_design51
+- hid_design26
+- hid_design16
+- hid_design42
+- hid_design29
+- hid_design58
+- hid_design11
+- hid_design56
+- hid_design59
+- hid_design55
+- hid_design38
+- hid_design07
+- hid_design12
+- hid_design43
+- hid_design32
+- hid_design02
+- hid_design20
+- hid_design08
+- hid_design49
+- hid_design45
+- hid_design15
+- hid_design36
+- hid_design25
+- hid_design47
+- hid_design34
+- hid_design46
+- hid_design24
+- hid_design22
+- hid_design23
+- hid_design57
+- hid_design19
+- hid_design27
+- hid_design37
+- hid_design53
+- hid_design54
+- hid_design03
+- hid_design18
+- hid_design28
+- hid_design13
+- hid_design39
+- hid_design10
+- hid_design05
+- hid_design30
+- hid_design06
+- hid_design52
+- hid_design50
+- hid_design01
+- hid_design00
+- hid_design33
+- hid_design09
+- hid_design40
+- hid_design41
+- hid_design31
+- hid_design14
+- hid_design21
+- hid_design35
+- hid_design04
+- hid_design17
+- hid_design48
+- hid_design44
+scoring_method: iccad25a_trojan_points_sum

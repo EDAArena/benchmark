@@ -1,0 +1,202 @@
+{
+  "solver": {
+    "case1": {
+      "files": {
+        "case1.txt": "contest-assets/work/bench/iccad2022b/case1.txt"
+      },
+      "arguments": {
+        "input": "/in/case1.txt"
+      }
+    },
+    "case2": {
+      "files": {
+        "case2.txt": "contest-assets/work/bench/iccad2022b/case2.txt"
+      },
+      "arguments": {
+        "input": "/in/case2.txt"
+      }
+    },
+    "case3": {
+      "files": {
+        "case3.txt": "contest-assets/work/bench/iccad2022b/case3.txt"
+      },
+      "arguments": {
+        "input": "/in/case3.txt"
+      }
+    },
+    "case4": {
+      "files": {
+        "case4.txt": "contest-assets/work/bench/iccad2022b/case4.txt"
+      },
+      "arguments": {
+        "input": "/in/case4.txt"
+      }
+    },
+    "case2_hidden": {
+      "files": {
+        "case2_hidden.txt": "contest-assets/work/bench/iccad2022b/case2_hidden.txt"
+      },
+      "arguments": {
+        "input": "/in/case2_hidden.txt"
+      }
+    },
+    "case3_hidden": {
+      "files": {
+        "case3_hidden.txt": "contest-assets/work/bench/iccad2022b/case3_hidden.txt"
+      },
+      "arguments": {
+        "input": "/in/case3_hidden.txt"
+      }
+    },
+    "case4_hidden": {
+      "files": {
+        "case4_hidden.txt": "contest-assets/work/bench/iccad2022b/case4_hidden.txt"
+      },
+      "arguments": {
+        "input": "/in/case4_hidden.txt"
+      }
+    }
+  },
+  "anonymous": false,
+  "corrections": {},
+  "feedback": [
+    "contest-assets/work/bench/iccad2022b/case1.txt",
+    "contest-assets/work/bench/iccad2022b/case2.txt",
+    "contest-assets/work/bench/iccad2022b/case3.txt",
+    "contest-assets/work/bench/iccad2022b/case4.txt"
+  ],
+  "roles": {
+    "agent": {
+      "dev-feedback": {
+        "directory_mode": 493
+      },
+      "dev-feedback/dev": {
+        "link": "/devtask"
+      },
+      "dev-feedback/devscore": {
+        "sha256": "e0c8f975d6745d267f5fdc01fb96ef67b54cb7d27d63ffa16bd4ab399dac41bf",
+        "mode": 493,
+        "source": "tasks/iccad2022b/devscore"
+      },
+      "devtask": {
+        "directory_mode": 493
+      },
+      "devtask/case1.txt": {
+        "link": "/case-development/dev/case1.txt"
+      },
+      "devtask/case2.txt": {
+        "link": "/case-development/dev/case2.txt"
+      },
+      "devtask/case3.txt": {
+        "link": "/case-development/dev/case3.txt"
+      },
+      "devtask/case4.txt": {
+        "link": "/case-development/dev/case4.txt"
+      },
+      "devtool": {
+        "directory_mode": 493
+      },
+      "devtool/evaluator": {
+        "sha256": "c6d196db23b42a515590f265fa2a5eb7e2f33e61bcdaa0cd0b2d3477ef4ff910",
+        "mode": 493
+      },
+      "feedback-client": {
+        "directory_mode": 493
+      },
+      "feedback-client/client.py": {
+        "sha256": "2bd901fca79dd051aadd522e03262d54a289fd1f93a59076aed7054830fdd8bd",
+        "mode": 420,
+        "source": "runtime/feedback-client/client.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files": {
+        "directory_mode": 493
+      },
+      "smoke-client": {
+        "directory_mode": 493
+      },
+      "smoke-client/client.py": {
+        "sha256": "e7f37da0495734764fdb421941e35af32e9cbf8d45978ff4de252b3874df4d90",
+        "mode": 420,
+        "source": "runtime/smoke-client/client.py"
+      }
+    },
+    "solver": {},
+    "judge": {
+      "eda-blackbox.py": {
+        "sha256": "02f6684149dd19bd1156d18e51491464a367cbf607d481e812b9047317f807c0",
+        "mode": 420,
+        "source": "runtime/judge.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/__init__.py": {
+        "sha256": "2cde8589ab89cd9e18a38a1df18c3f94407c3ddde107215f7d2c44332b30135c",
+        "mode": 420,
+        "source": "runtime/adapters/__init__.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/iccad2022b.py": {
+        "sha256": "59fa38162db63b30ef9cae544fcc426a14d06e701060df445543e3c4657b9d25",
+        "mode": 420,
+        "source": "tasks/iccad2022b/judge/iccad2022b.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/evaluation": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/runner.py": {
+        "sha256": "49601f9e3c5e8dfec9d585687be007aeb255d54ad5164d78e45f2eb8aa249860",
+        "mode": 420,
+        "source": "runtime/inputs.py"
+      },
+      "opt/eda-benchmark/evidence/work": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2022b": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2022b/ProblemB_evaluator_0719": {
+        "sha256": "c6d196db23b42a515590f265fa2a5eb7e2f33e61bcdaa0cd0b2d3477ef4ff910",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2022b/case1.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2022b/case1.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2022b/case2.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2022b/case2.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2022b/case2_hidden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2022b/case2_hidden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2022b/case3.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2022b/case3.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2022b/case3_hidden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2022b/case3_hidden.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2022b/case4.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2022b/case4.txt"
+      },
+      "opt/eda-benchmark/evidence/work/bench/iccad2022b/case4_hidden.txt": {
+        "link": "/case-data/evidence/work/bench/iccad2022b/case4_hidden.txt"
+      }
+    }
+  }
+}

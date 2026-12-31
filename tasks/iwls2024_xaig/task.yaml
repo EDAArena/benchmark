@@ -1,0 +1,1056 @@
+task_id: iwls2024_xaig
+name: 最小面积多输出布尔函数综合（IWLS 2024 XAIG）
+name_en: Minimum-Size Multi-Output Boolean Synthesis to XAIG (IWLS 2024)
+domain: logic_synthesis
+task_family: boolean_function_synthesis_min_xaig
+evaluator_provenance: exhaustive_equivalence_and_pinned_abc
+source:
+  org: IWLS
+  year: 2024
+  contest_task: IWLS 2024 Programming Contest (XAIG Track)
+  chairs: Alan Mishchenko / Yukio Miyasaka (UC Berkeley)
+  repo: https://github.com/alanminko/iwls2024-ls-contest
+  statement: IWLS_2024_Programming_Contest.pdf
+language:
+- c
+- cpp
+- python
+objective:
+  name: xaig_nodes
+  direction: minimize
+  unit: xaig_nodes
+  benchmark_score: equal_case_weight_pairwise_wins
+limits:
+  time_s: 43200
+  threads: 8
+  judge_time_s: 60
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: mapped.aig
+cases:
+- id: ex00
+  basename: ex00
+  design: ex00
+  input: work/bench/iwls2024_xaig/truth/ex00.truth
+  n_inputs: 16
+  truth_rows: 14
+  truth_cols: 65536
+- id: ex01
+  basename: ex01
+  design: ex01
+  input: work/bench/iwls2024_xaig/truth/ex01.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex02
+  basename: ex02
+  design: ex02
+  input: work/bench/iwls2024_xaig/truth/ex02.truth
+  n_inputs: 10
+  truth_rows: 13
+  truth_cols: 1024
+- id: ex03
+  basename: ex03
+  design: ex03
+  input: work/bench/iwls2024_xaig/truth/ex03.truth
+  n_inputs: 8
+  truth_rows: 3
+  truth_cols: 256
+- id: ex04
+  basename: ex04
+  design: ex04
+  input: work/bench/iwls2024_xaig/truth/ex04.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex05
+  basename: ex05
+  design: ex05
+  input: work/bench/iwls2024_xaig/truth/ex05.truth
+  n_inputs: 10
+  truth_rows: 11
+  truth_cols: 1024
+- id: ex06
+  basename: ex06
+  design: ex06
+  input: work/bench/iwls2024_xaig/truth/ex06.truth
+  n_inputs: 10
+  truth_rows: 13
+  truth_cols: 1024
+- id: ex07
+  basename: ex07
+  design: ex07
+  input: work/bench/iwls2024_xaig/truth/ex07.truth
+  n_inputs: 16
+  truth_rows: 23
+  truth_cols: 65536
+- id: ex08
+  basename: ex08
+  design: ex08
+  input: work/bench/iwls2024_xaig/truth/ex08.truth
+  n_inputs: 13
+  truth_rows: 17
+  truth_cols: 8192
+- id: ex09
+  basename: ex09
+  design: ex09
+  input: work/bench/iwls2024_xaig/truth/ex09.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex10
+  basename: ex10
+  design: ex10
+  input: work/bench/iwls2024_xaig/truth/ex10.truth
+  n_inputs: 11
+  truth_rows: 3
+  truth_cols: 2048
+- id: ex11
+  basename: ex11
+  design: ex11
+  input: work/bench/iwls2024_xaig/truth/ex11.truth
+  n_inputs: 15
+  truth_rows: 19
+  truth_cols: 32768
+- id: ex12
+  basename: ex12
+  design: ex12
+  input: work/bench/iwls2024_xaig/truth/ex12.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex13
+  basename: ex13
+  design: ex13
+  input: work/bench/iwls2024_xaig/truth/ex13.truth
+  n_inputs: 8
+  truth_rows: 16
+  truth_cols: 256
+- id: ex14
+  basename: ex14
+  design: ex14
+  input: work/bench/iwls2024_xaig/truth/ex14.truth
+  n_inputs: 10
+  truth_rows: 3
+  truth_cols: 1024
+- id: ex15
+  basename: ex15
+  design: ex15
+  input: work/bench/iwls2024_xaig/truth/ex15.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex16
+  basename: ex16
+  design: ex16
+  input: work/bench/iwls2024_xaig/truth/ex16.truth
+  n_inputs: 6
+  truth_rows: 4
+  truth_cols: 64
+- id: ex17
+  basename: ex17
+  design: ex17
+  input: work/bench/iwls2024_xaig/truth/ex17.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex18
+  basename: ex18
+  design: ex18
+  input: work/bench/iwls2024_xaig/truth/ex18.truth
+  n_inputs: 13
+  truth_rows: 6
+  truth_cols: 8192
+- id: ex19
+  basename: ex19
+  design: ex19
+  input: work/bench/iwls2024_xaig/truth/ex19.truth
+  n_inputs: 6
+  truth_rows: 2
+  truth_cols: 64
+- id: ex20
+  basename: ex20
+  design: ex20
+  input: work/bench/iwls2024_xaig/truth/ex20.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex21
+  basename: ex21
+  design: ex21
+  input: work/bench/iwls2024_xaig/truth/ex21.truth
+  n_inputs: 16
+  truth_rows: 6
+  truth_cols: 65536
+- id: ex22
+  basename: ex22
+  design: ex22
+  input: work/bench/iwls2024_xaig/truth/ex22.truth
+  n_inputs: 16
+  truth_rows: 69
+  truth_cols: 65536
+- id: ex23
+  basename: ex23
+  design: ex23
+  input: work/bench/iwls2024_xaig/truth/ex23.truth
+  n_inputs: 10
+  truth_rows: 11
+  truth_cols: 1024
+- id: ex24
+  basename: ex24
+  design: ex24
+  input: work/bench/iwls2024_xaig/truth/ex24.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex25
+  basename: ex25
+  design: ex25
+  input: work/bench/iwls2024_xaig/truth/ex25.truth
+  n_inputs: 12
+  truth_rows: 17
+  truth_cols: 4096
+- id: ex26
+  basename: ex26
+  design: ex26
+  input: work/bench/iwls2024_xaig/truth/ex26.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex27
+  basename: ex27
+  design: ex27
+  input: work/bench/iwls2024_xaig/truth/ex27.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex28
+  basename: ex28
+  design: ex28
+  input: work/bench/iwls2024_xaig/truth/ex28.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex29
+  basename: ex29
+  design: ex29
+  input: work/bench/iwls2024_xaig/truth/ex29.truth
+  n_inputs: 10
+  truth_rows: 5
+  truth_cols: 1024
+- id: ex30
+  basename: ex30
+  design: ex30
+  input: work/bench/iwls2024_xaig/truth/ex30.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex31
+  basename: ex31
+  design: ex31
+  input: work/bench/iwls2024_xaig/truth/ex31.truth
+  n_inputs: 16
+  truth_rows: 23
+  truth_cols: 65536
+- id: ex32
+  basename: ex32
+  design: ex32
+  input: work/bench/iwls2024_xaig/truth/ex32.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex33
+  basename: ex33
+  design: ex33
+  input: work/bench/iwls2024_xaig/truth/ex33.truth
+  n_inputs: 16
+  truth_rows: 6
+  truth_cols: 65536
+- id: ex34
+  basename: ex34
+  design: ex34
+  input: work/bench/iwls2024_xaig/truth/ex34.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex35
+  basename: ex35
+  design: ex35
+  input: work/bench/iwls2024_xaig/truth/ex35.truth
+  n_inputs: 7
+  truth_rows: 10
+  truth_cols: 128
+- id: ex36
+  basename: ex36
+  design: ex36
+  input: work/bench/iwls2024_xaig/truth/ex36.truth
+  n_inputs: 16
+  truth_rows: 2
+  truth_cols: 65536
+- id: ex37
+  basename: ex37
+  design: ex37
+  input: work/bench/iwls2024_xaig/truth/ex37.truth
+  n_inputs: 16
+  truth_rows: 21
+  truth_cols: 65536
+- id: ex38
+  basename: ex38
+  design: ex38
+  input: work/bench/iwls2024_xaig/truth/ex38.truth
+  n_inputs: 12
+  truth_rows: 3
+  truth_cols: 4096
+- id: ex39
+  basename: ex39
+  design: ex39
+  input: work/bench/iwls2024_xaig/truth/ex39.truth
+  n_inputs: 16
+  truth_rows: 23
+  truth_cols: 65536
+- id: ex40
+  basename: ex40
+  design: ex40
+  input: work/bench/iwls2024_xaig/truth/ex40.truth
+  n_inputs: 11
+  truth_rows: 29
+  truth_cols: 2048
+- id: ex41
+  basename: ex41
+  design: ex41
+  input: work/bench/iwls2024_xaig/truth/ex41.truth
+  n_inputs: 15
+  truth_rows: 4
+  truth_cols: 32768
+- id: ex42
+  basename: ex42
+  design: ex42
+  input: work/bench/iwls2024_xaig/truth/ex42.truth
+  n_inputs: 13
+  truth_rows: 3
+  truth_cols: 8192
+- id: ex43
+  basename: ex43
+  design: ex43
+  input: work/bench/iwls2024_xaig/truth/ex43.truth
+  n_inputs: 16
+  truth_rows: 23
+  truth_cols: 65536
+- id: ex44
+  basename: ex44
+  design: ex44
+  input: work/bench/iwls2024_xaig/truth/ex44.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex45
+  basename: ex45
+  design: ex45
+  input: work/bench/iwls2024_xaig/truth/ex45.truth
+  n_inputs: 13
+  truth_rows: 6
+  truth_cols: 8192
+- id: ex46
+  basename: ex46
+  design: ex46
+  input: work/bench/iwls2024_xaig/truth/ex46.truth
+  n_inputs: 16
+  truth_rows: 4
+  truth_cols: 65536
+- id: ex47
+  basename: ex47
+  design: ex47
+  input: work/bench/iwls2024_xaig/truth/ex47.truth
+  n_inputs: 16
+  truth_rows: 6
+  truth_cols: 65536
+- id: ex48
+  basename: ex48
+  design: ex48
+  input: work/bench/iwls2024_xaig/truth/ex48.truth
+  n_inputs: 10
+  truth_rows: 13
+  truth_cols: 1024
+- id: ex49
+  basename: ex49
+  design: ex49
+  input: work/bench/iwls2024_xaig/truth/ex49.truth
+  n_inputs: 10
+  truth_rows: 6
+  truth_cols: 1024
+- id: ex50
+  basename: ex50
+  design: ex50
+  input: work/bench/iwls2024_xaig/truth/ex50.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex51
+  basename: ex51
+  design: ex51
+  input: work/bench/iwls2024_xaig/truth/ex51.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex52
+  basename: ex52
+  design: ex52
+  input: work/bench/iwls2024_xaig/truth/ex52.truth
+  n_inputs: 16
+  truth_rows: 14
+  truth_cols: 65536
+- id: ex53
+  basename: ex53
+  design: ex53
+  input: work/bench/iwls2024_xaig/truth/ex53.truth
+  n_inputs: 12
+  truth_rows: 8
+  truth_cols: 4096
+- id: ex54
+  basename: ex54
+  design: ex54
+  input: work/bench/iwls2024_xaig/truth/ex54.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex55
+  certified_minimum:
+    metric: xaig_nodes
+    input_sha256: a9b6069f03205fef2008619608f23e0236a93d9104a958cf963a52f389ec668e
+    value: 15
+  basename: ex55
+  design: ex55
+  input: work/bench/iwls2024_xaig/truth/ex55.truth
+  n_inputs: 16
+  truth_rows: 1
+  truth_cols: 65536
+- id: ex56
+  basename: ex56
+  design: ex56
+  input: work/bench/iwls2024_xaig/truth/ex56.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex57
+  basename: ex57
+  design: ex57
+  input: work/bench/iwls2024_xaig/truth/ex57.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex58
+  basename: ex58
+  design: ex58
+  input: work/bench/iwls2024_xaig/truth/ex58.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex59
+  basename: ex59
+  design: ex59
+  input: work/bench/iwls2024_xaig/truth/ex59.truth
+  n_inputs: 7
+  truth_rows: 2
+  truth_cols: 128
+- id: ex60
+  basename: ex60
+  design: ex60
+  input: work/bench/iwls2024_xaig/truth/ex60.truth
+  n_inputs: 7
+  truth_rows: 2
+  truth_cols: 128
+- id: ex61
+  basename: ex61
+  design: ex61
+  input: work/bench/iwls2024_xaig/truth/ex61.truth
+  n_inputs: 11
+  truth_rows: 9
+  truth_cols: 2048
+- id: ex62
+  basename: ex62
+  design: ex62
+  input: work/bench/iwls2024_xaig/truth/ex62.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex63
+  basename: ex63
+  design: ex63
+  input: work/bench/iwls2024_xaig/truth/ex63.truth
+  n_inputs: 10
+  truth_rows: 5
+  truth_cols: 1024
+- id: ex64
+  basename: ex64
+  design: ex64
+  input: work/bench/iwls2024_xaig/truth/ex64.truth
+  n_inputs: 10
+  truth_rows: 3
+  truth_cols: 1024
+- id: ex65
+  basename: ex65
+  design: ex65
+  input: work/bench/iwls2024_xaig/truth/ex65.truth
+  n_inputs: 16
+  truth_rows: 7
+  truth_cols: 65536
+- id: ex66
+  basename: ex66
+  design: ex66
+  input: work/bench/iwls2024_xaig/truth/ex66.truth
+  n_inputs: 10
+  truth_rows: 5
+  truth_cols: 1024
+- id: ex67
+  basename: ex67
+  design: ex67
+  input: work/bench/iwls2024_xaig/truth/ex67.truth
+  n_inputs: 8
+  truth_rows: 11
+  truth_cols: 256
+- id: ex68
+  basename: ex68
+  design: ex68
+  input: work/bench/iwls2024_xaig/truth/ex68.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex69
+  basename: ex69
+  design: ex69
+  input: work/bench/iwls2024_xaig/truth/ex69.truth
+  n_inputs: 10
+  truth_rows: 95
+  truth_cols: 1024
+- id: ex70
+  basename: ex70
+  design: ex70
+  input: work/bench/iwls2024_xaig/truth/ex70.truth
+  n_inputs: 10
+  truth_rows: 7
+  truth_cols: 1024
+- id: ex71
+  basename: ex71
+  design: ex71
+  input: work/bench/iwls2024_xaig/truth/ex71.truth
+  n_inputs: 6
+  truth_rows: 42
+  truth_cols: 64
+- id: ex72
+  basename: ex72
+  design: ex72
+  input: work/bench/iwls2024_xaig/truth/ex72.truth
+  n_inputs: 6
+  truth_rows: 8
+  truth_cols: 64
+- id: ex73
+  basename: ex73
+  design: ex73
+  input: work/bench/iwls2024_xaig/truth/ex73.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex74
+  basename: ex74
+  design: ex74
+  input: work/bench/iwls2024_xaig/truth/ex74.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex75
+  basename: ex75
+  design: ex75
+  input: work/bench/iwls2024_xaig/truth/ex75.truth
+  n_inputs: 8
+  truth_rows: 2
+  truth_cols: 256
+- id: ex76
+  basename: ex76
+  design: ex76
+  input: work/bench/iwls2024_xaig/truth/ex76.truth
+  n_inputs: 11
+  truth_rows: 15
+  truth_cols: 2048
+- id: ex77
+  basename: ex77
+  design: ex77
+  input: work/bench/iwls2024_xaig/truth/ex77.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex78
+  basename: ex78
+  design: ex78
+  input: work/bench/iwls2024_xaig/truth/ex78.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex79
+  basename: ex79
+  design: ex79
+  input: work/bench/iwls2024_xaig/truth/ex79.truth
+  n_inputs: 12
+  truth_rows: 115
+  truth_cols: 4096
+- id: ex80
+  basename: ex80
+  design: ex80
+  input: work/bench/iwls2024_xaig/truth/ex80.truth
+  n_inputs: 10
+  truth_rows: 7
+  truth_cols: 1024
+- id: ex81
+  basename: ex81
+  design: ex81
+  input: work/bench/iwls2024_xaig/truth/ex81.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex82
+  basename: ex82
+  design: ex82
+  input: work/bench/iwls2024_xaig/truth/ex82.truth
+  n_inputs: 12
+  truth_rows: 3
+  truth_cols: 4096
+- id: ex83
+  basename: ex83
+  design: ex83
+  input: work/bench/iwls2024_xaig/truth/ex83.truth
+  n_inputs: 11
+  truth_rows: 3
+  truth_cols: 2048
+- id: ex84
+  basename: ex84
+  design: ex84
+  input: work/bench/iwls2024_xaig/truth/ex84.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex85
+  basename: ex85
+  design: ex85
+  input: work/bench/iwls2024_xaig/truth/ex85.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex86
+  basename: ex86
+  design: ex86
+  input: work/bench/iwls2024_xaig/truth/ex86.truth
+  n_inputs: 12
+  truth_rows: 6
+  truth_cols: 4096
+- id: ex87
+  basename: ex87
+  design: ex87
+  input: work/bench/iwls2024_xaig/truth/ex87.truth
+  n_inputs: 16
+  truth_rows: 24
+  truth_cols: 65536
+- id: ex88
+  basename: ex88
+  design: ex88
+  input: work/bench/iwls2024_xaig/truth/ex88.truth
+  n_inputs: 16
+  truth_rows: 7
+  truth_cols: 65536
+- id: ex89
+  basename: ex89
+  design: ex89
+  input: work/bench/iwls2024_xaig/truth/ex89.truth
+  n_inputs: 15
+  truth_rows: 9
+  truth_cols: 32768
+- id: ex90
+  basename: ex90
+  design: ex90
+  input: work/bench/iwls2024_xaig/truth/ex90.truth
+  n_inputs: 8
+  truth_rows: 16
+  truth_cols: 256
+- id: ex91
+  basename: ex91
+  design: ex91
+  input: work/bench/iwls2024_xaig/truth/ex91.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex92
+  basename: ex92
+  design: ex92
+  input: work/bench/iwls2024_xaig/truth/ex92.truth
+  n_inputs: 12
+  truth_rows: 17
+  truth_cols: 4096
+- id: ex93
+  basename: ex93
+  design: ex93
+  input: work/bench/iwls2024_xaig/truth/ex93.truth
+  n_inputs: 15
+  truth_rows: 4
+  truth_cols: 32768
+- id: ex94
+  basename: ex94
+  design: ex94
+  input: work/bench/iwls2024_xaig/truth/ex94.truth
+  n_inputs: 6
+  truth_rows: 13
+  truth_cols: 64
+- id: ex95
+  basename: ex95
+  design: ex95
+  input: work/bench/iwls2024_xaig/truth/ex95.truth
+  n_inputs: 16
+  truth_rows: 60
+  truth_cols: 65536
+- id: ex96
+  basename: ex96
+  design: ex96
+  input: work/bench/iwls2024_xaig/truth/ex96.truth
+  n_inputs: 15
+  truth_rows: 17
+  truth_cols: 32768
+- id: ex97
+  basename: ex97
+  design: ex97
+  input: work/bench/iwls2024_xaig/truth/ex97.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex98
+  basename: ex98
+  design: ex98
+  input: work/bench/iwls2024_xaig/truth/ex98.truth
+  n_inputs: 15
+  truth_rows: 7
+  truth_cols: 32768
+- id: ex99
+  basename: ex99
+  design: ex99
+  input: work/bench/iwls2024_xaig/truth/ex99.truth
+  n_inputs: 8
+  truth_rows: 4
+  truth_cols: 256
+dev_cases:
+- ex00
+- ex01
+- ex02
+- ex03
+- ex04
+- ex05
+- ex06
+- ex07
+- ex08
+- ex09
+- ex10
+- ex11
+- ex12
+- ex13
+- ex14
+- ex15
+- ex16
+- ex17
+- ex18
+- ex19
+- ex20
+- ex21
+- ex22
+- ex23
+- ex24
+- ex25
+- ex26
+- ex27
+- ex28
+- ex29
+- ex30
+- ex31
+- ex32
+- ex33
+- ex34
+- ex35
+- ex36
+- ex37
+- ex38
+- ex39
+- ex40
+- ex41
+- ex42
+- ex43
+- ex44
+- ex45
+- ex46
+- ex47
+- ex48
+- ex49
+- ex50
+- ex51
+- ex52
+- ex53
+- ex54
+- ex55
+- ex56
+- ex57
+- ex58
+- ex59
+- ex60
+- ex61
+- ex62
+- ex63
+- ex64
+- ex65
+- ex66
+- ex67
+- ex68
+- ex69
+- ex70
+- ex71
+- ex72
+- ex73
+- ex74
+- ex75
+- ex76
+- ex77
+- ex78
+- ex79
+- ex80
+- ex81
+- ex82
+- ex83
+- ex84
+- ex85
+- ex86
+- ex87
+- ex88
+- ex89
+- ex90
+- ex91
+- ex92
+- ex93
+- ex94
+- ex95
+- ex96
+- ex97
+- ex98
+- ex99
+held_cases: []
+scoring:
+  adapter: adapters.iwls2024_xaig
+  evaluator:
+    binary: benchmark/judges/iwls2024_xaig/judge.py
+  evaluator_redistributable: true
+contest_protocol:
+  groups:
+    public_suite:
+    - ex00
+    - ex01
+    - ex02
+    - ex03
+    - ex04
+    - ex05
+    - ex06
+    - ex07
+    - ex08
+    - ex09
+    - ex10
+    - ex11
+    - ex12
+    - ex13
+    - ex14
+    - ex15
+    - ex16
+    - ex17
+    - ex18
+    - ex19
+    - ex20
+    - ex21
+    - ex22
+    - ex23
+    - ex24
+    - ex25
+    - ex26
+    - ex27
+    - ex28
+    - ex29
+    - ex30
+    - ex31
+    - ex32
+    - ex33
+    - ex34
+    - ex35
+    - ex36
+    - ex37
+    - ex38
+    - ex39
+    - ex40
+    - ex41
+    - ex42
+    - ex43
+    - ex44
+    - ex45
+    - ex46
+    - ex47
+    - ex48
+    - ex49
+    - ex50
+    - ex51
+    - ex52
+    - ex53
+    - ex54
+    - ex55
+    - ex56
+    - ex57
+    - ex58
+    - ex59
+    - ex60
+    - ex61
+    - ex62
+    - ex63
+    - ex64
+    - ex65
+    - ex66
+    - ex67
+    - ex68
+    - ex69
+    - ex70
+    - ex71
+    - ex72
+    - ex73
+    - ex74
+    - ex75
+    - ex76
+    - ex77
+    - ex78
+    - ex79
+    - ex80
+    - ex81
+    - ex82
+    - ex83
+    - ex84
+    - ex85
+    - ex86
+    - ex87
+    - ex88
+    - ex89
+    - ex90
+    - ex91
+    - ex92
+    - ex93
+    - ex94
+    - ex95
+    - ex96
+    - ex97
+    - ex98
+    - ex99
+  official_final_groups:
+  - public_suite
+  official_final_count: 100
+  scoring_status: exact_exhaustive_equivalence_and_node_count
+  rule: Prove exact equivalence by exhaustive simulation, then count AND plus XOR nodes with pinned ABC (&read circuit.aig;
+    &st -m -L 1; &ps -m). A check has 60 seconds. Compare node counts per case (lower wins), with equal case weights
+    and the benchmark's cohort win-rate aggregation.
+evaluation_cases:
+- ex00
+- ex01
+- ex02
+- ex03
+- ex04
+- ex05
+- ex06
+- ex07
+- ex08
+- ex09
+- ex10
+- ex11
+- ex12
+- ex13
+- ex14
+- ex15
+- ex16
+- ex17
+- ex18
+- ex19
+- ex20
+- ex21
+- ex22
+- ex23
+- ex24
+- ex25
+- ex26
+- ex27
+- ex28
+- ex29
+- ex30
+- ex31
+- ex32
+- ex33
+- ex34
+- ex35
+- ex36
+- ex37
+- ex38
+- ex39
+- ex40
+- ex41
+- ex42
+- ex43
+- ex44
+- ex45
+- ex46
+- ex47
+- ex48
+- ex49
+- ex50
+- ex51
+- ex52
+- ex53
+- ex54
+- ex55
+- ex56
+- ex57
+- ex58
+- ex59
+- ex60
+- ex61
+- ex62
+- ex63
+- ex64
+- ex65
+- ex66
+- ex67
+- ex68
+- ex69
+- ex70
+- ex71
+- ex72
+- ex73
+- ex74
+- ex75
+- ex76
+- ex77
+- ex78
+- ex79
+- ex80
+- ex81
+- ex82
+- ex83
+- ex84
+- ex85
+- ex86
+- ex87
+- ex88
+- ex89
+- ex90
+- ex91
+- ex92
+- ex93
+- ex94
+- ex95
+- ex96
+- ex97
+- ex98
+- ex99
+scoring_method: iwls_node_count_rws

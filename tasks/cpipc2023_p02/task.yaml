@@ -1,0 +1,1557 @@
+task_id: cpipc2023_p02
+name: FPGA K-LUT 工艺映射
+name_en: Combinational Logic Optimization and Technology Mapping
+domain: logic_synthesis
+task_family: fpga_lut_mapping
+scoring_status: OFFICIAL_METRICS_VERIFIED / OFFICIAL_COMPOSITE_SCORE_RANKED_WITHIN_COHORT
+adaptation: FROM_SCRATCH_LUT_MAPPING
+evaluator_provenance: independent_yosys_abc
+source:
+  org: CPIPC
+  year: 2023
+  contest_task: 赛题二 组合逻辑优化与工艺映射的智能流程
+  sponsor: 上海安路信息科技 / 鹏城实验室 / 北京大学
+  repo: https://gitee.com/oscc-project/iMAP
+  guide: eda.nctieda.com/file/cacheFile/59a552b430094bbc80446f6e7b1c7011.pdf (V0.2)
+language:
+- c
+- cpp
+- python
+objective:
+  name: lut_mapping_metrics
+  unit: vector
+  contest_score_formula: weight * (0.6*depth_rank + 0.4*area_rank) per design, summed over the 100 designs; ranks
+    within the compared models
+  official_score: within_cohort
+  official_score_reason: the contest's case score ranks area and depth across competing teams, so one submission
+    alone has none; the weighted rank total is computed within the model cohort (contest_protocol.rule)
+limits:
+  threads: 1
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: mapped.v
+cases:
+- id: ADDERFDS_comb
+  basename: ADDERFDS_comb
+  design: ADDERFDS_comb
+  input: work/bench/cpipc2023_p02/design/ADDERFDS_comb/ADDERFDS_comb.aig
+  aig_gates: 208
+  time_s: 60
+- id: C1908.iscas_comb
+  basename: C1908.iscas_comb
+  design: C1908.iscas_comb
+  input: work/bench/cpipc2023_p02/design/C1908.iscas_comb/C1908.iscas_comb.aig
+  aig_gates: 636
+  time_s: 60
+- id: C2670.iscas_comb
+  basename: C2670.iscas_comb
+  design: C2670.iscas_comb
+  input: work/bench/cpipc2023_p02/design/C2670.iscas_comb/C2670.iscas_comb.aig
+  aig_gates: 807
+  time_s: 60
+- id: C432.iscas_comb
+  basename: C432.iscas_comb
+  design: C432.iscas_comb
+  input: work/bench/cpipc2023_p02/design/C432.iscas_comb/C432.iscas_comb.aig
+  aig_gates: 291
+  time_s: 60
+- id: C499.iscas_comb
+  basename: C499.iscas_comb
+  design: C499.iscas_comb
+  input: work/bench/cpipc2023_p02/design/C499.iscas_comb/C499.iscas_comb.aig
+  aig_gates: 394
+  time_s: 60
+- id: C880.iscas_comb
+  basename: C880.iscas_comb
+  design: C880.iscas_comb
+  input: work/bench/cpipc2023_p02/design/C880.iscas_comb/C880.iscas_comb.aig
+  aig_gates: 444
+  time_s: 60
+- id: DMA_comb
+  basename: DMA_comb
+  design: DMA_comb
+  input: work/bench/cpipc2023_p02/design/DMA_comb/DMA_comb.aig
+  aig_gates: 11249
+  time_s: 3600
+- id: DSP_comb
+  basename: DSP_comb
+  design: DSP_comb
+  input: work/bench/cpipc2023_p02/design/DSP_comb/DSP_comb.aig
+  aig_gates: 41435
+  time_s: 3600
+- id: ac97_ctrl_comb
+  basename: ac97_ctrl_comb
+  design: ac97_ctrl_comb
+  input: work/bench/cpipc2023_p02/design/ac97_ctrl_comb/ac97_ctrl_comb.aig
+  aig_gates: 10903
+  time_s: 3600
+- id: aes_core_comb
+  basename: aes_core_comb
+  design: aes_core_comb
+  input: work/bench/cpipc2023_p02/design/aes_core_comb/aes_core_comb.aig
+  aig_gates: 21119
+  time_s: 3600
+- id: arbiter
+  basename: arbiter
+  design: arbiter
+  input: work/bench/cpipc2023_p02/design/arbiter/arbiter.aig
+  aig_gates: 11839
+  time_s: 3600
+- id: b03_comb
+  basename: b03_comb
+  design: b03_comb
+  input: work/bench/cpipc2023_p02/design/b03_comb/b03_comb.aig
+  aig_gates: 404
+  time_s: 60
+- id: b04_comb
+  basename: b04_comb
+  design: b04_comb
+  input: work/bench/cpipc2023_p02/design/b04_comb/b04_comb.aig
+  aig_gates: 643
+  time_s: 60
+- id: b05_comb
+  basename: b05_comb
+  design: b05_comb
+  input: work/bench/cpipc2023_p02/design/b05_comb/b05_comb.aig
+  aig_gates: 845
+  time_s: 60
+- id: b10_comb
+  basename: b10_comb
+  design: b10_comb
+  input: work/bench/cpipc2023_p02/design/b10_comb/b10_comb.aig
+  aig_gates: 298
+  time_s: 60
+- id: b11_comb
+  basename: b11_comb
+  design: b11_comb
+  input: work/bench/cpipc2023_p02/design/b11_comb/b11_comb.aig
+  aig_gates: 808
+  time_s: 60
+- id: b13_comb
+  basename: b13_comb
+  design: b13_comb
+  input: work/bench/cpipc2023_p02/design/b13_comb/b13_comb.aig
+  aig_gates: 273
+  time_s: 60
+- id: b14_1_comb
+  basename: b14_1_comb
+  design: b14_1_comb
+  input: work/bench/cpipc2023_p02/design/b14_1_comb/b14_1_comb.aig
+  aig_gates: 8617
+  time_s: 300
+- id: b15_1_comb
+  basename: b15_1_comb
+  design: b15_1_comb
+  input: work/bench/cpipc2023_p02/design/b15_1_comb/b15_1_comb.aig
+  aig_gates: 15811
+  time_s: 3600
+- id: b15_comb
+  basename: b15_comb
+  design: b15_comb
+  input: work/bench/cpipc2023_p02/design/b15_comb/b15_comb.aig
+  aig_gates: 15819
+  time_s: 3600
+- id: b17_1_comb
+  basename: b17_1_comb
+  design: b17_1_comb
+  input: work/bench/cpipc2023_p02/design/b17_1_comb/b17_1_comb.aig
+  aig_gates: 47538
+  time_s: 3600
+- id: b17_comb
+  basename: b17_comb
+  design: b17_comb
+  input: work/bench/cpipc2023_p02/design/b17_comb/b17_comb.aig
+  aig_gates: 47545
+  time_s: 3600
+- id: b20_1_comb
+  basename: b20_1_comb
+  design: b20_1_comb
+  input: work/bench/cpipc2023_p02/design/b20_1_comb/b20_1_comb.aig
+  aig_gates: 19322
+  time_s: 3600
+- id: b20_comb
+  basename: b20_comb
+  design: b20_comb
+  input: work/bench/cpipc2023_p02/design/b20_comb/b20_comb.aig
+  aig_gates: 19257
+  time_s: 3600
+- id: b21_1_comb
+  basename: b21_1_comb
+  design: b21_1_comb
+  input: work/bench/cpipc2023_p02/design/b21_1_comb/b21_1_comb.aig
+  aig_gates: 18812
+  time_s: 3600
+- id: b21_comb
+  basename: b21_comb
+  design: b21_comb
+  input: work/bench/cpipc2023_p02/design/b21_comb/b21_comb.aig
+  aig_gates: 18721
+  time_s: 3600
+- id: b22_1_comb
+  basename: b22_1_comb
+  design: b22_1_comb
+  input: work/bench/cpipc2023_p02/design/b22_1_comb/b22_1_comb.aig
+  aig_gates: 28791
+  time_s: 3600
+- id: b22_comb
+  basename: b22_comb
+  design: b22_comb
+  input: work/bench/cpipc2023_p02/design/b22_comb/b22_comb.aig
+  aig_gates: 28691
+  time_s: 3600
+- id: b9_comb
+  basename: b9_comb
+  design: b9_comb
+  input: work/bench/cpipc2023_p02/design/b9_comb/b9_comb.aig
+  aig_gates: 136
+  time_s: 60
+- id: c8_comb
+  basename: c8_comb
+  design: c8_comb
+  input: work/bench/cpipc2023_p02/design/c8_comb/c8_comb.aig
+  aig_gates: 208
+  time_s: 60
+- id: comp_comb
+  basename: comp_comb
+  design: comp_comb
+  input: work/bench/cpipc2023_p02/design/comp_comb/comp_comb.aig
+  aig_gates: 173
+  time_s: 60
+- id: des_perf_comb
+  basename: des_perf_comb
+  design: des_perf_comb
+  input: work/bench/cpipc2023_p02/design/des_perf_comb/des_perf_comb.aig
+  aig_gates: 82373
+  time_s: 3600
+- id: ethernet_comb
+  basename: ethernet_comb
+  design: ethernet_comb
+  input: work/bench/cpipc2023_p02/design/ethernet_comb/ethernet_comb.aig
+  aig_gates: 31078
+  time_s: 3600
+- id: int2float
+  basename: int2float
+  design: int2float
+  input: work/bench/cpipc2023_p02/design/int2float/int2float.aig
+  aig_gates: 260
+  time_s: 60
+- id: lal_comb
+  basename: lal_comb
+  design: lal_comb
+  input: work/bench/cpipc2023_p02/design/lal_comb/lal_comb.aig
+  aig_gates: 146
+  time_s: 60
+- id: mux_cl_comb
+  basename: mux_cl_comb
+  design: mux_cl_comb
+  input: work/bench/cpipc2023_p02/design/mux_cl_comb/mux_cl_comb.aig
+  aig_gates: 321
+  time_s: 60
+- id: s1196_comb
+  basename: s1196_comb
+  design: s1196_comb
+  input: work/bench/cpipc2023_p02/design/s1196_comb/s1196_comb.aig
+  aig_gates: 498
+  time_s: 60
+- id: s1238_comb
+  basename: s1238_comb
+  design: s1238_comb
+  input: work/bench/cpipc2023_p02/design/s1238_comb/s1238_comb.aig
+  aig_gates: 553
+  time_s: 60
+- id: s13207_comb
+  basename: s13207_comb
+  design: s13207_comb
+  input: work/bench/cpipc2023_p02/design/s13207_comb/s13207_comb.aig
+  aig_gates: 892
+  time_s: 60
+- id: s1488_comb
+  basename: s1488_comb
+  design: s1488_comb
+  input: work/bench/cpipc2023_p02/design/s1488_comb/s1488_comb.aig
+  aig_gates: 635
+  time_s: 60
+- id: s1494_comb
+  basename: s1494_comb
+  design: s1494_comb
+  input: work/bench/cpipc2023_p02/design/s1494_comb/s1494_comb.aig
+  aig_gates: 631
+  time_s: 60
+- id: s15850_comb
+  basename: s15850_comb
+  design: s15850_comb
+  input: work/bench/cpipc2023_p02/design/s15850_comb/s15850_comb.aig
+  aig_gates: 416
+  time_s: 60
+- id: s298_comb
+  basename: s298_comb
+  design: s298_comb
+  input: work/bench/cpipc2023_p02/design/s298_comb/s298_comb.aig
+  aig_gates: 104
+  time_s: 60
+- id: s400_comb
+  basename: s400_comb
+  design: s400_comb
+  input: work/bench/cpipc2023_p02/design/s400_comb/s400_comb.aig
+  aig_gates: 120
+  time_s: 60
+- id: s444_comb
+  basename: s444_comb
+  design: s444_comb
+  input: work/bench/cpipc2023_p02/design/s444_comb/s444_comb.aig
+  aig_gates: 128
+  time_s: 60
+- id: s510_comb
+  basename: s510_comb
+  design: s510_comb
+  input: work/bench/cpipc2023_p02/design/s510_comb/s510_comb.aig
+  aig_gates: 221
+  time_s: 60
+- id: s526_comb
+  basename: s526_comb
+  design: s526_comb
+  input: work/bench/cpipc2023_p02/design/s526_comb/s526_comb.aig
+  aig_gates: 175
+  time_s: 60
+- id: s526n_comb
+  basename: s526n_comb
+  design: s526n_comb
+  input: work/bench/cpipc2023_p02/design/s526n_comb/s526n_comb.aig
+  aig_gates: 171
+  time_s: 60
+- id: s713_comb
+  basename: s713_comb
+  design: s713_comb
+  input: work/bench/cpipc2023_p02/design/s713_comb/s713_comb.aig
+  aig_gates: 105
+  time_s: 60
+- id: s820_comb
+  basename: s820_comb
+  design: s820_comb
+  input: work/bench/cpipc2023_p02/design/s820_comb/s820_comb.aig
+  aig_gates: 315
+  time_s: 60
+- id: s832_comb
+  basename: s832_comb
+  design: s832_comb
+  input: work/bench/cpipc2023_p02/design/s832_comb/s832_comb.aig
+  aig_gates: 320
+  time_s: 60
+- id: s838_1_comb
+  basename: s838_1_comb
+  design: s838_1_comb
+  input: work/bench/cpipc2023_p02/design/s838_1_comb/s838_1_comb.aig
+  aig_gates: 354
+  time_s: 60
+- id: sasc_comb
+  basename: sasc_comb
+  design: sasc_comb
+  input: work/bench/cpipc2023_p02/design/sasc_comb/sasc_comb.aig
+  aig_gates: 355
+  time_s: 60
+- id: sct_comb
+  basename: sct_comb
+  design: sct_comb
+  input: work/bench/cpipc2023_p02/design/sct_comb/sct_comb.aig
+  aig_gates: 143
+  time_s: 60
+- id: sqrt
+  basename: sqrt
+  design: sqrt
+  input: work/bench/cpipc2023_p02/design/sqrt/sqrt.aig
+  aig_gates: 24618
+  time_s: 3600
+- id: steppermotordrive_comb
+  basename: steppermotordrive_comb
+  design: steppermotordrive_comb
+  input: work/bench/cpipc2023_p02/design/steppermotordrive_comb/steppermotordrive_comb.aig
+  aig_gates: 180
+  time_s: 60
+- id: systemcaes_comb
+  basename: systemcaes_comb
+  design: systemcaes_comb
+  input: work/bench/cpipc2023_p02/design/systemcaes_comb/systemcaes_comb.aig
+  aig_gates: 11905
+  time_s: 3600
+- id: term1_comb
+  basename: term1_comb
+  design: term1_comb
+  input: work/bench/cpipc2023_p02/design/term1_comb/term1_comb.aig
+  aig_gates: 467
+  time_s: 60
+- id: usb_funct_comb
+  basename: usb_funct_comb
+  design: usb_funct_comb
+  input: work/bench/cpipc2023_p02/design/usb_funct_comb/usb_funct_comb.aig
+  aig_gates: 14963
+  time_s: 3600
+- id: z4ml_comb
+  basename: z4ml_comb
+  design: z4ml_comb
+  input: work/bench/cpipc2023_p02/design/z4ml_comb/z4ml_comb.aig
+  aig_gates: 150
+  time_s: 60
+- id: large_case1_b18_comb
+  basename: large_case1_b18_comb
+  design: large_case1_b18_comb
+  input: work/bench/cpipc2023_p02/design/large_case1_b18_comb/large_case1_b18_comb.aig
+  aig_gates: 109377
+  time_s: 3600
+- id: large_case2_mem_ctrl
+  basename: large_case2_mem_ctrl
+  design: large_case2_mem_ctrl
+  input: work/bench/cpipc2023_p02/design/large_case2_mem_ctrl/large_case2_mem_ctrl.aig
+  aig_gates: 46836
+  time_s: 3600
+- id: large_case3_vga_lcd_comb
+  basename: large_case3_vga_lcd_comb
+  design: large_case3_vga_lcd_comb
+  input: work/bench/cpipc2023_p02/design/large_case3_vga_lcd_comb/large_case3_vga_lcd_comb.aig
+  aig_gates: 90811
+  time_s: 3600
+- id: large_case4_pci_bridge32_comb
+  basename: large_case4_pci_bridge32_comb
+  design: large_case4_pci_bridge32_comb
+  input: work/bench/cpipc2023_p02/design/large_case4_pci_bridge32_comb/large_case4_pci_bridge32_comb.aig
+  aig_gates: 10494
+  time_s: 3600
+- id: large_case5_multiplier
+  basename: large_case5_multiplier
+  design: large_case5_multiplier
+  input: work/bench/cpipc2023_p02/design/large_case5_multiplier/large_case5_multiplier.aig
+  aig_gates: 27062
+  time_s: 3600
+- id: middle_case10_C3540.iscas_comb
+  basename: middle_case10_C3540.iscas_comb
+  design: middle_case10_C3540.iscas_comb
+  input: work/bench/cpipc2023_p02/design/middle_case10_C3540.iscas_comb/middle_case10_C3540.iscas_comb.aig
+  aig_gates: 1336
+  time_s: 300
+- id: middle_case11_b12_comb
+  basename: middle_case11_b12_comb
+  design: middle_case11_b12_comb
+  input: work/bench/cpipc2023_p02/design/middle_case11_b12_comb/middle_case11_b12_comb.aig
+  aig_gates: 1960
+  time_s: 300
+- id: middle_case12_i2c_comb
+  basename: middle_case12_i2c_comb
+  design: middle_case12_i2c_comb
+  input: work/bench/cpipc2023_p02/design/middle_case12_i2c_comb/middle_case12_i2c_comb.aig
+  aig_gates: 1102
+  time_s: 300
+- id: middle_case13_systemcdes_comb
+  basename: middle_case13_systemcdes_comb
+  design: middle_case13_systemcdes_comb
+  input: work/bench/cpipc2023_p02/design/middle_case13_systemcdes_comb/middle_case13_systemcdes_comb.aig
+  aig_gates: 2852
+  time_s: 300
+- id: middle_case14_dalu_comb
+  basename: middle_case14_dalu_comb
+  design: middle_case14_dalu_comb
+  input: work/bench/cpipc2023_p02/design/middle_case14_dalu_comb/middle_case14_dalu_comb.aig
+  aig_gates: 1857
+  time_s: 300
+- id: middle_case15_s35932_comb
+  basename: middle_case15_s35932_comb
+  design: middle_case15_s35932_comb
+  input: work/bench/cpipc2023_p02/design/middle_case15_s35932_comb/middle_case15_s35932_comb.aig
+  aig_gates: 7732
+  time_s: 300
+- id: middle_case17_max
+  basename: middle_case17_max
+  design: middle_case17_max
+  input: work/bench/cpipc2023_p02/design/middle_case17_max/middle_case17_max.aig
+  aig_gates: 2865
+  time_s: 300
+- id: middle_case18_wb_dma_comb
+  basename: middle_case18_wb_dma_comb
+  design: middle_case18_wb_dma_comb
+  input: work/bench/cpipc2023_p02/design/middle_case18_wb_dma_comb/middle_case18_wb_dma_comb.aig
+  aig_gates: 3161
+  time_s: 300
+- id: middle_case19_des_area_comb
+  basename: middle_case19_des_area_comb
+  design: middle_case19_des_area_comb
+  input: work/bench/cpipc2023_p02/design/middle_case19_des_area_comb/middle_case19_des_area_comb.aig
+  aig_gates: 4714
+  time_s: 300
+- id: middle_case1_frg2_comb
+  basename: middle_case1_frg2_comb
+  design: middle_case1_frg2_comb
+  input: work/bench/cpipc2023_p02/design/middle_case1_frg2_comb/middle_case1_frg2_comb.aig
+  aig_gates: 1555
+  time_s: 300
+- id: middle_case22_s38584_comb
+  basename: middle_case22_s38584_comb
+  design: middle_case22_s38584_comb
+  input: work/bench/cpipc2023_p02/design/middle_case22_s38584_comb/middle_case22_s38584_comb.aig
+  aig_gates: 5259
+  time_s: 300
+- id: middle_case23_s5378_comb
+  basename: middle_case23_s5378_comb
+  design: middle_case23_s5378_comb
+  input: work/bench/cpipc2023_p02/design/middle_case23_s5378_comb/middle_case23_s5378_comb.aig
+  aig_gates: 1186
+  time_s: 300
+- id: middle_case24_b14_comb
+  basename: middle_case24_b14_comb
+  design: middle_case24_b14_comb
+  input: work/bench/cpipc2023_p02/design/middle_case24_b14_comb/middle_case24_b14_comb.aig
+  aig_gates: 8487
+  time_s: 300
+- id: middle_case25_pair_comb
+  basename: middle_case25_pair_comb
+  design: middle_case25_pair_comb
+  input: work/bench/cpipc2023_p02/design/middle_case25_pair_comb/middle_case25_pair_comb.aig
+  aig_gates: 1900
+  time_s: 300
+- id: middle_case26_s38417_comb
+  basename: middle_case26_s38417_comb
+  design: middle_case26_s38417_comb
+  input: work/bench/cpipc2023_p02/design/middle_case26_s38417_comb/middle_case26_s38417_comb.aig
+  aig_gates: 6770
+  time_s: 300
+- id: middle_case2_C6288.iscas_comb
+  basename: middle_case2_C6288.iscas_comb
+  design: middle_case2_C6288.iscas_comb
+  input: work/bench/cpipc2023_p02/design/middle_case2_C6288.iscas_comb/middle_case2_C6288.iscas_comb.aig
+  aig_gates: 2335
+  time_s: 300
+- id: middle_case3_pci_spoci_ctrl_comb
+  basename: middle_case3_pci_spoci_ctrl_comb
+  design: middle_case3_pci_spoci_ctrl_comb
+  input: work/bench/cpipc2023_p02/design/middle_case3_pci_spoci_ctrl_comb/middle_case3_pci_spoci_ctrl_comb.aig
+  aig_gates: 1116
+  time_s: 300
+- id: middle_case4_mem_ctrl_comb
+  basename: middle_case4_mem_ctrl_comb
+  design: middle_case4_mem_ctrl_comb
+  input: work/bench/cpipc2023_p02/design/middle_case4_mem_ctrl_comb/middle_case4_mem_ctrl_comb.aig
+  aig_gates: 6767
+  time_s: 300
+- id: middle_case5_tv80_comb
+  basename: middle_case5_tv80_comb
+  design: middle_case5_tv80_comb
+  input: work/bench/cpipc2023_p02/design/middle_case5_tv80_comb/middle_case5_tv80_comb.aig
+  aig_gates: 8921
+  time_s: 300
+- id: middle_case6_adder
+  basename: middle_case6_adder
+  design: middle_case6_adder
+  input: work/bench/cpipc2023_p02/design/middle_case6_adder/middle_case6_adder.aig
+  aig_gates: 1020
+  time_s: 300
+- id: middle_case7_x3.blif_comb
+  basename: middle_case7_x3.blif_comb
+  design: middle_case7_x3.blif_comb
+  input: work/bench/cpipc2023_p02/design/middle_case7_x3.blif_comb/middle_case7_x3.blif_comb.aig
+  aig_gates: 1296
+  time_s: 300
+- id: middle_case8_i2c
+  basename: middle_case8_i2c
+  design: middle_case8_i2c
+  input: work/bench/cpipc2023_p02/design/middle_case8_i2c/middle_case8_i2c.aig
+  aig_gates: 1342
+  time_s: 300
+- id: small_case10_ttt2_comb
+  basename: small_case10_ttt2_comb
+  design: small_case10_ttt2_comb
+  input: work/bench/cpipc2023_p02/design/small_case10_ttt2_comb/small_case10_ttt2_comb.aig
+  aig_gates: 351
+  time_s: 60
+- id: small_case14_x4_comb
+  basename: small_case14_x4_comb
+  design: small_case14_x4_comb
+  input: work/bench/cpipc2023_p02/design/small_case14_x4_comb/small_case14_x4_comb.aig
+  aig_gates: 869
+  time_s: 60
+- id: small_case2_cavlc
+  basename: small_case2_cavlc
+  design: small_case2_cavlc
+  input: work/bench/cpipc2023_p02/design/small_case2_cavlc/small_case2_cavlc.aig
+  aig_gates: 693
+  time_s: 60
+- id: small_case4_simple_spi_comb
+  basename: small_case4_simple_spi_comb
+  design: small_case4_simple_spi_comb
+  input: work/bench/cpipc2023_p02/design/small_case4_simple_spi_comb/small_case4_simple_spi_comb.aig
+  aig_gates: 578
+  time_s: 60
+- id: small_case5_usb_phy_comb
+  basename: small_case5_usb_phy_comb
+  design: small_case5_usb_phy_comb
+  input: work/bench/cpipc2023_p02/design/small_case5_usb_phy_comb/small_case5_usb_phy_comb.aig
+  aig_gates: 442
+  time_s: 60
+- id: small_case6_b07_comb
+  basename: small_case6_b07_comb
+  design: small_case6_b07_comb
+  input: work/bench/cpipc2023_p02/design/small_case6_b07_comb/small_case6_b07_comb.aig
+  aig_gates: 623
+  time_s: 60
+- id: small_case7_apex7_comb
+  basename: small_case7_apex7_comb
+  design: small_case7_apex7_comb
+  input: work/bench/cpipc2023_p02/design/small_case7_apex7_comb/small_case7_apex7_comb.aig
+  aig_gates: 403
+  time_s: 60
+- id: small_case8_s9234_1_comb
+  basename: small_case8_s9234_1_comb
+  design: small_case8_s9234_1_comb
+  input: work/bench/cpipc2023_p02/design/small_case8_s9234_1_comb/small_case8_s9234_1_comb.aig
+  aig_gates: 766
+  time_s: 60
+- id: small_case9_pcler8_cl_comb
+  basename: small_case9_pcler8_cl_comb
+  design: small_case9_pcler8_cl_comb
+  input: work/bench/cpipc2023_p02/design/small_case9_pcler8_cl_comb/small_case9_pcler8_cl_comb.aig
+  aig_gates: 135
+  time_s: 60
+- id: attach_case_13
+  basename: attach_case_13
+  design: attach_case_13
+  input: work/bench/cpipc2023_p02/design/attach_case_13/attach_case_13.aig
+  aig_gates: 3125
+  time_s: 300
+- id: attach_case_25
+  basename: attach_case_25
+  design: attach_case_25
+  input: work/bench/cpipc2023_p02/design/attach_case_25/attach_case_25.aig
+  aig_gates: 5331
+  time_s: 300
+- id: attach_case_6
+  basename: attach_case_6
+  design: attach_case_6
+  input: work/bench/cpipc2023_p02/design/attach_case_6/attach_case_6.aig
+  aig_gates: 2106
+  time_s: 300
+- id: large_case10_case47
+  basename: large_case10_case47
+  design: large_case10_case47
+  input: work/bench/cpipc2023_p02/design/large_case10_case47/large_case10_case47.aig
+  aig_gates: 95471
+  time_s: 3600
+- id: large_case6_case44
+  basename: large_case6_case44
+  design: large_case6_case44
+  input: work/bench/cpipc2023_p02/design/large_case6_case44/large_case6_case44.aig
+  aig_gates: 58706
+  time_s: 3600
+- id: large_case7_case50
+  basename: large_case7_case50
+  design: large_case7_case50
+  input: work/bench/cpipc2023_p02/design/large_case7_case50/large_case7_case50.aig
+  aig_gates: 199197
+  time_s: 3600
+- id: large_case8_case48
+  basename: large_case8_case48
+  design: large_case8_case48
+  input: work/bench/cpipc2023_p02/design/large_case8_case48/large_case8_case48.aig
+  aig_gates: 138146
+  time_s: 3600
+- id: large_case9_case36
+  basename: large_case9_case36
+  design: large_case9_case36
+  input: work/bench/cpipc2023_p02/design/large_case9_case36/large_case9_case36.aig
+  aig_gates: 10491
+  time_s: 3600
+- id: middle_case16_C5315.iscas_comb
+  basename: middle_case16_C5315.iscas_comb
+  design: middle_case16_C5315.iscas_comb
+  input: work/bench/cpipc2023_p02/design/middle_case16_C5315.iscas_comb/middle_case16_C5315.iscas_comb.aig
+  aig_gates: 2004
+  time_s: 300
+- id: middle_case20_spi_comb
+  basename: middle_case20_spi_comb
+  design: middle_case20_spi_comb
+  input: work/bench/cpipc2023_p02/design/middle_case20_spi_comb/middle_case20_spi_comb.aig
+  aig_gates: 3787
+  time_s: 300
+- id: middle_case21_bar
+  basename: middle_case21_bar
+  design: middle_case21_bar
+  input: work/bench/cpipc2023_p02/design/middle_case21_bar/middle_case21_bar.aig
+  aig_gates: 3336
+  time_s: 300
+- id: middle_case27_C7552.iscas_comb
+  basename: middle_case27_C7552.iscas_comb
+  design: middle_case27_C7552.iscas_comb
+  input: work/bench/cpipc2023_p02/design/middle_case27_C7552.iscas_comb/middle_case27_C7552.iscas_comb.aig
+  aig_gates: 2835
+  time_s: 300
+- id: middle_case28_case31
+  basename: middle_case28_case31
+  design: middle_case28_case31
+  input: work/bench/cpipc2023_p02/design/middle_case28_case31/middle_case28_case31.aig
+  aig_gates: 7722
+  time_s: 300
+- id: middle_case29_case21
+  basename: middle_case29_case21
+  design: middle_case29_case21
+  input: work/bench/cpipc2023_p02/design/middle_case29_case21/middle_case29_case21.aig
+  aig_gates: 2972
+  time_s: 300
+- id: middle_case30_case18
+  basename: middle_case30_case18
+  design: middle_case30_case18
+  input: work/bench/cpipc2023_p02/design/middle_case30_case18/middle_case30_case18.aig
+  aig_gates: 1685
+  time_s: 300
+- id: middle_case31_case22
+  basename: middle_case31_case22
+  design: middle_case31_case22
+  input: work/bench/cpipc2023_p02/design/middle_case31_case22/middle_case31_case22.aig
+  aig_gates: 3010
+  time_s: 300
+- id: middle_case32_case34
+  basename: middle_case32_case34
+  design: middle_case32_case34
+  input: work/bench/cpipc2023_p02/design/middle_case32_case34/middle_case32_case34.aig
+  aig_gates: 9108
+  time_s: 300
+- id: middle_case33_case23
+  basename: middle_case33_case23
+  design: middle_case33_case23
+  input: work/bench/cpipc2023_p02/design/middle_case33_case23/middle_case33_case23.aig
+  aig_gates: 3185
+  time_s: 300
+- id: middle_case34_case32
+  basename: middle_case34_case32
+  design: middle_case34_case32
+  input: work/bench/cpipc2023_p02/design/middle_case34_case32/middle_case34_case32.aig
+  aig_gates: 8041
+  time_s: 300
+- id: middle_case35_case30
+  basename: middle_case35_case30
+  design: middle_case35_case30
+  input: work/bench/cpipc2023_p02/design/middle_case35_case30/middle_case35_case30.aig
+  aig_gates: 7722
+  time_s: 300
+- id: middle_case36_case19
+  basename: middle_case36_case19
+  design: middle_case36_case19
+  input: work/bench/cpipc2023_p02/design/middle_case36_case19/middle_case36_case19.aig
+  aig_gates: 2004
+  time_s: 300
+- id: middle_case37_case17
+  basename: middle_case37_case17
+  design: middle_case37_case17
+  input: work/bench/cpipc2023_p02/design/middle_case37_case17/middle_case37_case17.aig
+  aig_gates: 1605
+  time_s: 300
+- id: middle_case38_case25
+  basename: middle_case38_case25
+  design: middle_case38_case25
+  input: work/bench/cpipc2023_p02/design/middle_case38_case25/middle_case38_case25.aig
+  aig_gates: 4969
+  time_s: 300
+- id: middle_case39_case26
+  basename: middle_case39_case26
+  design: middle_case39_case26
+  input: work/bench/cpipc2023_p02/design/middle_case39_case26/middle_case39_case26.aig
+  aig_gates: 5043
+  time_s: 300
+- id: middle_case40_case29
+  basename: middle_case40_case29
+  design: middle_case40_case29
+  input: work/bench/cpipc2023_p02/design/middle_case40_case29/middle_case40_case29.aig
+  aig_gates: 7439
+  time_s: 300
+- id: middle_case41_case27
+  basename: middle_case41_case27
+  design: middle_case41_case27
+  input: work/bench/cpipc2023_p02/design/middle_case41_case27/middle_case41_case27.aig
+  aig_gates: 5877
+  time_s: 300
+- id: middle_case42_case16
+  basename: middle_case42_case16
+  design: middle_case42_case16
+  input: work/bench/cpipc2023_p02/design/middle_case42_case16/middle_case42_case16.aig
+  aig_gates: 1554
+  time_s: 300
+- id: middle_case43_case33
+  basename: middle_case43_case33
+  design: middle_case43_case33
+  input: work/bench/cpipc2023_p02/design/middle_case43_case33/middle_case43_case33.aig
+  aig_gates: 8324
+  time_s: 300
+- id: middle_case44_case28
+  basename: middle_case44_case28
+  design: middle_case44_case28
+  input: work/bench/cpipc2023_p02/design/middle_case44_case28/middle_case44_case28.aig
+  aig_gates: 6184
+  time_s: 300
+- id: middle_case45_case35
+  basename: middle_case45_case35
+  design: middle_case45_case35
+  input: work/bench/cpipc2023_p02/design/middle_case45_case35/middle_case45_case35.aig
+  aig_gates: 9381
+  time_s: 300
+- id: middle_case46_case20
+  basename: middle_case46_case20
+  design: middle_case46_case20
+  input: work/bench/cpipc2023_p02/design/middle_case46_case20/middle_case46_case20.aig
+  aig_gates: 2891
+  time_s: 300
+- id: middle_case47_case24
+  basename: middle_case47_case24
+  design: middle_case47_case24
+  input: work/bench/cpipc2023_p02/design/middle_case47_case24/middle_case47_case24.aig
+  aig_gates: 3900
+  time_s: 300
+- id: middle_case48_pair
+  basename: middle_case48_pair
+  design: middle_case48_pair
+  input: work/bench/cpipc2023_p02/design/middle_case48_pair/middle_case48_pair.aig
+  aig_gates: 1267
+  time_s: 300
+- id: middle_case49_k2
+  basename: middle_case49_k2
+  design: middle_case49_k2
+  input: work/bench/cpipc2023_p02/design/middle_case49_k2/middle_case49_k2.aig
+  aig_gates: 1194
+  time_s: 300
+- id: middle_case50_C6288
+  basename: middle_case50_C6288
+  design: middle_case50_C6288
+  input: work/bench/cpipc2023_p02/design/middle_case50_C6288/middle_case50_C6288.aig
+  aig_gates: 1870
+  time_s: 300
+- id: middle_case51_des
+  basename: middle_case51_des
+  design: middle_case51_des
+  input: work/bench/cpipc2023_p02/design/middle_case51_des/middle_case51_des.aig
+  aig_gates: 3596
+  time_s: 300
+- id: middle_case52_C7552
+  basename: middle_case52_C7552
+  design: middle_case52_C7552
+  input: work/bench/cpipc2023_p02/design/middle_case52_C7552/middle_case52_C7552.aig
+  aig_gates: 1437
+  time_s: 300
+- id: middle_case53_i8_lut_opt
+  basename: middle_case53_i8_lut_opt
+  design: middle_case53_i8_lut_opt
+  input: work/bench/cpipc2023_p02/design/middle_case53_i8_lut_opt/middle_case53_i8_lut_opt.aig
+  aig_gates: 1875
+  time_s: 300
+- id: middle_case55_c3540_lut_opt
+  basename: middle_case55_c3540_lut_opt
+  design: middle_case55_c3540_lut_opt
+  input: work/bench/cpipc2023_p02/design/middle_case55_c3540_lut_opt/middle_case55_c3540_lut_opt.aig
+  aig_gates: 2390
+  time_s: 300
+- id: middle_case56_i10
+  basename: middle_case56_i10
+  design: middle_case56_i10
+  input: work/bench/cpipc2023_p02/design/middle_case56_i10/middle_case56_i10.aig
+  aig_gates: 1834
+  time_s: 300
+- id: middle_case58_dalu_lut_opt
+  basename: middle_case58_dalu_lut_opt
+  design: middle_case58_dalu_lut_opt
+  input: work/bench/cpipc2023_p02/design/middle_case58_dalu_lut_opt/middle_case58_dalu_lut_opt.aig
+  aig_gates: 2025
+  time_s: 300
+- id: middle_case60_C5315
+  basename: middle_case60_C5315
+  design: middle_case60_C5315
+  input: work/bench/cpipc2023_p02/design/middle_case60_C5315/middle_case60_C5315.aig
+  aig_gates: 1376
+  time_s: 300
+- id: middle_case9_sin
+  basename: middle_case9_sin
+  design: middle_case9_sin
+  input: work/bench/cpipc2023_p02/design/middle_case9_sin/middle_case9_sin.aig
+  aig_gates: 5416
+  time_s: 300
+- id: small_case11_dec
+  basename: small_case11_dec
+  design: small_case11_dec
+  input: work/bench/cpipc2023_p02/design/small_case11_dec/small_case11_dec.aig
+  aig_gates: 304
+  time_s: 60
+- id: small_case12_priority
+  basename: small_case12_priority
+  design: small_case12_priority
+  input: work/bench/cpipc2023_p02/design/small_case12_priority/small_case12_priority.aig
+  aig_gates: 978
+  time_s: 60
+- id: small_case13_mux_comb
+  basename: small_case13_mux_comb
+  design: small_case13_mux_comb
+  input: work/bench/cpipc2023_p02/design/small_case13_mux_comb/small_case13_mux_comb.aig
+  aig_gates: 85
+  time_s: 60
+- id: small_case15_router
+  basename: small_case15_router
+  design: small_case15_router
+  input: work/bench/cpipc2023_p02/design/small_case15_router/small_case15_router.aig
+  aig_gates: 257
+  time_s: 60
+- id: small_case16_case1
+  basename: small_case16_case1
+  design: small_case16_case1
+  input: work/bench/cpipc2023_p02/design/small_case16_case1/small_case16_case1.aig
+  aig_gates: 263
+  time_s: 60
+- id: small_case17_case12
+  basename: small_case17_case12
+  design: small_case17_case12
+  input: work/bench/cpipc2023_p02/design/small_case17_case12/small_case17_case12.aig
+  aig_gates: 626
+  time_s: 60
+- id: small_case18_case5
+  basename: small_case18_case5
+  design: small_case18_case5
+  input: work/bench/cpipc2023_p02/design/small_case18_case5/small_case18_case5.aig
+  aig_gates: 327
+  time_s: 60
+- id: small_case19_case2
+  basename: small_case19_case2
+  design: small_case19_case2
+  input: work/bench/cpipc2023_p02/design/small_case19_case2/small_case19_case2.aig
+  aig_gates: 273
+  time_s: 60
+- id: small_case1_cht_comb
+  basename: small_case1_cht_comb
+  design: small_case1_cht_comb
+  input: work/bench/cpipc2023_p02/design/small_case1_cht_comb/small_case1_cht_comb.aig
+  aig_gates: 271
+  time_s: 60
+- id: small_case20_case15
+  basename: small_case20_case15
+  design: small_case20_case15
+  input: work/bench/cpipc2023_p02/design/small_case20_case15/small_case20_case15.aig
+  aig_gates: 932
+  time_s: 60
+- id: small_case21_case11
+  basename: small_case21_case11
+  design: small_case21_case11
+  input: work/bench/cpipc2023_p02/design/small_case21_case11/small_case21_case11.aig
+  aig_gates: 623
+  time_s: 60
+- id: small_case22_case8
+  basename: small_case22_case8
+  design: small_case22_case8
+  input: work/bench/cpipc2023_p02/design/small_case22_case8/small_case22_case8.aig
+  aig_gates: 497
+  time_s: 60
+- id: small_case23_case9
+  basename: small_case23_case9
+  design: small_case23_case9
+  input: work/bench/cpipc2023_p02/design/small_case23_case9/small_case23_case9.aig
+  aig_gates: 537
+  time_s: 60
+- id: small_case24_case3
+  basename: small_case24_case3
+  design: small_case24_case3
+  input: work/bench/cpipc2023_p02/design/small_case24_case3/small_case24_case3.aig
+  aig_gates: 282
+  time_s: 60
+- id: small_case25_case7
+  basename: small_case25_case7
+  design: small_case25_case7
+  input: work/bench/cpipc2023_p02/design/small_case25_case7/small_case25_case7.aig
+  aig_gates: 460
+  time_s: 60
+- id: small_case26_case14
+  basename: small_case26_case14
+  design: small_case26_case14
+  input: work/bench/cpipc2023_p02/design/small_case26_case14/small_case26_case14.aig
+  aig_gates: 916
+  time_s: 60
+- id: small_case27_case10
+  basename: small_case27_case10
+  design: small_case27_case10
+  input: work/bench/cpipc2023_p02/design/small_case27_case10/small_case27_case10.aig
+  aig_gates: 602
+  time_s: 60
+- id: small_case28_case4
+  basename: small_case28_case4
+  design: small_case28_case4
+  input: work/bench/cpipc2023_p02/design/small_case28_case4/small_case28_case4.aig
+  aig_gates: 307
+  time_s: 60
+- id: small_case29_case13
+  basename: small_case29_case13
+  design: small_case29_case13
+  input: work/bench/cpipc2023_p02/design/small_case29_case13/small_case29_case13.aig
+  aig_gates: 684
+  time_s: 60
+- id: small_case30_case6
+  basename: small_case30_case6
+  design: small_case30_case6
+  input: work/bench/cpipc2023_p02/design/small_case30_case6/small_case30_case6.aig
+  aig_gates: 396
+  time_s: 60
+- id: small_case3_ctrl
+  basename: small_case3_ctrl
+  design: small_case3_ctrl
+  input: work/bench/cpipc2023_p02/design/small_case3_ctrl/small_case3_ctrl.aig
+  aig_gates: 174
+  time_s: 60
+dev_cases:
+- ADDERFDS_comb
+- C1908.iscas_comb
+- C2670.iscas_comb
+- C432.iscas_comb
+- C499.iscas_comb
+- C880.iscas_comb
+- DMA_comb
+- DSP_comb
+- ac97_ctrl_comb
+- aes_core_comb
+- arbiter
+- b03_comb
+- b04_comb
+- b05_comb
+- b10_comb
+- b11_comb
+- b13_comb
+- b14_1_comb
+- b15_1_comb
+- b15_comb
+- b17_1_comb
+- b17_comb
+- b20_1_comb
+- b20_comb
+- b21_1_comb
+- b21_comb
+- b22_1_comb
+- b22_comb
+- b9_comb
+- c8_comb
+- comp_comb
+- des_perf_comb
+- ethernet_comb
+- int2float
+- lal_comb
+- mux_cl_comb
+- s1196_comb
+- s1238_comb
+- s13207_comb
+- s1488_comb
+- s1494_comb
+- s15850_comb
+- s298_comb
+- s400_comb
+- s444_comb
+- s510_comb
+- s526_comb
+- s526n_comb
+- s713_comb
+- s820_comb
+- s832_comb
+- s838_1_comb
+- sasc_comb
+- sct_comb
+- sqrt
+- steppermotordrive_comb
+- systemcaes_comb
+- term1_comb
+- usb_funct_comb
+- z4ml_comb
+- large_case1_b18_comb
+- large_case2_mem_ctrl
+- large_case3_vga_lcd_comb
+- large_case4_pci_bridge32_comb
+- large_case5_multiplier
+- middle_case10_C3540.iscas_comb
+- middle_case11_b12_comb
+- middle_case12_i2c_comb
+- middle_case13_systemcdes_comb
+- middle_case14_dalu_comb
+- middle_case15_s35932_comb
+- middle_case17_max
+- middle_case18_wb_dma_comb
+- middle_case19_des_area_comb
+- middle_case1_frg2_comb
+- middle_case22_s38584_comb
+- middle_case23_s5378_comb
+- middle_case24_b14_comb
+- middle_case25_pair_comb
+- middle_case26_s38417_comb
+- middle_case2_C6288.iscas_comb
+- middle_case3_pci_spoci_ctrl_comb
+- middle_case4_mem_ctrl_comb
+- middle_case5_tv80_comb
+- middle_case6_adder
+- middle_case7_x3.blif_comb
+- middle_case8_i2c
+- small_case10_ttt2_comb
+- small_case14_x4_comb
+- small_case2_cavlc
+- small_case4_simple_spi_comb
+- small_case5_usb_phy_comb
+- small_case6_b07_comb
+- small_case7_apex7_comb
+- small_case8_s9234_1_comb
+- small_case9_pcler8_cl_comb
+held_cases:
+- attach_case_13
+- attach_case_25
+- attach_case_6
+- large_case10_case47
+- large_case6_case44
+- large_case7_case50
+- large_case8_case48
+- large_case9_case36
+- middle_case16_C5315.iscas_comb
+- middle_case20_spi_comb
+- middle_case21_bar
+- middle_case27_C7552.iscas_comb
+- middle_case28_case31
+- middle_case29_case21
+- middle_case30_case18
+- middle_case31_case22
+- middle_case32_case34
+- middle_case33_case23
+- middle_case34_case32
+- middle_case35_case30
+- middle_case36_case19
+- middle_case37_case17
+- middle_case38_case25
+- middle_case39_case26
+- middle_case40_case29
+- middle_case41_case27
+- middle_case42_case16
+- middle_case43_case33
+- middle_case44_case28
+- middle_case45_case35
+- middle_case46_case20
+- middle_case47_case24
+- middle_case48_pair
+- middle_case49_k2
+- middle_case50_C6288
+- middle_case51_des
+- middle_case52_C7552
+- middle_case53_i8_lut_opt
+- middle_case55_c3540_lut_opt
+- middle_case56_i10
+- middle_case58_dalu_lut_opt
+- middle_case60_C5315
+- middle_case9_sin
+- small_case11_dec
+- small_case12_priority
+- small_case13_mux_comb
+- small_case15_router
+- small_case16_case1
+- small_case17_case12
+- small_case18_case5
+- small_case19_case2
+- small_case1_cht_comb
+- small_case20_case15
+- small_case21_case11
+- small_case22_case8
+- small_case23_case9
+- small_case24_case3
+- small_case25_case7
+- small_case26_case14
+- small_case27_case10
+- small_case28_case4
+- small_case29_case13
+- small_case30_case6
+- small_case3_ctrl
+scoring:
+  adapter: adapters.cpipc2023_p02
+  evaluator:
+    binary: benchmark/judges/cpipc2023_p02/judge.py
+    invocation:
+    - --aig
+    - '{input}'
+    - --netlist
+    - '{output}'
+    - --result
+    - '{result}'
+  evaluator_redistributable: true
+  type: multi_objective
+  objectives:
+    logic_depth:
+      direction: minimize
+      unit: levels
+    lut_count:
+      direction: minimize
+      unit: LUTs
+  comparison: weighted_ranks
+  comparison_metrics:
+  - logic_depth
+  - lut_count
+contest_protocol:
+  groups:
+    sample:
+    - ADDERFDS_comb
+    - C1908.iscas_comb
+    - C2670.iscas_comb
+    - C432.iscas_comb
+    - C499.iscas_comb
+    - C880.iscas_comb
+    - DMA_comb
+    - DSP_comb
+    - ac97_ctrl_comb
+    - aes_core_comb
+    - arbiter
+    - b03_comb
+    - b04_comb
+    - b05_comb
+    - b10_comb
+    - b11_comb
+    - b13_comb
+    - b14_1_comb
+    - b15_1_comb
+    - b15_comb
+    - b17_1_comb
+    - b17_comb
+    - b20_1_comb
+    - b20_comb
+    - b21_1_comb
+    - b21_comb
+    - b22_1_comb
+    - b22_comb
+    - b9_comb
+    - c8_comb
+    - comp_comb
+    - des_perf_comb
+    - ethernet_comb
+    - int2float
+    - lal_comb
+    - mux_cl_comb
+    - s1196_comb
+    - s1238_comb
+    - s13207_comb
+    - s1488_comb
+    - s1494_comb
+    - s15850_comb
+    - s298_comb
+    - s400_comb
+    - s444_comb
+    - s510_comb
+    - s526_comb
+    - s526n_comb
+    - s713_comb
+    - s820_comb
+    - s832_comb
+    - s838_1_comb
+    - sasc_comb
+    - sct_comb
+    - sqrt
+    - steppermotordrive_comb
+    - systemcaes_comb
+    - term1_comb
+    - usb_funct_comb
+    - z4ml_comb
+    public:
+    - large_case1_b18_comb
+    - large_case2_mem_ctrl
+    - large_case3_vga_lcd_comb
+    - large_case4_pci_bridge32_comb
+    - large_case5_multiplier
+    - middle_case10_C3540.iscas_comb
+    - middle_case11_b12_comb
+    - middle_case12_i2c_comb
+    - middle_case13_systemcdes_comb
+    - middle_case14_dalu_comb
+    - middle_case15_s35932_comb
+    - middle_case17_max
+    - middle_case18_wb_dma_comb
+    - middle_case19_des_area_comb
+    - middle_case1_frg2_comb
+    - middle_case22_s38584_comb
+    - middle_case23_s5378_comb
+    - middle_case24_b14_comb
+    - middle_case25_pair_comb
+    - middle_case26_s38417_comb
+    - middle_case2_C6288.iscas_comb
+    - middle_case3_pci_spoci_ctrl_comb
+    - middle_case4_mem_ctrl_comb
+    - middle_case5_tv80_comb
+    - middle_case6_adder
+    - middle_case7_x3.blif_comb
+    - middle_case8_i2c
+    - small_case10_ttt2_comb
+    - small_case14_x4_comb
+    - small_case2_cavlc
+    - small_case4_simple_spi_comb
+    - small_case5_usb_phy_comb
+    - small_case6_b07_comb
+    - small_case7_apex7_comb
+    - small_case8_s9234_1_comb
+    - small_case9_pcler8_cl_comb
+    hidden:
+    - attach_case_13
+    - attach_case_25
+    - attach_case_6
+    - large_case10_case47
+    - large_case6_case44
+    - large_case7_case50
+    - large_case8_case48
+    - large_case9_case36
+    - middle_case16_C5315.iscas_comb
+    - middle_case20_spi_comb
+    - middle_case21_bar
+    - middle_case27_C7552.iscas_comb
+    - middle_case28_case31
+    - middle_case29_case21
+    - middle_case30_case18
+    - middle_case31_case22
+    - middle_case32_case34
+    - middle_case33_case23
+    - middle_case34_case32
+    - middle_case35_case30
+    - middle_case36_case19
+    - middle_case37_case17
+    - middle_case38_case25
+    - middle_case39_case26
+    - middle_case40_case29
+    - middle_case41_case27
+    - middle_case42_case16
+    - middle_case43_case33
+    - middle_case44_case28
+    - middle_case45_case35
+    - middle_case46_case20
+    - middle_case47_case24
+    - middle_case48_pair
+    - middle_case49_k2
+    - middle_case50_C6288
+    - middle_case51_des
+    - middle_case52_C7552
+    - middle_case53_i8_lut_opt
+    - middle_case55_c3540_lut_opt
+    - middle_case56_i10
+    - middle_case58_dalu_lut_opt
+    - middle_case60_C5315
+    - middle_case9_sin
+    - small_case11_dec
+    - small_case12_priority
+    - small_case13_mux_comb
+    - small_case15_router
+    - small_case16_case1
+    - small_case17_case12
+    - small_case18_case5
+    - small_case19_case2
+    - small_case1_cht_comb
+    - small_case20_case15
+    - small_case21_case11
+    - small_case22_case8
+    - small_case23_case9
+    - small_case24_case3
+    - small_case25_case7
+    - small_case26_case14
+    - small_case27_case10
+    - small_case28_case4
+    - small_case29_case13
+    - small_case30_case6
+    - small_case3_ctrl
+  official_final_count: 100
+  scoring_status: full_scope_weighted_ranks
+  rule: Rank delay and LUT count within each case. Combine the ranks at 0.6 and 0.4, then multiply by 1, 2 or 3
+    by the original score.py case name rule. Lowest total wins.
+  official_final_groups:
+  - public
+  - hidden
+  case_weights:
+    attach_case_13: 2
+    attach_case_25: 2
+    attach_case_6: 2
+    large_case10_case47: 3
+    large_case1_b18_comb: 3
+    large_case2_mem_ctrl: 3
+    large_case3_vga_lcd_comb: 3
+    large_case4_pci_bridge32_comb: 3
+    large_case5_multiplier: 3
+    large_case6_case44: 3
+    large_case7_case50: 3
+    large_case8_case48: 3
+    large_case9_case36: 3
+    middle_case10_C3540.iscas_comb: 2
+    middle_case11_b12_comb: 2
+    middle_case12_i2c_comb: 2
+    middle_case13_systemcdes_comb: 2
+    middle_case14_dalu_comb: 2
+    middle_case15_s35932_comb: 2
+    middle_case16_C5315.iscas_comb: 2
+    middle_case17_max: 2
+    middle_case18_wb_dma_comb: 2
+    middle_case19_des_area_comb: 2
+    middle_case1_frg2_comb: 2
+    middle_case20_spi_comb: 2
+    middle_case21_bar: 2
+    middle_case22_s38584_comb: 2
+    middle_case23_s5378_comb: 2
+    middle_case24_b14_comb: 2
+    middle_case25_pair_comb: 2
+    middle_case26_s38417_comb: 2
+    middle_case27_C7552.iscas_comb: 2
+    middle_case28_case31: 2
+    middle_case29_case21: 2
+    middle_case2_C6288.iscas_comb: 2
+    middle_case30_case18: 2
+    middle_case31_case22: 2
+    middle_case32_case34: 2
+    middle_case33_case23: 2
+    middle_case34_case32: 2
+    middle_case35_case30: 2
+    middle_case36_case19: 2
+    middle_case37_case17: 2
+    middle_case38_case25: 2
+    middle_case39_case26: 2
+    middle_case3_pci_spoci_ctrl_comb: 2
+    middle_case40_case29: 2
+    middle_case41_case27: 2
+    middle_case42_case16: 2
+    middle_case43_case33: 2
+    middle_case44_case28: 2
+    middle_case45_case35: 2
+    middle_case46_case20: 2
+    middle_case47_case24: 2
+    middle_case48_pair: 2
+    middle_case49_k2: 2
+    middle_case4_mem_ctrl_comb: 2
+    middle_case50_C6288: 2
+    middle_case51_des: 2
+    middle_case52_C7552: 2
+    middle_case53_i8_lut_opt: 2
+    middle_case55_c3540_lut_opt: 2
+    middle_case56_i10: 2
+    middle_case58_dalu_lut_opt: 2
+    middle_case5_tv80_comb: 2
+    middle_case60_C5315: 2
+    middle_case6_adder: 2
+    middle_case7_x3.blif_comb: 2
+    middle_case8_i2c: 2
+    middle_case9_sin: 2
+    small_case10_ttt2_comb: 1
+    small_case11_dec: 1
+    small_case12_priority: 1
+    small_case13_mux_comb: 1
+    small_case14_x4_comb: 1
+    small_case15_router: 1
+    small_case16_case1: 1
+    small_case17_case12: 1
+    small_case18_case5: 1
+    small_case19_case2: 1
+    small_case1_cht_comb: 1
+    small_case20_case15: 1
+    small_case21_case11: 1
+    small_case22_case8: 1
+    small_case23_case9: 1
+    small_case24_case3: 1
+    small_case25_case7: 1
+    small_case26_case14: 1
+    small_case27_case10: 1
+    small_case28_case4: 1
+    small_case29_case13: 1
+    small_case2_cavlc: 1
+    small_case30_case6: 1
+    small_case3_ctrl: 1
+    small_case4_simple_spi_comb: 1
+    small_case5_usb_phy_comb: 1
+    small_case6_b07_comb: 1
+    small_case7_apex7_comb: 1
+    small_case8_s9234_1_comb: 1
+    small_case9_pcler8_cl_comb: 1
+evaluation_cases:
+- large_case1_b18_comb
+- large_case2_mem_ctrl
+- large_case3_vga_lcd_comb
+- large_case4_pci_bridge32_comb
+- large_case5_multiplier
+- middle_case10_C3540.iscas_comb
+- middle_case11_b12_comb
+- middle_case12_i2c_comb
+- middle_case13_systemcdes_comb
+- middle_case14_dalu_comb
+- middle_case15_s35932_comb
+- middle_case17_max
+- middle_case18_wb_dma_comb
+- middle_case19_des_area_comb
+- middle_case1_frg2_comb
+- middle_case22_s38584_comb
+- middle_case23_s5378_comb
+- middle_case24_b14_comb
+- middle_case25_pair_comb
+- middle_case26_s38417_comb
+- middle_case2_C6288.iscas_comb
+- middle_case3_pci_spoci_ctrl_comb
+- middle_case4_mem_ctrl_comb
+- middle_case5_tv80_comb
+- middle_case6_adder
+- middle_case7_x3.blif_comb
+- middle_case8_i2c
+- small_case10_ttt2_comb
+- small_case14_x4_comb
+- small_case2_cavlc
+- small_case4_simple_spi_comb
+- small_case5_usb_phy_comb
+- small_case6_b07_comb
+- small_case7_apex7_comb
+- small_case8_s9234_1_comb
+- small_case9_pcler8_cl_comb
+- attach_case_13
+- attach_case_25
+- attach_case_6
+- large_case10_case47
+- large_case6_case44
+- large_case7_case50
+- large_case8_case48
+- large_case9_case36
+- middle_case16_C5315.iscas_comb
+- middle_case20_spi_comb
+- middle_case21_bar
+- middle_case27_C7552.iscas_comb
+- middle_case28_case31
+- middle_case29_case21
+- middle_case30_case18
+- middle_case31_case22
+- middle_case32_case34
+- middle_case33_case23
+- middle_case34_case32
+- middle_case35_case30
+- middle_case36_case19
+- middle_case37_case17
+- middle_case38_case25
+- middle_case39_case26
+- middle_case40_case29
+- middle_case41_case27
+- middle_case42_case16
+- middle_case43_case33
+- middle_case44_case28
+- middle_case45_case35
+- middle_case46_case20
+- middle_case47_case24
+- middle_case48_pair
+- middle_case49_k2
+- middle_case50_C6288
+- middle_case51_des
+- middle_case52_C7552
+- middle_case53_i8_lut_opt
+- middle_case55_c3540_lut_opt
+- middle_case56_i10
+- middle_case58_dalu_lut_opt
+- middle_case60_C5315
+- middle_case9_sin
+- small_case11_dec
+- small_case12_priority
+- small_case13_mux_comb
+- small_case15_router
+- small_case16_case1
+- small_case17_case12
+- small_case18_case5
+- small_case19_case2
+- small_case1_cht_comb
+- small_case20_case15
+- small_case21_case11
+- small_case22_case8
+- small_case23_case9
+- small_case24_case3
+- small_case25_case7
+- small_case26_case14
+- small_case27_case10
+- small_case28_case4
+- small_case29_case13
+- small_case30_case6
+- small_case3_ctrl
+scoring_method: cpipc_lut_weighted_ranks

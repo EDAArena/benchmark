@@ -1,0 +1,112 @@
+{
+  "method": "cost",
+  "unit": "补丁成本",
+  "rule": "通过功能验证后逐例比较补丁成本，14 例等权。用时仅用于原题破平。",
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "test01",
+      "weight": 0.07142857142857142,
+      "visible": true,
+      "solution": "R2 整网补丁"
+    },
+    {
+      "name": "test02",
+      "weight": 0.07142857142857142,
+      "visible": true,
+      "solution": "pseudo-aloha"
+    },
+    {
+      "name": "test03",
+      "weight": 0.07142857142857142,
+      "visible": true,
+      "solution": "pseudo-aloha"
+    },
+    {
+      "name": "test04",
+      "weight": 0.07142857142857142,
+      "visible": true,
+      "solution": "hchchiu · MiniSat"
+    },
+    {
+      "name": "test05",
+      "weight": 0.07142857142857142,
+      "visible": true,
+      "solution": "pseudo-aloha"
+    },
+    {
+      "name": "test06",
+      "weight": 0.07142857142857142,
+      "visible": true,
+      "solution": "pseudo-aloha"
+    },
+    {
+      "name": "test07",
+      "weight": 0.07142857142857142,
+      "visible": true,
+      "solution": "pseudo-aloha"
+    },
+    {
+      "name": "test08",
+      "weight": 0.07142857142857142,
+      "visible": true,
+      "solution": "pseudo-aloha"
+    },
+    {
+      "name": "test09",
+      "weight": 0.07142857142857142,
+      "visible": false,
+      "solution": "pseudo-aloha"
+    },
+    {
+      "name": "test10",
+      "weight": 0.07142857142857142,
+      "visible": false,
+      "solution": "pseudo-aloha"
+    },
+    {
+      "name": "test11",
+      "weight": 0.07142857142857142,
+      "visible": false,
+      "solution": "hchchiu · MiniSat"
+    },
+    {
+      "name": "test12",
+      "weight": 0.07142857142857142,
+      "visible": false,
+      "solution": "hchchiu · MiniSat"
+    },
+    {
+      "name": "test13",
+      "weight": 0.07142857142857142,
+      "visible": false,
+      "solution": "pseudo-aloha"
+    },
+    {
+      "name": "test14",
+      "weight": 0.07142857142857142,
+      "visible": false,
+      "solution": "hchchiu · MiniSat"
+    }
+  ],
+  "tieBreak": [
+    "valid",
+    "validGain"
+  ],
+  "reference": [
+    5,
+    26,
+    170,
+    1,
+    2,
+    57,
+    62,
+    30,
+    4,
+    17,
+    98,
+    100,
+    99,
+    258
+  ]
+}

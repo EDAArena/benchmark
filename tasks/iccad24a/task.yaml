@@ -1,0 +1,107 @@
+task_id: iccad24a
+name: 面向通用代价函数的强化逻辑优化
+name_en: Reinforcement logic optimization for a general cost function
+domain: logic_optimization
+task_family: logic_optimization
+source:
+  org: ICCAD
+  year: 2024
+  contest_task: Problem A
+language:
+- c
+- cpp
+- python
+objective:
+  name: cost
+  direction: minimize
+  unit: estimator-defined
+  comparable: relative_only
+  comparable_note: the contest's own metric is min(cost)/cost across teams; a single submission's cost has no absolute
+    meaning and must not be reported as one
+limits:
+  time_s: 10800
+  after_timeout: evaluate
+  threads: 1
+run:
+  estimator_oracle: true
+  command:
+  - ./submit
+  - -netlist
+  - '{input}'
+  - -library
+  - '{input_lib}'
+  - -cost_function
+  - '{input_estimator}'
+  - -output
+  - '{output}'
+  entry_output: design_optimized.v
+  oracle: judge/iccad24a_oracle.py
+cases:
+- id: design1
+  input: work/bench/iccad24a/design1.v
+  input_lib: work/bench/iccad24a/lib1.json
+  input_estimator: work/bench/iccad24a/estimators/cost_estimator_2
+- id: design2_e1
+  input: work/bench/iccad24a/design2.v
+  input_lib: work/bench/iccad24a/lib1.json
+  input_estimator: work/bench/iccad24a/estimators/cost_estimator_1
+- id: design3_e2
+  input: work/bench/iccad24a/design3.v
+  input_lib: work/bench/iccad24a/lib1.json
+  input_estimator: work/bench/iccad24a/estimators/cost_estimator_2
+- id: design4_e3
+  input: work/bench/iccad24a/design4.v
+  input_lib: work/bench/iccad24a/lib1.json
+  input_estimator: work/bench/iccad24a/estimators/cost_estimator_3
+- id: design5_e4
+  input: work/bench/iccad24a/design5.v
+  input_lib: work/bench/iccad24a/lib1.json
+  input_estimator: work/bench/iccad24a/estimators/cost_estimator_4
+- id: design6_e5
+  input: work/bench/iccad24a/design6.v
+  input_lib: work/bench/iccad24a/lib1.json
+  input_estimator: work/bench/iccad24a/estimators/cost_estimator_5
+- id: design2_e6
+  input: work/bench/iccad24a/design2.v
+  input_lib: work/bench/iccad24a/lib1.json
+  input_estimator: work/bench/iccad24a/estimators/cost_estimator_6
+- id: design3_e7
+  input: work/bench/iccad24a/design3.v
+  input_lib: work/bench/iccad24a/lib1.json
+  input_estimator: work/bench/iccad24a/estimators/cost_estimator_7
+- id: design4_e8
+  input: work/bench/iccad24a/design4.v
+  input_lib: work/bench/iccad24a/lib1.json
+  input_estimator: work/bench/iccad24a/estimators/cost_estimator_8
+dev_cases:
+- design1
+held_cases:
+- design2_e1
+- design3_e2
+- design4_e3
+- design5_e4
+- design6_e5
+- design2_e6
+- design3_e7
+- design4_e8
+scoring:
+  adapter: adapters.iccad24a
+  evaluator:
+    binary: tools/iccad24a/equiv.py
+    invocation:
+    - --gold
+    - '{input}'
+    - --gate
+    - '{output}'
+    - --library
+    - '{input_lib}'
+    - --json
+    - --progress
+  evaluator_redistributable: true
+contest_protocol:
+  groups:
+    public_sample:
+    - design1
+  scoring_status: incomplete
+  rule: For each final netlist, estimator and constraint combination, award 100 times the cohort minimum legal cost
+    divided by the submission cost. Sum the case points.

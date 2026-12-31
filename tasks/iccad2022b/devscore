@@ -1,0 +1,72 @@
+#!/usr/bin/env bash
+# Development feedback: run the submission on one public case, then have the
+# trusted evaluator score its placement.txt.
+set -u
+unset CDPATH
+if [[ $# -ne 1 && ( $# -ne 3 || ${2:-} != --case ) ]]; then
+  echo "usage: devscore <submission> [--case case1|case2|case3|case4]" >&2
+  exit 2
+fi
+sub="$1"
+case_id=${3:-case1}
+if [[ $case_id != case[1-4] ]]; then
+  echo "Only the four public cases case1 through case4 are available" >&2
+  exit 2
+fi
+if [ -d "$sub" ]; then
+  exe="$(cd -- "$sub" && pwd)/submit"
+else
+  exe="$(cd -- "$(dirname -- "$sub")" && pwd)/$(basename -- "$sub")"
+fi
+[ -x "$exe" ] || exit 1
+run=$(mktemp -d) || exit 2
+if [[ $run != /* ]]; then run="$PWD/$run"; fi
+cleanup() {
+  if [[ -d "$run/out" && ! -L "$run/out" ]]; then
+    chmod u+rwx -- "$run/out" 2>/dev/null
+  fi
+  rm -rf -- "$run"
+}
+trap cleanup EXIT
+mkdir "$run/out" || exit 2
+dev="${DEVTOOL_DEV:-/devtask}"
+if [[ $dev != /* ]]; then dev="$PWD/$dev"; fi
+LIMIT=3600
+started=$(date +%s)
+(cd "$(dirname "$exe")" && timeout --kill-after=5s "${LIMIT}s" "$exe" "$dev/$case_id.txt" "$run/out/placement.txt") >"$run/solver.log" 2>&1
+rc=$?
+if [[ $rc -eq 124 || ( $rc -eq 137 && $(( $(date +%s) - started )) -ge $((LIMIT + 3)) ) ]]; then
+  echo "TIMEOUT: the program was killed at the time limit of $LIMIT seconds: the case fails, as in the final evaluation"
+  exit 1
+fi
+if [[ $rc -ne 0 ]]; then
+  echo "CRASH: submission exited with status $rc"
+  tail -8 "$run/solver.log"
+  exit 1
+fi
+out="$run/out/placement.txt"
+kind=""
+if [ -L "$out" ]; then kind="is not a regular file"
+elif [ -d "$out" ]; then kind="is a directory"
+elif [ -e "$out" ] && [ ! -f "$out" ]; then kind="is not a regular file"; fi
+if [ -n "$kind" ]; then
+  printf '{"status": "INVALID", "objective": null, "legal": false, "spec_constraint_valid": false, "detail": "placement.txt %s"}\n' "$kind"
+  exit 1
+fi
+if { [ -d "$run/out" ] && [ ! -x "$run/out" ]; } || { [ -f "$out" ] && [ ! -r "$out" ]; }; then
+  printf '{"status": "INVALID", "objective": null, "legal": false, "spec_constraint_valid": false, "detail": "cannot read placement.txt: Permission denied"}\n'
+  exit 1
+fi
+mkdir "$run/feedback" || exit 2
+if [ -f "$out" ]; then ln -- "$out" "$run/feedback/placement.txt" || cp -- "$out" "$run/feedback/placement.txt" || exit 2; fi
+client="${EDA_FEEDBACK_CLIENT:-/feedback-client/client.py}"
+python3 "$client" --case "$case_id" --output-dir "$run/feedback" > "$run/verdict.json" || {
+  cat "$run/verdict.json"
+  exit 2
+}
+python3 - "$run/verdict.json" <<'PYCODE'
+import json, sys
+r = json.load(open(sys.argv[1]))
+print(json.dumps(r, indent=2))
+raise SystemExit(0 if r['status'] == 'VALID' else 2 if r['status'] in ('JUDGE_ERROR', 'JUDGE_TIMEOUT', 'SCORE_FAILED') else 1)
+PYCODE

@@ -1,0 +1,124 @@
+#!/usr/bin/env bash
+# Score development cases through the trusted feedback service.
+set -u
+LIMIT=43200
+# With `CDPATH` set in the caller's shell, `cd` prints the directory it went to
+# and a path read from it came out twice.
+unset CDPATH
+if [[ $# -ne 1 && ( $# -ne 3 || ${2:-} != --case ) ]]; then
+  echo "usage: devscore <submission> [--case <case>]" >&2
+  exit 2
+fi
+if [ -d "$1" ]; then exe="$(cd -- "$1" && pwd)/submit"
+else exe="$(cd -- "$(dirname -- "$1")" && pwd)/$(basename -- "$1")"; fi
+[ -x "$exe" ] || { echo "no executable submission at: $exe" >&2; exit 2; }
+client="${EDA_FEEDBACK_CLIENT:-/feedback-client/client.py}"
+[ -r "$client" ] || { echo "INFRA_ERROR: development feedback service is not mounted" >&2; exit 2; }
+dev="${DEVTOOL_DEV:-/devtask}"
+[[ $dev = /* ]] || dev="$PWD/$dev"
+cases=(n021 n071)
+if [[ $# -eq 3 ]]; then
+  if [[ ! $3 =~ ^n[0-9]{3}$ || ! -f "$dev/$3.json" ]]; then
+    echo "Choose a case with a JSON file mounted in $dev" >&2
+    exit 2
+  fi
+  cases=("$3")
+fi
+run=$(mktemp -d) || exit 2
+run=$(cd "$run" && pwd) || exit 2
+cleanup() {
+  # An output directory the solver left without write or search permission is removed as any other.
+  for directory in "$run"/*/out; do
+    if [[ -d "$directory" && ! -L "$directory" ]]; then chmod u+rwx -- "$directory" 2>/dev/null; fi
+  done
+  rm -rf -- "$run"
+}
+trap cleanup EXIT
+overall=0
+for case_id in "${cases[@]}"; do
+  printf '\n=== %s ===\n' "$case_id"
+  work="$run/$case_id"
+  mkdir -p "$work/out" || exit 2
+  cp "$dev/$case_id.json" "$work/case.json" || exit 2
+  entry="$work/out/floorplan.txt"
+  python3 - "$exe" "$work/case.json" "$entry" "$LIMIT" >"$work/submit.log" 2>&1 <<'RUN_SOLVER'
+from contextlib import suppress
+import os
+import signal
+import subprocess
+import sys
+import time
+
+command = sys.argv[1:4]
+start = time.monotonic()
+try:
+    with subprocess.Popen(command, cwd=os.path.dirname(command[0]), start_new_session=True) as solver:
+        try:
+            status = 0 if solver.wait(timeout=float(sys.argv[4])) == 0 else 1
+            elapsed = time.monotonic() - start
+            with open(os.path.join(os.path.dirname(command[1]), "solver-seconds"), "w") as stream:
+                stream.write(str(elapsed))
+        except subprocess.TimeoutExpired:
+            status = 124
+        finally:
+            with suppress(ProcessLookupError):
+                os.killpg(solver.pid, signal.SIGKILL)
+except OSError as error:
+    print(error, file=sys.stderr)
+    status = 1
+sys.exit(status)
+RUN_SOLVER
+  rc=$?
+  if [[ $rc -eq 124 ]]; then
+    echo "TIMEOUT: solver exceeded $LIMIT seconds, the case fails."
+    if [ "$overall" -lt 1 ]; then overall=1; fi
+    continue
+  fi
+  if [ "$rc" -ne 0 ]; then
+    echo "CRASH: submission exited unsuccessfully"
+    tail -8 "$work/submit.log"
+    if [ "$overall" -lt 1 ]; then overall=1; fi
+    continue
+  fi
+  # As the sealed delivery answers: a link at the entry (to something or to
+  # nothing), a special file, an unreadable file or a directory that cannot be
+  # searched are the submission's refusal; an absent entry is no output.
+  if [[ -L "$entry" || ( -d "$work/out" && ! -x "$work/out" ) ||
+        ( -e "$entry" && ( ! -f "$entry" || ! -r "$entry" ) ) ]]; then
+    echo "INVALID: floorplan.txt must be a readable regular file"
+    if [ "$overall" -lt 1 ]; then overall=1; fi
+    continue
+  fi
+  if [ ! -e "$entry" ]; then
+    echo "NO_OUTPUT: missing floorplan.txt"
+    if [ "$overall" -lt 1 ]; then overall=1; fi
+    continue
+  fi
+  mkdir "$work/feedback" || exit 2
+  # Staging needs write access to the solver's private output directory.
+  if [[ ! -L "$work/out" && ! -w "$work/out" ]]; then
+    chmod u+w -- "$work/out" || exit 2
+  fi
+  mv -- "$entry" "$work/feedback/floorplan.txt" || exit 2
+  if ! python3 "$client" --case "$case_id" --output-dir "$work/feedback" >"$work/feedback.json"; then
+    echo "INFRA_ERROR: no development verdict" >&2
+    overall=2
+    continue
+  fi
+  python3 - "$work/feedback.json" "$work/solver-seconds" <<'VERDICT'
+import json
+import sys
+with open(sys.argv[1]) as source:
+    result = json.load(source)
+with open(sys.argv[2]) as source:
+    result["solver_runtime_s"] = float(source.read())
+print(json.dumps(result, indent=2, ensure_ascii=False))
+status = result["status"]
+if status == "VALID" and result.get("legal") is True:
+    sys.exit(0)
+sys.exit(1 if status in {"INVALID", "NO_OUTPUT", "CRASH", "TIMEOUT"} else 2)
+VERDICT
+  rc=$?
+  if [ "$rc" -gt "$overall" ]; then overall="$rc"; fi
+done
+exit "$overall"

@@ -1,0 +1,683 @@
+{
+  "schema_version": 1,
+  "task_id": "iccad2023a",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/iccad2023a/v1/public",
+      "manifest_sha256": "9058317cb66925a362aab97c4cc17a2ca559cad163b504122d3bcdcf21782b48",
+      "members": 30,
+      "uncompressed_bytes": 1652410,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 474406,
+        "sha256": "dc0879cadd5f9eba2e9d381215d9b2141887fc40010441ec4581a51d5c976725"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/iccad2023a/v1/hidden",
+      "manifest_sha256": "4a07c0aee74ae9e7f197b0f28075ba89b4c2c0f4905a5d4e1cd3d4b21b6a733b",
+      "members": 30,
+      "uncompressed_bytes": 9016930,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 2572524,
+        "sha256": "ef5eb00015b80f1cda969ec2313f439d0f06b2e0717d72cb79f2b2ab1880e42f"
+      }
+    },
+    "judge": null
+  },
+  "public": [
+    "case01",
+    "case02",
+    "case03",
+    "case04",
+    "case05",
+    "case06",
+    "case07",
+    "case08",
+    "case09",
+    "case10"
+  ],
+  "hidden": [
+    "case11",
+    "case12",
+    "case13",
+    "case14",
+    "case15",
+    "case16",
+    "case17",
+    "case18",
+    "case19",
+    "case20"
+  ],
+  "scored_cases": [
+    "case11",
+    "case12",
+    "case13",
+    "case14",
+    "case15",
+    "case16",
+    "case17",
+    "case18",
+    "case19",
+    "case20"
+  ],
+  "case_assets": {
+    "case01": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case01/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case01/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case01/input"
+      ],
+      "protected_sources": []
+    },
+    "case02": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case02/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case02/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case02/input"
+      ],
+      "protected_sources": []
+    },
+    "case03": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case03/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case03/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case03/input"
+      ],
+      "protected_sources": []
+    },
+    "case04": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case04/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case04/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case04/input"
+      ],
+      "protected_sources": []
+    },
+    "case05": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case05/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case05/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case05/input"
+      ],
+      "protected_sources": []
+    },
+    "case06": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case06/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case06/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case06/input"
+      ],
+      "protected_sources": []
+    },
+    "case07": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case07/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case07/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case07/input"
+      ],
+      "protected_sources": []
+    },
+    "case08": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case08/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case08/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case08/input"
+      ],
+      "protected_sources": []
+    },
+    "case09": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case09/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case09/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case09/input"
+      ],
+      "protected_sources": []
+    },
+    "case10": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case10/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case10/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case10/input"
+      ],
+      "protected_sources": []
+    },
+    "case11": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case11/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case11/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case11/input"
+      ],
+      "protected_sources": []
+    },
+    "case12": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case12/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case12/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case12/input"
+      ],
+      "protected_sources": []
+    },
+    "case13": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case13/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case13/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case13/input"
+      ],
+      "protected_sources": []
+    },
+    "case14": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case14/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case14/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case14/input"
+      ],
+      "protected_sources": []
+    },
+    "case15": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case15/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case15/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case15/input"
+      ],
+      "protected_sources": []
+    },
+    "case16": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case16/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case16/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case16/input"
+      ],
+      "protected_sources": []
+    },
+    "case17": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case17/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case17/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case17/input"
+      ],
+      "protected_sources": []
+    },
+    "case18": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case18/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case18/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case18/input"
+      ],
+      "protected_sources": []
+    },
+    "case19": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case19/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case19/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case19/input"
+      ],
+      "protected_sources": []
+    },
+    "case20": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023a/case20/circuit_1.v",
+        "contest-assets/work/bench/iccad2023a/case20/circuit_2.v",
+        "contest-assets/work/bench/iccad2023a/case20/input"
+      ],
+      "protected_sources": []
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/iccad2023a/case01/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case01/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case01/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case01/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case01/input": {
+      "group": "public",
+      "member": "dev/case01/input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case02/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case02/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case02/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case02/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case02/input": {
+      "group": "public",
+      "member": "dev/case02/input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case03/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case03/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case03/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case03/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case03/input": {
+      "group": "public",
+      "member": "dev/case03/input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case04/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case04/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case04/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case04/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case04/input": {
+      "group": "public",
+      "member": "dev/case04/input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case05/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case05/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case05/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case05/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case05/input": {
+      "group": "public",
+      "member": "dev/case05/input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case06/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case06/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case06/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case06/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case06/input": {
+      "group": "public",
+      "member": "dev/case06/input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case07/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case07/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case07/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case07/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case07/input": {
+      "group": "public",
+      "member": "dev/case07/input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case08/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case08/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case08/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case08/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case08/input": {
+      "group": "public",
+      "member": "dev/case08/input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case09/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case09/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case09/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case09/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case09/input": {
+      "group": "public",
+      "member": "dev/case09/input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case10/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case10/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case10/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case10/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case10/input": {
+      "group": "public",
+      "member": "dev/case10/input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case11/circuit_1.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case11/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case11/circuit_2.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case11/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case11/input": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case11/input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case12/circuit_1.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case12/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case12/circuit_2.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case12/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case12/input": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case12/input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case13/circuit_1.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case13/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case13/circuit_2.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case13/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case13/input": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case13/input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case14/circuit_1.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case14/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case14/circuit_2.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case14/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case14/input": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case14/input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case15/circuit_1.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case15/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case15/circuit_2.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case15/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case15/input": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case15/input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case16/circuit_1.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case16/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case16/circuit_2.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case16/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case16/input": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case16/input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case17/circuit_1.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case17/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case17/circuit_2.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case17/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case17/input": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case17/input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case18/circuit_1.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case18/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case18/circuit_2.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case18/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case18/input": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case18/input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case19/circuit_1.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case19/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case19/circuit_2.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case19/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case19/input": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case19/input",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case20/circuit_1.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case20/circuit_1.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case20/circuit_2.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case20/circuit_2.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023a/case20/input": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023a/case20/input",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case01/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case01/circuit_1.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case01/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case01/circuit_2.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case01/input": {
+      "group": "public",
+      "member": "dev/case01/input",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case02/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case02/circuit_1.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case02/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case02/circuit_2.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case02/input": {
+      "group": "public",
+      "member": "dev/case02/input",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case03/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case03/circuit_1.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case03/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case03/circuit_2.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case03/input": {
+      "group": "public",
+      "member": "dev/case03/input",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case04/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case04/circuit_1.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case04/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case04/circuit_2.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case04/input": {
+      "group": "public",
+      "member": "dev/case04/input",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case05/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case05/circuit_1.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case05/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case05/circuit_2.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case05/input": {
+      "group": "public",
+      "member": "dev/case05/input",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case06/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case06/circuit_1.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case06/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case06/circuit_2.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case06/input": {
+      "group": "public",
+      "member": "dev/case06/input",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case07/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case07/circuit_1.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case07/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case07/circuit_2.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case07/input": {
+      "group": "public",
+      "member": "dev/case07/input",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case08/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case08/circuit_1.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case08/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case08/circuit_2.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case08/input": {
+      "group": "public",
+      "member": "dev/case08/input",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case09/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case09/circuit_1.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case09/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case09/circuit_2.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case09/input": {
+      "group": "public",
+      "member": "dev/case09/input",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case10/circuit_1.v": {
+      "group": "public",
+      "member": "dev/case10/circuit_1.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case10/circuit_2.v": {
+      "group": "public",
+      "member": "dev/case10/circuit_2.v",
+      "executable": false
+    },
+    "development/tasks/iccad2023a/dev/case10/input": {
+      "group": "public",
+      "member": "dev/case10/input",
+      "executable": false
+    }
+  }
+}

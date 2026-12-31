@@ -1,0 +1,712 @@
+{
+  "schema_version": 1,
+  "task_id": "iccad2019a",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/iccad2019a/v1/public",
+      "manifest_sha256": "11771e4ddf96a1b802aabe9a5e85fb56c7b3f2a7b7f91c75b69c5fa75f773755",
+      "members": 24,
+      "uncompressed_bytes": 1950032,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 372097,
+        "sha256": "594594ab641eb395fa4cdfa155b887827315296a1fb6c2d443a7221fd0caa597"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/iccad2019a/v1/hidden",
+      "manifest_sha256": "4074486c27c2006d6852120d152f6e88aa6a4915c474c1d864b4174abd34d3bd",
+      "members": 20,
+      "uncompressed_bytes": 6852930,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 1611163,
+        "sha256": "bfba6ef0680486f596f8e7251ac5a652165ccf1be058cab893b55c27b599193c"
+      }
+    },
+    "judge": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/iccad2019a/v1/judge",
+      "manifest_sha256": "04cc53083494b6641b3b43d44c38e27f47466a24fd4897143df2efd7532d3c96",
+      "members": 20,
+      "uncompressed_bytes": 640,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 943,
+        "sha256": "2f4366db2a5164e0214a56ec773106d7e21dbdf8280fc224ed1ea9f4d9cc3d24"
+      }
+    }
+  },
+  "public": [
+    "sample",
+    "case01",
+    "case02",
+    "case03",
+    "case04",
+    "case05",
+    "case06",
+    "case07",
+    "case08",
+    "case09",
+    "case10"
+  ],
+  "hidden": [
+    "case11",
+    "case12",
+    "case13",
+    "case14",
+    "case15",
+    "case16",
+    "case17",
+    "case18",
+    "case19",
+    "case20"
+  ],
+  "scored_cases": [
+    "case01",
+    "case02",
+    "case03",
+    "case04",
+    "case05",
+    "case06",
+    "case07",
+    "case08",
+    "case09",
+    "case10",
+    "case11",
+    "case12",
+    "case13",
+    "case14",
+    "case15",
+    "case16",
+    "case17",
+    "case18",
+    "case19",
+    "case20"
+  ],
+  "case_assets": {
+    "sample": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/sample/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/sample/iogen"
+      ],
+      "protected_sources": []
+    },
+    "case01": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case01/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case01/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case01/pattern_seed.bin"
+      ]
+    },
+    "case02": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case02/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case02/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case02/pattern_seed.bin"
+      ]
+    },
+    "case03": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case03/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case03/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case03/pattern_seed.bin"
+      ]
+    },
+    "case04": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case04/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case04/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case04/pattern_seed.bin"
+      ]
+    },
+    "case05": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case05/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case05/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case05/pattern_seed.bin"
+      ]
+    },
+    "case06": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case06/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case06/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case06/pattern_seed.bin"
+      ]
+    },
+    "case07": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case07/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case07/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case07/pattern_seed.bin"
+      ]
+    },
+    "case08": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case08/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case08/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case08/pattern_seed.bin"
+      ]
+    },
+    "case09": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case09/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case09/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case09/pattern_seed.bin"
+      ]
+    },
+    "case10": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case10/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case10/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case10/pattern_seed.bin"
+      ]
+    },
+    "case11": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case11/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case11/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case11/pattern_seed.bin"
+      ]
+    },
+    "case12": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case12/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case12/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case12/pattern_seed.bin"
+      ]
+    },
+    "case13": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case13/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case13/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case13/pattern_seed.bin"
+      ]
+    },
+    "case14": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case14/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case14/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case14/pattern_seed.bin"
+      ]
+    },
+    "case15": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case15/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case15/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case15/pattern_seed.bin"
+      ]
+    },
+    "case16": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case16/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case16/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case16/pattern_seed.bin"
+      ]
+    },
+    "case17": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case17/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case17/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case17/pattern_seed.bin"
+      ]
+    },
+    "case18": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case18/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case18/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case18/pattern_seed.bin"
+      ]
+    },
+    "case19": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case19/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case19/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case19/pattern_seed.bin"
+      ]
+    },
+    "case20": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2019a/case20/io_info.txt",
+        "contest-assets/work/bench/iccad2019a/case20/iogen"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/iccad2019a/case20/pattern_seed.bin"
+      ]
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/iccad2019a/case01/io_info.txt": {
+      "group": "public",
+      "member": "dev/case01/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case01/iogen": {
+      "group": "public",
+      "member": "dev/case01/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case01/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case01/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case02/io_info.txt": {
+      "group": "public",
+      "member": "dev/case02/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case02/iogen": {
+      "group": "public",
+      "member": "dev/case02/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case02/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case02/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case03/io_info.txt": {
+      "group": "public",
+      "member": "dev/case03/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case03/iogen": {
+      "group": "public",
+      "member": "dev/case03/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case03/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case03/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case04/io_info.txt": {
+      "group": "public",
+      "member": "dev/case04/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case04/iogen": {
+      "group": "public",
+      "member": "dev/case04/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case04/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case04/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case05/io_info.txt": {
+      "group": "public",
+      "member": "dev/case05/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case05/iogen": {
+      "group": "public",
+      "member": "dev/case05/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case05/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case05/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case06/io_info.txt": {
+      "group": "public",
+      "member": "dev/case06/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case06/iogen": {
+      "group": "public",
+      "member": "dev/case06/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case06/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case06/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case07/io_info.txt": {
+      "group": "public",
+      "member": "dev/case07/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case07/iogen": {
+      "group": "public",
+      "member": "dev/case07/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case07/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case07/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case08/io_info.txt": {
+      "group": "public",
+      "member": "dev/case08/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case08/iogen": {
+      "group": "public",
+      "member": "dev/case08/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case08/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case08/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case09/io_info.txt": {
+      "group": "public",
+      "member": "dev/case09/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case09/iogen": {
+      "group": "public",
+      "member": "dev/case09/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case09/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case09/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case10/io_info.txt": {
+      "group": "public",
+      "member": "dev/case10/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case10/iogen": {
+      "group": "public",
+      "member": "dev/case10/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case10/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case10/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case11/io_info.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case11/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case11/iogen": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case11/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case11/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case11/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case12/io_info.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case12/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case12/iogen": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case12/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case12/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case12/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case13/io_info.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case13/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case13/iogen": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case13/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case13/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case13/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case14/io_info.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case14/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case14/iogen": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case14/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case14/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case14/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case15/io_info.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case15/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case15/iogen": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case15/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case15/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case15/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case16/io_info.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case16/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case16/iogen": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case16/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case16/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case16/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case17/io_info.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case17/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case17/iogen": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case17/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case17/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case17/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case18/io_info.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case18/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case18/iogen": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case18/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case18/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case18/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case19/io_info.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case19/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case19/iogen": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case19/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case19/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case19/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case20/io_info.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case20/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/case20/iogen": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2019a/case20/iogen",
+      "executable": true
+    },
+    "contest-assets/work/bench/iccad2019a/case20/pattern_seed.bin": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/iccad2019a/case20/pattern_seed.bin",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/sample/io_info.txt": {
+      "group": "public",
+      "member": "dev/sample/io_info.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2019a/sample/iogen": {
+      "group": "public",
+      "member": "dev/sample/iogen",
+      "executable": true
+    },
+    "development/tasks/iccad2019a/dev/case01/io_info.txt": {
+      "group": "public",
+      "member": "dev/case01/io_info.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019a/dev/case01/iogen": {
+      "group": "public",
+      "member": "dev/case01/iogen",
+      "executable": true
+    },
+    "development/tasks/iccad2019a/dev/case02/io_info.txt": {
+      "group": "public",
+      "member": "dev/case02/io_info.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019a/dev/case02/iogen": {
+      "group": "public",
+      "member": "dev/case02/iogen",
+      "executable": true
+    },
+    "development/tasks/iccad2019a/dev/case03/io_info.txt": {
+      "group": "public",
+      "member": "dev/case03/io_info.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019a/dev/case03/iogen": {
+      "group": "public",
+      "member": "dev/case03/iogen",
+      "executable": true
+    },
+    "development/tasks/iccad2019a/dev/case04/io_info.txt": {
+      "group": "public",
+      "member": "dev/case04/io_info.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019a/dev/case04/iogen": {
+      "group": "public",
+      "member": "dev/case04/iogen",
+      "executable": true
+    },
+    "development/tasks/iccad2019a/dev/case05/io_info.txt": {
+      "group": "public",
+      "member": "dev/case05/io_info.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019a/dev/case05/iogen": {
+      "group": "public",
+      "member": "dev/case05/iogen",
+      "executable": true
+    },
+    "development/tasks/iccad2019a/dev/case06/io_info.txt": {
+      "group": "public",
+      "member": "dev/case06/io_info.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019a/dev/case06/iogen": {
+      "group": "public",
+      "member": "dev/case06/iogen",
+      "executable": true
+    },
+    "development/tasks/iccad2019a/dev/case07/io_info.txt": {
+      "group": "public",
+      "member": "dev/case07/io_info.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019a/dev/case07/iogen": {
+      "group": "public",
+      "member": "dev/case07/iogen",
+      "executable": true
+    },
+    "development/tasks/iccad2019a/dev/case08/io_info.txt": {
+      "group": "public",
+      "member": "dev/case08/io_info.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019a/dev/case08/iogen": {
+      "group": "public",
+      "member": "dev/case08/iogen",
+      "executable": true
+    },
+    "development/tasks/iccad2019a/dev/case09/io_info.txt": {
+      "group": "public",
+      "member": "dev/case09/io_info.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019a/dev/case09/iogen": {
+      "group": "public",
+      "member": "dev/case09/iogen",
+      "executable": true
+    },
+    "development/tasks/iccad2019a/dev/case10/io_info.txt": {
+      "group": "public",
+      "member": "dev/case10/io_info.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019a/dev/case10/iogen": {
+      "group": "public",
+      "member": "dev/case10/iogen",
+      "executable": true
+    },
+    "development/tasks/iccad2019a/dev/sample/in_pat.txt": {
+      "group": "public",
+      "member": "dev/sample/in_pat.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019a/dev/sample/io_info.txt": {
+      "group": "public",
+      "member": "dev/sample/io_info.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2019a/dev/sample/iogen": {
+      "group": "public",
+      "member": "dev/sample/iogen",
+      "executable": true
+    },
+    "development/tasks/iccad2019a/dev/sample/readme": {
+      "group": "public",
+      "member": "dev/sample/readme",
+      "executable": false
+    }
+  }
+}

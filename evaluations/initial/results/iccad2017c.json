@@ -1,0 +1,653 @@
+{
+  "metric": "计时布局成本均值",
+  "direction": "min",
+  "fields": {
+    "objective": "布局基础成本 ↓"
+  },
+  "reference": {
+    "value": 1.5247741394614367,
+    "rank": 2,
+    "samples": [
+      {
+        "case": "pci_bridge32_a_md1",
+        "status": "VALID",
+        "values": [1.639332],
+        "seconds": 0.710228,
+        "primary": 1.6788597036402917,
+        "gain": 0.0,
+        "gainValue": 1.639332,
+        "costRatio": 1.0,
+        "metricRank": 9
+      },
+      {
+        "case": "des_perf_b_md1",
+        "status": "VALID",
+        "values": [1.488505],
+        "seconds": 2.816182,
+        "primary": 1.5191879460441031,
+        "gain": 0.0,
+        "gainValue": 1.488505,
+        "costRatio": 1.0,
+        "metricRank": 2
+      },
+      {
+        "case": "des_perf_b_md2",
+        "status": "VALID",
+        "values": [1.307384],
+        "seconds": 5.332796,
+        "primary": 1.376274768699915,
+        "gain": 0.0,
+        "gainValue": 1.307384,
+        "costRatio": 1.0,
+        "metricRank": 10
+      }
+    ]
+  },
+  "results": [
+    {
+      "task": "iccad2017c",
+      "model": "gemini-4-neon",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 54.103034661245516,
+      "tieBreak": {
+        "valid": 3,
+        "validGain": 54.103034661245516
+      },
+      "valid": 3,
+      "cases": 3,
+      "measurements": {
+        "values": [0.8674541066650026, 0.5212727140894403, 0.6469050243127169]
+      },
+      "solver_seconds": 4.507777,
+      "development": {
+        "seconds": 5375.534082986414,
+        "usage": {
+          "requests": 125,
+          "input_tokens": 26873335,
+          "cached_input_tokens": 25742544,
+          "cache_write_tokens": 0,
+          "output_tokens": 517111,
+          "cost_usd": 15.0104196
+        }
+      },
+      "rank": 1,
+      "contest": {
+        "value": 0.7016691544272952,
+        "rank": 1
+      },
+      "samples": [
+        {
+          "case": "pci_bridge32_a_md1",
+          "status": "VALID",
+          "values": [0.897596],
+          "seconds": 0.445884,
+          "primary": 0.8890970128467345,
+          "gain": 47.08490368851444,
+          "gainValue": 0.8674541066650026,
+          "costRatio": 0.5291509631148557,
+          "metricRank": 3
+        },
+        {
+          "case": "des_perf_b_md1",
+          "status": "VALID",
+          "values": [0.532244],
+          "seconds": 2.116199,
+          "primary": 0.532244,
+          "gain": 64.98011668825832,
+          "gainValue": 0.5212727140894403,
+          "costRatio": 0.3501988331174167,
+          "metricRank": 1
+        },
+        {
+          "case": "des_perf_b_md2",
+          "status": "VALID",
+          "values": [0.697645],
+          "seconds": 1.945694,
+          "primary": 0.6836664504351508,
+          "gain": 50.519126414831696,
+          "gainValue": 0.6469050243127169,
+          "costRatio": 0.4948087358516831,
+          "metricRank": 4
+        }
+      ]
+    },
+    {
+      "task": "iccad2017c",
+      "model": "gpt-6.3-astra",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 4.253894628764762,
+      "tieBreak": {
+        "valid": 3,
+        "validGain": -1674.9870463266311
+      },
+      "valid": 3,
+      "cases": 3,
+      "measurements": {
+        "values": [0.7234503941014281, 77.44776463185705, 0.5533832000000001]
+      },
+      "solver_seconds": 0.6230789999999999,
+      "development": {
+        "seconds": 3694.3805971071124,
+        "usage": {
+          "requests": 201,
+          "input_tokens": 31039188,
+          "cached_input_tokens": 30621465,
+          "cache_write_tokens": 415104,
+          "output_tokens": 97399,
+          "cost_usd": 20.316538
+        }
+      },
+      "rank": 2,
+      "contest": {
+        "value": 26.86486753036128,
+        "rank": 3
+      },
+      "samples": [
+        {
+          "case": "pci_bridge32_a_md1",
+          "status": "VALID",
+          "values": [0.893058],
+          "seconds": 0.051048,
+          "primary": 0.7449838796660309,
+          "gain": 55.869195861397934,
+          "gainValue": 0.7234503941014281,
+          "costRatio": 0.4413080413860207,
+          "metricRank": 1
+        },
+        {
+          "case": "des_perf_b_md1",
+          "status": "VALID",
+          "values": [89.673858],
+          "seconds": 0.425417,
+          "primary": 79.2962355114178,
+          "gain": -99.5100975815147,
+          "gainValue": 77.44776463185705,
+          "costRatio": 52.03057069466146,
+          "metricRank": 3
+        },
+        {
+          "case": "des_perf_b_md2",
+          "status": "VALID",
+          "values": [0.691729],
+          "seconds": 0.146614,
+          "primary": 0.5533832000000001,
+          "gain": 57.67248184160124,
+          "gainValue": 0.5533832000000001,
+          "costRatio": 0.4232751815839876,
+          "metricRank": 1
+        }
+      ]
+    },
+    {
+      "task": "iccad2017c",
+      "model": "claude-opus-5-5",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -0.1330609585845437,
+      "tieBreak": {
+        "valid": 2,
+        "validGain": 33.42794986815892
+      },
+      "valid": 2,
+      "cases": 3,
+      "measurements": {
+        "values": [0.8763258830038689, null, 0.5877866645740746]
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 11649.538032829762,
+        "usage": {
+          "requests": 324,
+          "input_tokens": 59461472,
+          "cached_input_tokens": 58399444,
+          "cache_write_tokens": 1050025,
+          "output_tokens": 613494,
+          "cost_usd": 29.2479058
+        }
+      },
+      "rank": 4,
+      "contest": {
+        "value": null,
+        "rank": null
+      },
+      "samples": [
+        {
+          "case": "pci_bridge32_a_md1",
+          "status": "VALID",
+          "values": [0.897978],
+          "seconds": 0.508427,
+          "primary": 0.897978,
+          "gain": 46.5437212837992,
+          "gainValue": 0.8763258830038689,
+          "costRatio": 0.534562787162008,
+          "metricRank": 4
+        },
+        {
+          "case": "des_perf_b_md1",
+          "status": "INVALID",
+          "values": [null],
+          "seconds": 2.429129,
+          "primary": null,
+          "gain": -100.0,
+          "metricRank": null
+        },
+        {
+          "case": "des_perf_b_md2",
+          "status": "VALID",
+          "values": [0.694077],
+          "seconds": 0.638213,
+          "primary": 0.6243600799340078,
+          "gain": 55.04100825969459,
+          "gainValue": 0.5877866645740746,
+          "costRatio": 0.44958991740305415,
+          "metricRank": 2
+        }
+      ]
+    },
+    {
+      "task": "iccad2017c",
+      "model": "deepseek-v4.1-flash-1214",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -2.9706515761806838,
+      "tieBreak": {
+        "valid": 2,
+        "validGain": 30.590359250562777
+      },
+      "valid": 2,
+      "cases": 3,
+      "measurements": {
+        "values": [0.9094644413960365, null, 0.6805015211475606]
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 4097.763042367995,
+        "usage": {
+          "requests": 132,
+          "input_tokens": 38448212,
+          "cached_input_tokens": 38326016,
+          "cache_write_tokens": 0,
+          "output_tokens": 398283,
+          "cost_usd": 0.372277248
+        }
+      },
+      "rank": 6,
+      "contest": {
+        "value": null,
+        "rank": null
+      },
+      "samples": [
+        {
+          "case": "pci_bridge32_a_md1",
+          "status": "VALID",
+          "values": [0.968981],
+          "seconds": 0.303111,
+          "primary": 0.9328285883785106,
+          "gain": 44.52225410130245,
+          "gainValue": 0.9094644413960365,
+          "costRatio": 0.5547774589869755,
+          "metricRank": 5
+        },
+        {
+          "case": "des_perf_b_md1",
+          "status": "CRASH",
+          "values": [null],
+          "seconds": 0.330782,
+          "primary": null,
+          "gain": -100.0,
+          "metricRank": null
+        },
+        {
+          "case": "des_perf_b_md2",
+          "status": "VALID",
+          "values": [0.764149],
+          "seconds": 1.169259,
+          "primary": 0.7207672824015391,
+          "gain": 47.94937668293627,
+          "gainValue": 0.6805015211475606,
+          "costRatio": 0.5205062331706374,
+          "metricRank": 5
+        }
+      ]
+    },
+    {
+      "task": "iccad2017c",
+      "model": "glm-5.4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -7.929932409019754,
+      "tieBreak": {
+        "valid": 2,
+        "validGain": 25.631078417723707
+      },
+      "valid": 2,
+      "cases": 3,
+      "measurements": {
+        "values": [1.0347021483490366, null, 0.7752188791416139]
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 14890.018901236355,
+        "usage": {
+          "requests": 314,
+          "input_tokens": 141166626,
+          "cached_input_tokens": 139640448,
+          "cache_write_tokens": 0,
+          "output_tokens": 534216,
+          "cost_usd": 40.79371608
+        }
+      },
+      "rank": 7,
+      "contest": {
+        "value": null,
+        "rank": null
+      },
+      "samples": [
+        {
+          "case": "pci_bridge32_a_md1",
+          "status": "VALID",
+          "values": [0.964332],
+          "seconds": 1.953164,
+          "primary": 1.0579541982735485,
+          "gain": 36.88269683328108,
+          "gainValue": 1.0347021483490366,
+          "costRatio": 0.6311730316671892,
+          "metricRank": 6
+        },
+        {
+          "case": "des_perf_b_md1",
+          "status": "CRASH",
+          "values": [null],
+          "seconds": 1.774691,
+          "primary": null,
+          "gain": -100.0,
+          "metricRank": null
+        },
+        {
+          "case": "des_perf_b_md2",
+          "status": "VALID",
+          "values": [0.801574],
+          "seconds": 3.380667,
+          "primary": 0.8174566983514754,
+          "gain": 40.704576532861516,
+          "gainValue": 0.7752188791416139,
+          "costRatio": 0.5929542346713849,
+          "metricRank": 8
+        }
+      ]
+    },
+    {
+      "task": "iccad2017c",
+      "model": "gpt-6.2-sol",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -0.15769259186459905,
+      "tieBreak": {
+        "valid": 2,
+        "validGain": 33.40331823487887
+      },
+      "valid": 2,
+      "cases": 3,
+      "measurements": {
+        "values": [0.8368033563784435, null, 0.62840165857138]
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 1420.1098790615797,
+        "usage": {
+          "requests": 58,
+          "input_tokens": 5961974,
+          "cached_input_tokens": 5794038,
+          "cache_write_tokens": 166200,
+          "output_tokens": 95665,
+          "cost_usd": 1.9550258
+        }
+      },
+      "rank": 5,
+      "contest": {
+        "value": null,
+        "rank": null
+      },
+      "samples": [
+        {
+          "case": "pci_bridge32_a_md1",
+          "status": "VALID",
+          "values": [0.910668],
+          "seconds": 0.230709,
+          "primary": 0.8587614556644313,
+          "gain": 48.95461344142349,
+          "gainValue": 0.8368033563784435,
+          "costRatio": 0.5104538655857651,
+          "metricRank": 2
+        },
+        {
+          "case": "des_perf_b_md1",
+          "status": "CRASH",
+          "values": [null],
+          "seconds": 0.529542,
+          "primary": null,
+          "gain": -100.0,
+          "metricRank": null
+        },
+        {
+          "case": "des_perf_b_md2",
+          "status": "VALID",
+          "values": [0.705417],
+          "seconds": 1.173934,
+          "primary": 0.6655726193480056,
+          "gain": 51.93442335447123,
+          "gainValue": 0.62840165857138,
+          "costRatio": 0.48065576645528774,
+          "metricRank": 3
+        }
+      ]
+    },
+    {
+      "task": "iccad2017c",
+      "model": "kimi-k3.1-pro",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -11.854475363201429,
+      "tieBreak": {
+        "valid": 2,
+        "validGain": 21.706535463542032
+      },
+      "valid": 2,
+      "cases": 3,
+      "measurements": {
+        "values": [1.1191956109494796, null, 0.8647875697990568]
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 9324.459400951862,
+        "usage": {
+          "requests": 253,
+          "input_tokens": 41315517,
+          "cached_input_tokens": 33883931,
+          "cache_write_tokens": 1015552,
+          "output_tokens": 144860,
+          "cost_usd": 23.0885582
+        }
+      },
+      "rank": 9,
+      "contest": {
+        "value": null,
+        "rank": null
+      },
+      "samples": [
+        {
+          "case": "pci_bridge32_a_md1",
+          "status": "VALID",
+          "values": [0.996891],
+          "seconds": 3.890822,
+          "primary": 1.1432327260730015,
+          "gain": 31.728557061688566,
+          "gainValue": 1.1191956109494796,
+          "costRatio": 0.6827144293831143,
+          "metricRank": 8
+        },
+        {
+          "case": "des_perf_b_md1",
+          "status": "INVALID",
+          "values": [null],
+          "seconds": 0.804607,
+          "primary": null,
+          "gain": -100.0,
+          "metricRank": null
+        },
+        {
+          "case": "des_perf_b_md2",
+          "status": "VALID",
+          "values": [0.775345],
+          "seconds": 26.392579,
+          "primary": 0.9056432885914204,
+          "gain": 33.853590850197286,
+          "gainValue": 0.8647875697990568,
+          "costRatio": 0.6614640914980272,
+          "metricRank": 9
+        }
+      ]
+    },
+    {
+      "task": "iccad2017c",
+      "model": "minimax-m4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -9.230595231779008,
+      "tieBreak": {
+        "valid": 2,
+        "validGain": 24.330415594964457
+      },
+      "valid": 2,
+      "cases": 3,
+      "measurements": {
+        "values": [1.105008613989999, null, 0.7625996841548627]
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 14477.985605672002,
+        "usage": {
+          "requests": 200,
+          "input_tokens": 58370317,
+          "cached_input_tokens": 30622749,
+          "cache_write_tokens": 0,
+          "output_tokens": 328570,
+          "cost_usd": 24.74775885
+        }
+      },
+      "rank": 8,
+      "contest": {
+        "value": null,
+        "rank": null
+      },
+      "samples": [
+        {
+          "case": "pci_bridge32_a_md1",
+          "status": "VALID",
+          "values": [1.001791],
+          "seconds": 2.962912,
+          "primary": 1.1291638783034579,
+          "gain": 32.593970349508275,
+          "gainValue": 1.105008613989999,
+          "costRatio": 0.6740602965049173,
+          "metricRank": 7
+        },
+        {
+          "case": "des_perf_b_md1",
+          "status": "INVALID",
+          "values": [null],
+          "seconds": 5.929129,
+          "primary": null,
+          "gain": -100.0,
+          "metricRank": null
+        },
+        {
+          "case": "des_perf_b_md2",
+          "status": "VALID",
+          "values": [0.775045],
+          "seconds": 4.268536,
+          "primary": 0.8034395948674197,
+          "gain": 41.66980136250233,
+          "gainValue": 0.7625996841548627,
+          "costRatio": 0.5833019863749768,
+          "metricRank": 6
+        }
+      ]
+    },
+    {
+      "task": "iccad2017c",
+      "model": "qwen4-max",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -58.40511471964716,
+      "tieBreak": {
+        "valid": 1,
+        "validGain": 12.117571748513042
+      },
+      "valid": 1,
+      "cases": 3,
+      "measurements": {
+        "values": [null, null, 0.7699429131198825]
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 3351.1473114937544,
+        "usage": {
+          "requests": 112,
+          "input_tokens": 18086234,
+          "cached_input_tokens": 17828071,
+          "cache_write_tokens": 256504,
+          "output_tokens": 175968,
+          "cost_usd": 2.612394825
+        }
+      },
+      "rank": 10,
+      "contest": {
+        "value": null,
+        "rank": null
+      },
+      "samples": [
+        {
+          "case": "pci_bridge32_a_md1",
+          "status": "INVALID",
+          "values": [null],
+          "seconds": 0.417466,
+          "primary": null,
+          "gain": -100.0,
+          "metricRank": null
+        },
+        {
+          "case": "des_perf_b_md1",
+          "status": "INVALID",
+          "values": [null],
+          "seconds": 2.860082,
+          "primary": null,
+          "gain": -100.0,
+          "metricRank": null
+        },
+        {
+          "case": "des_perf_b_md2",
+          "status": "VALID",
+          "values": [0.79955],
+          "seconds": 3.191641,
+          "primary": 0.8120740804846482,
+          "gain": 41.10812790122241,
+          "gainValue": 0.7699429131198825,
+          "costRatio": 0.588918720987776,
+          "metricRank": 7
+        }
+      ]
+    }
+  ]
+}

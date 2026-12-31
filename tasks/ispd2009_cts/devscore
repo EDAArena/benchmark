@@ -1,0 +1,114 @@
+#!/usr/bin/env bash
+# Score public clock networks through the development feedback service.
+set -u
+
+if [[ $# -lt 1 ]]; then
+  echo "usage: devscore <submission> [s1r1 s2r1 s3r1 s4r3]" >&2
+  exit 2
+fi
+
+submission="$(realpath -e -- "$1")" || exit 2
+shift
+if [[ -d "$submission" ]]; then
+  exe="$submission/submit"
+else
+  exe="$submission"
+fi
+if [[ ! -f "$exe" || ! -x "$exe" ]]; then
+  echo "no executable submission at: $exe" >&2
+  exit 2
+fi
+
+designs=("$@")
+if [[ $# -eq 0 ]]; then
+  designs=(s1r1 s2r1 s3r1 s4r3)
+fi
+for design in "${designs[@]}"; do
+  case "$design" in
+    s1r1|s2r1|s3r1|s4r3) ;;
+    *) echo "Choose a starter case (s1r1, s2r1, s3r1 or s4r3)" >&2; exit 2 ;;
+  esac
+done
+
+client="${EDA_FEEDBACK_CLIENT:-/feedback-client/client.py}"
+if [[ ! -r "$client" ]]; then
+  echo "JUDGE_ERROR: development feedback service is unavailable" >&2
+  exit 2
+fi
+dev="${DEVTOOL_DEV:-/devtask}"
+LIMIT=86400
+
+score_case() (
+  design="$1"
+  src="$dev/$design"
+  if [[ ! -r "$src/$design" || ! -r "$src/clkinv0.subckt" || ! -r "$src/clkinv1.subckt" ]]; then
+    echo "JUDGE_ERROR: development input is unavailable: $design" >&2
+    exit 2
+  fi
+
+  temp="$(mktemp -d)" || exit 2
+  # The solver is given an absolute output directory whatever `TMPDIR` the caller set.
+  [[ $temp == /* ]] || temp="$PWD/$temp"
+  trap 'if [[ -d "$temp/out" && ! -L "$temp/out" ]]; then chmod u+rwx -- "$temp/out" 2>/dev/null; fi; rm -rf -- "$temp"' EXIT
+  mkdir "$temp/out" || exit 2
+  cd -- "$(dirname -- "$exe")" || exit 2
+  started=$SECONDS
+  timeout --kill-after=5s "${LIMIT}s" "$exe" "$src" "$temp/out" >"$temp/submit.log" 2>&1
+  rc=$?
+  if (( (rc == 124 || rc == 137) && SECONDS - started >= LIMIT )); then
+    echo "TIMEOUT: the solver exceeded $LIMIT seconds, the case fails"
+    exit 1
+  fi
+  if [[ "$rc" -ne 0 ]]; then
+    echo "CRASH: submission failed (exit $rc)"
+    tail -5 "$temp/submit.log"
+    exit 1
+  fi
+
+  out="$temp/out/clock.res"
+  # The feedback client transports bytes from regular files. Report delivery
+  # failures here, and send empty regular files for the judge's format verdict.
+  # As the sealed delivery answers: a link at the entry (to something or to
+  # nothing), a special file, an unreadable file or a directory that cannot be
+  # searched are the submission's refusal.
+  if [[ -L "$out" || ( -d "$temp/out" && ! -x "$temp/out" ) ||
+        ( -e "$out" && ( ! -f "$out" || ! -r "$out" ) ) ]]; then
+    echo "INVALID: clock.res must be a readable regular file"
+    exit 1
+  fi
+  # The verdict is waited for as long as the evaluation takes: the organiser states no limit on the evaluation.
+  python3 "$client" --case "$design" --output-dir "$temp/out" >"$temp/verdict.json"
+  rc=$?
+  if [[ "$rc" -ne 0 ]]; then
+    if [[ -s "$temp/verdict.json" ]]; then
+      cat "$temp/verdict.json"
+    else
+      echo "NO SCORE: development feedback did not return a verdict"
+    fi
+    exit 2
+  fi
+
+  python3 - "$temp/verdict.json" <<'VERDICT'
+import json
+import sys
+
+with open(sys.argv[1]) as source:
+    verdict = json.load(source)
+print(json.dumps(verdict, indent=2, ensure_ascii=False))
+status = verdict["status"]
+if status == "VALID" and verdict.get("legal") is True:
+    sys.exit(0)
+sys.exit(1 if status in {"INVALID", "NO_OUTPUT"} else 2)
+VERDICT
+)
+
+overall=0
+for design in "${designs[@]}"; do
+  echo "=== $design ==="
+  score_case "$design"
+  status=$?
+  if (( status > overall )); then
+    overall=$status
+  fi
+done
+exit "$overall"

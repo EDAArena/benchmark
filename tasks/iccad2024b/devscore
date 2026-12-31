@@ -1,0 +1,118 @@
+#!/usr/bin/env bash
+# Run the solver locally and send banked.out to the development judge.
+set -u
+
+if [[ $# -ne 1 && ( $# -ne 3 || ${2:-} != --case ) ]]; then
+  echo "usage: devscore <submission> [--case <public-case>]" >&2
+  exit 2
+fi
+
+sub="$1"
+if [ -d "$sub" ]; then
+  exe="$(CDPATH= cd -- "$sub" && pwd)/submit"
+else
+  exe="$(CDPATH= cd -- "$(dirname -- "$sub")" && pwd)/$(basename -- "$sub")"
+fi
+if [ ! -x "$exe" ]; then
+  echo "no executable submission at: $exe" >&2
+  exit 2
+fi
+
+case_id="${3:-testcase1_0614}"
+case "$case_id" in
+  testcase1_0614|testcase1_0812|testcase2_0812|testcase3) ;;
+  *) echo "Choose a public case" >&2; exit 2 ;;
+esac
+dev="$(CDPATH= cd -- "${DEVTOOL_DEV:-/devtask}" 2>/dev/null && pwd)" || {
+  echo "JUDGE_ERROR: development input directory is unavailable" >&2
+  exit 2
+}
+client="${EDA_FEEDBACK_CLIENT:-/feedback-client/client.py}"
+if [[ ! -r "$client" || ! -r "$dev/$case_id.txt" ]]; then
+  echo "JUDGE_ERROR: development feedback or its public input is unavailable" >&2
+  exit 2
+fi
+
+run=$(mktemp -d) || exit 2
+run=$(CDPATH= cd -- "$run" && pwd) || exit 2
+out_dir="$run/artifacts"
+cleanup() {
+  if [[ -d "$out_dir" && ! -L "$out_dir" ]]; then
+    chmod u+rwx -- "$out_dir" 2>/dev/null || :
+  fi
+  rm -rf -- "$run"
+}
+trap cleanup EXIT
+mkdir "$out_dir" || exit 2
+out="$out_dir/banked.out"
+# The solver limit of the final scoring (`limits.time_s` of task.yaml): a program still running at it is killed and
+# its case fails there, and so it does here. A program that withstood the first signal is killed five seconds on.
+LIMIT=3600
+started=$(date +%s)
+( cd "$(dirname "$exe")" && timeout --kill-after=5s "${LIMIT}s" "$exe" "$dev/$case_id.txt" "$out" ) >"$run/solver.log" 2>&1
+rc=$?
+if [ "$rc" -eq 124 ] || { [ "$rc" -eq 137 ] && [ $(( $(date +%s) - started )) -ge $((LIMIT + 3)) ]; }; then
+  echo "TIMEOUT: the program was killed at the time limit of $LIMIT seconds: the case fails, as in the final evaluation"
+  exit 1
+fi
+if [ "$rc" -ne 0 ]; then
+  echo "CRASH: submission exited with status $rc"
+  tail -5 "$run/solver.log"
+  exit 1
+fi
+python3 -IB - "$out" <<'PY'
+import os
+import stat
+import sys
+
+path = sys.argv[1]
+
+
+def failure(status, message, exit_status=1):
+    print(f"{status}: {message}")
+    sys.exit(exit_status)
+
+
+unreadable = "banked.out must be a readable regular file"
+try:
+    parent = os.lstat(os.path.dirname(path))
+    if not stat.S_ISDIR(parent.st_mode):
+        failure("INVALID", unreadable)
+    entry = os.lstat(path)
+    if not stat.S_ISREG(entry.st_mode):
+        failure("INVALID", unreadable)
+    os.close(os.open(path, os.O_RDONLY | os.O_NONBLOCK | os.O_NOFOLLOW))
+except FileNotFoundError:
+    failure("NO_OUTPUT", "declared entry output not produced: banked.out")
+except PermissionError:
+    failure("INVALID", unreadable)
+except OSError as error:
+    failure("JUDGE_ERROR", f"cannot inspect banked.out ({error.strerror})", 2)
+PY
+rc=$?
+[ "$rc" -eq 0 ] || exit "$rc"
+
+# Pass only the declared answer. The verdict is waited for as long as the
+# evaluation takes: the organiser states no limit on the evaluation.
+mkdir "$run/feedback" || exit 2
+ln -s -- "$out" "$run/feedback/banked.out" || exit 2
+python3 -IB "$client" --case "$case_id" --output-dir "$run/feedback" >"$run/verdict.json"
+if [ "$?" -ne 0 ] && [ ! -s "$run/verdict.json" ]; then
+  echo "JUDGE_ERROR: development feedback did not return a verdict" >&2
+  exit 2
+fi
+
+python3 -IB - "$run/verdict.json" <<'PY'
+import json
+import sys
+
+try:
+    with open(sys.argv[1], encoding="utf-8") as stream:
+        verdict = json.load(stream)
+    status = verdict["status"]
+except (OSError, ValueError, KeyError, TypeError):
+    print("JUDGE_ERROR: invalid development feedback response", file=sys.stderr)
+    sys.exit(2)
+print(json.dumps(verdict, ensure_ascii=False, indent=2))
+sys.exit(0 if status == "VALID" else 1 if status in ("INVALID", "NO_OUTPUT", "CRASH", "TIMEOUT") else 2)
+PY

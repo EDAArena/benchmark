@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "task_id": "iccad2024c",
+  "roles": {
+    "agent": {
+      "image": "cpu",
+      "packages": [
+        "runtime/agent",
+        "tasks/iccad2024c/common",
+        "tools/openroad-common",
+        "tools/openroad-iccad2024c",
+        "tools/platform-common"
+      ],
+      "mounts": [
+        "/dev-feedback",
+        "/devtask",
+        "/devtool",
+        "/feedback-client",
+        "/opt/eda-development-files",
+        "/opt/openroad",
+        "/smoke-client",
+        "/usr/local/bin/openroad"
+      ],
+      "environment": {
+        "PATH": "/opt/openroad:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "TCL_LIBRARY": "/opt/openroad/share/tcltk/tcl8.6"
+      }
+    },
+    "solver": {
+      "image": "cpu",
+      "packages": [
+        "tools/openroad-common",
+        "tools/openroad-iccad2024c"
+      ],
+      "mounts": [
+        "/opt/openroad"
+      ],
+      "environment": {
+        "PATH": "/opt/openroad:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "TCL_LIBRARY": "/opt/openroad/share/tcltk/tcl8.6"
+      }
+    },
+    "judge": {
+      "image": "judge",
+      "packages": [
+        "tasks/iccad2024c/common",
+        "tasks/iccad2024c/judge",
+        "tools/openroad-common",
+        "tools/openroad-iccad2024c",
+        "tools/platform-common"
+      ],
+      "mounts": [
+        "/eda-blackbox.py",
+        "/opt/eda-benchmark",
+        "/opt/openroad"
+      ],
+      "environment": {
+        "PATH": "/eda-judge-tools/bin:/opt/eda-judge/venv/bin:/opt/openroad:/opt/ngspice:/usr/local/bin:/usr/bin:/bin",
+        "TCL_LIBRARY": "/opt/openroad/share/tcltk/tcl8.6"
+      }
+    }
+  },
+  "layout_sha256": "3ebe6865efd2ead73b07c777467c2869e8b217b988985dfa5c0ad2da2e57a258",
+  "development": {
+    "cpus": 4,
+    "memory_mib": 190734
+  },
+  "judging": {
+    "memory_gib": 200,
+    "control_allowance_s": 16
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "task_id": "iccad2022b",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/iccad2022b/v1/public",
+      "manifest_sha256": "8a9b14a5a726ee0eb9b0c29668960dd6c676460f35c2fe7d785aa099ccb580fe",
+      "members": 4,
+      "uncompressed_bytes": 23136623,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 5024825,
+        "sha256": "2e30379b4a858c2fceda52af04247d3880d375f105000b5e1182e32535d59a3e"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/iccad2022b/v1/hidden",
+      "manifest_sha256": "1394b447c53f79f44292b9a5028c1a05ec3729bdff21c99347421552ebbc8a11",
+      "members": 3,
+      "uncompressed_bytes": 23120002,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 5021450,
+        "sha256": "8a417433f26e4dccdd0282133dc06152d1f654837ac4349ab1139e9ade001a95"
+      }
+    },
+    "judge": null
+  },
+  "public": [
+    "case1",
+    "case2",
+    "case3",
+    "case4"
+  ],
+  "hidden": [
+    "case2_hidden",
+    "case3_hidden",
+    "case4_hidden"
+  ],
+  "scored_cases": [
+    "case1",
+    "case2",
+    "case3",
+    "case4",
+    "case2_hidden",
+    "case3_hidden",
+    "case4_hidden"
+  ],
+  "case_assets": {
+    "case1": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2022b/case1.txt"
+      ],
+      "protected_sources": []
+    },
+    "case2": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2022b/case2.txt"
+      ],
+      "protected_sources": []
+    },
+    "case3": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2022b/case3.txt"
+      ],
+      "protected_sources": []
+    },
+    "case4": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2022b/case4.txt"
+      ],
+      "protected_sources": []
+    },
+    "case2_hidden": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2022b/case2_hidden.txt"
+      ],
+      "protected_sources": []
+    },
+    "case3_hidden": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2022b/case3_hidden.txt"
+      ],
+      "protected_sources": []
+    },
+    "case4_hidden": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2022b/case4_hidden.txt"
+      ],
+      "protected_sources": []
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/iccad2022b/case1.txt": {
+      "group": "public",
+      "member": "dev/case1.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2022b/case2.txt": {
+      "group": "public",
+      "member": "dev/case2.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2022b/case2_hidden.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2022b/case2_hidden.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2022b/case3.txt": {
+      "group": "public",
+      "member": "dev/case3.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2022b/case3_hidden.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2022b/case3_hidden.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2022b/case4.txt": {
+      "group": "public",
+      "member": "dev/case4.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2022b/case4_hidden.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2022b/case4_hidden.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2022b/dev/case1.txt": {
+      "group": "public",
+      "member": "dev/case1.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2022b/dev/case2.txt": {
+      "group": "public",
+      "member": "dev/case2.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2022b/dev/case3.txt": {
+      "group": "public",
+      "member": "dev/case3.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2022b/dev/case4.txt": {
+      "group": "public",
+      "member": "dev/case4.txt",
+      "executable": false
+    }
+  }
+}

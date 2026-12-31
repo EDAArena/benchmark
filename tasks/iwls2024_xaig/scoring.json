@@ -1,0 +1,714 @@
+{
+  "method": "cost",
+  "unit": "XAIG 门数",
+  "rule": "通过等价验证后逐函数比较 AND 与 XOR 的总数，对 100 个函数等权平均。",
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "ex00",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex01",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex02",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex03",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex04",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "USTC & Huawei"
+    },
+    {
+      "name": "ex05",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TU Wien"
+    },
+    {
+      "name": "ex06",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex07",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex08",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex09",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "ALCom Lab"
+    },
+    {
+      "name": "ex10",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex11",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex12",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex13",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Kapenga"
+    },
+    {
+      "name": "ex14",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex15",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TU Wien"
+    },
+    {
+      "name": "ex16",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex17",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex18",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Kapenga"
+    },
+    {
+      "name": "ex19",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex20",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "ALCom Lab"
+    },
+    {
+      "name": "ex21",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex22",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TU Wien"
+    },
+    {
+      "name": "ex23",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Kapenga"
+    },
+    {
+      "name": "ex24",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "ALCom Lab"
+    },
+    {
+      "name": "ex25",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex26",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex27",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex28",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "ALCom Lab"
+    },
+    {
+      "name": "ex29",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Kapenga"
+    },
+    {
+      "name": "ex30",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "ALCom Lab"
+    },
+    {
+      "name": "ex31",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex32",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex33",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex34",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex35",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex36",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex37",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex38",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex39",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex40",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex41",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex42",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex43",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TU Wien"
+    },
+    {
+      "name": "ex44",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex45",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex46",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex47",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex48",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex49",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex50",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Kapenga"
+    },
+    {
+      "name": "ex51",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex52",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Kapenga"
+    },
+    {
+      "name": "ex53",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex54",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "TU Wien"
+    },
+    {
+      "name": "ex55",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex56",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex57",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "ALCom Lab"
+    },
+    {
+      "name": "ex58",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "ALCom Lab"
+    },
+    {
+      "name": "ex59",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Kapenga"
+    },
+    {
+      "name": "ex60",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Kapenga"
+    },
+    {
+      "name": "ex61",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex62",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "USTC & Huawei"
+    },
+    {
+      "name": "ex63",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Kapenga"
+    },
+    {
+      "name": "ex64",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex65",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex66",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex67",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Kapenga"
+    },
+    {
+      "name": "ex68",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex69",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex70",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex71",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Kapenga"
+    },
+    {
+      "name": "ex72",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Kapenga"
+    },
+    {
+      "name": "ex73",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex74",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex75",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Kapenga"
+    },
+    {
+      "name": "ex76",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex77",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex78",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Kapenga"
+    },
+    {
+      "name": "ex79",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex80",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex81",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex82",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Kapenga"
+    },
+    {
+      "name": "ex83",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex84",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "ALCom Lab"
+    },
+    {
+      "name": "ex85",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "USTC & Huawei"
+    },
+    {
+      "name": "ex86",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "EPFL"
+    },
+    {
+      "name": "ex87",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex88",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex89",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Kapenga"
+    },
+    {
+      "name": "ex90",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Kapenga"
+    },
+    {
+      "name": "ex91",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "ALCom Lab"
+    },
+    {
+      "name": "ex92",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex93",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "ALCom Lab"
+    },
+    {
+      "name": "ex94",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "Kapenga"
+    },
+    {
+      "name": "ex95",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex96",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex97",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "USTC & Huawei"
+    },
+    {
+      "name": "ex98",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    },
+    {
+      "name": "ex99",
+      "weight": 0.01,
+      "visible": true,
+      "solution": "NUP"
+    }
+  ],
+  "tieBreak": [
+    "valid",
+    "validGain"
+  ],
+  "reference": [
+    44,
+    72,
+    34,
+    14,
+    125,
+    96,
+    413,
+    68,
+    48,
+    278,
+    24,
+    58,
+    52,
+    25,
+    16,
+    115,
+    11,
+    185,
+    49,
+    9,
+    516,
+    121,
+    174,
+    23,
+    94,
+    1240,
+    21,
+    104,
+    112,
+    28,
+    521,
+    398,
+    38,
+    190,
+    52,
+    21,
+    48,
+    62,
+    226,
+    73,
+    1090,
+    104,
+    31,
+    156,
+    110,
+    30,
+    45,
+    30,
+    410,
+    16,
+    60,
+    394,
+    57,
+    40,
+    152,
+    15,
+    205,
+    134,
+    147,
+    19,
+    16,
+    29,
+    103,
+    17,
+    59,
+    136,
+    12,
+    26,
+    160,
+    135,
+    25,
+    61,
+    15,
+    125,
+    79,
+    16,
+    38,
+    421,
+    71,
+    4651,
+    10,
+    297,
+    26,
+    22,
+    145,
+    202,
+    27,
+    82,
+    142,
+    40,
+    25,
+    250,
+    43,
+    897,
+    23,
+    171,
+    324,
+    198,
+    83,
+    19
+  ]
+}

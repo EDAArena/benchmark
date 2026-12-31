@@ -1,0 +1,242 @@
+{
+  "solver": {
+    "adder": {
+      "files": {
+        "adder.v": "contest-assets/work/bench/epfl/adder.v"
+      },
+      "arguments": {
+        "input": "/in/adder.v"
+      }
+    },
+    "bar": {
+      "files": {
+        "bar.v": "contest-assets/work/bench/epfl/bar.v"
+      },
+      "arguments": {
+        "input": "/in/bar.v"
+      }
+    },
+    "ctrl": {
+      "files": {
+        "ctrl.v": "contest-assets/work/bench/epfl/ctrl.v"
+      },
+      "arguments": {
+        "input": "/in/ctrl.v"
+      }
+    },
+    "int2float": {
+      "files": {
+        "int2float.v": "contest-assets/work/bench/epfl/int2float.v"
+      },
+      "arguments": {
+        "input": "/in/int2float.v"
+      }
+    },
+    "router": {
+      "files": {
+        "router.v": "contest-assets/work/bench/epfl/router.v"
+      },
+      "arguments": {
+        "input": "/in/router.v"
+      }
+    },
+    "max": {
+      "files": {
+        "max.v": "contest-assets/work/bench/epfl/max.v"
+      },
+      "arguments": {
+        "input": "/in/max.v"
+      }
+    }
+  },
+  "anonymous": false,
+  "corrections": {},
+  "feedback": [
+    "contest-assets/work/bench/epfl/ctrl.v"
+  ],
+  "roles": {
+    "agent": {
+      "dev-feedback": {
+        "directory_mode": 493
+      },
+      "dev-feedback/dev": {
+        "link": "/devtask"
+      },
+      "dev-feedback/devscore": {
+        "sha256": "a15a3b209d3e300c06932214c5de1122cdbfc4d068559f2825ab2f25db0c8730",
+        "mode": 493,
+        "source": "tasks/combinational_stuck_at_atpg/devscore"
+      },
+      "devjudge": {
+        "directory_mode": 493
+      },
+      "devjudge/case_verdict.py": {
+        "sha256": "8b05eb0f20b38e3d674d5b8cc62a12bd393381f59733f15ab5f6f3ed5820d6f9",
+        "mode": 420,
+        "source": "tasks/combinational_stuck_at_atpg/environment/devjudge/case_verdict.py"
+      },
+      "devjudge/fault_lists": {
+        "directory_mode": 493
+      },
+      "devjudge/fault_lists/ctrl.faults": {
+        "link": "/case-development/public-faults/ctrl.faults"
+      },
+      "devjudge/judge.py": {
+        "sha256": "9fd147db13d47a110a32f4d2779f781dd9caf5fc85948ffc800abfc07c3f1d5d",
+        "mode": 420,
+        "source": "tasks/combinational_stuck_at_atpg/environment/devjudge/judge.py"
+      },
+      "devjudge/judge_core.py": {
+        "sha256": "aae7545fe79f5099027ddbb5ef03391847dffeb4bdd5689af2dcb22ef431c327",
+        "mode": 420,
+        "source": "tasks/combinational_stuck_at_atpg/environment/devjudge/judge_core.py"
+      },
+      "devtask": {
+        "directory_mode": 493
+      },
+      "devtask/ctrl.v": {
+        "link": "/case-development/dev/ctrl.v"
+      },
+      "feedback-client": {
+        "directory_mode": 493
+      },
+      "feedback-client/client.py": {
+        "sha256": "2bd901fca79dd051aadd522e03262d54a289fd1f93a59076aed7054830fdd8bd",
+        "mode": 420,
+        "source": "runtime/feedback-client/client.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files": {
+        "directory_mode": 493
+      },
+      "smoke-client": {
+        "directory_mode": 493
+      },
+      "smoke-client/client.py": {
+        "sha256": "e7f37da0495734764fdb421941e35af32e9cbf8d45978ff4de252b3874df4d90",
+        "mode": 420,
+        "source": "runtime/smoke-client/client.py"
+      }
+    },
+    "solver": {},
+    "judge": {
+      "eda-blackbox.py": {
+        "sha256": "02f6684149dd19bd1156d18e51491464a367cbf607d481e812b9047317f807c0",
+        "mode": 420,
+        "source": "runtime/judge.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/__init__.py": {
+        "sha256": "2cde8589ab89cd9e18a38a1df18c3f94407c3ddde107215f7d2c44332b30135c",
+        "mode": 420,
+        "source": "runtime/adapters/__init__.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/combinational_stuck_at_atpg.py": {
+        "sha256": "21c6badc439c2dee2bd0679b627cd30658f2f92e1bc856c6bea8837d2c2d3107",
+        "mode": 420,
+        "source": "tasks/combinational_stuck_at_atpg/judge/combinational_stuck_at_atpg.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/evaluation": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/combinational_stuck_at_atpg": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/combinational_stuck_at_atpg/case_verdict.py": {
+        "sha256": "8b05eb0f20b38e3d674d5b8cc62a12bd393381f59733f15ab5f6f3ed5820d6f9",
+        "mode": 420,
+        "source": "tasks/combinational_stuck_at_atpg/judge/case_verdict.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/combinational_stuck_at_atpg/fault_lists": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/combinational_stuck_at_atpg/fault_lists/INDEX.json": {
+        "sha256": "6cc72053b27a628cb86e884e536093c2b0e0b90796ccafe797932c134f13316d",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/combinational_stuck_at_atpg/fault_lists/INDEX.md": {
+        "sha256": "0da254d9a529db8e6da4091a4c2516fb18808522f3fec21fbec8bfb7213f50e5",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/combinational_stuck_at_atpg/fault_lists/adder.faults": {
+        "link": "/case-data/evidence/benchmark/judges/combinational_stuck_at_atpg/fault_lists/adder.faults"
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/combinational_stuck_at_atpg/fault_lists/bar.faults": {
+        "link": "/case-data/evidence/benchmark/judges/combinational_stuck_at_atpg/fault_lists/bar.faults"
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/combinational_stuck_at_atpg/fault_lists/ctrl.faults": {
+        "link": "/case-data/evidence/benchmark/judges/combinational_stuck_at_atpg/fault_lists/ctrl.faults"
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/combinational_stuck_at_atpg/fault_lists/int2float.faults": {
+        "link": "/case-data/evidence/benchmark/judges/combinational_stuck_at_atpg/fault_lists/int2float.faults"
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/combinational_stuck_at_atpg/fault_lists/max.faults": {
+        "link": "/case-data/evidence/benchmark/judges/combinational_stuck_at_atpg/fault_lists/max.faults"
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/combinational_stuck_at_atpg/fault_lists/router.faults": {
+        "link": "/case-data/evidence/benchmark/judges/combinational_stuck_at_atpg/fault_lists/router.faults"
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/combinational_stuck_at_atpg/judge.py": {
+        "sha256": "9fd147db13d47a110a32f4d2779f781dd9caf5fc85948ffc800abfc07c3f1d5d",
+        "mode": 420,
+        "source": "tasks/combinational_stuck_at_atpg/judge/judge.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/judges/combinational_stuck_at_atpg/judge_core.py": {
+        "sha256": "aae7545fe79f5099027ddbb5ef03391847dffeb4bdd5689af2dcb22ef431c327",
+        "mode": 420,
+        "source": "tasks/combinational_stuck_at_atpg/judge/judge_core.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/runner.py": {
+        "sha256": "49601f9e3c5e8dfec9d585687be007aeb255d54ad5164d78e45f2eb8aa249860",
+        "mode": 420,
+        "source": "runtime/inputs.py"
+      },
+      "opt/eda-benchmark/evidence/work": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/epfl": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/epfl/adder.v": {
+        "link": "/case-data/evidence/work/bench/epfl/adder.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/epfl/bar.v": {
+        "link": "/case-data/evidence/work/bench/epfl/bar.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/epfl/ctrl.v": {
+        "link": "/case-data/evidence/work/bench/epfl/ctrl.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/epfl/int2float.v": {
+        "link": "/case-data/evidence/work/bench/epfl/int2float.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/epfl/max.v": {
+        "link": "/case-data/evidence/work/bench/epfl/max.v"
+      },
+      "opt/eda-benchmark/evidence/work/bench/epfl/router.v": {
+        "link": "/case-data/evidence/work/bench/epfl/router.v"
+      }
+    }
+  }
+}

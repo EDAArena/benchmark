@@ -1,0 +1,139 @@
+task_id: tau2015_sta
+name: 增量静态时序分析与CPPR引擎
+name_en: Incremental Static Timing Analysis and CPPR
+domain: static_timing_analysis
+task_family: incremental_sta_cppr
+source:
+  org: TAU
+  year: 2015
+  contest_task: Contest on Incremental Timing and CPPR Analysis
+language:
+- c
+- cpp
+- python
+objective:
+  name: accuracy_pct
+  direction: maximize
+  unit: '%'
+  contest_score_formula: accuracy_pct * (70 + 20 * runtime_factor + 10 * memory_factor) / 100
+timed_cost: tau2015_sta
+limits:
+  time_s: 43200
+  threads: 16
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: timing.output
+judge_only_case_fields:
+- golden
+cases:
+- id: simple
+  basename: simple
+  input: work/bench/tau2015_sta/cases/simple
+  golden: work/bench/tau2015_sta/golden/simple.output
+- id: c432
+  basename: c432
+  input: work/bench/tau2015_sta/cases/c432
+  golden: work/bench/tau2015_sta/golden/c432.output
+- id: c1908
+  basename: c1908
+  input: work/bench/tau2015_sta/cases/c1908
+  golden: work/bench/tau2015_sta/golden/c1908.output
+- id: s400
+  basename: s400
+  input: work/bench/tau2015_sta/cases/s400
+  golden: work/bench/tau2015_sta/golden/s400.output
+- id: s1196
+  basename: s1196
+  input: work/bench/tau2015_sta/cases/s1196
+  golden: work/bench/tau2015_sta/golden/s1196.output
+- id: usb_phy_ispd
+  basename: usb_phy_ispd
+  input: work/bench/tau2015_sta/cases/usb_phy_ispd
+  golden: work/bench/tau2015_sta/golden/usb_phy_ispd.output
+- id: wb_dma
+  basename: wb_dma
+  input: work/bench/tau2015_sta/cases/wb_dma
+  golden: work/bench/tau2015_sta/golden/wb_dma.output
+- id: tv80
+  basename: tv80
+  input: work/bench/tau2015_sta/cases/tv80
+  golden: work/bench/tau2015_sta/golden/tv80.output
+- id: crc32d16N_eval
+  basename: tau2015_crc32d16N
+  input: work/bench/tau2015_sta/cases/crc32d16N_eval
+  golden: work/bench/tau2015_sta/golden/crc32d16N_eval.output
+- id: cordic_core_eval
+  basename: tau2015_cordic_core
+  input: work/bench/tau2015_sta/cases/cordic_core_eval
+  golden: work/bench/tau2015_sta/golden/cordic_core_eval.output
+- id: softusb_navre_eval
+  basename: tau2015_softusb_navre
+  input: work/bench/tau2015_sta/cases/softusb_navre_eval
+  golden: work/bench/tau2015_sta/golden/softusb_navre_eval.output
+- id: tip_master_eval
+  basename: tau2015_tip_master
+  input: work/bench/tau2015_sta/cases/tip_master_eval
+  golden: work/bench/tau2015_sta/golden/tip_master_eval.output
+- id: fft_ispd_eval
+  basename: fft_ispd
+  input: work/bench/tau2015_sta/cases/fft_ispd_eval
+  golden: work/bench/tau2015_sta/golden/fft_ispd_eval.output
+- id: cordic_ispd_eval
+  basename: cordic_ispd
+  input: work/bench/tau2015_sta/cases/cordic_ispd_eval
+  golden: work/bench/tau2015_sta/golden/cordic_ispd_eval.output
+dev_cases:
+- simple
+- c432
+- c1908
+- s400
+- s1196
+- usb_phy_ispd
+- wb_dma
+- tv80
+held_cases:
+- crc32d16N_eval
+- cordic_core_eval
+- softusb_navre_eval
+- tip_master_eval
+- fft_ispd_eval
+- cordic_ispd_eval
+scoring:
+  adapter: adapters.tau2015_sta
+  evaluator:
+    binary: benchmark/adapters/tau2015_sta.py
+  evaluator_redistributable: true
+contest_protocol:
+  groups:
+    public:
+    - simple
+    - c432
+    - c1908
+    - s400
+    - s1196
+    - usb_phy_ispd
+    - wb_dma
+    - tv80
+    eval:
+    - crc32d16N_eval
+    - cordic_core_eval
+    - softusb_navre_eval
+    - tip_master_eval
+    - fft_ispd_eval
+    - cordic_ispd_eval
+  official_final_groups:
+  - eval
+  official_final_count: 16
+  scoring_status: six_design_subset_resource_weighted_accuracy
+  scope_note: The contest evaluated 16 designs. This benchmark holds out six published evaluation designs for scoring
+    and uses eight other designs for development.
+  rule: Stream-validate timing.output against <design>.ops and IBM Einstimer golden .output using the exact goldenFileChecker.pl
+    value and path accuracy protocol (value buckets [0,0.1]->100%, (0.1,0.5]->80%, (0.5,1.0]->50%, >1.0->0% with
+    positive-slack equivalence; path score 75% exact pin-transition sequence + 25% post-CPPR path slack bucket,
+    enforcing reported path count <= requested -numPaths); combine as 0.5 * (value_accuracy_pct + path_accuracy_pct).
+    Compare the slide 32 composite design score, higher is better. For elapsed solver seconds and solver container
+    peak memory bytes separately the factor is (max - value)/(max - min) over valid records of the cohort for that
+    design. Equal extrema give everyone a factor of one.

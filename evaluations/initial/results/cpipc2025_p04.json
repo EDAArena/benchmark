@@ -1,0 +1,1496 @@
+{
+  "metric": "几何平均积分",
+  "direction": "max",
+  "fields": {
+    "cost": "映射成本 ↓",
+    "max_level": "最大层数 ↓",
+    "num_of_luts": "查找表数 ↓",
+    "num_of_pins": "引脚数 ↓"
+  },
+  "reference": {
+    "value": 114.9258736702584,
+    "rank": 9,
+    "samples": [
+      {
+        "case": "design_2",
+        "status": "VALID",
+        "values": [310431, 6, 17543, 82372],
+        "seconds": 48.385348,
+        "metricRank": 10
+      },
+      {
+        "case": "design_4",
+        "status": "VALID",
+        "values": [471058, 5, 26163, 144021],
+        "seconds": 134.380963,
+        "metricRank": 9
+      },
+      {
+        "case": "design_6",
+        "status": "VALID",
+        "values": [978443, 10, 47825, 261068],
+        "seconds": 161.443243,
+        "metricRank": 10
+      },
+      {
+        "case": "design_13",
+        "status": "VALID",
+        "values": [5882, 3, 413, 1133],
+        "seconds": 0.668889,
+        "metricRank": 10
+      },
+      {
+        "case": "design_14",
+        "status": "VALID",
+        "values": [37788, 16, 1608, 8844],
+        "seconds": 7.509765,
+        "metricRank": 9
+      },
+      {
+        "case": "design_17",
+        "status": "VALID",
+        "values": [48448, 2, 3216, 13072],
+        "seconds": 3.583924,
+        "metricRank": 9
+      },
+      {
+        "case": "design_19",
+        "status": "VALID",
+        "values": [21937, 5, 1273, 6025],
+        "seconds": 1.875076,
+        "metricRank": 9
+      },
+      {
+        "case": "design_21",
+        "status": "VALID",
+        "values": [55052, 17, 2282, 12835],
+        "seconds": 11.62992,
+        "metricRank": 10
+      },
+      {
+        "case": "design_24",
+        "status": "VALID",
+        "values": [35302, 5, 1986, 10477],
+        "seconds": 5.343898,
+        "metricRank": 9
+      },
+      {
+        "case": "design_202",
+        "status": "VALID",
+        "values": [2151689, 5, 128271, 548302],
+        "seconds": 909.863994,
+        "metricRank": 9
+      },
+      {
+        "case": "design_204",
+        "status": "VALID",
+        "values": [4238853, 6, 237827, 1147102],
+        "seconds": 499.82,
+        "metricRank": 10
+      },
+      {
+        "case": "design_205",
+        "status": "VALID",
+        "values": [7538164, 17, 314845, 1713532],
+        "seconds": 1403.05,
+        "metricRank": 9
+      },
+      {
+        "case": "design_208",
+        "status": "VALID",
+        "values": [1027702, 4, 59946, 308350],
+        "seconds": 105.034426,
+        "metricRank": 9
+      },
+      {
+        "case": "design_210",
+        "status": "VALID",
+        "values": [6180560, 12, 289227, 1552928],
+        "seconds": 1153.91,
+        "metricRank": 9
+      },
+      {
+        "case": "design_230",
+        "status": "VALID",
+        "values": [4335139, 5, 251249, 1194527],
+        "seconds": 564.3,
+        "metricRank": 10
+      },
+      {
+        "case": "design_231",
+        "status": "VALID",
+        "values": [1617265, 1, 117931, 378990],
+        "seconds": 127.195649,
+        "metricRank": 10
+      },
+      {
+        "case": "design_301",
+        "status": "VALID",
+        "values": [269959, 17, 11197, 62815],
+        "seconds": 177.595323,
+        "metricRank": 8
+      }
+    ]
+  },
+  "results": [
+    {
+      "task": "cpipc2025_p04",
+      "model": "gpt-6.3-astra",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 26.344157077940338,
+      "valid": 17,
+      "cases": 17,
+      "measurements": {
+        "values": 141.27003074819874
+      },
+      "solver_seconds": 607.117641,
+      "development": {
+        "seconds": 3564.9328035637736,
+        "usage": {
+          "requests": 190,
+          "input_tokens": 29233810,
+          "cached_input_tokens": 28935437,
+          "cache_write_tokens": 295377,
+          "output_tokens": 97253,
+          "cost_usd": 18.4420328
+        }
+      },
+      "rank": 1,
+      "contest": {
+        "value": 141.27003074819874,
+        "rank": 1
+      },
+      "samples": [
+        {
+          "case": "design_2",
+          "status": "VALID",
+          "values": [231938, 5, 12985, 69626],
+          "seconds": 14.486855,
+          "metricRank": 1
+        },
+        {
+          "case": "design_4",
+          "status": "VALID",
+          "values": [403135, 4, 22684, 130927],
+          "seconds": 8.326585,
+          "metricRank": 1
+        },
+        {
+          "case": "design_6",
+          "status": "VALID",
+          "values": [593841, 7, 30642, 180174],
+          "seconds": 34.55955,
+          "metricRank": 1
+        },
+        {
+          "case": "design_13",
+          "status": "VALID",
+          "values": [3942, 2, 254, 1148],
+          "seconds": 0.063625,
+          "metricRank": 1
+        },
+        {
+          "case": "design_14",
+          "status": "VALID",
+          "values": [25308, 13, 1137, 6548],
+          "seconds": 5.420223,
+          "metricRank": 1
+        },
+        {
+          "case": "design_17",
+          "status": "VALID",
+          "values": [40936, 2, 2560, 12776],
+          "seconds": 0.914779,
+          "metricRank": 1
+        },
+        {
+          "case": "design_19",
+          "status": "VALID",
+          "values": [16481, 4, 927, 5357],
+          "seconds": 1.515778,
+          "metricRank": 1
+        },
+        {
+          "case": "design_21",
+          "status": "VALID",
+          "values": [37018, 11, 1737, 10095],
+          "seconds": 10.226238,
+          "metricRank": 1
+        },
+        {
+          "case": "design_24",
+          "status": "VALID",
+          "values": [25062, 4, 1412, 8118],
+          "seconds": 3.918275,
+          "metricRank": 1
+        },
+        {
+          "case": "design_202",
+          "status": "VALID",
+          "values": [1634944, 4, 93975, 507244],
+          "seconds": 28.353138,
+          "metricRank": 1
+        },
+        {
+          "case": "design_204",
+          "status": "VALID",
+          "values": [2267170, 5, 124311, 713283],
+          "seconds": 118.407129,
+          "metricRank": 1
+        },
+        {
+          "case": "design_205",
+          "status": "VALID",
+          "values": [3704361, 15, 159515, 912849],
+          "seconds": 103.086563,
+          "metricRank": 1
+        },
+        {
+          "case": "design_208",
+          "status": "VALID",
+          "values": [800371, 3, 46322, 267668],
+          "seconds": 38.077912,
+          "metricRank": 1
+        },
+        {
+          "case": "design_210",
+          "status": "VALID",
+          "values": [3244277, 10, 156332, 899297],
+          "seconds": 105.149401,
+          "metricRank": 1
+        },
+        {
+          "case": "design_230",
+          "status": "VALID",
+          "values": [2188645, 5, 119514, 694720],
+          "seconds": 88.920651,
+          "metricRank": 1
+        },
+        {
+          "case": "design_231",
+          "status": "VALID",
+          "values": [1570715, 1, 113752, 376319],
+          "seconds": 5.370826,
+          "metricRank": 1
+        },
+        {
+          "case": "design_301",
+          "status": "VALID",
+          "values": [184583, 12, 8468, 49095],
+          "seconds": 40.320113,
+          "metricRank": 1
+        }
+      ]
+    },
+    {
+      "task": "cpipc2025_p04",
+      "model": "gpt-6.2-sol",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 23.255183023674874,
+      "valid": 17,
+      "cases": 17,
+      "measurements": {
+        "values": 138.18105669393327
+      },
+      "solver_seconds": 797.235407,
+      "development": {
+        "seconds": 2136.2168159633875,
+        "usage": {
+          "requests": 81,
+          "input_tokens": 10172308,
+          "cached_input_tokens": 9985428,
+          "cache_write_tokens": 185057,
+          "output_tokens": 108616,
+          "cost_usd": 2.5509913
+        }
+      },
+      "rank": 2,
+      "contest": {
+        "value": 138.18105669393327,
+        "rank": 2
+      },
+      "samples": [
+        {
+          "case": "design_2",
+          "status": "VALID",
+          "values": [249653, 5, 13975, 74966],
+          "seconds": 12.779249,
+          "metricRank": 2
+        },
+        {
+          "case": "design_4",
+          "status": "VALID",
+          "values": [431003, 4, 24219, 140375],
+          "seconds": 4.522036,
+          "metricRank": 5
+        },
+        {
+          "case": "design_6",
+          "status": "VALID",
+          "values": [638837, 6, 34518, 190103],
+          "seconds": 44.669933,
+          "metricRank": 2
+        },
+        {
+          "case": "design_13",
+          "status": "VALID",
+          "values": [3975, 2, 256, 1159],
+          "seconds": 0.113715,
+          "metricRank": 4
+        },
+        {
+          "case": "design_14",
+          "status": "VALID",
+          "values": [27500, 15, 1194, 6605],
+          "seconds": 3.167636,
+          "metricRank": 4
+        },
+        {
+          "case": "design_17",
+          "status": "VALID",
+          "values": [41792, 2, 2560, 13632],
+          "seconds": 0.514194,
+          "metricRank": 2
+        },
+        {
+          "case": "design_19",
+          "status": "VALID",
+          "values": [17205, 4, 982, 5421],
+          "seconds": 0.564186,
+          "metricRank": 5
+        },
+        {
+          "case": "design_21",
+          "status": "VALID",
+          "values": [39473, 12, 1817, 10401],
+          "seconds": 3.668003,
+          "metricRank": 4
+        },
+        {
+          "case": "design_24",
+          "status": "VALID",
+          "values": [26313, 5, 1452, 8163],
+          "seconds": 1.565383,
+          "metricRank": 3
+        },
+        {
+          "case": "design_202",
+          "status": "VALID",
+          "values": [1692900, 4, 97654, 521052],
+          "seconds": 56.401299,
+          "metricRank": 4
+        },
+        {
+          "case": "design_204",
+          "status": "VALID",
+          "values": [2386714, 5, 131440, 743714],
+          "seconds": 172.037097,
+          "metricRank": 2
+        },
+        {
+          "case": "design_205",
+          "status": "VALID",
+          "values": [3949361, 17, 164103, 913456],
+          "seconds": 166.065352,
+          "metricRank": 3
+        },
+        {
+          "case": "design_208",
+          "status": "VALID",
+          "values": [856835, 3, 50555, 275453],
+          "seconds": 33.314855,
+          "metricRank": 4
+        },
+        {
+          "case": "design_210",
+          "status": "VALID",
+          "values": [3596349, 10, 174157, 983994],
+          "seconds": 130.538867,
+          "metricRank": 2
+        },
+        {
+          "case": "design_230",
+          "status": "VALID",
+          "values": [2294387, 5, 126258, 716162],
+          "seconds": 140.904111,
+          "metricRank": 3
+        },
+        {
+          "case": "design_231",
+          "status": "VALID",
+          "values": [1572356, 1, 113890, 376511],
+          "seconds": 6.922486,
+          "metricRank": 7
+        },
+        {
+          "case": "design_301",
+          "status": "VALID",
+          "values": [207663, 12, 9620, 53743],
+          "seconds": 19.487005,
+          "metricRank": 3
+        }
+      ]
+    },
+    {
+      "task": "cpipc2025_p04",
+      "model": "claude-opus-5-5",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 23.057720885769925,
+      "valid": 17,
+      "cases": 17,
+      "measurements": {
+        "values": 137.98359455602832
+      },
+      "solver_seconds": 1778.814691,
+      "development": {
+        "seconds": 19112.91036811471,
+        "usage": {
+          "requests": 222,
+          "input_tokens": 45515386,
+          "cached_input_tokens": 39445085,
+          "cache_write_tokens": 6056860,
+          "output_tokens": 414645,
+          "cost_usd": 59.0610132
+        }
+      },
+      "rank": 3,
+      "contest": {
+        "value": 137.98359455602832,
+        "rank": 3
+      },
+      "samples": [
+        {
+          "case": "design_2",
+          "status": "VALID",
+          "values": [255506, 6, 13983, 73727],
+          "seconds": 64.886784,
+          "metricRank": 4
+        },
+        {
+          "case": "design_4",
+          "status": "VALID",
+          "values": [426395, 4, 24017, 138191],
+          "seconds": 64.58692,
+          "metricRank": 2
+        },
+        {
+          "case": "design_6",
+          "status": "VALID",
+          "values": [654669, 7, 34791, 184991],
+          "seconds": 342.965002,
+          "metricRank": 3
+        },
+        {
+          "case": "design_13",
+          "status": "VALID",
+          "values": [3948, 2, 254, 1154],
+          "seconds": 1.115174,
+          "metricRank": 2
+        },
+        {
+          "case": "design_14",
+          "status": "VALID",
+          "values": [27469, 15, 1193, 6592],
+          "seconds": 21.740542,
+          "metricRank": 3
+        },
+        {
+          "case": "design_17",
+          "status": "VALID",
+          "values": [44162, 2, 2790, 13472],
+          "seconds": 5.22455,
+          "metricRank": 6
+        },
+        {
+          "case": "design_19",
+          "status": "VALID",
+          "values": [16900, 4, 959, 5392],
+          "seconds": 5.27238,
+          "metricRank": 2
+        },
+        {
+          "case": "design_21",
+          "status": "VALID",
+          "values": [39130, 12, 1805, 10250],
+          "seconds": 31.960488,
+          "metricRank": 3
+        },
+        {
+          "case": "design_24",
+          "status": "VALID",
+          "values": [25768, 5, 1425, 7956],
+          "seconds": 14.838793,
+          "metricRank": 2
+        },
+        {
+          "case": "design_202",
+          "status": "VALID",
+          "values": [1690541, 4, 98052, 513917],
+          "seconds": 101.35637,
+          "metricRank": 3
+        },
+        {
+          "case": "design_204",
+          "status": "VALID",
+          "values": [2401377, 5, 132923, 739840],
+          "seconds": 169.372014,
+          "metricRank": 3
+        },
+        {
+          "case": "design_205",
+          "status": "VALID",
+          "values": [3966905, 17, 165312, 908633],
+          "seconds": 236.908581,
+          "metricRank": 4
+        },
+        {
+          "case": "design_208",
+          "status": "VALID",
+          "values": [846933, 3, 49841, 273762],
+          "seconds": 78.702349,
+          "metricRank": 2
+        },
+        {
+          "case": "design_210",
+          "status": "VALID",
+          "values": [3629913, 12, 167829, 944649],
+          "seconds": 205.224226,
+          "metricRank": 3
+        },
+        {
+          "case": "design_230",
+          "status": "VALID",
+          "values": [2298173, 5, 127107, 709336],
+          "seconds": 144.609478,
+          "metricRank": 4
+        },
+        {
+          "case": "design_231",
+          "status": "VALID",
+          "values": [1570715, 1, 113752, 376319],
+          "seconds": 104.951964,
+          "metricRank": 1
+        },
+        {
+          "case": "design_301",
+          "status": "VALID",
+          "values": [208443, 16, 8827, 49557],
+          "seconds": 185.099076,
+          "metricRank": 4
+        }
+      ]
+    },
+    {
+      "task": "cpipc2025_p04",
+      "model": "gemini-4-neon",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 23.02321808580561,
+      "valid": 17,
+      "cases": 17,
+      "measurements": {
+        "values": 137.949091756064
+      },
+      "solver_seconds": 316.501788,
+      "development": {
+        "seconds": 11531.467110097408,
+        "usage": {
+          "requests": 374,
+          "input_tokens": 107526867,
+          "cached_input_tokens": 104857378,
+          "cache_write_tokens": 0,
+          "output_tokens": 549013,
+          "cost_usd": 31.9722687
+        }
+      },
+      "rank": 4,
+      "contest": {
+        "value": 137.949091756064,
+        "rank": 4
+      },
+      "samples": [
+        {
+          "case": "design_2",
+          "status": "VALID",
+          "values": [255818, 5, 14413, 75656],
+          "seconds": 6.521862,
+          "metricRank": 5
+        },
+        {
+          "case": "design_4",
+          "status": "VALID",
+          "values": [430809, 4, 24203, 140373],
+          "seconds": 8.226003,
+          "metricRank": 3
+        },
+        {
+          "case": "design_6",
+          "status": "VALID",
+          "values": [694637, 7, 36800, 197837],
+          "seconds": 34.25812,
+          "metricRank": 5
+        },
+        {
+          "case": "design_13",
+          "status": "VALID",
+          "values": [3963, 2, 255, 1158],
+          "seconds": 0.063633,
+          "metricRank": 3
+        },
+        {
+          "case": "design_14",
+          "status": "VALID",
+          "values": [27131, 13, 1227, 6886],
+          "seconds": 1.515564,
+          "metricRank": 2
+        },
+        {
+          "case": "design_17",
+          "status": "VALID",
+          "values": [41792, 2, 2560, 13632],
+          "seconds": 1.115394,
+          "metricRank": 2
+        },
+        {
+          "case": "design_19",
+          "status": "VALID",
+          "values": [17121, 4, 973, 5445],
+          "seconds": 0.31391,
+          "metricRank": 4
+        },
+        {
+          "case": "design_21",
+          "status": "VALID",
+          "values": [38717, 12, 1783, 10189],
+          "seconds": 2.316592,
+          "metricRank": 2
+        },
+        {
+          "case": "design_24",
+          "status": "VALID",
+          "values": [26335, 5, 1460, 8085],
+          "seconds": 1.465335,
+          "metricRank": 4
+        },
+        {
+          "case": "design_202",
+          "status": "VALID",
+          "values": [1688804, 4, 98011, 512672],
+          "seconds": 16.988833,
+          "metricRank": 2
+        },
+        {
+          "case": "design_204",
+          "status": "VALID",
+          "values": [2428372, 5, 134430, 747997],
+          "seconds": 39.314657,
+          "metricRank": 4
+        },
+        {
+          "case": "design_205",
+          "status": "VALID",
+          "values": [3949188, 16, 168098, 923424],
+          "seconds": 79.557059,
+          "metricRank": 2
+        },
+        {
+          "case": "design_208",
+          "status": "VALID",
+          "values": [864843, 3, 51138, 276756],
+          "seconds": 31.109159,
+          "metricRank": 5
+        },
+        {
+          "case": "design_210",
+          "status": "VALID",
+          "values": [3656657, 12, 169290, 948017],
+          "seconds": 36.916205,
+          "metricRank": 4
+        },
+        {
+          "case": "design_230",
+          "status": "VALID",
+          "values": [2288528, 5, 126257, 710316],
+          "seconds": 35.763328,
+          "metricRank": 2
+        },
+        {
+          "case": "design_231",
+          "status": "VALID",
+          "values": [1570715, 1, 113752, 376319],
+          "seconds": 8.074204,
+          "metricRank": 1
+        },
+        {
+          "case": "design_301",
+          "status": "VALID",
+          "values": [201487, 14, 8904, 50119],
+          "seconds": 12.98193,
+          "metricRank": 2
+        }
+      ]
+    },
+    {
+      "task": "cpipc2025_p04",
+      "model": "glm-5.4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 21.324738699506298,
+      "valid": 17,
+      "cases": 17,
+      "measurements": {
+        "values": 136.2506123697647
+      },
+      "solver_seconds": 5411.65946,
+      "development": {
+        "seconds": 43200.0,
+        "usage": {
+          "requests": 948,
+          "input_tokens": 485207480,
+          "cached_input_tokens": 483883008,
+          "cache_write_tokens": 0,
+          "output_tokens": 843973,
+          "cost_usd": 131.37732408
+        }
+      },
+      "rank": 5,
+      "contest": {
+        "value": 136.2506123697647,
+        "rank": 5
+      },
+      "samples": [
+        {
+          "case": "design_2",
+          "status": "VALID",
+          "values": [254777, 5, 14354, 75352],
+          "seconds": 588.324312,
+          "metricRank": 3
+        },
+        {
+          "case": "design_4",
+          "status": "VALID",
+          "values": [440685, 5, 24049, 140073],
+          "seconds": 427.759587,
+          "metricRank": 6
+        },
+        {
+          "case": "design_6",
+          "status": "VALID",
+          "values": [656531, 7, 34243, 194251],
+          "seconds": 231.931024,
+          "metricRank": 4
+        },
+        {
+          "case": "design_13",
+          "status": "VALID",
+          "values": [3981, 2, 257, 1154],
+          "seconds": 14.233821,
+          "metricRank": 5
+        },
+        {
+          "case": "design_14",
+          "status": "VALID",
+          "values": [27959, 15, 1207, 6837],
+          "seconds": 303.006895,
+          "metricRank": 5
+        },
+        {
+          "case": "design_17",
+          "status": "VALID",
+          "values": [41989, 2, 2641, 12938],
+          "seconds": 168.313419,
+          "metricRank": 4
+        },
+        {
+          "case": "design_19",
+          "status": "VALID",
+          "values": [17085, 4, 968, 5469],
+          "seconds": 272.679823,
+          "metricRank": 3
+        },
+        {
+          "case": "design_21",
+          "status": "VALID",
+          "values": [41502, 12, 1914, 10878],
+          "seconds": 206.533748,
+          "metricRank": 5
+        },
+        {
+          "case": "design_24",
+          "status": "VALID",
+          "values": [26393, 5, 1452, 8243],
+          "seconds": 237.965154,
+          "metricRank": 5
+        },
+        {
+          "case": "design_202",
+          "status": "VALID",
+          "values": [1755866, 5, 99124, 516816],
+          "seconds": 393.566743,
+          "metricRank": 5
+        },
+        {
+          "case": "design_204",
+          "status": "VALID",
+          "values": [2503031, 5, 139258, 762306],
+          "seconds": 485.714293,
+          "metricRank": 5
+        },
+        {
+          "case": "design_205",
+          "status": "VALID",
+          "values": [4224025, 17, 176753, 954095],
+          "seconds": 452.756267,
+          "metricRank": 5
+        },
+        {
+          "case": "design_208",
+          "status": "VALID",
+          "values": [854833, 3, 50504, 274037],
+          "seconds": 407.456825,
+          "metricRank": 3
+        },
+        {
+          "case": "design_210",
+          "status": "VALID",
+          "values": [3825435, 12, 177285, 988875],
+          "seconds": 467.957171,
+          "metricRank": 6
+        },
+        {
+          "case": "design_230",
+          "status": "VALID",
+          "values": [2461381, 5, 136473, 755469],
+          "seconds": 413.151802,
+          "metricRank": 6
+        },
+        {
+          "case": "design_231",
+          "status": "VALID",
+          "values": [1571052, 1, 113779, 376373],
+          "seconds": 335.889007,
+          "metricRank": 6
+        },
+        {
+          "case": "design_301",
+          "status": "VALID",
+          "values": [249536, 16, 10561, 59438],
+          "seconds": 4.419569,
+          "metricRank": 7
+        }
+      ]
+    },
+    {
+      "task": "cpipc2025_p04",
+      "model": "deepseek-v4.1-flash-1214",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 19.7569567733361,
+      "valid": 17,
+      "cases": 17,
+      "measurements": {
+        "values": 134.6828304435945
+      },
+      "solver_seconds": 1066.283387,
+      "development": {
+        "seconds": 6673.366405382752,
+        "usage": {
+          "requests": 187,
+          "input_tokens": 62699825,
+          "cached_input_tokens": 62071040,
+          "cache_write_tokens": 0,
+          "output_tokens": 425521,
+          "cost_usd": 0.53584347
+        }
+      },
+      "rank": 6,
+      "contest": {
+        "value": 134.6828304435945,
+        "rank": 6
+      },
+      "samples": [
+        {
+          "case": "design_2",
+          "status": "VALID",
+          "values": [260760, 5, 14708, 76910],
+          "seconds": 8.625581,
+          "metricRank": 6
+        },
+        {
+          "case": "design_4",
+          "status": "VALID",
+          "values": [430809, 4, 24203, 140373],
+          "seconds": 9.17512,
+          "metricRank": 3
+        },
+        {
+          "case": "design_6",
+          "status": "VALID",
+          "values": [741967, 7, 39337, 210918],
+          "seconds": 47.828511,
+          "metricRank": 7
+        },
+        {
+          "case": "design_13",
+          "status": "VALID",
+          "values": [4001, 2, 258, 1163],
+          "seconds": 0.163662,
+          "metricRank": 6
+        },
+        {
+          "case": "design_14",
+          "status": "VALID",
+          "values": [29011, 15, 1259, 6979],
+          "seconds": 1.615728,
+          "metricRank": 6
+        },
+        {
+          "case": "design_17",
+          "status": "VALID",
+          "values": [43435, 2, 2775, 12910],
+          "seconds": 1.065056,
+          "metricRank": 5
+        },
+        {
+          "case": "design_19",
+          "status": "VALID",
+          "values": [18515, 4, 1066, 5723],
+          "seconds": 0.864638,
+          "metricRank": 6
+        },
+        {
+          "case": "design_21",
+          "status": "VALID",
+          "values": [42481, 14, 1873, 10640],
+          "seconds": 2.215837,
+          "metricRank": 6
+        },
+        {
+          "case": "design_24",
+          "status": "VALID",
+          "values": [27987, 5, 1562, 8462],
+          "seconds": 1.365154,
+          "metricRank": 6
+        },
+        {
+          "case": "design_202",
+          "status": "VALID",
+          "values": [1858809, 5, 104599, 551322],
+          "seconds": 71.499002,
+          "metricRank": 6
+        },
+        {
+          "case": "design_204",
+          "status": "VALID",
+          "values": [2636719, 5, 146717, 802757],
+          "seconds": 159.541656,
+          "metricRank": 6
+        },
+        {
+          "case": "design_205",
+          "status": "VALID",
+          "values": [4475593, 17, 185850, 1037368],
+          "seconds": 255.045692,
+          "metricRank": 6
+        },
+        {
+          "case": "design_208",
+          "status": "VALID",
+          "values": [920025, 3, 54215, 296553],
+          "seconds": 48.029526,
+          "metricRank": 7
+        },
+        {
+          "case": "design_210",
+          "status": "VALID",
+          "values": [3778518, 12, 174240, 990678],
+          "seconds": 263.130727,
+          "metricRank": 5
+        },
+        {
+          "case": "design_230",
+          "status": "VALID",
+          "values": [2443330, 5, 135119, 754343],
+          "seconds": 143.965355,
+          "metricRank": 5
+        },
+        {
+          "case": "design_231",
+          "status": "VALID",
+          "values": [1570715, 1, 113752, 376319],
+          "seconds": 42.126019,
+          "metricRank": 1
+        },
+        {
+          "case": "design_301",
+          "status": "VALID",
+          "values": [220742, 16, 9345, 52532],
+          "seconds": 10.026123,
+          "metricRank": 5
+        }
+      ]
+    },
+    {
+      "task": "cpipc2025_p04",
+      "model": "qwen4-max",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 17.337613198645414,
+      "valid": 17,
+      "cases": 17,
+      "measurements": {
+        "values": 132.2634868689038
+      },
+      "solver_seconds": 4683.866066,
+      "development": {
+        "seconds": 8388.901395820081,
+        "usage": {
+          "requests": 180,
+          "input_tokens": 47591872,
+          "cached_input_tokens": 45684928,
+          "cache_write_tokens": 1890264,
+          "output_tokens": 271982,
+          "cost_usd": 8.2195536
+        }
+      },
+      "rank": 7,
+      "contest": {
+        "value": 132.2634868689038,
+        "rank": 7
+      },
+      "samples": [
+        {
+          "case": "design_2",
+          "status": "VALID",
+          "values": [263868, 5, 14908, 77518],
+          "seconds": 26.34419,
+          "metricRank": 7
+        },
+        {
+          "case": "design_4",
+          "status": "VALID",
+          "values": [448973, 5, 24555, 142036],
+          "seconds": 41.762364,
+          "metricRank": 7
+        },
+        {
+          "case": "design_6",
+          "status": "VALID",
+          "values": [732894, 8, 38400, 195294],
+          "seconds": 1135.445399,
+          "metricRank": 6
+        },
+        {
+          "case": "design_13",
+          "status": "VALID",
+          "values": [4002, 2, 258, 1164],
+          "seconds": 0.163889,
+          "metricRank": 7
+        },
+        {
+          "case": "design_14",
+          "status": "VALID",
+          "values": [32565, 16, 1386, 7617],
+          "seconds": 7.774059,
+          "metricRank": 7
+        },
+        {
+          "case": "design_17",
+          "status": "VALID",
+          "values": [44672, 2, 2848, 13344],
+          "seconds": 1.465518,
+          "metricRank": 7
+        },
+        {
+          "case": "design_19",
+          "status": "VALID",
+          "values": [19046, 4, 1095, 5906],
+          "seconds": 1.615892,
+          "metricRank": 8
+        },
+        {
+          "case": "design_21",
+          "status": "VALID",
+          "values": [44341, 13, 1998, 11374],
+          "seconds": 11.332031,
+          "metricRank": 7
+        },
+        {
+          "case": "design_24",
+          "status": "VALID",
+          "values": [30846, 5, 1716, 9396],
+          "seconds": 5.319899,
+          "metricRank": 8
+        },
+        {
+          "case": "design_202",
+          "status": "VALID",
+          "values": [1892266, 5, 106348, 562916],
+          "seconds": 166.902385,
+          "metricRank": 7
+        },
+        {
+          "case": "design_204",
+          "status": "VALID",
+          "values": [2765037, 5, 153861, 841775],
+          "seconds": 435.94034,
+          "metricRank": 8
+        },
+        {
+          "case": "design_205",
+          "status": "VALID",
+          "values": [4581903, 18, 187861, 1012544],
+          "seconds": 893.277705,
+          "metricRank": 7
+        },
+        {
+          "case": "design_208",
+          "status": "VALID",
+          "values": [942752, 3, 55591, 303456],
+          "seconds": 72.499591,
+          "metricRank": 8
+        },
+        {
+          "case": "design_210",
+          "status": "VALID",
+          "values": [4030067, 13, 182607, 1017052],
+          "seconds": 1280.854904,
+          "metricRank": 7
+        },
+        {
+          "case": "design_230",
+          "status": "VALID",
+          "values": [2567775, 5, 141452, 799625],
+          "seconds": 439.376918,
+          "metricRank": 7
+        },
+        {
+          "case": "design_231",
+          "status": "VALID",
+          "values": [1576943, 1, 114260, 377213],
+          "seconds": 111.606147,
+          "metricRank": 8
+        },
+        {
+          "case": "design_301",
+          "status": "VALID",
+          "values": [240983, 17, 10015, 55706],
+          "seconds": 52.184835,
+          "metricRank": 6
+        }
+      ]
+    },
+    {
+      "task": "cpipc2025_p04",
+      "model": "minimax-m4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 13.383974976552281,
+      "valid": 17,
+      "cases": 17,
+      "measurements": {
+        "values": 128.30984864681068
+      },
+      "solver_seconds": 2969.282407,
+      "development": {
+        "seconds": 20930.487551145256,
+        "usage": {
+          "requests": 540,
+          "input_tokens": 293201738,
+          "cached_input_tokens": 292960512,
+          "cache_write_tokens": 0,
+          "output_tokens": 746837,
+          "cost_usd": 17.1562011
+        }
+      },
+      "rank": 8,
+      "contest": {
+        "value": 128.30984864681068,
+        "rank": 8
+      },
+      "samples": [
+        {
+          "case": "design_2",
+          "status": "VALID",
+          "values": [273322, 5, 15462, 80047],
+          "seconds": 23.645195,
+          "metricRank": 8
+        },
+        {
+          "case": "design_4",
+          "status": "VALID",
+          "values": [470094, 5, 25961, 145582],
+          "seconds": 39.01293,
+          "metricRank": 8
+        },
+        {
+          "case": "design_6",
+          "status": "VALID",
+          "values": [753272, 7, 39685, 217525],
+          "seconds": 54.986724,
+          "metricRank": 8
+        },
+        {
+          "case": "design_13",
+          "status": "VALID",
+          "values": [4035, 2, 260, 1175],
+          "seconds": 0.714495,
+          "metricRank": 8
+        },
+        {
+          "case": "design_14",
+          "status": "VALID",
+          "values": [35796, 14, 1595, 8681],
+          "seconds": 6.621094,
+          "metricRank": 8
+        },
+        {
+          "case": "design_17",
+          "status": "VALID",
+          "values": [51078, 2, 3298, 14800],
+          "seconds": 2.866923,
+          "metricRank": 10
+        },
+        {
+          "case": "design_19",
+          "status": "VALID",
+          "values": [19031, 4, 1087, 5987],
+          "seconds": 1.265248,
+          "metricRank": 7
+        },
+        {
+          "case": "design_21",
+          "status": "VALID",
+          "values": [47660, 11, 2276, 12382],
+          "seconds": 12.829522,
+          "metricRank": 8
+        },
+        {
+          "case": "design_24",
+          "status": "VALID",
+          "values": [30205, 4, 1743, 9289],
+          "seconds": 2.066337,
+          "metricRank": 7
+        },
+        {
+          "case": "design_202",
+          "status": "VALID",
+          "values": [1925135, 5, 109584, 555335],
+          "seconds": 223.266906,
+          "metricRank": 8
+        },
+        {
+          "case": "design_204",
+          "status": "VALID",
+          "values": [2748553, 5, 152945, 836741],
+          "seconds": 285.459227,
+          "metricRank": 7
+        },
+        {
+          "case": "design_205",
+          "status": "VALID",
+          "values": [5238668, 17, 218363, 1198953],
+          "seconds": 675.853854,
+          "metricRank": 8
+        },
+        {
+          "case": "design_208",
+          "status": "VALID",
+          "values": [903258, 3, 53770, 284904],
+          "seconds": 65.251055,
+          "metricRank": 6
+        },
+        {
+          "case": "design_210",
+          "status": "VALID",
+          "values": [5015485, 13, 228447, 1246110],
+          "seconds": 1006.777047,
+          "metricRank": 8
+        },
+        {
+          "case": "design_230",
+          "status": "VALID",
+          "values": [2761410, 5, 153555, 841973],
+          "seconds": 384.787045,
+          "metricRank": 8
+        },
+        {
+          "case": "design_231",
+          "status": "VALID",
+          "values": [1570715, 1, 113752, 376319],
+          "seconds": 126.894191,
+          "metricRank": 1
+        },
+        {
+          "case": "design_301",
+          "status": "VALID",
+          "values": [291314, 15, 12726, 68609],
+          "seconds": 56.984614,
+          "metricRank": 9
+        }
+      ]
+    },
+    {
+      "task": "cpipc2025_p04",
+      "model": "kimi-k3.1-pro",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -7.552150584618289,
+      "valid": 15,
+      "cases": 17,
+      "measurements": {
+        "values": 107.37372308564011
+      },
+      "solver_seconds": null,
+      "development": {
+        "seconds": 10546.063295282423,
+        "usage": {
+          "requests": 378,
+          "input_tokens": 59334453,
+          "cached_input_tokens": 58199040,
+          "cache_write_tokens": 285184,
+          "output_tokens": 175691,
+          "cost_usd": 15.667544
+        }
+      },
+      "rank": 10,
+      "contest": {
+        "value": 107.37372308564011,
+        "rank": 10
+      },
+      "samples": [
+        {
+          "case": "design_2",
+          "status": "VALID",
+          "values": [284693, 5, 16448, 79093],
+          "seconds": 14.329118,
+          "metricRank": 9
+        },
+        {
+          "case": "design_4",
+          "status": "VALID",
+          "values": [472751, 5, 26347, 143414],
+          "seconds": 37.915437,
+          "metricRank": 10
+        },
+        {
+          "case": "design_6",
+          "status": "VALID",
+          "values": [923611, 7, 49487, 255537],
+          "seconds": 60.705417,
+          "metricRank": 9
+        },
+        {
+          "case": "design_13",
+          "status": "VALID",
+          "values": [5617, 2, 407, 1140],
+          "seconds": 0.313951,
+          "metricRank": 9
+        },
+        {
+          "case": "design_14",
+          "status": "VALID",
+          "values": [44565, 21, 1778, 8116],
+          "seconds": 0.614418,
+          "metricRank": 10
+        },
+        {
+          "case": "design_17",
+          "status": "VALID",
+          "values": [46240, 2, 2984, 13416],
+          "seconds": 1.71546,
+          "metricRank": 8
+        },
+        {
+          "case": "design_19",
+          "status": "VALID",
+          "values": [23530, 5, 1382, 6255],
+          "seconds": 0.614338,
+          "metricRank": 10
+        },
+        {
+          "case": "design_21",
+          "status": "VALID",
+          "values": [53506, 12, 2519, 13202],
+          "seconds": 1.014811,
+          "metricRank": 9
+        },
+        {
+          "case": "design_24",
+          "status": "VALID",
+          "values": [38672, 5, 2268, 10322],
+          "seconds": 0.814551,
+          "metricRank": 10
+        },
+        {
+          "case": "design_202",
+          "status": "VALID",
+          "values": [2525764, 5, 150870, 639889],
+          "seconds": 788.136651,
+          "metricRank": 10
+        },
+        {
+          "case": "design_204",
+          "status": "VALID",
+          "values": [3784658, 6, 205131, 1117955],
+          "seconds": 857.52914,
+          "metricRank": 9
+        },
+        {
+          "case": "design_205",
+          "status": "CRASH",
+          "values": [null, null, null, null],
+          "seconds": 672.498529,
+          "metricRank": null
+        },
+        {
+          "case": "design_208",
+          "status": "VALID",
+          "values": [1245371, 5, 73239, 329884],
+          "seconds": 132.124218,
+          "metricRank": 10
+        },
+        {
+          "case": "design_210",
+          "status": "CRASH",
+          "values": [null, null, null, null],
+          "seconds": 686.077448,
+          "metricRank": null
+        },
+        {
+          "case": "design_230",
+          "status": "VALID",
+          "values": [3863775, 5, 216623, 1155988],
+          "seconds": 888.287563,
+          "metricRank": 9
+        },
+        {
+          "case": "design_231",
+          "status": "VALID",
+          "values": [1594877, 1, 116130, 375512],
+          "seconds": 268.754168,
+          "metricRank": 9
+        },
+        {
+          "case": "design_301",
+          "status": "VALID",
+          "values": [307428, 16, 13300, 68028],
+          "seconds": 8.97423,
+          "metricRank": 10
+        }
+      ]
+    }
+  ]
+}

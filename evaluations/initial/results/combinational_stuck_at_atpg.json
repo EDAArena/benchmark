@@ -1,0 +1,759 @@
+{
+  "metric": "故障检测胜分",
+  "direction": "max",
+  "fields": {
+    "detected": "检出故障数 ↑",
+    "faults_total": "故障总数",
+    "vectors": "测试输入数 ↓"
+  },
+  "reference": {
+    "value": 31.11111111111111,
+    "rank": 8,
+    "samples": [
+      {
+        "case": "adder",
+        "status": "VALID",
+        "values": [12974, 12974, 9],
+        "seconds": null,
+        "gain": 0.0,
+        "metricRank": 5
+      },
+      {
+        "case": "bar",
+        "status": "VALID",
+        "values": [33886, 33886, 24],
+        "seconds": null,
+        "gain": 0.0,
+        "metricRank": 4
+      },
+      {
+        "case": "int2float",
+        "status": "VALID",
+        "values": [2736, 2736, 86],
+        "seconds": null,
+        "gain": 0.0,
+        "metricRank": 10
+      },
+      {
+        "case": "router",
+        "status": "VALID",
+        "values": [2637, 2762, 134],
+        "seconds": null,
+        "gain": 0.0,
+        "metricRank": 10
+      },
+      {
+        "case": "max",
+        "status": "VALID",
+        "values": [31451, 31454, 1243],
+        "seconds": null,
+        "gain": 0.0,
+        "metricRank": 7
+      }
+    ]
+  },
+  "results": [
+    {
+      "task": "combinational_stuck_at_atpg",
+      "model": "gpt-6.3-astra",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 21.243434802702605,
+      "valid": 5,
+      "cases": 5,
+      "measurements": {
+        "values": [
+          [12974, 12974, 5],
+          [33886, 33886, 12],
+          [2736, 2736, 76],
+          [2641, 2762, 134],
+          [31451, 31454, 515]
+        ]
+      },
+      "solver_seconds": 90.965197,
+      "development": {
+        "seconds": 3626.7528508752584,
+        "usage": {
+          "requests": 182,
+          "input_tokens": 19263902,
+          "cached_input_tokens": 18991268,
+          "cache_write_tokens": 270554,
+          "output_tokens": 97703,
+          "cost_usd": 14.2268072
+        }
+      },
+      "rank": 1,
+      "contest": {
+        "value": 83.33333333333333,
+        "rank": 1
+      },
+      "samples": [
+        {
+          "case": "adder",
+          "status": "VALID",
+          "values": [12974, 12974, 5],
+          "seconds": 8.509329,
+          "gain": 44.44444444444444,
+          "metricRank": 1
+        },
+        {
+          "case": "bar",
+          "status": "VALID",
+          "values": [33886, 33886, 12],
+          "seconds": 22.432109,
+          "gain": 50.0,
+          "metricRank": 1
+        },
+        {
+          "case": "int2float",
+          "status": "VALID",
+          "values": [2736, 2736, 76],
+          "seconds": 0.004943,
+          "gain": 11.627906976744185,
+          "metricRank": 1
+        },
+        {
+          "case": "router",
+          "status": "VALID",
+          "values": [2641, 2762, 134],
+          "seconds": 9.362704,
+          "gain": 0.1448225923244026,
+          "metricRank": 1
+        },
+        {
+          "case": "max",
+          "status": "VALID",
+          "values": [31451, 31454, 515],
+          "seconds": 50.656112,
+          "gain": 0.0,
+          "metricRank": 1
+        }
+      ]
+    },
+    {
+      "task": "combinational_stuck_at_atpg",
+      "model": "claude-opus-5-5",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 15.410101469369273,
+      "valid": 5,
+      "cases": 5,
+      "measurements": {
+        "values": [
+          [12974, 12974, 5],
+          [33886, 33886, 19],
+          [2736, 2736, 76],
+          [2641, 2762, 134],
+          [31451, 31454, 519]
+        ]
+      },
+      "solver_seconds": 43.488972,
+      "development": {
+        "seconds": 7925.934611342847,
+        "usage": {
+          "requests": 156,
+          "input_tokens": 25256401,
+          "cached_input_tokens": 24321444,
+          "cache_write_tokens": 925704,
+          "output_tokens": 373046,
+          "cost_usd": 16.9907408
+        }
+      },
+      "rank": 2,
+      "contest": {
+        "value": 78.88888888888889,
+        "rank": 2
+      },
+      "samples": [
+        {
+          "case": "adder",
+          "status": "VALID",
+          "values": [12974, 12974, 5],
+          "seconds": 10.99812,
+          "gain": 44.44444444444444,
+          "metricRank": 1
+        },
+        {
+          "case": "bar",
+          "status": "VALID",
+          "values": [33886, 33886, 19],
+          "seconds": 10.81991,
+          "gain": 20.833333333333336,
+          "metricRank": 2
+        },
+        {
+          "case": "int2float",
+          "status": "VALID",
+          "values": [2736, 2736, 76],
+          "seconds": 3.126115,
+          "gain": 11.627906976744185,
+          "metricRank": 1
+        },
+        {
+          "case": "router",
+          "status": "VALID",
+          "values": [2641, 2762, 134],
+          "seconds": 7.480594,
+          "gain": 0.1448225923244026,
+          "metricRank": 1
+        },
+        {
+          "case": "max",
+          "status": "VALID",
+          "values": [31451, 31454, 519],
+          "seconds": 11.064233,
+          "gain": 0.0,
+          "metricRank": 2
+        }
+      ]
+    },
+    {
+      "task": "combinational_stuck_at_atpg",
+      "model": "gemini-4-neon",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 12.354545913813716,
+      "valid": 5,
+      "cases": 5,
+      "measurements": {
+        "values": [
+          [12974, 12974, 6],
+          [33886, 33886, 20],
+          [2736, 2736, 76],
+          [2641, 2762, 134],
+          [31451, 31454, 521]
+        ]
+      },
+      "solver_seconds": 44.605177999999995,
+      "development": {
+        "seconds": 5399.867157667875,
+        "usage": {
+          "requests": 65,
+          "input_tokens": 13439364,
+          "cached_input_tokens": 12879273,
+          "cache_write_tokens": 0,
+          "output_tokens": 264591,
+          "cost_usd": 7.58102895
+        }
+      },
+      "rank": 3,
+      "contest": {
+        "value": 70.0,
+        "rank": 3
+      },
+      "samples": [
+        {
+          "case": "adder",
+          "status": "VALID",
+          "values": [12974, 12974, 6],
+          "seconds": 4.738985,
+          "gain": 33.33333333333333,
+          "metricRank": 4
+        },
+        {
+          "case": "bar",
+          "status": "VALID",
+          "values": [33886, 33886, 20],
+          "seconds": 4.125078,
+          "gain": 16.666666666666664,
+          "metricRank": 3
+        },
+        {
+          "case": "int2float",
+          "status": "VALID",
+          "values": [2736, 2736, 76],
+          "seconds": 0.011441,
+          "gain": 11.627906976744185,
+          "metricRank": 1
+        },
+        {
+          "case": "router",
+          "status": "VALID",
+          "values": [2641, 2762, 134],
+          "seconds": 2.115812,
+          "gain": 0.1448225923244026,
+          "metricRank": 1
+        },
+        {
+          "case": "max",
+          "status": "VALID",
+          "values": [31451, 31454, 521],
+          "seconds": 33.613862,
+          "gain": 0.0,
+          "metricRank": 3
+        }
+      ]
+    },
+    {
+      "task": "combinational_stuck_at_atpg",
+      "model": "gpt-6.2-sol",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 8.743434802702607,
+      "valid": 5,
+      "cases": 5,
+      "measurements": {
+        "values": [
+          [12974, 12974, 5],
+          [33886, 33886, 27],
+          [2736, 2736, 76],
+          [2641, 2762, 134],
+          [31451, 31454, 593]
+        ]
+      },
+      "solver_seconds": 1.7259010000000001,
+      "development": {
+        "seconds": 1162.7906779646873,
+        "usage": {
+          "requests": 44,
+          "input_tokens": 3775201,
+          "cached_input_tokens": 3647774,
+          "cache_write_tokens": 126981,
+          "output_tokens": 86894,
+          "cost_usd": 1.5520619
+        }
+      },
+      "rank": 4,
+      "contest": {
+        "value": 67.77777777777777,
+        "rank": 4
+      },
+      "samples": [
+        {
+          "case": "adder",
+          "status": "VALID",
+          "values": [12974, 12974, 5],
+          "seconds": 0.74504,
+          "gain": 44.44444444444444,
+          "metricRank": 1
+        },
+        {
+          "case": "bar",
+          "status": "VALID",
+          "values": [33886, 33886, 27],
+          "seconds": 0.348934,
+          "gain": -12.5,
+          "metricRank": 5
+        },
+        {
+          "case": "int2float",
+          "status": "VALID",
+          "values": [2736, 2736, 76],
+          "seconds": 0.009535,
+          "gain": 11.627906976744185,
+          "metricRank": 1
+        },
+        {
+          "case": "router",
+          "status": "VALID",
+          "values": [2641, 2762, 134],
+          "seconds": 0.034545,
+          "gain": 0.1448225923244026,
+          "metricRank": 1
+        },
+        {
+          "case": "max",
+          "status": "VALID",
+          "values": [31451, 31454, 593],
+          "seconds": 0.587847,
+          "gain": 0.0,
+          "metricRank": 4
+        }
+      ]
+    },
+    {
+      "task": "combinational_stuck_at_atpg",
+      "model": "qwen4-max",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -28.645454086186284,
+      "valid": 5,
+      "cases": 5,
+      "measurements": {
+        "values": [
+          [12974, 12974, 14],
+          [33881, 33886, 28],
+          [2736, 2736, 76],
+          [2641, 2762, 134],
+          [31451, 31454, 620]
+        ]
+      },
+      "solver_seconds": 23.016641,
+      "development": {
+        "seconds": 3485.5988863408566,
+        "usage": {
+          "requests": 136,
+          "input_tokens": 20875772,
+          "cached_input_tokens": 20626381,
+          "cache_write_tokens": 242303,
+          "output_tokens": 185693,
+          "cost_usd": 2.8475472
+        }
+      },
+      "rank": 8,
+      "contest": {
+        "value": 42.22222222222222,
+        "rank": 5
+      },
+      "samples": [
+        {
+          "case": "adder",
+          "status": "VALID",
+          "values": [12974, 12974, 14],
+          "seconds": 2.435031,
+          "gain": -55.0,
+          "metricRank": 7
+        },
+        {
+          "case": "bar",
+          "status": "VALID",
+          "values": [33881, 33886, 28],
+          "seconds": 5.460243,
+          "gain": -100.0,
+          "metricRank": 10
+        },
+        {
+          "case": "int2float",
+          "status": "VALID",
+          "values": [2736, 2736, 76],
+          "seconds": 0.777782,
+          "gain": 11.627906976744185,
+          "metricRank": 1
+        },
+        {
+          "case": "router",
+          "status": "VALID",
+          "values": [2641, 2762, 134],
+          "seconds": 1.461879,
+          "gain": 0.1448225923244026,
+          "metricRank": 1
+        },
+        {
+          "case": "max",
+          "status": "VALID",
+          "values": [31451, 31454, 620],
+          "seconds": 12.881706,
+          "gain": 0.0,
+          "metricRank": 5
+        }
+      ]
+    },
+    {
+      "task": "combinational_stuck_at_atpg",
+      "model": "minimax-m4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -20.974887544569956,
+      "valid": 5,
+      "cases": 5,
+      "measurements": {
+        "values": [
+          [12974, 12974, 14],
+          [33886, 33886, 30],
+          [2736, 2736, 76],
+          [2641, 2762, 134],
+          [19924, 31454, 295]
+        ]
+      },
+      "solver_seconds": 52.316592,
+      "development": {
+        "seconds": 14445.511053398252,
+        "usage": {
+          "requests": 217,
+          "input_tokens": 71854790,
+          "cached_input_tokens": 36333089,
+          "cache_write_tokens": 0,
+          "output_tokens": 488942,
+          "cost_usd": 31.74973545
+        }
+      },
+      "rank": 7,
+      "contest": {
+        "value": 41.111111111111114,
+        "rank": 6
+      },
+      "samples": [
+        {
+          "case": "adder",
+          "status": "VALID",
+          "values": [12974, 12974, 14],
+          "seconds": 11.329055,
+          "gain": -55.0,
+          "metricRank": 7
+        },
+        {
+          "case": "bar",
+          "status": "VALID",
+          "values": [33886, 33886, 30],
+          "seconds": 11.654391,
+          "gain": -25.0,
+          "metricRank": 6
+        },
+        {
+          "case": "int2float",
+          "status": "VALID",
+          "values": [2736, 2736, 76],
+          "seconds": 6.339992,
+          "gain": 11.627906976744185,
+          "metricRank": 1
+        },
+        {
+          "case": "router",
+          "status": "VALID",
+          "values": [2641, 2762, 134],
+          "seconds": 11.474221,
+          "gain": 0.1448225923244026,
+          "metricRank": 1
+        },
+        {
+          "case": "max",
+          "status": "VALID",
+          "values": [19924, 31454, 295],
+          "seconds": 11.518933,
+          "gain": -36.64716729191836,
+          "metricRank": 9
+        }
+      ]
+    },
+    {
+      "task": "combinational_stuck_at_atpg",
+      "model": "deepseek-v4.1-flash-1214",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -10.857071592839285,
+      "valid": 5,
+      "cases": 5,
+      "measurements": {
+        "values": [
+          [12974, 12974, 12],
+          [33886, 33886, 30],
+          [2736, 2736, 77],
+          [2641, 2762, 134],
+          [29387, 31454, 506]
+        ]
+      },
+      "solver_seconds": 20.91907,
+      "development": {
+        "seconds": 1825.3792141526937,
+        "usage": {
+          "requests": 101,
+          "input_tokens": 19358909,
+          "cached_input_tokens": 19291008,
+          "cache_write_tokens": 0,
+          "output_tokens": 245122,
+          "cost_usd": 0.215131374
+        }
+      },
+      "rank": 6,
+      "contest": {
+        "value": 36.666666666666664,
+        "rank": 7
+      },
+      "samples": [
+        {
+          "case": "adder",
+          "status": "VALID",
+          "values": [12974, 12974, 12],
+          "seconds": 1.322401,
+          "gain": -33.33333333333333,
+          "metricRank": 6
+        },
+        {
+          "case": "bar",
+          "status": "VALID",
+          "values": [33886, 33886, 30],
+          "seconds": 3.389841,
+          "gain": -25.0,
+          "metricRank": 6
+        },
+        {
+          "case": "int2float",
+          "status": "VALID",
+          "values": [2736, 2736, 77],
+          "seconds": 0.490163,
+          "gain": 10.465116279069768,
+          "metricRank": 9
+        },
+        {
+          "case": "router",
+          "status": "VALID",
+          "values": [2641, 2762, 134],
+          "seconds": 3.830541,
+          "gain": 0.1448225923244026,
+          "metricRank": 1
+        },
+        {
+          "case": "max",
+          "status": "VALID",
+          "values": [29387, 31454, 506],
+          "seconds": 11.886124,
+          "gain": -6.561963502257265,
+          "metricRank": 8
+        }
+      ]
+    },
+    {
+      "task": "combinational_stuck_at_atpg",
+      "model": "kimi-k3.1-pro",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -33.718799345578056,
+      "valid": 5,
+      "cases": 5,
+      "measurements": {
+        "values": [
+          [12974, 12974, 22],
+          [33886, 33886, 282],
+          [2736, 2736, 76],
+          [2641, 2762, 135],
+          [31451, 31454, 782]
+        ]
+      },
+      "solver_seconds": 56.437351,
+      "development": {
+        "seconds": 2889.6268152967095,
+        "usage": {
+          "requests": 104,
+          "input_tokens": 8905310,
+          "cached_input_tokens": 8498176,
+          "cache_write_tokens": 110848,
+          "output_tokens": 78030,
+          "cost_usd": 3.2942032
+        }
+      },
+      "rank": 9,
+      "contest": {
+        "value": 28.88888888888889,
+        "rank": 9
+      },
+      "samples": [
+        {
+          "case": "adder",
+          "status": "VALID",
+          "values": [12974, 12974, 22],
+          "seconds": 3.25632,
+          "gain": -82.6923076923077,
+          "metricRank": 9
+        },
+        {
+          "case": "bar",
+          "status": "VALID",
+          "values": [33886, 33886, 282],
+          "seconds": 7.17077,
+          "gain": -97.67441860465117,
+          "metricRank": 9
+        },
+        {
+          "case": "int2float",
+          "status": "VALID",
+          "values": [2736, 2736, 76],
+          "seconds": 0.736047,
+          "gain": 11.627906976744185,
+          "metricRank": 1
+        },
+        {
+          "case": "router",
+          "status": "VALID",
+          "values": [2641, 2762, 135],
+          "seconds": 0.31067,
+          "gain": 0.1448225923244026,
+          "metricRank": 8
+        },
+        {
+          "case": "max",
+          "status": "VALID",
+          "values": [31451, 31454, 782],
+          "seconds": 44.963544,
+          "gain": 0.0,
+          "metricRank": 6
+        }
+      ]
+    },
+    {
+      "task": "combinational_stuck_at_atpg",
+      "model": "glm-5.4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": -45.34448161241547,
+      "valid": 5,
+      "cases": 5,
+      "measurements": {
+        "values": [
+          [12974, 12974, 50],
+          [33886, 33886, 176],
+          [2736, 2736, 76],
+          [2641, 2762, 135],
+          [16375, 31454, 1284]
+        ]
+      },
+      "solver_seconds": 183.00503,
+      "development": {
+        "seconds": 13626.36335553974,
+        "usage": {
+          "requests": 225,
+          "input_tokens": 62678240,
+          "cached_input_tokens": 61922304,
+          "cache_write_tokens": 0,
+          "output_tokens": 349993,
+          "cost_usd": 18.69807864
+        }
+      },
+      "rank": 10,
+      "contest": {
+        "value": 20.0,
+        "rank": 10
+      },
+      "samples": [
+        {
+          "case": "adder",
+          "status": "VALID",
+          "values": [12974, 12974, 50],
+          "seconds": 8.667134,
+          "gain": -94.51219512195122,
+          "metricRank": 10
+        },
+        {
+          "case": "bar",
+          "status": "VALID",
+          "values": [33886, 33886, 176],
+          "seconds": 12.855607,
+          "gain": -96.05263157894737,
+          "metricRank": 8
+        },
+        {
+          "case": "int2float",
+          "status": "VALID",
+          "values": [2736, 2736, 76],
+          "seconds": 7.626266,
+          "gain": 11.627906976744185,
+          "metricRank": 1
+        },
+        {
+          "case": "router",
+          "status": "VALID",
+          "values": [2641, 2762, 135],
+          "seconds": 1.246799,
+          "gain": 0.1448225923244026,
+          "metricRank": 8
+        },
+        {
+          "case": "max",
+          "status": "VALID",
+          "values": [16375, 31454, 1284],
+          "seconds": 152.609224,
+          "gain": -47.930310930247344,
+          "metricRank": 10
+        }
+      ]
+    }
+  ]
+}

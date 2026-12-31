@@ -1,0 +1,111 @@
+task_id: cpipc2024_p03
+name: 考虑逻辑复制的超图分割
+name_en: Hypergraph partitioning with logic replication for multi-FPGA systems
+domain: partitioning
+task_family: hypergraph_partitioning
+source:
+  org: CPIPC
+  year: 2024
+  contest_task: 赛题03
+language:
+- c
+- cpp
+- python
+objective:
+  name: THD
+  direction: minimize
+  unit: hop
+  contest_score_formula: objective * (1 + 0.2 * solver_runtime_s / 3600)
+limits:
+  time_s: 3600
+  memory_bytes: 32000000000
+  memory_gb: 32
+  threads: 4
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: design.fpga.out
+cases:
+- id: case01
+  input: cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case01
+- id: case02
+  input: cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case02
+- id: case03
+  input: cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case03
+- id: case04
+  input: cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/public/case04
+- id: case05
+  input: cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case05
+- id: case06
+  input: cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case06
+- id: case07
+  input: cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case07
+- id: case08
+  input: cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case08
+- id: case09
+  input: cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case09
+- id: case10
+  input: cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/Hidden/testcase/case10
+dev_cases:
+- case01
+- case02
+- case03
+- case04
+held_cases:
+- case05
+- case06
+- case07
+- case08
+- case09
+- case10
+scoring:
+  adapter: adapters.cpipc2024_p03
+  evaluator:
+    binary: cpipc/2024_ftp/赛题03：考虑逻辑复制的超图分割算法设计/evaluator/evaluator
+    invocation:
+    - -t
+    - '{input}'
+    - -s
+    - '{output}'
+  evaluator_redistributable: false
+contest_protocol:
+  groups:
+    public:
+    - case01
+    - case02
+    - case03
+    - case04
+    hidden:
+    - case05
+    - case06
+    - case07
+    - case08
+    - case09
+    - case10
+  official_final_groups:
+  - public
+  - hidden
+  group_case_weights:
+    public: 0.6
+    hidden: 1.0
+  scoring_status: rule_verified
+  rule: Rank the THD cost with the official solver-time factor within each case, then sum weighted rank points.
+evaluation_cases:
+- case01
+- case02
+- case03
+- case04
+- case05
+- case06
+- case07
+- case08
+- case09
+- case10
+scoring_method: cpipc_timed_weighted_ranks
+development_payload_files:
+- design.info
+- design.topo
+- design.net
+- design.are

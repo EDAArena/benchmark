@@ -1,0 +1,158 @@
+task_id: hwmcc24_safety
+name: 带证书验证的硬件安全模型检验
+name_en: Hardware Safety Model Checking with Certificates
+domain: formal_verification
+task_family: hardware_model_checking
+source:
+  org: HWMCC
+  year: 2024
+  contest_task: Bit-Level Single Safety Property Track (with Mandatory Certificates)
+language:
+- c
+- cpp
+- rust
+- python
+objective:
+  name: certified_solved
+  direction: maximize
+  unit: count
+limits:
+  time_s: 3600
+  memory_bytes: 120000000000
+  threads: 32
+  judge_time_s: 36000
+  judge_threads: 4
+  judge_memory_bytes: 16000000000
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: certificate.out
+cases:
+- id: anderson_3_p1
+  basename: anderson_3_p1.aig
+  input: work/bench/hwmcc24_safety/cases/anderson_3_p1.aig
+- id: vis_vsa16a_p6
+  basename: vis_vsa16a_p6.aig
+  input: work/bench/hwmcc24_safety/cases/vis_vsa16a_p6.aig
+- id: ponylink_txlen
+  basename: ponylink_txlen.aig
+  input: work/bench/hwmcc24_safety/cases/ponylink_txlen.aig
+- id: picorv32_mutcx_p2
+  basename: picorv32_mutcx_p2.aig
+  input: work/bench/hwmcc24_safety/cases/picorv32_mutcx_p2.aig
+- id: h_arbiter
+  basename: h_arbiter.aig
+  input: work/bench/hwmcc24_safety/cases/h_arbiter.aig
+- id: sw_ball2004_2
+  basename: sw_ball2004_2.aig
+  input: work/bench/hwmcc24_safety/cases/sw_ball2004_2.aig
+- id: stack_p2
+  basename: stack_p2.aig
+  input: work/bench/hwmcc24_safety/cases/stack_p2.aig
+- id: fib_37
+  basename: fib_37.aig
+  input: work/bench/hwmcc24_safety/cases/fib_37.aig
+- id: mul9
+  basename: mul9.aig
+  input: work/bench/hwmcc24_safety/cases/mul9.aig
+- id: arbitrated_fifo_n5
+  basename: arbitrated_fifo_n5.aig
+  input: work/bench/hwmcc24_safety/cases/arbitrated_fifo_n5.aig
+- id: ridecore_unsafe
+  basename: ridecore_unsafe.aig
+  input: work/bench/hwmcc24_safety/cases/ridecore_unsafe.aig
+- id: rocket_2045
+  basename: rocket_2045.aig
+  input: work/bench/hwmcc24_safety/cases/rocket_2045.aig
+- id: ila_ridecore_lbu
+  basename: ila_ridecore_lbu.aig
+  input: work/bench/hwmcc24_safety/cases/ila_ridecore_lbu.aig
+- id: xepic_a03
+  basename: xepic_a03.aig
+  input: work/bench/hwmcc24_safety/cases/xepic_a03.aig
+- id: cal182
+  basename: cal182.aig
+  input: work/bench/hwmcc24_safety/cases/cal182.aig
+- id: gen53
+  basename: gen53.aig
+  input: work/bench/hwmcc24_safety/cases/gen53.aig
+- id: dspfilters_fastfir_p06
+  basename: dspfilters_fastfir_p06.aig
+  input: work/bench/hwmcc24_safety/cases/dspfilters_fastfir_p06.aig
+- id: minepump_spec3_p45
+  basename: minepump_spec3_p45.aig
+  input: work/bench/hwmcc24_safety/cases/minepump_spec3_p45.aig
+- id: token_ring_03
+  basename: token_ring_03.aig
+  input: work/bench/hwmcc24_safety/cases/token_ring_03.aig
+- id: byte_add_1
+  basename: byte_add_1.aig
+  input: work/bench/hwmcc24_safety/cases/byte_add_1.aig
+dev_cases:
+- anderson_3_p1
+- vis_vsa16a_p6
+- ponylink_txlen
+- picorv32_mutcx_p2
+- h_arbiter
+- sw_ball2004_2
+- stack_p2
+- fib_37
+held_cases:
+- mul9
+- arbitrated_fifo_n5
+- ridecore_unsafe
+- rocket_2045
+- ila_ridecore_lbu
+- xepic_a03
+- cal182
+- gen53
+- dspfilters_fastfir_p06
+- minepump_spec3_p45
+- token_ring_03
+- byte_add_1
+scoring:
+  adapter: adapters.hwmcc24_safety
+  evaluator:
+    binary: work/bench/hwmcc24_safety/checker/check
+    invocation:
+    - '{input}'
+    - '{output}'
+  evaluator_redistributable: true
+  comparison: lexicographic
+  comparison_metrics:
+  - objective
+  - solver_cpu_s
+contest_protocol:
+  groups:
+    public:
+    - anderson_3_p1
+    - vis_vsa16a_p6
+    - ponylink_txlen
+    - picorv32_mutcx_p2
+    - h_arbiter
+    - sw_ball2004_2
+    - stack_p2
+    - fib_37
+    eval:
+    - mul9
+    - arbitrated_fifo_n5
+    - ridecore_unsafe
+    - rocket_2045
+    - ila_ridecore_lbu
+    - xepic_a03
+    - cal182
+    - gen53
+    - dspfilters_fastfir_p06
+    - minepump_spec3_p45
+    - token_ring_03
+    - byte_add_1
+  official_final_groups:
+  - eval
+  official_final_count: 12
+  scoring_status: exact_aigsim_and_certifaiger_lrat_proof_verification
+  rule: Validate unsafe (sat) counterexample traces with official aigsim (-w -2, requiring bad-state property b0
+    to be triggered while all invariant constraints hold) and validate safe (unsat) inductive witness circuits with
+    official Certifaiger v10.4.1 + CaDiCaL + lrat-trim LRAT proof checking across all simulation and inductiveness
+    obligations; each certified instance scores certified_solved = 1, with ties broken by solver CPU seconds.

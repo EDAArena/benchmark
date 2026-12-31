@@ -1,0 +1,94 @@
+{
+  "version": "1.0",
+  "tasks": [
+    "iwls2026_synth",
+    "cpipc2023_p02",
+    "cpipc2025_p04",
+    "iccad24a",
+    "iccad2019a",
+    "iccad2021a",
+    "iwls2022_synth",
+    "iwls2023_synth",
+    "iwls2023_xaig",
+    "iwls2024_synth",
+    "iwls2024_xaig",
+    "iwls2025_synth",
+    "iccad2026c",
+    "ispd2005",
+    "iccad2023_pB",
+    "cpipc2024_p03",
+    "iccad2017c",
+    "ispd2006",
+    "iccad2022b",
+    "iccad2024b",
+    "iccad2024c",
+    "iccad2025_pc",
+    "ispd2026_bns",
+    "tau2015_sta",
+    "ispd2009_cts",
+    "iccad2026d",
+    "ispd2010",
+    "iccad2018b",
+    "iccad2020b",
+    "ispd2024_gr",
+    "cpipc2025_p01",
+    "ispd2008_gr",
+    "iccad2019b",
+    "iccad2021b",
+    "combinational_stuck_at_atpg",
+    "cpipc2025_p03",
+    "cpipc2023_p10",
+    "iccad2018a",
+    "iccad2022a",
+    "iccad2023a",
+    "hwmcc24_safety",
+    "iccad2025a"
+  ],
+  "rankings": [
+    {
+      "model": "gpt-6.3-astra",
+      "score": 14.710722286664497,
+      "rank": 1
+    },
+    {
+      "model": "gemini-4-neon",
+      "score": 2.7109948842490006,
+      "rank": 2
+    },
+    {
+      "model": "claude-opus-5-5",
+      "score": -7.516412188592325,
+      "rank": 3
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "score": -9.843440009819904,
+      "rank": 4
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "score": -30.387571983588863,
+      "rank": 5
+    },
+    {
+      "model": "glm-5.4",
+      "score": -33.814782335788536,
+      "rank": 6
+    },
+    {
+      "model": "minimax-m4",
+      "score": -38.69846733511632,
+      "rank": 7
+    },
+    {
+      "model": "qwen4-max",
+      "score": -45.08548349964093,
+      "rank": 8
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "score": -45.24195393450193,
+      "rank": 9
+    }
+  ]
+}

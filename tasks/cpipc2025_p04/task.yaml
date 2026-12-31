@@ -1,0 +1,211 @@
+task_id: cpipc2025_p04
+name: FPGA 双输出 LUT 的逻辑映射
+name_en: FPGA dual-output LUT logic mapping
+domain: logic_synthesis
+task_family: fpga_dual_output_lut_mapping
+source:
+  org: CPIPC
+  year: 2025
+  contest_task: 赛题四
+  sponsor: 紫光同创
+  data: CPIPC 2025 FTP dataset (CC BY 4.0), released 2026-01-15
+language:
+- c
+- cpp
+- python
+objective:
+  name: cost
+  direction: minimize
+  unit: cost
+  comparable: relative_to_case_base
+  comparable_note: compare costs only within one case, or compare the recorded per-case ratio; never put raw costs
+    of different cases in one average
+  contest_score_formula: null
+  official_score: per_case_ratio_only
+  official_score_reason: the task score is 100 * geomean of per-case ratios over all cases and is computed over
+    the whole case set by the evaluation layer
+limits:
+  time_s: 1800
+  memory_bytes: 15000000000
+  memory_gb: 15
+  threads: 8
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: design_syn.v
+cases:
+- id: design_9
+  input: work/bench/cpipc2025_p04/public/design_9.v
+  base: work/bench/cpipc2025_p04/public/design_9_base.txt
+- id: design_18
+  input: work/bench/cpipc2025_p04/public/design_18.v
+  base: work/bench/cpipc2025_p04/public/design_18_base.txt
+- id: design_20
+  input: work/bench/cpipc2025_p04/public/design_20.v
+  base: work/bench/cpipc2025_p04/public/design_20_base.txt
+- id: design_3
+  input: work/bench/cpipc2025_p04/public/design_3.v
+  base: work/bench/cpipc2025_p04/public/design_3_base.txt
+- id: design_1
+  input: work/bench/cpipc2025_p04/public/design_1.v
+  base: work/bench/cpipc2025_p04/public/design_1_base.txt
+- id: design_15
+  input: work/bench/cpipc2025_p04/public/design_15.v
+  base: work/bench/cpipc2025_p04/public/design_15_base.txt
+- id: design_201
+  input: work/bench/cpipc2025_p04/public/design_201.v
+  base: work/bench/cpipc2025_p04/public/design_201_base.txt
+- id: design_207
+  input: work/bench/cpipc2025_p04/public/design_207.v
+  base: work/bench/cpipc2025_p04/public/design_207_base.txt
+- id: design_2
+  input: work/bench/cpipc2025_p04/hidden/design_2.v
+  base: work/bench/cpipc2025_p04/hidden/design_2_base.txt
+- id: design_4
+  input: work/bench/cpipc2025_p04/hidden/design_4.v
+  base: work/bench/cpipc2025_p04/hidden/design_4_base.txt
+- id: design_6
+  input: work/bench/cpipc2025_p04/hidden/design_6.v
+  base: work/bench/cpipc2025_p04/hidden/design_6_base.txt
+- id: design_13
+  input: work/bench/cpipc2025_p04/hidden/design_13.v
+  base: work/bench/cpipc2025_p04/hidden/design_13_base.txt
+- id: design_14
+  input: work/bench/cpipc2025_p04/hidden/design_14.v
+  base: work/bench/cpipc2025_p04/hidden/design_14_base.txt
+- id: design_17
+  input: work/bench/cpipc2025_p04/hidden/design_17.v
+  base: work/bench/cpipc2025_p04/hidden/design_17_base.txt
+- id: design_19
+  input: work/bench/cpipc2025_p04/hidden/design_19.v
+  base: work/bench/cpipc2025_p04/hidden/design_19_base.txt
+- id: design_21
+  input: work/bench/cpipc2025_p04/hidden/design_21.v
+  base: work/bench/cpipc2025_p04/hidden/design_21_base.txt
+- id: design_24
+  input: work/bench/cpipc2025_p04/hidden/design_24.v
+  base: work/bench/cpipc2025_p04/hidden/design_24_base.txt
+- id: design_202
+  input: work/bench/cpipc2025_p04/hidden/design_202.v
+  base: work/bench/cpipc2025_p04/hidden/design_202_base.txt
+- id: design_204
+  input: work/bench/cpipc2025_p04/hidden/design_204.v
+  base: work/bench/cpipc2025_p04/hidden/design_204_base.txt
+- id: design_205
+  input: work/bench/cpipc2025_p04/hidden/design_205.v
+  base: work/bench/cpipc2025_p04/hidden/design_205_base.txt
+- id: design_208
+  input: work/bench/cpipc2025_p04/hidden/design_208.v
+  base: work/bench/cpipc2025_p04/hidden/design_208_base.txt
+- id: design_210
+  input: work/bench/cpipc2025_p04/hidden/design_210.v
+  base: work/bench/cpipc2025_p04/hidden/design_210_base.txt
+- id: design_230
+  input: work/bench/cpipc2025_p04/hidden/design_230.v
+  base: work/bench/cpipc2025_p04/hidden/design_230_base.txt
+- id: design_231
+  input: work/bench/cpipc2025_p04/hidden/design_231.v
+  base: work/bench/cpipc2025_p04/hidden/design_231_base.txt
+- id: design_301
+  input: work/bench/cpipc2025_p04/hidden/design_301.v
+  base: work/bench/cpipc2025_p04/hidden/design_301_base.txt
+dev_cases:
+- design_9
+- design_18
+- design_20
+- design_3
+- design_1
+- design_15
+- design_201
+- design_207
+held_cases:
+- design_2
+- design_4
+- design_6
+- design_13
+- design_14
+- design_17
+- design_19
+- design_21
+- design_24
+- design_202
+- design_204
+- design_205
+- design_208
+- design_210
+- design_230
+- design_231
+- design_301
+scoring:
+  adapter: adapters.cpipc2025_p04
+  evaluator:
+    binary: benchmark/judges/cpipc2025_p04/judge.py
+    invocation:
+    - --design
+    - '{input}'
+    - --output
+    - '{output}'
+    - --base
+    - '{base}'
+    - --result
+    - '{result}'
+    - --final
+  evaluator_redistributable: true
+evaluation_cases:
+- design_2
+- design_4
+- design_6
+- design_13
+- design_14
+- design_17
+- design_19
+- design_21
+- design_24
+- design_202
+- design_204
+- design_205
+- design_208
+- design_210
+- design_230
+- design_231
+- design_301
+judge_only_case_fields:
+- base
+scoring_method: cpipc25_lut_cost
+contest_protocol:
+  groups:
+    public:
+    - design_9
+    - design_18
+    - design_20
+    - design_3
+    - design_1
+    - design_15
+    - design_201
+    - design_207
+    hidden:
+    - design_2
+    - design_4
+    - design_6
+    - design_13
+    - design_14
+    - design_17
+    - design_19
+    - design_21
+    - design_24
+    - design_202
+    - design_204
+    - design_205
+    - design_208
+    - design_210
+    - design_230
+    - design_231
+    - design_301
+  official_final_count: 17
+  official_final_groups:
+  - hidden
+  scoring_status: rule_verified
+  rule: Count each signal-dependent GTP_LUT1 as one level, including buffers and inverters.
+    Apply the contest cost formula and geometric mean to the revised depths.

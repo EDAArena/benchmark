@@ -1,0 +1,71 @@
+{
+  "method": "cost",
+  "unit": "时钟网络总电容",
+  "rule": "通过波形与偏斜检查后，逐例比较总电容降幅，八例等权。局部偏斜和 CPU 时间用于原题排名。每例最低 −100 分。无效例记 −100 分，有效例的正负得分均计入加权平均。含无效例时，整题最高 0 分。",
+  "requireAll": true,
+  "cases": [
+    {
+      "name": "ispd10cns01",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Mittal & Koh · INV"
+    },
+    {
+      "name": "ispd10cns02",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Mittal & Koh · INV"
+    },
+    {
+      "name": "ispd10cns03",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Mittal & Koh · BUF"
+    },
+    {
+      "name": "ispd10cns04",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Mittal & Koh · INV"
+    },
+    {
+      "name": "ispd10cns05",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Mittal & Koh · INV"
+    },
+    {
+      "name": "ispd10cns06",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Mittal & Koh · INV"
+    },
+    {
+      "name": "ispd10cns07",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Mittal & Koh · INV"
+    },
+    {
+      "name": "ispd10cns08",
+      "weight": 0.125,
+      "visible": false,
+      "solution": "Mittal & Koh · INV"
+    }
+  ],
+  "partialCredit": true,
+  "tieBreak": [
+    "valid",
+    "validGain"
+  ],
+  "reference": [
+    136961.0,
+    253760.0,
+    36609.0,
+    47393.0,
+    22589.0,
+    29278.0,
+    47555.0,
+    31088.0
+  ]
+}

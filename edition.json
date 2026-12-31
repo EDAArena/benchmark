@@ -1,0 +1,227 @@
+{
+  "version": "1.0",
+  "domains": [
+    "逻辑综合与工艺映射",
+    "划分与布局",
+    "时钟、时序与功耗",
+    "布线与互连",
+    "验证与测试"
+  ],
+  "tasks": {
+    "iwls2026_synth": {
+      "title": "Multi-Output Boolean Synthesis to AIG",
+      "domain": "逻辑综合与工艺映射",
+      "weight": 0.025
+    },
+    "cpipc2023_p02": {
+      "title": "Combinational Logic Optimization and Technology Mapping",
+      "domain": "逻辑综合与工艺映射",
+      "weight": 0.025
+    },
+    "cpipc2025_p04": {
+      "title": "FPGA dual-output LUT logic mapping",
+      "domain": "逻辑综合与工艺映射",
+      "weight": 0.025
+    },
+    "iccad24a": {
+      "title": "Reinforcement logic optimization for a general cost function",
+      "domain": "逻辑综合与工艺映射",
+      "weight": 0.025
+    },
+    "iccad2019a": {
+      "title": "Logic Regression on High Dimensional Boolean Space",
+      "domain": "逻辑综合与工艺映射",
+      "weight": 0.025
+    },
+    "iccad2021a": {
+      "title": "Functional ECO with Behavioral Change Guidance",
+      "domain": "逻辑综合与工艺映射",
+      "weight": 0.025
+    },
+    "iwls2022_synth": {
+      "title": "Minimum-Size Multi-Output Boolean Synthesis to AIG (IWLS 2022)",
+      "domain": "逻辑综合与工艺映射",
+      "weight": 0.00625
+    },
+    "iwls2023_synth": {
+      "title": "Minimum-Size Multi-Output Boolean Synthesis to AIG (IWLS 2023)",
+      "domain": "逻辑综合与工艺映射",
+      "weight": 0.00625
+    },
+    "iwls2023_xaig": {
+      "title": "Minimum-Size Multi-Output Boolean Synthesis to XAIG (IWLS 2023)",
+      "domain": "逻辑综合与工艺映射",
+      "weight": 0.0125
+    },
+    "iwls2024_synth": {
+      "title": "Minimum-Size Multi-Output Boolean Synthesis to AIG (IWLS 2024)",
+      "domain": "逻辑综合与工艺映射",
+      "weight": 0.00625
+    },
+    "iwls2024_xaig": {
+      "title": "Minimum-Size Multi-Output Boolean Synthesis to XAIG (IWLS 2024)",
+      "domain": "逻辑综合与工艺映射",
+      "weight": 0.0125
+    },
+    "iwls2025_synth": {
+      "title": "Minimum-Size Multi-Output Boolean Synthesis to AIG (IWLS 2025 Practical Suite)",
+      "domain": "逻辑综合与工艺映射",
+      "weight": 0.00625
+    },
+    "iccad2026c": {
+      "title": "SoC Floorplanning",
+      "domain": "划分与布局",
+      "weight": 0.02857142857142857
+    },
+    "ispd2005": {
+      "title": "Standard-cell placement",
+      "domain": "划分与布局",
+      "weight": 0.02857142857142857
+    },
+    "iccad2023_pB": {
+      "title": "3D placement with macros",
+      "domain": "划分与布局",
+      "weight": 0.02857142857142857
+    },
+    "cpipc2024_p03": {
+      "title": "Hypergraph partitioning with logic replication for multi-FPGA systems",
+      "domain": "划分与布局",
+      "weight": 0.02857142857142857
+    },
+    "iccad2017c": {
+      "title": "Multi-Deck Standard Cell Legalization",
+      "domain": "划分与布局",
+      "weight": 0.02857142857142857
+    },
+    "ispd2006": {
+      "title": "ISPD 2006 Placement Contest (Density-Constrained Standard-Cell Placement)",
+      "domain": "划分与布局",
+      "weight": 0.02857142857142857
+    },
+    "iccad2022b": {
+      "title": "3D Placement with D2D Vertical Connections",
+      "domain": "划分与布局",
+      "weight": 0.02857142857142857
+    },
+    "iccad2024b": {
+      "title": "Power and Timing Optimization Using Multibit Flip-Flop",
+      "domain": "时钟、时序与功耗",
+      "weight": 0.025
+    },
+    "iccad2024c": {
+      "title": "Scalable Logic Gate Sizing Using ML Techniques and GPU Acceleration",
+      "domain": "时钟、时序与功耗",
+      "weight": 0.025
+    },
+    "iccad2025_pc": {
+      "title": "Incremental Placement Optimisation Beyond Detailed Placement",
+      "domain": "时钟、时序与功耗",
+      "weight": 0.025
+    },
+    "ispd2026_bns": {
+      "title": "Post-Placement Buffering and Sizing",
+      "domain": "时钟、时序与功耗",
+      "weight": 0.025
+    },
+    "tau2015_sta": {
+      "title": "Incremental Static Timing Analysis and CPPR",
+      "domain": "时钟、时序与功耗",
+      "weight": 0.025
+    },
+    "ispd2009_cts": {
+      "title": "Clock Network Synthesis",
+      "domain": "时钟、时序与功耗",
+      "weight": 0.025
+    },
+    "iccad2026d": {
+      "title": "Timing Fixing by Useful Skew",
+      "domain": "时钟、时序与功耗",
+      "weight": 0.025
+    },
+    "ispd2010": {
+      "title": "High-Performance Clock Network Synthesis",
+      "domain": "时钟、时序与功耗",
+      "weight": 0.025
+    },
+    "iccad2018b": {
+      "title": "Obstacle-Aware On-Track Bus Routing",
+      "domain": "布线与互连",
+      "weight": 0.02857142857142857
+    },
+    "iccad2020b": {
+      "title": "Routing with Cell Movement",
+      "domain": "布线与互连",
+      "weight": 0.02857142857142857
+    },
+    "ispd2024_gr": {
+      "title": "GPU/ML-Enhanced Large-Scale Global Routing",
+      "domain": "布线与互连",
+      "weight": 0.02857142857142857
+    },
+    "cpipc2025_p01": {
+      "title": "Multi-FPGA system-level routing with re-networking",
+      "domain": "布线与互连",
+      "weight": 0.02857142857142857
+    },
+    "ispd2008_gr": {
+      "title": "ISPD 2008 3D Global Routing Contest",
+      "domain": "布线与互连",
+      "weight": 0.02857142857142857
+    },
+    "iccad2019b": {
+      "title": "System-Level FPGA Routing with Time-Division Multiplexing",
+      "domain": "布线与互连",
+      "weight": 0.02857142857142857
+    },
+    "iccad2021b": {
+      "title": "Routing with Cell Movement Advanced",
+      "domain": "布线与互连",
+      "weight": 0.02857142857142857
+    },
+    "combinational_stuck_at_atpg": {
+      "title": "Combinational Single Stuck-at ATPG",
+      "domain": "验证与测试",
+      "weight": 0.025
+    },
+    "cpipc2025_p03": {
+      "title": "Layout multi-layer net tracing",
+      "domain": "验证与测试",
+      "weight": 0.025
+    },
+    "cpipc2023_p10": {
+      "title": "Very-Large-Scale Layout Pattern Matching",
+      "domain": "验证与测试",
+      "weight": 0.025
+    },
+    "iccad2018a": {
+      "title": "Smart EC: Program-Building for Name Mapping",
+      "domain": "验证与测试",
+      "weight": 0.025
+    },
+    "iccad2022a": {
+      "title": "Learning Arithmetic Operations from Gate-Level Circuit",
+      "domain": "验证与测试",
+      "weight": 0.025
+    },
+    "iccad2023a": {
+      "title": "Multi-bit Large-scale Boolean Matching",
+      "domain": "验证与测试",
+      "weight": 0.025
+    },
+    "hwmcc24_safety": {
+      "title": "Hardware Safety Model Checking with Certificates",
+      "domain": "验证与测试",
+      "weight": 0.025
+    },
+    "iccad2025a": {
+      "title": "Hardware Trojan Detection on Gate-Level Netlist",
+      "domain": "验证与测试",
+      "weight": 0.025
+    }
+  },
+  "dependencies_sha256": "141bcc6a3865a0de9ec82b2df986ac7ec05e3f275a2f2622e7df6b9ba7aecc98",
+  "measurements": {
+    "source": "runtime/measurements.py",
+    "sha256": "6e85e67caca66f51a4ec61822561eb73937842c89adfd68a2f23311587fa026e"
+  }
+}

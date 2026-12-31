@@ -1,0 +1,825 @@
+{
+  "schema_version": 1,
+  "task_id": "ispd2026_bns",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/ispd2026_bns/v1/public",
+      "manifest_sha256": "4533d88bcf8033ae8664a2cbe94b8038fcd5e2ae945e5d30690a9be328b576a8",
+      "members": 32,
+      "uncompressed_bytes": 1884588396,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 112312277,
+        "sha256": "413cf7159ecf7621cbb833ff36909eca8fe7df8995bea0b7e65ce675dd0fdf89"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/ispd2026_bns/v1/hidden",
+      "manifest_sha256": "12f57ff99355377a9616ea2d7c0ac5018f04b31097b0dca1e7ed39d65483de1c",
+      "members": 16,
+      "uncompressed_bytes": 1266206890,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 84822634,
+        "sha256": "72831668ccd36c5a6e818186511e0938b334960be0713541e1e7cd52ccd7096c"
+      }
+    },
+    "judge": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/ispd2026_bns/v1/judge",
+      "manifest_sha256": "abf9b2c3d448c0ed0a11af47281108832098a3a89545e1f02c34409dbef6be2d",
+      "members": 33,
+      "uncompressed_bytes": 2977463401,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 206530476,
+        "sha256": "342f50dd5071d3a98de8ccc2ce897ed573e2adfcfb83ca87ec8e8a018e2dd7a0"
+      }
+    }
+  },
+  "public": [
+    "aes_cipher_top",
+    "aes_cipher_top_v2",
+    "ariane",
+    "ariane_v2",
+    "bsg_chip",
+    "bsg_chip_v2",
+    "jpeg_encoder",
+    "jpeg_encoder_v2"
+  ],
+  "hidden": [
+    "ariane_h1",
+    "ariane_h2",
+    "bsg_chip_h1",
+    "bsg_chip_h2"
+  ],
+  "scored_cases": [
+    "aes_cipher_top",
+    "aes_cipher_top_v2",
+    "ariane",
+    "ariane_v2",
+    "bsg_chip",
+    "bsg_chip_v2",
+    "jpeg_encoder",
+    "jpeg_encoder_v2",
+    "ariane_h1",
+    "ariane_h2",
+    "bsg_chip_h1",
+    "bsg_chip_h2"
+  ],
+  "case_assets": {
+    "aes_cipher_top": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2026_solver_inputs_v2/aes_cipher_top/TCP_250_UTIL_0.40/contest.def",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v2/aes_cipher_top/TCP_250_UTIL_0.40/contest.sdc",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v2/aes_cipher_top/TCP_250_UTIL_0.40/contest.v",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v2/aes_cipher_top/TCP_250_UTIL_0.40/nets.csv",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v2/aes_cipher_top/TCP_250_UTIL_0.40/node.csv",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v2/aes_cipher_top/TCP_250_UTIL_0.40/required_lefs.txt"
+      ],
+      "protected_sources": []
+    },
+    "aes_cipher_top_v2": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_200_UTIL_0.40/contest.def",
+        "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_200_UTIL_0.40/contest.sdc",
+        "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_200_UTIL_0.40/contest.v",
+        "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_200_UTIL_0.40/nets.csv",
+        "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_200_UTIL_0.40/node.csv",
+        "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_200_UTIL_0.40/required_lefs.txt"
+      ],
+      "protected_sources": []
+    },
+    "ariane": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2026_solver_inputs_v2/ariane/TCP_900_UTIL_0.30/contest.def",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v2/ariane/TCP_900_UTIL_0.30/contest.sdc",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v2/ariane/TCP_900_UTIL_0.30/contest.v",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v2/ariane/TCP_900_UTIL_0.30/nets.csv",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v2/ariane/TCP_900_UTIL_0.30/node.csv",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v2/ariane/TCP_900_UTIL_0.30/required_lefs.txt"
+      ],
+      "protected_sources": []
+    },
+    "ariane_v2": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_950_UTIL_0.45/contest.def",
+        "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_950_UTIL_0.45/contest.sdc",
+        "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_950_UTIL_0.45/contest.v",
+        "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_950_UTIL_0.45/nets.csv",
+        "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_950_UTIL_0.45/node.csv",
+        "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_950_UTIL_0.45/required_lefs.txt"
+      ],
+      "protected_sources": []
+    },
+    "bsg_chip": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1200_UTIL_0.30/contest.def",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1200_UTIL_0.30/contest.sdc",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1200_UTIL_0.30/contest.v",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1200_UTIL_0.30/nets.csv",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1200_UTIL_0.30/node.csv",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1200_UTIL_0.30/required_lefs.txt"
+      ],
+      "protected_sources": []
+    },
+    "bsg_chip_v2": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1300_UTIL_0.50/contest.def",
+        "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1300_UTIL_0.50/contest.sdc",
+        "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1300_UTIL_0.50/contest.v",
+        "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1300_UTIL_0.50/nets.csv",
+        "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1300_UTIL_0.50/node.csv",
+        "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1300_UTIL_0.50/required_lefs.txt"
+      ],
+      "protected_sources": []
+    },
+    "jpeg_encoder": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2026_solver_inputs_v2/jpeg_encoder/TCP_350_UTIL_0.70/contest.def",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v2/jpeg_encoder/TCP_350_UTIL_0.70/contest.sdc",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v2/jpeg_encoder/TCP_350_UTIL_0.70/contest.v",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v2/jpeg_encoder/TCP_350_UTIL_0.70/nets.csv",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v2/jpeg_encoder/TCP_350_UTIL_0.70/node.csv",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v2/jpeg_encoder/TCP_350_UTIL_0.70/required_lefs.txt"
+      ],
+      "protected_sources": []
+    },
+    "jpeg_encoder_v2": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_450_UTIL_0.65/contest.def",
+        "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_450_UTIL_0.65/contest.sdc",
+        "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_450_UTIL_0.65/contest.v",
+        "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_450_UTIL_0.65/nets.csv",
+        "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_450_UTIL_0.65/node.csv",
+        "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_450_UTIL_0.65/required_lefs.txt"
+      ],
+      "protected_sources": []
+    },
+    "ariane_h1": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_800_UTIL_0.60/contest.def",
+        "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_800_UTIL_0.60/contest.sdc",
+        "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_800_UTIL_0.60/contest.v",
+        "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_800_UTIL_0.60/required_lefs.txt"
+      ],
+      "protected_sources": []
+    },
+    "ariane_h2": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_850_UTIL_0.50/contest.def",
+        "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_850_UTIL_0.50/contest.sdc",
+        "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_850_UTIL_0.50/contest.v",
+        "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_850_UTIL_0.50/required_lefs.txt"
+      ],
+      "protected_sources": []
+    },
+    "bsg_chip_h1": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1150_UTIL_0.50/contest.def",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1150_UTIL_0.50/contest.sdc",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1150_UTIL_0.50/contest.v",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1150_UTIL_0.50/required_lefs.txt"
+      ],
+      "protected_sources": []
+    },
+    "bsg_chip_h2": {
+      "input_sources": [
+        "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1250_UTIL_0.50/contest.def",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1250_UTIL_0.50/contest.sdc",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1250_UTIL_0.50/contest.v",
+        "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1250_UTIL_0.50/required_lefs.txt"
+      ],
+      "protected_sources": []
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_200_UTIL_0.40/contest.def": {
+      "group": "public",
+      "member": "dev/aes_cipher_top_v2/contest.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_200_UTIL_0.40/contest.sdc": {
+      "group": "public",
+      "member": "dev/aes_cipher_top_v2/contest.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_200_UTIL_0.40/contest.v": {
+      "group": "public",
+      "member": "dev/aes_cipher_top_v2/contest.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_200_UTIL_0.40/nets.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_200_UTIL_0.40/nets.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_200_UTIL_0.40/node.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_200_UTIL_0.40/node.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_200_UTIL_0.40/required_lefs.txt": {
+      "group": "public",
+      "member": "dev/jpeg_encoder_v2/required_lefs.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_250_UTIL_0.40/contest.def": {
+      "group": "public",
+      "member": "dev/aes_cipher_top/contest.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_250_UTIL_0.40/contest.sdc": {
+      "group": "public",
+      "member": "dev/aes_cipher_top/contest.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_250_UTIL_0.40/contest.v": {
+      "group": "public",
+      "member": "dev/aes_cipher_top/contest.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_250_UTIL_0.40/nets.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_250_UTIL_0.40/nets.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_250_UTIL_0.40/node.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/aes_cipher_top/TCP_250_UTIL_0.40/node.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_800_UTIL_0.60/contest.def": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_800_UTIL_0.60/contest.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_800_UTIL_0.60/contest.sdc": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_800_UTIL_0.60/contest.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_800_UTIL_0.60/contest.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_800_UTIL_0.60/contest.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_800_UTIL_0.60/required_lefs.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_800_UTIL_0.60/required_lefs.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_850_UTIL_0.50/contest.def": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_850_UTIL_0.50/contest.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_850_UTIL_0.50/contest.sdc": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_850_UTIL_0.50/contest.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_850_UTIL_0.50/contest.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_850_UTIL_0.50/contest.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_850_UTIL_0.50/required_lefs.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_850_UTIL_0.50/required_lefs.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_900_UTIL_0.30/contest.def": {
+      "group": "public",
+      "member": "dev/ariane/contest.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_900_UTIL_0.30/contest.sdc": {
+      "group": "public",
+      "member": "dev/ariane/contest.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_900_UTIL_0.30/contest.v": {
+      "group": "public",
+      "member": "dev/ariane/contest.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_900_UTIL_0.30/nets.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_900_UTIL_0.30/nets.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_900_UTIL_0.30/node.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_900_UTIL_0.30/node.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_950_UTIL_0.45/contest.def": {
+      "group": "public",
+      "member": "dev/ariane_v2/contest.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_950_UTIL_0.45/contest.sdc": {
+      "group": "public",
+      "member": "dev/ariane_v2/contest.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_950_UTIL_0.45/contest.v": {
+      "group": "public",
+      "member": "dev/ariane_v2/contest.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_950_UTIL_0.45/nets.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_950_UTIL_0.45/nets.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_950_UTIL_0.45/node.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_950_UTIL_0.45/node.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/ariane/TCP_950_UTIL_0.45/required_lefs.txt": {
+      "group": "public",
+      "member": "dev/ariane_v2/required_lefs.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1150_UTIL_0.50/contest.def": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1150_UTIL_0.50/contest.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1150_UTIL_0.50/contest.sdc": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1150_UTIL_0.50/contest.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1150_UTIL_0.50/contest.v": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1150_UTIL_0.50/contest.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1150_UTIL_0.50/required_lefs.txt": {
+      "group": "public",
+      "member": "dev/bsg_chip_v2/required_lefs.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1200_UTIL_0.30/contest.def": {
+      "group": "public",
+      "member": "dev/bsg_chip/contest.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1200_UTIL_0.30/contest.sdc": {
+      "group": "public",
+      "member": "dev/bsg_chip/contest.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1200_UTIL_0.30/contest.v": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1200_UTIL_0.30/contest.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1200_UTIL_0.30/nets.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1200_UTIL_0.30/nets.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1200_UTIL_0.30/node.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1200_UTIL_0.30/node.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1250_UTIL_0.50/contest.def": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1250_UTIL_0.50/contest.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1250_UTIL_0.50/contest.sdc": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1250_UTIL_0.50/contest.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1250_UTIL_0.50/contest.v": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1250_UTIL_0.50/contest.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1250_UTIL_0.50/required_lefs.txt": {
+      "group": "public",
+      "member": "dev/bsg_chip_v2/required_lefs.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1300_UTIL_0.50/contest.def": {
+      "group": "public",
+      "member": "dev/bsg_chip_v2/contest.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1300_UTIL_0.50/contest.sdc": {
+      "group": "public",
+      "member": "dev/bsg_chip_v2/contest.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1300_UTIL_0.50/contest.v": {
+      "group": "public",
+      "member": "dev/bsg_chip_v2/contest.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1300_UTIL_0.50/nets.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1300_UTIL_0.50/nets.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1300_UTIL_0.50/node.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1300_UTIL_0.50/node.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/bsg_chip/TCP_1300_UTIL_0.50/required_lefs.txt": {
+      "group": "public",
+      "member": "dev/bsg_chip_v2/required_lefs.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_350_UTIL_0.70/contest.def": {
+      "group": "public",
+      "member": "dev/jpeg_encoder/contest.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_350_UTIL_0.70/contest.sdc": {
+      "group": "public",
+      "member": "dev/jpeg_encoder/contest.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_350_UTIL_0.70/contest.v": {
+      "group": "public",
+      "member": "dev/jpeg_encoder/contest.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_350_UTIL_0.70/nets.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_350_UTIL_0.70/nets.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_350_UTIL_0.70/node.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_350_UTIL_0.70/node.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_450_UTIL_0.65/contest.def": {
+      "group": "public",
+      "member": "dev/jpeg_encoder_v2/contest.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_450_UTIL_0.65/contest.sdc": {
+      "group": "public",
+      "member": "dev/jpeg_encoder_v2/contest.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_450_UTIL_0.65/contest.v": {
+      "group": "public",
+      "member": "dev/jpeg_encoder_v2/contest.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_450_UTIL_0.65/nets.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_450_UTIL_0.65/nets.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_450_UTIL_0.65/node.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_450_UTIL_0.65/node.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026/Benchmarks/jpeg_encoder/TCP_450_UTIL_0.65/required_lefs.txt": {
+      "group": "public",
+      "member": "dev/jpeg_encoder_v2/required_lefs.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v2/aes_cipher_top/TCP_250_UTIL_0.40/contest.def": {
+      "group": "public",
+      "member": "dev/aes_cipher_top/contest.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v2/aes_cipher_top/TCP_250_UTIL_0.40/contest.sdc": {
+      "group": "public",
+      "member": "dev/aes_cipher_top/contest.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v2/aes_cipher_top/TCP_250_UTIL_0.40/contest.v": {
+      "group": "public",
+      "member": "dev/aes_cipher_top/contest.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v2/aes_cipher_top/TCP_250_UTIL_0.40/nets.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026_solver_inputs_v2/aes_cipher_top/TCP_250_UTIL_0.40/nets.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v2/aes_cipher_top/TCP_250_UTIL_0.40/node.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026_solver_inputs_v2/aes_cipher_top/TCP_250_UTIL_0.40/node.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v2/aes_cipher_top/TCP_250_UTIL_0.40/required_lefs.txt": {
+      "group": "public",
+      "member": "dev/jpeg_encoder_v2/required_lefs.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v2/ariane/TCP_900_UTIL_0.30/contest.def": {
+      "group": "public",
+      "member": "dev/ariane/contest.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v2/ariane/TCP_900_UTIL_0.30/contest.sdc": {
+      "group": "public",
+      "member": "dev/ariane/contest.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v2/ariane/TCP_900_UTIL_0.30/contest.v": {
+      "group": "public",
+      "member": "dev/ariane/contest.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v2/ariane/TCP_900_UTIL_0.30/nets.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026_solver_inputs_v2/ariane/TCP_900_UTIL_0.30/nets.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v2/ariane/TCP_900_UTIL_0.30/node.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026_solver_inputs_v2/ariane/TCP_900_UTIL_0.30/node.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v2/ariane/TCP_900_UTIL_0.30/required_lefs.txt": {
+      "group": "public",
+      "member": "dev/ariane_v2/required_lefs.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v2/jpeg_encoder/TCP_350_UTIL_0.70/contest.def": {
+      "group": "public",
+      "member": "dev/jpeg_encoder/contest.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v2/jpeg_encoder/TCP_350_UTIL_0.70/contest.sdc": {
+      "group": "public",
+      "member": "dev/jpeg_encoder/contest.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v2/jpeg_encoder/TCP_350_UTIL_0.70/contest.v": {
+      "group": "public",
+      "member": "dev/jpeg_encoder/contest.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v2/jpeg_encoder/TCP_350_UTIL_0.70/nets.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026_solver_inputs_v2/jpeg_encoder/TCP_350_UTIL_0.70/nets.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v2/jpeg_encoder/TCP_350_UTIL_0.70/node.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026_solver_inputs_v2/jpeg_encoder/TCP_350_UTIL_0.70/node.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v2/jpeg_encoder/TCP_350_UTIL_0.70/required_lefs.txt": {
+      "group": "public",
+      "member": "dev/jpeg_encoder_v2/required_lefs.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1150_UTIL_0.50/contest.def": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1150_UTIL_0.50/contest.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1150_UTIL_0.50/contest.sdc": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1150_UTIL_0.50/contest.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1150_UTIL_0.50/contest.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1150_UTIL_0.50/contest.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1150_UTIL_0.50/required_lefs.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1150_UTIL_0.50/required_lefs.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1200_UTIL_0.30/contest.def": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1200_UTIL_0.30/contest.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1200_UTIL_0.30/contest.sdc": {
+      "group": "public",
+      "member": "dev/bsg_chip/contest.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1200_UTIL_0.30/contest.v": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1200_UTIL_0.30/contest.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1200_UTIL_0.30/nets.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1200_UTIL_0.30/nets.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1200_UTIL_0.30/node.csv": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1200_UTIL_0.30/node.csv",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1200_UTIL_0.30/required_lefs.txt": {
+      "group": "public",
+      "member": "dev/bsg_chip_v2/required_lefs.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1250_UTIL_0.50/contest.def": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1250_UTIL_0.50/contest.def",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1250_UTIL_0.50/contest.sdc": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1250_UTIL_0.50/contest.sdc",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1250_UTIL_0.50/contest.v": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1250_UTIL_0.50/contest.v",
+      "executable": false
+    },
+    "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1250_UTIL_0.50/required_lefs.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/ispd2026_solver_inputs_v3/bsg_chip/TCP_1250_UTIL_0.50/required_lefs.txt",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/aes_cipher_top/contest.def": {
+      "group": "public",
+      "member": "dev/aes_cipher_top/contest.def",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/aes_cipher_top/contest.sdc": {
+      "group": "public",
+      "member": "dev/aes_cipher_top/contest.sdc",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/aes_cipher_top/contest.v": {
+      "group": "public",
+      "member": "dev/aes_cipher_top/contest.v",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/aes_cipher_top/required_lefs.txt": {
+      "group": "public",
+      "member": "dev/aes_cipher_top/required_lefs.txt",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/aes_cipher_top_v2/contest.def": {
+      "group": "public",
+      "member": "dev/aes_cipher_top_v2/contest.def",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/aes_cipher_top_v2/contest.sdc": {
+      "group": "public",
+      "member": "dev/aes_cipher_top_v2/contest.sdc",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/aes_cipher_top_v2/contest.v": {
+      "group": "public",
+      "member": "dev/aes_cipher_top_v2/contest.v",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/aes_cipher_top_v2/required_lefs.txt": {
+      "group": "public",
+      "member": "dev/aes_cipher_top_v2/required_lefs.txt",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/ariane/contest.def": {
+      "group": "public",
+      "member": "dev/ariane/contest.def",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/ariane/contest.sdc": {
+      "group": "public",
+      "member": "dev/ariane/contest.sdc",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/ariane/contest.v": {
+      "group": "public",
+      "member": "dev/ariane/contest.v",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/ariane/required_lefs.txt": {
+      "group": "public",
+      "member": "dev/ariane/required_lefs.txt",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/ariane_v2/contest.def": {
+      "group": "public",
+      "member": "dev/ariane_v2/contest.def",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/ariane_v2/contest.sdc": {
+      "group": "public",
+      "member": "dev/ariane_v2/contest.sdc",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/ariane_v2/contest.v": {
+      "group": "public",
+      "member": "dev/ariane_v2/contest.v",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/ariane_v2/required_lefs.txt": {
+      "group": "public",
+      "member": "dev/ariane_v2/required_lefs.txt",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/bsg_chip/contest.def": {
+      "group": "public",
+      "member": "dev/bsg_chip/contest.def",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/bsg_chip/contest.sdc": {
+      "group": "public",
+      "member": "dev/bsg_chip/contest.sdc",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/bsg_chip/contest.v": {
+      "group": "public",
+      "member": "dev/bsg_chip/contest.v",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/bsg_chip/required_lefs.txt": {
+      "group": "public",
+      "member": "dev/bsg_chip/required_lefs.txt",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/bsg_chip_v2/contest.def": {
+      "group": "public",
+      "member": "dev/bsg_chip_v2/contest.def",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/bsg_chip_v2/contest.sdc": {
+      "group": "public",
+      "member": "dev/bsg_chip_v2/contest.sdc",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/bsg_chip_v2/contest.v": {
+      "group": "public",
+      "member": "dev/bsg_chip_v2/contest.v",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/bsg_chip_v2/required_lefs.txt": {
+      "group": "public",
+      "member": "dev/bsg_chip_v2/required_lefs.txt",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/jpeg_encoder/contest.def": {
+      "group": "public",
+      "member": "dev/jpeg_encoder/contest.def",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/jpeg_encoder/contest.sdc": {
+      "group": "public",
+      "member": "dev/jpeg_encoder/contest.sdc",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/jpeg_encoder/contest.v": {
+      "group": "public",
+      "member": "dev/jpeg_encoder/contest.v",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/jpeg_encoder/required_lefs.txt": {
+      "group": "public",
+      "member": "dev/jpeg_encoder/required_lefs.txt",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/jpeg_encoder_v2/contest.def": {
+      "group": "public",
+      "member": "dev/jpeg_encoder_v2/contest.def",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/jpeg_encoder_v2/contest.sdc": {
+      "group": "public",
+      "member": "dev/jpeg_encoder_v2/contest.sdc",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/jpeg_encoder_v2/contest.v": {
+      "group": "public",
+      "member": "dev/jpeg_encoder_v2/contest.v",
+      "executable": false
+    },
+    "development/tasks/ispd2026_bns/dev/jpeg_encoder_v2/required_lefs.txt": {
+      "group": "public",
+      "member": "dev/jpeg_encoder_v2/required_lefs.txt",
+      "executable": false
+    }
+  },
+  "stage": {
+    "bsg_chip": "pinned_solver_inputs_v3"
+  }
+}

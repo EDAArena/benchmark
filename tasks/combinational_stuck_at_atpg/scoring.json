@@ -1,0 +1,65 @@
+{
+  "method": "atpg",
+  "unit": "故障覆盖率与测试向量数",
+  "rule": "基准解在 adder、bar、int2float 已全覆盖，模型保持全覆盖后比向量数降幅，失去全覆盖记 −100。router、max 只比故障覆盖率的百分点差。5 个电路等权。",
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "adder",
+      "weight": 0.2,
+      "visible": false,
+      "solution": "题库参考向量"
+    },
+    {
+      "name": "bar",
+      "weight": 0.2,
+      "visible": false,
+      "solution": "题库参考向量"
+    },
+    {
+      "name": "int2float",
+      "weight": 0.2,
+      "visible": false,
+      "solution": "题库参考向量"
+    },
+    {
+      "name": "router",
+      "weight": 0.2,
+      "visible": false,
+      "solution": "题库参考向量"
+    },
+    {
+      "name": "max",
+      "weight": 0.2,
+      "visible": false,
+      "solution": "题库参考向量"
+    }
+  ],
+  "reference": [
+    [
+      12974,
+      12974,
+      9
+    ],
+    [
+      33886,
+      33886,
+      24
+    ],
+    [
+      2736,
+      2736,
+      86
+    ],
+    [
+      2637,
+      2762,
+      134
+    ],
+    [
+      31451,
+      31454,
+      1243
+    ]
+  ]
+}

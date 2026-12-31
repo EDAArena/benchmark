@@ -1,0 +1,143 @@
+task_id: cpipc2025_p03
+name: 版图多层链路追踪算法
+name_en: Layout multi-layer net tracing
+domain: layout_verification
+task_family: layout_net_tracing
+source:
+  org: CPIPC
+  year: 2025
+  contest_task: 赛题三
+  sponsor: 杭州广立微电子
+  data: CPIPC 2025 FTP dataset (CC BY 4.0), released 2026-01-15
+language:
+- c
+- cpp
+- python
+objective:
+  name: diff_pieces
+  direction: minimize
+  unit: pieces
+  comparable: within_case_then_runtime_among_exact
+  comparable_note: rank by diff_pieces per case; compare solver_runtime_s only between records with diff_pieces
+    == 0 on the same case
+  contest_score_formula: null
+  official_score: correctness_points_per_subquestion
+  official_score_reason: the contest's performance points are a rank among fully correct teams and do not exist
+    for a single submission
+limits:
+  threads: 8
+  time_s: 43200
+run:
+  command:
+  - ./submit
+  - -thread
+  - '8'
+  - -layout
+  - '{input}'
+  - -rule
+  - '{input_rule}'
+  - -output
+  - '{output}'
+  entry_output: res.txt
+  single_thread:
+    threads: 1
+    time_s: 28800
+    command:
+    - ./submit
+    - -layout
+    - '{input}'
+    - -rule
+    - '{input_rule}'
+    - -output
+    - '{output}'
+  trace_processes: true
+cases:
+- id: small_q1
+  input: work/bench/cpipc2025_p03/public/small/layout.txt
+  input_rule: work/bench/cpipc2025_p03/public/small/rule_q1.txt
+  answer: work/bench/cpipc2025_p03/public/small/answer_q1.txt
+- id: small_q2
+  input: work/bench/cpipc2025_p03/public/small/layout.txt
+  input_rule: work/bench/cpipc2025_p03/public/small/rule_q2.txt
+  answer: work/bench/cpipc2025_p03/public/small/answer_q2.txt
+- id: small_q3
+  input: work/bench/cpipc2025_p03/public/small/layout.txt
+  input_rule: work/bench/cpipc2025_p03/public/small/rule_q3.txt
+  answer: work/bench/cpipc2025_p03/public/small/answer_q3.txt
+- id: hidden_q1
+  input: work/bench/cpipc2025_p03/hidden/layout.txt
+  input_rule: work/bench/cpipc2025_p03/hidden/rule_q1.txt
+  answer: work/bench/cpipc2025_p03/hidden/answer_q1.txt
+- id: hidden_q2
+  input: work/bench/cpipc2025_p03/hidden/layout.txt
+  input_rule: work/bench/cpipc2025_p03/hidden/rule_q2.txt
+  answer: work/bench/cpipc2025_p03/hidden/answer_q2.txt
+- id: hidden_q3
+  input: work/bench/cpipc2025_p03/hidden/layout.txt
+  input_rule: work/bench/cpipc2025_p03/hidden/rule_q3.txt
+  answer: work/bench/cpipc2025_p03/hidden/answer_q3.txt
+- id: large_q1
+  input: work/bench/cpipc2025_p03/public/large/layout.txt
+  input_rule: work/bench/cpipc2025_p03/public/large/rule_q1.txt
+  answer: work/bench/cpipc2025_p03/public/large/answer_q1.txt
+- id: large_q2
+  input: work/bench/cpipc2025_p03/public/large/layout.txt
+  input_rule: work/bench/cpipc2025_p03/public/large/rule_q2.txt
+  answer: work/bench/cpipc2025_p03/public/large/answer_q2.txt
+- id: large_q3
+  input: work/bench/cpipc2025_p03/public/large/layout.txt
+  input_rule: work/bench/cpipc2025_p03/public/large/rule_q3.txt
+  answer: work/bench/cpipc2025_p03/public/large/answer_q3.txt
+dev_cases:
+- small_q1
+- small_q2
+- small_q3
+- large_q1
+- large_q2
+- large_q3
+held_cases:
+- hidden_q1
+- hidden_q2
+- hidden_q3
+scoring:
+  adapter: adapters.cpipc2025_p03
+  evaluator:
+    binary: benchmark/judges/cpipc2025_p03/judge.py
+    invocation:
+    - --answer
+    - '{answer}'
+    - --result
+    - '{output}'
+    - --out
+    - <scratch>/result.json
+    - --final
+  evaluator_redistributable: true
+  comparison: lexicographic
+  comparison_metrics:
+  - diff_pieces
+  - solver_runtime_s
+evaluation_cases:
+- hidden_q1
+- hidden_q2
+- hidden_q3
+judge_only_case_fields:
+- answer
+scoring_method: cpipc25_trace_differences
+contest_protocol:
+  groups:
+    public:
+    - small_q1
+    - small_q2
+    - small_q3
+    - large_q1
+    - large_q2
+    - large_q3
+    hidden:
+    - hidden_q1
+    - hidden_q2
+    - hidden_q3
+  official_final_count: 3
+  official_final_groups:
+  - hidden
+  scoring_status: rule_verified
+  performance_time_aggregation: sum_solver_wall_s

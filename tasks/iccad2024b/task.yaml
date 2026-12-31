@@ -1,0 +1,108 @@
+task_id: iccad2024b
+name: 多位触发器合并与时序功耗优化
+name_en: Power and Timing Optimization Using Multibit Flip-Flop
+domain: logic_optimization
+task_family: multibit_ff_banking
+source:
+  org: ICCAD
+  year: 2024
+  contest_task: Problem B
+language:
+- c
+- cpp
+- python
+objective:
+  name: banking_cost
+  direction: minimize
+  unit: cost
+  contest_score_formula: null
+limits:
+  time_s: 3600
+  threads: 8
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: banked.out
+cases:
+- id: testcase1_0614
+  basename: testcase1_0614.txt
+  input: work/bench/iccad2024b/testcase1_0614.txt
+- id: testcase1_0812
+  basename: testcase1_0812.txt
+  input: work/bench/iccad2024b/testcase1_0812.txt
+- id: testcase2_0812
+  basename: testcase2_0812.txt
+  input: work/bench/iccad2024b/testcase2_0812.txt
+- id: testcase3
+  basename: testcase3.txt
+  input: work/bench/iccad2024b/testcase3.txt
+- id: hidden1
+  basename: hiddencase01.txt
+  input: work/bench/iccad2024b/hiddencase01.txt
+- id: hidden2
+  basename: hiddencase02.txt
+  input: work/bench/iccad2024b/hiddencase02.txt
+- id: hidden3
+  basename: hiddencase03.txt
+  input: work/bench/iccad2024b/hiddencase03.txt
+- id: hidden4
+  basename: hiddencase04.txt
+  input: work/bench/iccad2024b/hiddencase04.txt
+dev_cases:
+- testcase1_0614
+- testcase1_0812
+- testcase2_0812
+- testcase3
+held_cases:
+- hidden1
+- hidden2
+- hidden3
+- hidden4
+scoring:
+  adapter: adapters.iccad2024b
+  evaluator:
+    binary: work/bench/iccad2024b/final_checker
+    invocation:
+    - '{input}'
+    - '{output}'
+  evaluator_redistributable: false
+contest_protocol:
+  groups:
+    public_preliminary:
+    - testcase1_0614
+    public:
+    - testcase1_0812
+    - testcase2_0812
+    - testcase3
+    hidden:
+    - hidden1
+    - hidden2
+    - hidden3
+    - hidden4
+  official_final_groups:
+  - public
+  - hidden
+  scoring_status: full_scope_verified_weighted_cost
+  rule: Time-adjust checker cost, normalize to the same-design legal cohort minimum, multiply by the verified design
+    weight and sum over the seven final designs.
+  official_final_count: 7
+  case_weights:
+    testcase1_0812: 411680
+    testcase2_0812: 519031
+    testcase3: 336142
+    hidden1: 411710
+    hidden2: 519031
+    hidden3: 519031
+    hidden4: 336142
+evaluation_cases:
+- testcase1_0812
+- testcase2_0812
+- testcase3
+- hidden1
+- hidden2
+- hidden3
+- hidden4
+scoring_method: iccad24b_weighted_cost
+timed_cost: iccad23b

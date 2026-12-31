@@ -1,0 +1,115 @@
+{
+  "method": "rate",
+  "unit": "准确度与资源积分",
+  "rule": "准确度乘以资源系数，基础、用时、内存各占 70%、20%、10%。用时和内存按各例历史有效记录的范围线性折算，超出范围取对应端点。六例积分差取平均。",
+  "denominator": 100,
+  "requireAll": false,
+  "cases": [
+    {
+      "name": "crc32d16N_eval",
+      "weight": 0.16666666666666666,
+      "visible": false,
+      "solution": "OpenTimer 1.0.5"
+    },
+    {
+      "name": "cordic_core_eval",
+      "weight": 0.16666666666666666,
+      "visible": false,
+      "solution": "OpenTimer 1.0.5"
+    },
+    {
+      "name": "softusb_navre_eval",
+      "weight": 0.16666666666666666,
+      "visible": false,
+      "solution": "OpenTimer 1.0.5"
+    },
+    {
+      "name": "tip_master_eval",
+      "weight": 0.16666666666666666,
+      "visible": false,
+      "solution": "OpenTimer 1.0.5"
+    },
+    {
+      "name": "fft_ispd_eval",
+      "weight": 0.16666666666666666,
+      "visible": false,
+      "solution": "OpenTimer · 论文"
+    },
+    {
+      "name": "cordic_ispd_eval",
+      "weight": 0.16666666666666666,
+      "visible": false,
+      "solution": "OpenTimer 1.0.5"
+    }
+  ],
+  "resources": {
+    "crc32d16N_eval": {
+      "seconds": [
+        0.117174,
+        5.0
+      ],
+      "bytes": [
+        48877568,
+        100000000
+      ]
+    },
+    "cordic_core_eval": {
+      "seconds": [
+        1.092418,
+        29.0
+      ],
+      "bytes": [
+        100000000,
+        3012558848
+      ]
+    },
+    "softusb_navre_eval": {
+      "seconds": [
+        1.898056,
+        21.0
+      ],
+      "bytes": [
+        100000000,
+        2218512384
+      ]
+    },
+    "tip_master_eval": {
+      "seconds": [
+        4.806797,
+        64.0
+      ],
+      "bytes": [
+        600000000,
+        4477181952
+      ]
+    },
+    "fft_ispd_eval": {
+      "seconds": [
+        6.622323,
+        70.0
+      ],
+      "bytes": [
+        500000000,
+        3193163776
+      ]
+    },
+    "cordic_ispd_eval": {
+      "seconds": [
+        7.354395,
+        100.0
+      ],
+      "bytes": [
+        900000000,
+        5699977216
+      ]
+    }
+  },
+  "reference": [
+    90.68474591912421,
+    94.72148896551025,
+    99.22527893604702,
+    96.1927771236692,
+    95.79852484939342,
+    99.75147646573681
+  ]
+}

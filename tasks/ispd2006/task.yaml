@@ -1,0 +1,133 @@
+task_id: ispd2006
+name: 密度约束标准单元布局
+name_en: ISPD 2006 Placement Contest (Density-Constrained Standard-Cell Placement)
+domain: placement
+task_family: density_constrained_placement
+source:
+  org: ISPD
+  year: 2006
+  contest_task: Placement Contest
+language:
+- c
+- cpp
+- python
+objective:
+  name: scaled_hpwl
+  direction: minimize
+  unit: scaled_half_perimeter_wirelength
+  contest_score_formula: HPWL * (1 + clamp(0.04 * log2(cpu_s / median_cpu_s), -0.1, 0.1) + scaled_overflow_per_bin
+    / 100)
+timed_cost: ispd2006
+limits:
+  time_s: 43200
+  memory_bytes: 8000000000
+  memory_gb: 8
+  threads: 2
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{input_density_target}'
+  - '{output_dir}'
+  literal_inputs:
+  - input_density_target
+  entry_output: output.pl
+cases:
+- id: adaptec1
+  input: work/bench/ispd2006/adaptec1
+  basename: adaptec1
+  input_density_target: '0.6'
+- id: adaptec3
+  input: work/bench/ispd2006/adaptec3
+  basename: adaptec3
+  input_density_target: '0.6'
+- id: adaptec5
+  input: work/bench/ispd2006/adaptec5
+  basename: adaptec5
+  input_density_target: '0.5'
+- id: newblue1
+  input: work/bench/ispd2006/newblue1
+  basename: newblue1
+  input_density_target: '0.8'
+- id: newblue2
+  input: work/bench/ispd2006/newblue2
+  basename: newblue2
+  input_density_target: '0.9'
+- id: newblue3
+  input: work/bench/ispd2006/newblue3
+  basename: newblue3
+  input_density_target: '0.8'
+- id: newblue4
+  input: work/bench/ispd2006/newblue4
+  basename: newblue4
+  input_density_target: '0.5'
+- id: newblue5
+  input: work/bench/ispd2006/newblue5
+  basename: newblue5
+  input_density_target: '0.5'
+- id: newblue6
+  input: work/bench/ispd2006/newblue6
+  basename: newblue6
+  input_density_target: '0.8'
+- id: newblue7
+  input: work/bench/ispd2006/newblue7
+  basename: newblue7
+  input_density_target: '0.8'
+dev_cases:
+- adaptec1
+- adaptec3
+held_cases:
+- adaptec5
+- newblue1
+- newblue2
+- newblue3
+- newblue4
+- newblue5
+- newblue6
+- newblue7
+scoring:
+  comparison: lexicographic
+  comparison_metrics:
+  - hpwl
+  - scaled_overflow_per_bin
+  adapter: adapters.ispd2006
+  evaluator:
+    binary: work/bench/ispd2006/check_density_target_for_nw1.pl
+    invocation:
+    - '{input}/{basename}.nodes'
+    - '{output}'
+    - '{input}/{basename}.scl'
+    - '{input_density_target}'
+  evaluator_redistributable: true
+contest_protocol:
+  groups:
+    sample:
+    - adaptec1
+    - adaptec3
+    final:
+    - adaptec5
+    - newblue1
+    - newblue2
+    - newblue3
+    - newblue4
+    - newblue5
+    - newblue6
+    - newblue7
+  official_final_groups:
+  - final
+  official_final_count: 8
+  scoring_status: rule_verified
+  rule: Every placement must be legal (row-aligned, non-overlapping, N orientation, terminals fixed). Compute scaled_hpwl
+    = HPWL * (1 + scaled_overflow_per_bin / 100) on each of the eight official contest designs with its per-design
+    target density (applying transformed.list on newblue1); in timed contest ranking add clamp(0.04 * log2(cpu_s
+    / median_cpu_s), -0.1, 0.1) inside the multiplier. Lower is better.
+evaluation_cases:
+- adaptec5
+- newblue1
+- newblue2
+- newblue3
+- newblue4
+- newblue5
+- newblue6
+- newblue7
+scoring_method: ispd06_scaled_hpwl

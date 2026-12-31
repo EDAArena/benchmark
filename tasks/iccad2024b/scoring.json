@@ -1,0 +1,87 @@
+{
+  "method": "cost",
+  "unit": "触发器优化计时成本",
+  "rule": "保留时序、功耗、面积、拥挤成本，以各例历史用时中位数修正成本。逐例比较后按原题权重汇总。每例最低 −100 分。无效例记 −100 分，有效例的正负得分均计入加权平均。含无效例时，整题最高 0 分。",
+  "requireAll": true,
+  "cases": [
+    {
+      "name": "testcase1_0812",
+      "weight": 0.13485470722135035,
+      "visible": true,
+      "solution": "cadb0017"
+    },
+    {
+      "name": "testcase2_0812",
+      "weight": 0.1700198541192302,
+      "visible": true,
+      "solution": "cadb0027"
+    },
+    {
+      "name": "testcase3",
+      "weight": 0.11011059802467728,
+      "visible": true,
+      "solution": "cadb0027"
+    },
+    {
+      "name": "hidden1",
+      "weight": 0.1348645343716045,
+      "visible": false,
+      "solution": "cadb0027"
+    },
+    {
+      "name": "hidden2",
+      "weight": 0.1700198541192302,
+      "visible": false,
+      "solution": "cadb0017"
+    },
+    {
+      "name": "hidden3",
+      "weight": 0.1700198541192302,
+      "visible": false,
+      "solution": "cadb0017"
+    },
+    {
+      "name": "hidden4",
+      "weight": 0.11011059802467728,
+      "visible": false,
+      "solution": "cadb0027"
+    }
+  ],
+  "partialCredit": true,
+  "tieBreak": [
+    "valid",
+    "validGain"
+  ],
+  "resources": {
+    "testcase1_0812": {
+      "medianSeconds": 3.4865000000000004
+    },
+    "testcase2_0812": {
+      "medianSeconds": 16.3645
+    },
+    "testcase3": {
+      "medianSeconds": 4.334
+    },
+    "hidden1": {
+      "medianSeconds": 7.869999999999999
+    },
+    "hidden2": {
+      "medianSeconds": 15.433
+    },
+    "hidden3": {
+      "medianSeconds": 6.4185
+    },
+    "hidden4": {
+      "medianSeconds": 4.409
+    }
+  },
+  "reference": [
+    738800999.4692271,
+    773537.2769204136,
+    730713211.9940368,
+    31957420.274996094,
+    13184853.09414882,
+    55825785.585847296,
+    731598160.9164011
+  ]
+}

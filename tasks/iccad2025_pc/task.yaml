@@ -1,0 +1,189 @@
+task_id: iccad2025_pc
+name: 增量物理优化
+name_en: Incremental Placement Optimisation Beyond Detailed Placement
+domain: buffering_sizing
+task_family: buffering_sizing
+variant_of: ispd2026_bns
+source:
+  org: ICCAD
+  year: 2025
+  contest_task: Problem C
+language:
+- c
+- cpp
+- python
+objective:
+  name: native_design_metrics
+  direction: minimize
+  unit: HPWL, total power and absolute TNS (reported separately)
+  contest_score_formula: 1000*PPA_score + 50*D_score + 30*RT_score
+  contest_formula_status: verified for signed workbook columns only
+limits:
+  time_s: 7200
+  after_timeout: evaluate
+  memory_gb: 32
+  threads: 8
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '1.0'
+  - '1.0'
+  - '1.0'
+  - '{output}'
+  entry_output: sol.def
+cases:
+- id: ac97_top
+  input: work/bench/iccad2025_pc/ac97_top
+  input_platform: work/bench/iccad2025_pc/ASAP7
+  mount_platform_at: /devplatform
+  design_name: ac97_top
+  seed:
+    hpwl: 21975368
+    power: 0.137
+    tns_abs: 198025.67
+- id: aes
+  input: work/bench/iccad2025_pc/aes
+  input_platform: work/bench/iccad2025_pc/ASAP7
+  mount_platform_at: /devplatform
+  design_name: aes
+  seed:
+    hpwl: 20348468
+    power: 0.00856
+    tns_abs: 17865.68
+- id: aes_cipher_top
+  input: work/bench/iccad2025_pc/aes_cipher_top
+  input_platform: work/bench/iccad2025_pc/ASAP7
+  mount_platform_at: /devplatform
+  design_name: aes_cipher_top
+  seed:
+    hpwl: 41471460
+    power: 0.0205
+    tns_abs: 13967.72
+- id: ariane
+  input: work/bench/iccad2025_pc/ariane
+  input_platform: work/bench/iccad2025_pc/ASAP7
+  mount_platform_at: /devplatform
+  design_name: ariane
+  seed:
+    hpwl: 758493647
+    power: 0.0292
+    tns_abs: 3131.41
+- id: des
+  input: work/bench/iccad2025_pc/des
+  input_platform: work/bench/iccad2025_pc/ASAP7
+  mount_platform_at: /devplatform
+  design_name: des
+  seed:
+    hpwl: 6344680
+    power: 0.00388
+    tns_abs: 2152.59
+- id: pci_bridge32
+  input: work/bench/iccad2025_pc/pci_bridge32
+  input_platform: work/bench/iccad2025_pc/ASAP7
+  mount_platform_at: /devplatform
+  design_name: pci_bridge32
+  seed:
+    hpwl: 47137424
+    power: 0.119
+    tns_abs: 453299.44
+- id: NV_NVDLA_partition_c
+  design_name: NV_NVDLA_partition_c
+  input: work/bench/iccad2025_pc/NV_NVDLA_partition_c
+  input_platform: work/bench/iccad2025_pc/ASAP7
+  mount_platform_at: /devplatform
+- id: des3
+  design_name: des3
+  input: work/bench/iccad2025_pc/des3
+  input_platform: work/bench/iccad2025_pc/ASAP7
+  mount_platform_at: /devplatform
+- id: fpu
+  design_name: fpu
+  input: work/bench/iccad2025_pc/fpu
+  input_platform: work/bench/iccad2025_pc/ASAP7
+  mount_platform_at: /devplatform
+- id: mc_top
+  design_name: mc_top
+  input: work/bench/iccad2025_pc/mc_top
+  input_platform: work/bench/iccad2025_pc/ASAP7
+  mount_platform_at: /devplatform
+- id: mempool_tile_wrap
+  design_name: mempool_tile_wrap
+  input: work/bench/iccad2025_pc/mempool_tile_wrap
+  input_platform: work/bench/iccad2025_pc/ASAP7
+  mount_platform_at: /devplatform
+- id: netcard_fast
+  design_name: netcard_fast
+  input: work/bench/iccad2025_pc/netcard_fast
+  input_platform: work/bench/iccad2025_pc/ASAP7
+  mount_platform_at: /devplatform
+- id: tv80s
+  design_name: tv80s
+  input: work/bench/iccad2025_pc/tv80s
+  input_platform: work/bench/iccad2025_pc/ASAP7
+  mount_platform_at: /devplatform
+dev_cases:
+- ac97_top
+- aes
+- aes_cipher_top
+- ariane
+- des
+- pci_bridge32
+held_cases:
+- NV_NVDLA_partition_c
+- des3
+- fpu
+- mc_top
+- mempool_tile_wrap
+- netcard_fast
+- tv80s
+scoring:
+  adapter: adapters.iccad2025_pc
+  evaluator:
+    binary: /opt/eda-benchmark/host-tools/openroad/bazel-bin/openroad
+    script: work/bench/iccad2025_pc/openRoad_eval_script/eval_def.tcl
+    invocation:
+    - -exit
+    - '{patched_script}'
+  evaluator_redistributable: true
+functional_consistency: Liberty function/state signatures and buffered endpoint polarity against placed seed
+contest_protocol:
+  groups:
+    public:
+    - ac97_top
+    - aes
+    - aes_cipher_top
+    - ariane
+    - des
+    - pci_bridge32
+    hidden:
+    - NV_NVDLA_partition_c
+    - des3
+    - fpu
+    - mc_top
+    - mempool_tile_wrap
+    - netcard_fast
+    - tv80s
+  official_final_groups:
+  - public
+  - hidden
+  scoring_status: full_scope_native_metrics
+  rule: Using the workbook's signed improvement columns, each design score is 1000 times PPA_score plus 50 times
+    D_score plus 30 times RT_score.
+  official_final_count: 13
+  benchmark_rule: Compare validated native HPWL, power and TNS over all 13 designs.
+evaluation_cases:
+- ac97_top
+- aes
+- aes_cipher_top
+- ariane
+- des
+- pci_bridge32
+- NV_NVDLA_partition_c
+- des3
+- fpu
+- mc_top
+- mempool_tile_wrap
+- netcard_fast
+- tv80s
+scoring_method: native_case_results

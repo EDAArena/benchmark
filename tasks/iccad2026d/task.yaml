@@ -1,0 +1,135 @@
+task_id: iccad2026d
+name: 有用时钟偏斜时序修复
+name_en: Timing Fixing by Useful Skew
+domain: timing_optimization
+task_family: useful_skew
+scoring_status: OFFICIAL_METRICS_VERIFIED / OFFICIAL_COMPOSITE_SCORE_UNAVAILABLE
+source:
+  org: ICCAD
+  year: 2026
+  contest_task: Problem D (推廣題)
+  sponsor: Realtek Semiconductor Corp.
+language:
+- c
+- cpp
+- python
+objective:
+  name: timing_and_area
+  unit: vector
+  contest_score_formula: null
+  official_score: unavailable
+  official_score_reason: alpha/beta/gamma unpublished and per-testcase (Q&A A1, A6)
+limits:
+  time_s: 600
+  threads: 8
+run:
+  command:
+  - ./submit
+  - '{input}'
+  - '{output}'
+  entry_output: modified_clk_tree.structure
+  preserve_original_ancestry: true
+cases:
+- id: testcase0
+  basename: testcase0
+  input: work/bench/iccad2026d/released_0904/testcase0
+- id: testcase1
+  basename: testcase1
+  input: work/bench/iccad2026d/released_0904/testcase1
+- id: testcase2
+  basename: testcase2
+  input: work/bench/iccad2026d/released_0904/testcase2
+- id: testcase3
+  basename: testcase3
+  input: work/bench/iccad2026d/released_0904/testcase3
+- id: testcase4
+  basename: testcase4
+  input: work/bench/iccad2026d/released_0904/testcase4
+- id: benchmark3
+  basename: benchmark3
+  input: work/bench/iccad2026d/released_0904/benchmark3
+- id: benchmark7
+  basename: benchmark7
+  input: work/bench/iccad2026d/released_0904/benchmark7
+- id: benchmark13
+  basename: benchmark13
+  input: work/bench/iccad2026d/released_0904/benchmark13
+- id: benchmark16
+  basename: benchmark16
+  input: work/bench/iccad2026d/released_0904/benchmark16
+- id: benchmark17
+  basename: benchmark17
+  input: work/bench/iccad2026d/released_0904/benchmark17
+- id: benchmark18
+  basename: benchmark18
+  input: work/bench/iccad2026d/released_0904/benchmark18
+- id: benchmark19
+  basename: benchmark19
+  input: work/bench/iccad2026d/released_0904/benchmark19
+- id: benchmark20
+  basename: benchmark20
+  input: work/bench/iccad2026d/released_0904/benchmark20
+dev_cases:
+- testcase0
+- testcase1
+- testcase2
+- testcase3
+- testcase4
+held_cases:
+- benchmark3
+- benchmark7
+- benchmark13
+- benchmark16
+- benchmark17
+- benchmark18
+- benchmark19
+- benchmark20
+scoring:
+  adapter: adapters.iccad2026d
+  type: multi_objective
+  objectives:
+    setup_wns:
+      direction: maximize
+      unit: ns
+    setup_tns:
+      direction: maximize
+      unit: ns
+    hold_wns:
+      direction: maximize
+      unit: ns
+    hold_tns:
+      direction: maximize
+      unit: ns
+    area:
+      direction: minimize
+      unit: area
+  evaluator:
+    binary: work/bench/iccad2026d/checker
+    invocation:
+    - '{input}/clk_tree.structure'
+    - '{output}'
+    - '{input}/buf.lib'
+    - '{input}/FF_delay.rpt'
+    - '{input}/SS_delay.rpt'
+  evaluator_redistributable: false
+contest_protocol:
+  groups:
+    public:
+    - testcase0
+    - testcase1
+    - testcase2
+    - testcase3
+    - testcase4
+    hidden_alpha:
+    - benchmark3
+    - benchmark7
+    - benchmark13
+    released_unclassified:
+    - benchmark16
+    - benchmark17
+    - benchmark18
+    - benchmark19
+    - benchmark20
+  scoring_status: unpublished_weights
+  rule: Report the setup and hold timing metrics and area. The organizer varies and withholds the per-case coefficients.
+scoring_method: native_metrics_comparison

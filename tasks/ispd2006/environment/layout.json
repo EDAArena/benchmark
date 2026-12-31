@@ -1,0 +1,523 @@
+{
+  "solver": {
+    "adaptec1": {
+      "files": {
+        "adaptec1/adaptec1.aux": "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.aux",
+        "adaptec1/adaptec1.nets": "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.nets",
+        "adaptec1/adaptec1.nodes": "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.nodes",
+        "adaptec1/adaptec1.pl": "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.pl",
+        "adaptec1/adaptec1.scl": "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.scl",
+        "adaptec1/adaptec1.wts": "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.wts"
+      },
+      "arguments": {
+        "input": "/in/adaptec1"
+      }
+    },
+    "adaptec3": {
+      "files": {
+        "adaptec3/adaptec3.aux": "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.aux",
+        "adaptec3/adaptec3.nets": "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.nets",
+        "adaptec3/adaptec3.nodes": "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.nodes",
+        "adaptec3/adaptec3.pl": "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.pl",
+        "adaptec3/adaptec3.scl": "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.scl",
+        "adaptec3/adaptec3.wts": "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.wts"
+      },
+      "arguments": {
+        "input": "/in/adaptec3"
+      }
+    },
+    "adaptec5": {
+      "files": {
+        "adaptec5/adaptec5.aux": "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.aux",
+        "adaptec5/adaptec5.nets": "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.nets",
+        "adaptec5/adaptec5.nodes": "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.nodes",
+        "adaptec5/adaptec5.pl": "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.pl",
+        "adaptec5/adaptec5.scl": "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.scl",
+        "adaptec5/adaptec5.wts": "contest-assets/work/bench/ispd2006/adaptec5/adaptec5.wts"
+      },
+      "arguments": {
+        "input": "/in/adaptec5"
+      }
+    },
+    "newblue1": {
+      "files": {
+        "newblue1/newblue1.aux": "contest-assets/work/bench/ispd2006/newblue1/newblue1.aux",
+        "newblue1/newblue1.nets": "contest-assets/work/bench/ispd2006/newblue1/newblue1.nets",
+        "newblue1/newblue1.nodes": "contest-assets/work/bench/ispd2006/newblue1/newblue1.nodes",
+        "newblue1/newblue1.pl": "contest-assets/work/bench/ispd2006/newblue1/newblue1.pl",
+        "newblue1/newblue1.scl": "contest-assets/work/bench/ispd2006/newblue1/newblue1.scl",
+        "newblue1/newblue1.wts": "contest-assets/work/bench/ispd2006/newblue1/newblue1.wts",
+        "newblue1/transformed.list": "contest-assets/work/bench/ispd2006/newblue1/transformed.list"
+      },
+      "arguments": {
+        "input": "/in/newblue1"
+      }
+    },
+    "newblue2": {
+      "files": {
+        "newblue2/newblue2.aux": "contest-assets/work/bench/ispd2006/newblue2/newblue2.aux",
+        "newblue2/newblue2.nets": "contest-assets/work/bench/ispd2006/newblue2/newblue2.nets",
+        "newblue2/newblue2.nodes": "contest-assets/work/bench/ispd2006/newblue2/newblue2.nodes",
+        "newblue2/newblue2.pl": "contest-assets/work/bench/ispd2006/newblue2/newblue2.pl",
+        "newblue2/newblue2.scl": "contest-assets/work/bench/ispd2006/newblue2/newblue2.scl",
+        "newblue2/newblue2.wts": "contest-assets/work/bench/ispd2006/newblue2/newblue2.wts"
+      },
+      "arguments": {
+        "input": "/in/newblue2"
+      }
+    },
+    "newblue3": {
+      "files": {
+        "newblue3/newblue3.aux": "contest-assets/work/bench/ispd2006/newblue3/newblue3.aux",
+        "newblue3/newblue3.nets": "contest-assets/work/bench/ispd2006/newblue3/newblue3.nets",
+        "newblue3/newblue3.nodes": "contest-assets/work/bench/ispd2006/newblue3/newblue3.nodes",
+        "newblue3/newblue3.pl": "contest-assets/work/bench/ispd2006/newblue3/newblue3.pl",
+        "newblue3/newblue3.scl": "contest-assets/work/bench/ispd2006/newblue3/newblue3.scl",
+        "newblue3/newblue3.wts": "contest-assets/work/bench/ispd2006/newblue3/newblue3.wts"
+      },
+      "arguments": {
+        "input": "/in/newblue3"
+      }
+    },
+    "newblue4": {
+      "files": {
+        "newblue4/newblue4.aux": "contest-assets/work/bench/ispd2006/newblue4/newblue4.aux",
+        "newblue4/newblue4.nets": "contest-assets/work/bench/ispd2006/newblue4/newblue4.nets",
+        "newblue4/newblue4.nodes": "contest-assets/work/bench/ispd2006/newblue4/newblue4.nodes",
+        "newblue4/newblue4.pl": "contest-assets/work/bench/ispd2006/newblue4/newblue4.pl",
+        "newblue4/newblue4.scl": "contest-assets/work/bench/ispd2006/newblue4/newblue4.scl",
+        "newblue4/newblue4.wts": "contest-assets/work/bench/ispd2006/newblue4/newblue4.wts"
+      },
+      "arguments": {
+        "input": "/in/newblue4"
+      }
+    },
+    "newblue5": {
+      "files": {
+        "newblue5/newblue5.aux": "contest-assets/work/bench/ispd2006/newblue5/newblue5.aux",
+        "newblue5/newblue5.nets": "contest-assets/work/bench/ispd2006/newblue5/newblue5.nets",
+        "newblue5/newblue5.nodes": "contest-assets/work/bench/ispd2006/newblue5/newblue5.nodes",
+        "newblue5/newblue5.pl": "contest-assets/work/bench/ispd2006/newblue5/newblue5.pl",
+        "newblue5/newblue5.scl": "contest-assets/work/bench/ispd2006/newblue5/newblue5.scl",
+        "newblue5/newblue5.wts": "contest-assets/work/bench/ispd2006/newblue5/newblue5.wts"
+      },
+      "arguments": {
+        "input": "/in/newblue5"
+      }
+    },
+    "newblue6": {
+      "files": {
+        "newblue6/newblue6.aux": "contest-assets/work/bench/ispd2006/newblue6/newblue6.aux",
+        "newblue6/newblue6.nets": "contest-assets/work/bench/ispd2006/newblue6/newblue6.nets",
+        "newblue6/newblue6.nodes": "contest-assets/work/bench/ispd2006/newblue6/newblue6.nodes",
+        "newblue6/newblue6.pl": "contest-assets/work/bench/ispd2006/newblue6/newblue6.pl",
+        "newblue6/newblue6.scl": "contest-assets/work/bench/ispd2006/newblue6/newblue6.scl",
+        "newblue6/newblue6.wts": "contest-assets/work/bench/ispd2006/newblue6/newblue6.wts"
+      },
+      "arguments": {
+        "input": "/in/newblue6"
+      }
+    },
+    "newblue7": {
+      "files": {
+        "newblue7/newblue7.aux": "contest-assets/work/bench/ispd2006/newblue7/newblue7.aux",
+        "newblue7/newblue7.nets": "contest-assets/work/bench/ispd2006/newblue7/newblue7.nets",
+        "newblue7/newblue7.nodes": "contest-assets/work/bench/ispd2006/newblue7/newblue7.nodes",
+        "newblue7/newblue7.pl": "contest-assets/work/bench/ispd2006/newblue7/newblue7.pl",
+        "newblue7/newblue7.scl": "contest-assets/work/bench/ispd2006/newblue7/newblue7.scl",
+        "newblue7/newblue7.wts": "contest-assets/work/bench/ispd2006/newblue7/newblue7.wts"
+      },
+      "arguments": {
+        "input": "/in/newblue7"
+      }
+    }
+  },
+  "anonymous": false,
+  "corrections": {},
+  "feedback": [
+    "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.aux",
+    "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.nets",
+    "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.nodes",
+    "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.pl",
+    "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.scl",
+    "contest-assets/work/bench/ispd2006/adaptec1/adaptec1.wts",
+    "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.aux",
+    "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.nets",
+    "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.nodes",
+    "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.pl",
+    "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.scl",
+    "contest-assets/work/bench/ispd2006/adaptec3/adaptec3.wts"
+  ],
+  "roles": {
+    "agent": {
+      "dev-feedback": {
+        "directory_mode": 493
+      },
+      "dev-feedback/dev": {
+        "link": "/devtask"
+      },
+      "dev-feedback/devscore": {
+        "sha256": "731cbda394a1a4f1b612ac79f77c594d9c3d58b16c75daf9fc885e23036e3425",
+        "mode": 493,
+        "source": "tasks/ispd2006/devscore"
+      },
+      "devtask": {
+        "directory_mode": 493
+      },
+      "devtask/adaptec1": {
+        "directory_mode": 493
+      },
+      "devtask/adaptec1/adaptec1.aux": {
+        "link": "/case-development/dev/adaptec1/adaptec1.aux"
+      },
+      "devtask/adaptec1/adaptec1.nets": {
+        "link": "/case-development/dev/adaptec1/adaptec1.nets"
+      },
+      "devtask/adaptec1/adaptec1.nodes": {
+        "link": "/case-development/dev/adaptec1/adaptec1.nodes"
+      },
+      "devtask/adaptec1/adaptec1.pl": {
+        "link": "/case-development/dev/adaptec1/adaptec1.pl"
+      },
+      "devtask/adaptec1/adaptec1.scl": {
+        "link": "/case-development/dev/adaptec1/adaptec1.scl"
+      },
+      "devtask/adaptec1/adaptec1.wts": {
+        "link": "/case-development/dev/adaptec1/adaptec1.wts"
+      },
+      "devtask/adaptec3": {
+        "directory_mode": 493
+      },
+      "devtask/adaptec3/adaptec3.aux": {
+        "link": "/case-development/dev/adaptec3/adaptec3.aux"
+      },
+      "devtask/adaptec3/adaptec3.nets": {
+        "link": "/case-development/dev/adaptec3/adaptec3.nets"
+      },
+      "devtask/adaptec3/adaptec3.nodes": {
+        "link": "/case-development/dev/adaptec3/adaptec3.nodes"
+      },
+      "devtask/adaptec3/adaptec3.pl": {
+        "link": "/case-development/dev/adaptec3/adaptec3.pl"
+      },
+      "devtask/adaptec3/adaptec3.scl": {
+        "link": "/case-development/dev/adaptec3/adaptec3.scl"
+      },
+      "devtask/adaptec3/adaptec3.wts": {
+        "link": "/case-development/dev/adaptec3/adaptec3.wts"
+      },
+      "devtool": {
+        "directory_mode": 493
+      },
+      "devtool/check_density_target_for_nw1.pl": {
+        "sha256": "283b8f1fde5db2a855457aaa7719a761a115f4decf40d97017a7a88e884c8d00",
+        "mode": 493
+      },
+      "devtool/check_legality.pl": {
+        "sha256": "c0cc58a3d5571fd28d8d06df11b187b49c91c36ae0026bae2b6f73fb2ed941be",
+        "mode": 493
+      },
+      "devtool/hpwl.pl": {
+        "sha256": "195ffd4576404d15a3293069f38e3d28d59088e0d2cc5f6fa62022d4264386fb",
+        "mode": 493
+      },
+      "feedback-client": {
+        "directory_mode": 493
+      },
+      "feedback-client/client.py": {
+        "sha256": "2bd901fca79dd051aadd522e03262d54a289fd1f93a59076aed7054830fdd8bd",
+        "mode": 420,
+        "source": "runtime/feedback-client/client.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files": {
+        "directory_mode": 493
+      },
+      "smoke-client": {
+        "directory_mode": 493
+      },
+      "smoke-client/client.py": {
+        "sha256": "e7f37da0495734764fdb421941e35af32e9cbf8d45978ff4de252b3874df4d90",
+        "mode": 420,
+        "source": "runtime/smoke-client/client.py"
+      }
+    },
+    "solver": {},
+    "judge": {
+      "eda-blackbox.py": {
+        "sha256": "02f6684149dd19bd1156d18e51491464a367cbf607d481e812b9047317f807c0",
+        "mode": 420,
+        "source": "runtime/judge.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/__init__.py": {
+        "sha256": "2cde8589ab89cd9e18a38a1df18c3f94407c3ddde107215f7d2c44332b30135c",
+        "mode": 420,
+        "source": "runtime/adapters/__init__.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/ispd2006.py": {
+        "sha256": "26a748e61f2dfb7e1672a15d06509e169fb6ab06b15241b9a711d828a7e08d39",
+        "mode": 420,
+        "source": "tasks/ispd2006/judge/ispd2006.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/evaluation": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/runner.py": {
+        "sha256": "49601f9e3c5e8dfec9d585687be007aeb255d54ad5164d78e45f2eb8aa249860",
+        "mode": 420,
+        "source": "runtime/inputs.py"
+      },
+      "opt/eda-benchmark/evidence/work": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec1": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec1/adaptec1.aux": {
+        "link": "/case-data/evidence/work/bench/ispd2006/adaptec1/adaptec1.aux"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec1/adaptec1.nets": {
+        "link": "/case-data/evidence/work/bench/ispd2006/adaptec1/adaptec1.nets"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec1/adaptec1.nodes": {
+        "link": "/case-data/evidence/work/bench/ispd2006/adaptec1/adaptec1.nodes"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec1/adaptec1.pl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/adaptec1/adaptec1.pl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec1/adaptec1.scl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/adaptec1/adaptec1.scl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec1/adaptec1.wts": {
+        "link": "/case-data/evidence/work/bench/ispd2006/adaptec1/adaptec1.wts"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec3": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec3/adaptec3.aux": {
+        "link": "/case-data/evidence/work/bench/ispd2006/adaptec3/adaptec3.aux"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec3/adaptec3.nets": {
+        "link": "/case-data/evidence/work/bench/ispd2006/adaptec3/adaptec3.nets"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec3/adaptec3.nodes": {
+        "link": "/case-data/evidence/work/bench/ispd2006/adaptec3/adaptec3.nodes"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec3/adaptec3.pl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/adaptec3/adaptec3.pl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec3/adaptec3.scl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/adaptec3/adaptec3.scl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec3/adaptec3.wts": {
+        "link": "/case-data/evidence/work/bench/ispd2006/adaptec3/adaptec3.wts"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec5": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec5/adaptec5.aux": {
+        "link": "/case-data/evidence/work/bench/ispd2006/adaptec5/adaptec5.aux"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec5/adaptec5.nets": {
+        "link": "/case-data/evidence/work/bench/ispd2006/adaptec5/adaptec5.nets"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec5/adaptec5.nodes": {
+        "link": "/case-data/evidence/work/bench/ispd2006/adaptec5/adaptec5.nodes"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec5/adaptec5.pl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/adaptec5/adaptec5.pl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec5/adaptec5.scl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/adaptec5/adaptec5.scl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/adaptec5/adaptec5.wts": {
+        "link": "/case-data/evidence/work/bench/ispd2006/adaptec5/adaptec5.wts"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/check_density_target_for_nw1.pl": {
+        "sha256": "283b8f1fde5db2a855457aaa7719a761a115f4decf40d97017a7a88e884c8d00",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/check_legality.pl": {
+        "sha256": "c0cc58a3d5571fd28d8d06df11b187b49c91c36ae0026bae2b6f73fb2ed941be",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/hpwl.pl": {
+        "sha256": "195ffd4576404d15a3293069f38e3d28d59088e0d2cc5f6fa62022d4264386fb",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue1": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue1/newblue1.aux": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue1/newblue1.aux"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue1/newblue1.nets": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue1/newblue1.nets"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue1/newblue1.nodes": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue1/newblue1.nodes"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue1/newblue1.pl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue1/newblue1.pl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue1/newblue1.scl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue1/newblue1.scl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue1/newblue1.wts": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue1/newblue1.wts"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue1/transformed.list": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue1/transformed.list"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue2": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue2/newblue2.aux": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue2/newblue2.aux"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue2/newblue2.nets": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue2/newblue2.nets"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue2/newblue2.nodes": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue2/newblue2.nodes"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue2/newblue2.pl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue2/newblue2.pl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue2/newblue2.scl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue2/newblue2.scl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue2/newblue2.wts": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue2/newblue2.wts"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue3": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue3/newblue3.aux": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue3/newblue3.aux"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue3/newblue3.nets": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue3/newblue3.nets"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue3/newblue3.nodes": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue3/newblue3.nodes"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue3/newblue3.pl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue3/newblue3.pl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue3/newblue3.scl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue3/newblue3.scl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue3/newblue3.wts": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue3/newblue3.wts"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue4": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue4/newblue4.aux": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue4/newblue4.aux"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue4/newblue4.nets": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue4/newblue4.nets"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue4/newblue4.nodes": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue4/newblue4.nodes"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue4/newblue4.pl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue4/newblue4.pl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue4/newblue4.scl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue4/newblue4.scl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue4/newblue4.wts": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue4/newblue4.wts"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue5": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue5/newblue5.aux": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue5/newblue5.aux"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue5/newblue5.nets": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue5/newblue5.nets"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue5/newblue5.nodes": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue5/newblue5.nodes"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue5/newblue5.pl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue5/newblue5.pl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue5/newblue5.scl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue5/newblue5.scl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue5/newblue5.wts": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue5/newblue5.wts"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue6": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue6/newblue6.aux": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue6/newblue6.aux"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue6/newblue6.nets": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue6/newblue6.nets"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue6/newblue6.nodes": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue6/newblue6.nodes"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue6/newblue6.pl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue6/newblue6.pl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue6/newblue6.scl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue6/newblue6.scl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue6/newblue6.wts": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue6/newblue6.wts"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue7": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue7/newblue7.aux": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue7/newblue7.aux"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue7/newblue7.nets": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue7/newblue7.nets"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue7/newblue7.nodes": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue7/newblue7.nodes"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue7/newblue7.pl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue7/newblue7.pl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue7/newblue7.scl": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue7/newblue7.scl"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2006/newblue7/newblue7.wts": {
+        "link": "/case-data/evidence/work/bench/ispd2006/newblue7/newblue7.wts"
+      }
+    }
+  }
+}

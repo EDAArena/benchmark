@@ -1,0 +1,769 @@
+{
+  "solver": {
+    "s1r1": {
+      "files": {
+        "s1r1/s1r1": "contest-assets/work/bench/ispd2009/s1r1/s1r1"
+      },
+      "links": {
+        "s1r1/clkinv0.subckt": "/opt/eda-solver-files/clkinv0.subckt",
+        "s1r1/clkinv1.subckt": "/opt/eda-solver-files/clkinv1.subckt"
+      },
+      "arguments": {
+        "input": "/in/s1r1"
+      }
+    },
+    "s2r1": {
+      "files": {
+        "s2r1/s2r1": "contest-assets/work/bench/ispd2009/s2r1/s2r1"
+      },
+      "links": {
+        "s2r1/clkinv0.subckt": "/opt/eda-solver-files/clkinv0.subckt",
+        "s2r1/clkinv1.subckt": "/opt/eda-solver-files/clkinv1.subckt"
+      },
+      "arguments": {
+        "input": "/in/s2r1"
+      }
+    },
+    "s3r1": {
+      "files": {
+        "s3r1/s3r1": "contest-assets/work/bench/ispd2009/s3r1/s3r1"
+      },
+      "links": {
+        "s3r1/clkinv0.subckt": "/opt/eda-solver-files/clkinv0.subckt",
+        "s3r1/clkinv1.subckt": "/opt/eda-solver-files/clkinv1.subckt"
+      },
+      "arguments": {
+        "input": "/in/s3r1"
+      }
+    },
+    "s4r3": {
+      "files": {
+        "s4r3/s4r3": "contest-assets/work/bench/ispd2009/s4r3/s4r3"
+      },
+      "links": {
+        "s4r3/clkinv0.subckt": "/opt/eda-solver-files/clkinv0.subckt",
+        "s4r3/clkinv1.subckt": "/opt/eda-solver-files/clkinv1.subckt"
+      },
+      "arguments": {
+        "input": "/in/s4r3"
+      }
+    },
+    "ispd09f11": {
+      "files": {
+        "ispd09f11/ispd09f11": "contest-assets/work/bench/ispd2009/ispd09f11/ispd09f11"
+      },
+      "links": {
+        "ispd09f11/clkinv0.subckt": "/opt/eda-solver-files/clkinv0.subckt",
+        "ispd09f11/clkinv1.subckt": "/opt/eda-solver-files/clkinv1.subckt"
+      },
+      "arguments": {
+        "input": "/in/ispd09f11"
+      }
+    },
+    "ispd09f12": {
+      "files": {
+        "ispd09f12/ispd09f12": "contest-assets/work/bench/ispd2009/ispd09f12/ispd09f12"
+      },
+      "links": {
+        "ispd09f12/clkinv0.subckt": "/opt/eda-solver-files/clkinv0.subckt",
+        "ispd09f12/clkinv1.subckt": "/opt/eda-solver-files/clkinv1.subckt"
+      },
+      "arguments": {
+        "input": "/in/ispd09f12"
+      }
+    },
+    "ispd09f21": {
+      "files": {
+        "ispd09f21/ispd09f21": "contest-assets/work/bench/ispd2009/ispd09f21/ispd09f21"
+      },
+      "links": {
+        "ispd09f21/clkinv0.subckt": "/opt/eda-solver-files/clkinv0.subckt",
+        "ispd09f21/clkinv1.subckt": "/opt/eda-solver-files/clkinv1.subckt"
+      },
+      "arguments": {
+        "input": "/in/ispd09f21"
+      }
+    },
+    "ispd09f22": {
+      "files": {
+        "ispd09f22/ispd09f22": "contest-assets/work/bench/ispd2009/ispd09f22/ispd09f22"
+      },
+      "links": {
+        "ispd09f22/clkinv0.subckt": "/opt/eda-solver-files/clkinv0.subckt",
+        "ispd09f22/clkinv1.subckt": "/opt/eda-solver-files/clkinv1.subckt"
+      },
+      "arguments": {
+        "input": "/in/ispd09f22"
+      }
+    },
+    "ispd09f31": {
+      "files": {
+        "ispd09f31/ispd09f31": "contest-assets/work/bench/ispd2009/ispd09f31/ispd09f31"
+      },
+      "links": {
+        "ispd09f31/clkinv0.subckt": "/opt/eda-solver-files/clkinv0.subckt",
+        "ispd09f31/clkinv1.subckt": "/opt/eda-solver-files/clkinv1.subckt"
+      },
+      "arguments": {
+        "input": "/in/ispd09f31"
+      }
+    },
+    "ispd09f32": {
+      "files": {
+        "ispd09f32/ispd09f32": "contest-assets/work/bench/ispd2009/ispd09f32/ispd09f32"
+      },
+      "links": {
+        "ispd09f32/clkinv0.subckt": "/opt/eda-solver-files/clkinv0.subckt",
+        "ispd09f32/clkinv1.subckt": "/opt/eda-solver-files/clkinv1.subckt"
+      },
+      "arguments": {
+        "input": "/in/ispd09f32"
+      }
+    },
+    "ispd09fnb1": {
+      "files": {
+        "ispd09fnb1/ispd09fnb1": "contest-assets/work/bench/ispd2009/ispd09fnb1/ispd09fnb1"
+      },
+      "links": {
+        "ispd09fnb1/clkinv0.subckt": "/opt/eda-solver-files/clkinv0.subckt",
+        "ispd09fnb1/clkinv1.subckt": "/opt/eda-solver-files/clkinv1.subckt"
+      },
+      "arguments": {
+        "input": "/in/ispd09fnb1"
+      }
+    }
+  },
+  "anonymous": false,
+  "corrections": {},
+  "feedback": [
+    "contest-assets/work/bench/ispd2009/s1r1/s1r1",
+    "contest-assets/work/bench/ispd2009/s2r1/s2r1",
+    "contest-assets/work/bench/ispd2009/s3r1/s3r1",
+    "contest-assets/work/bench/ispd2009/s4r3/s4r3"
+  ],
+  "roles": {
+    "agent": {
+      "dev-feedback": {
+        "directory_mode": 493
+      },
+      "dev-feedback/dev": {
+        "link": "/devtask"
+      },
+      "dev-feedback/devscore": {
+        "sha256": "8683bfc82dd542d2f1ddcc08ee95673f4f284857308396d92ebec34bba468943",
+        "mode": 493,
+        "source": "tasks/ispd2009_cts/devscore"
+      },
+      "devtask": {
+        "directory_mode": 493
+      },
+      "devtask/s1r1": {
+        "directory_mode": 493
+      },
+      "devtask/s1r1/clkinv0.subckt": {
+        "link": "/opt/eda-development-files/s1r1/clkinv0.subckt"
+      },
+      "devtask/s1r1/clkinv1.subckt": {
+        "link": "/opt/eda-development-files/s1r1/clkinv1.subckt"
+      },
+      "devtask/s1r1/s1r1": {
+        "link": "/case-development/dev/s1r1/s1r1"
+      },
+      "devtask/s2r1": {
+        "directory_mode": 493
+      },
+      "devtask/s2r1/clkinv0.subckt": {
+        "link": "/opt/eda-development-files/s2r1/clkinv0.subckt"
+      },
+      "devtask/s2r1/clkinv1.subckt": {
+        "link": "/opt/eda-development-files/s2r1/clkinv1.subckt"
+      },
+      "devtask/s2r1/s2r1": {
+        "link": "/case-development/dev/s2r1/s2r1"
+      },
+      "devtask/s3r1": {
+        "directory_mode": 493
+      },
+      "devtask/s3r1/clkinv0.subckt": {
+        "link": "/opt/eda-development-files/s3r1/clkinv0.subckt"
+      },
+      "devtask/s3r1/clkinv1.subckt": {
+        "link": "/opt/eda-development-files/s3r1/clkinv1.subckt"
+      },
+      "devtask/s3r1/s3r1": {
+        "link": "/case-development/dev/s3r1/s3r1"
+      },
+      "devtask/s4r3": {
+        "directory_mode": 493
+      },
+      "devtask/s4r3/clkinv0.subckt": {
+        "link": "/opt/eda-development-files/s4r3/clkinv0.subckt"
+      },
+      "devtask/s4r3/clkinv1.subckt": {
+        "link": "/opt/eda-development-files/s4r3/clkinv1.subckt"
+      },
+      "devtask/s4r3/s4r3": {
+        "link": "/case-development/dev/s4r3/s4r3"
+      },
+      "devtool": {
+        "directory_mode": 493
+      },
+      "devtool/clkinv0.subckt": {
+        "sha256": "af2642eefcddca1bf35691bc097c71be931a02a968205d803eddcf0ec713decc",
+        "mode": 420
+      },
+      "devtool/clkinv1.subckt": {
+        "sha256": "633be75f543ea7f4dffa2945fa5838bf68c86b8213d8577c2bd2cae14bbbd84f",
+        "mode": 420
+      },
+      "devtool/eval2009v10.pl": {
+        "sha256": "b7dcaf0746f6303e8d26e30890a19a54784d95b64850220c2cdff823d98dae61",
+        "mode": 493
+      },
+      "devtool/tuned_45nm_HP.pm": {
+        "sha256": "bc5a813b02bda9ed0c6a6a6d3dac84226f3296d8819a8ad6efc9204248e3410e",
+        "mode": 420
+      },
+      "feedback-client": {
+        "directory_mode": 493
+      },
+      "feedback-client/client.py": {
+        "sha256": "2bd901fca79dd051aadd522e03262d54a289fd1f93a59076aed7054830fdd8bd",
+        "mode": 420,
+        "source": "runtime/feedback-client/client.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files/s1r1": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files/s1r1/clkinv0.subckt": {
+        "sha256": "af2642eefcddca1bf35691bc097c71be931a02a968205d803eddcf0ec713decc",
+        "mode": 420
+      },
+      "opt/eda-development-files/s1r1/clkinv1.subckt": {
+        "sha256": "633be75f543ea7f4dffa2945fa5838bf68c86b8213d8577c2bd2cae14bbbd84f",
+        "mode": 420
+      },
+      "opt/eda-development-files/s2r1": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files/s2r1/clkinv0.subckt": {
+        "sha256": "af2642eefcddca1bf35691bc097c71be931a02a968205d803eddcf0ec713decc",
+        "mode": 420
+      },
+      "opt/eda-development-files/s2r1/clkinv1.subckt": {
+        "sha256": "633be75f543ea7f4dffa2945fa5838bf68c86b8213d8577c2bd2cae14bbbd84f",
+        "mode": 420
+      },
+      "opt/eda-development-files/s3r1": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files/s3r1/clkinv0.subckt": {
+        "sha256": "af2642eefcddca1bf35691bc097c71be931a02a968205d803eddcf0ec713decc",
+        "mode": 420
+      },
+      "opt/eda-development-files/s3r1/clkinv1.subckt": {
+        "sha256": "633be75f543ea7f4dffa2945fa5838bf68c86b8213d8577c2bd2cae14bbbd84f",
+        "mode": 420
+      },
+      "opt/eda-development-files/s4r3": {
+        "directory_mode": 493
+      },
+      "opt/eda-development-files/s4r3/clkinv0.subckt": {
+        "sha256": "af2642eefcddca1bf35691bc097c71be931a02a968205d803eddcf0ec713decc",
+        "mode": 420
+      },
+      "opt/eda-development-files/s4r3/clkinv1.subckt": {
+        "sha256": "633be75f543ea7f4dffa2945fa5838bf68c86b8213d8577c2bd2cae14bbbd84f",
+        "mode": 420
+      },
+      "opt/ngspice": {
+        "directory_mode": 493
+      },
+      "opt/ngspice/lib": {
+        "directory_mode": 493
+      },
+      "opt/ngspice/lib/libICE.so.6": {
+        "sha256": "899ff245d50d4f1a7bb114d13b6200f42f93696ad93f38020c6ed7c84a5a943e",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libSM.so.6": {
+        "sha256": "c9301f0ff852c0edcfc766f91c5df4f73b1b300c0303ac188524154588892fd0",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libX11.so.6": {
+        "sha256": "edd2ddf6e00a81c40b8645f7dbb6d6603c6a0a78d583bdbe7491d8a84de6e3b6",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXau.so.6": {
+        "sha256": "8040da3f8516c1acfe39f04ff022480cdb273705ba5e7a4ca70bbdb1527cd67a",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXaw.so.7": {
+        "sha256": "18e0e839eb69d2abe4f025c288582f88e6cc8264efd3d66a9cd51e8350833ac9",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXdmcp.so.6": {
+        "sha256": "667d97d6da16016400ab10de9f83ef4ab209ceb6adf68ff9650225ec13e723b0",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXext.so.6": {
+        "sha256": "2907e6a996465de5b32a0dd10534d4416b87f1dee5670aaa7b19301a1fc93f44",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXmu.so.6": {
+        "sha256": "5dd17c27af809f60078aefd39bb89b763beeca5bbf30f204e6f1597f3cdf227f",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXpm.so.4": {
+        "sha256": "1aeac465f86985fbeb48f47aa77ed5024126d30acc1c279eb418df63d7090e3d",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXt.so.6": {
+        "sha256": "267143b6258b866a522e9cff8db1e11ed95acb4fe23c56d9224e71afe617b0b8",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libbsd.so.0": {
+        "sha256": "e86cd4f0019f42c2ba5e60602e0edc8694d2948377d98c3654d0f6bddb5254bb",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libfftw3.so.3": {
+        "sha256": "b5cc02c4d360b5b20111cb0a251f8368af8c9ce3145357f5ba54c51ac4ca9b35",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libmd.so.0": {
+        "sha256": "423e18586b6ea740f4465afd64f7a9a4cb7264ed979c8e7256f9085af5345fef",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libreadline.so.8": {
+        "sha256": "0a079f958147699f7bb5bf228406a5d878dc2387fe9cdc5cce6f3e35e20380fc",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libtinfo.so.6": {
+        "sha256": "e6089d7bb95eee5b545f3770dd69095b0bca47d26701cad145af429561d16306",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libuuid.so.1": {
+        "sha256": "78d7f4d6f27b7dffc1c84dfe2f83e84aefa6f6ceeffc6ac4bc41f9fbc61cb84e",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libxcb.so.1": {
+        "sha256": "7958a0136b121bdc4c708968569ad152a9ed208ab026e2537b1005dde64ca440",
+        "mode": 420
+      },
+      "opt/ngspice/ngspice": {
+        "sha256": "3d8d5860437471ce39c3e9086468b2d241bd86555a2d9615f7e3808041cc9c90",
+        "mode": 493
+      },
+      "smoke-client": {
+        "directory_mode": 493
+      },
+      "smoke-client/client.py": {
+        "sha256": "e7f37da0495734764fdb421941e35af32e9cbf8d45978ff4de252b3874df4d90",
+        "mode": 420,
+        "source": "runtime/smoke-client/client.py"
+      },
+      "usr": {
+        "directory_mode": 493
+      },
+      "usr/local": {
+        "directory_mode": 493
+      },
+      "usr/local/bin": {
+        "directory_mode": 493
+      },
+      "usr/local/bin/ngspice": {
+        "sha256": "73535a29ef5deb479dbeb539b3ddd8f543df1f14f269f2b6d036bb16a5439851",
+        "mode": 493
+      }
+    },
+    "solver": {
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-solver-files": {
+        "directory_mode": 493
+      },
+      "opt/eda-solver-files/clkinv0.subckt": {
+        "sha256": "af2642eefcddca1bf35691bc097c71be931a02a968205d803eddcf0ec713decc",
+        "mode": 420
+      },
+      "opt/eda-solver-files/clkinv1.subckt": {
+        "sha256": "633be75f543ea7f4dffa2945fa5838bf68c86b8213d8577c2bd2cae14bbbd84f",
+        "mode": 420
+      },
+      "opt/ngspice": {
+        "directory_mode": 493
+      },
+      "opt/ngspice/lib": {
+        "directory_mode": 493
+      },
+      "opt/ngspice/lib/libICE.so.6": {
+        "sha256": "899ff245d50d4f1a7bb114d13b6200f42f93696ad93f38020c6ed7c84a5a943e",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libSM.so.6": {
+        "sha256": "c9301f0ff852c0edcfc766f91c5df4f73b1b300c0303ac188524154588892fd0",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libX11.so.6": {
+        "sha256": "edd2ddf6e00a81c40b8645f7dbb6d6603c6a0a78d583bdbe7491d8a84de6e3b6",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXau.so.6": {
+        "sha256": "8040da3f8516c1acfe39f04ff022480cdb273705ba5e7a4ca70bbdb1527cd67a",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXaw.so.7": {
+        "sha256": "18e0e839eb69d2abe4f025c288582f88e6cc8264efd3d66a9cd51e8350833ac9",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXdmcp.so.6": {
+        "sha256": "667d97d6da16016400ab10de9f83ef4ab209ceb6adf68ff9650225ec13e723b0",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXext.so.6": {
+        "sha256": "2907e6a996465de5b32a0dd10534d4416b87f1dee5670aaa7b19301a1fc93f44",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXmu.so.6": {
+        "sha256": "5dd17c27af809f60078aefd39bb89b763beeca5bbf30f204e6f1597f3cdf227f",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXpm.so.4": {
+        "sha256": "1aeac465f86985fbeb48f47aa77ed5024126d30acc1c279eb418df63d7090e3d",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXt.so.6": {
+        "sha256": "267143b6258b866a522e9cff8db1e11ed95acb4fe23c56d9224e71afe617b0b8",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libbsd.so.0": {
+        "sha256": "e86cd4f0019f42c2ba5e60602e0edc8694d2948377d98c3654d0f6bddb5254bb",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libfftw3.so.3": {
+        "sha256": "b5cc02c4d360b5b20111cb0a251f8368af8c9ce3145357f5ba54c51ac4ca9b35",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libmd.so.0": {
+        "sha256": "423e18586b6ea740f4465afd64f7a9a4cb7264ed979c8e7256f9085af5345fef",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libreadline.so.8": {
+        "sha256": "0a079f958147699f7bb5bf228406a5d878dc2387fe9cdc5cce6f3e35e20380fc",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libtinfo.so.6": {
+        "sha256": "e6089d7bb95eee5b545f3770dd69095b0bca47d26701cad145af429561d16306",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libuuid.so.1": {
+        "sha256": "78d7f4d6f27b7dffc1c84dfe2f83e84aefa6f6ceeffc6ac4bc41f9fbc61cb84e",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libxcb.so.1": {
+        "sha256": "7958a0136b121bdc4c708968569ad152a9ed208ab026e2537b1005dde64ca440",
+        "mode": 420
+      },
+      "opt/ngspice/ngspice": {
+        "sha256": "3d8d5860437471ce39c3e9086468b2d241bd86555a2d9615f7e3808041cc9c90",
+        "mode": 493
+      }
+    },
+    "judge": {
+      "eda-blackbox.py": {
+        "sha256": "02f6684149dd19bd1156d18e51491464a367cbf607d481e812b9047317f807c0",
+        "mode": 420,
+        "source": "runtime/judge.py"
+      },
+      "opt": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/__init__.py": {
+        "sha256": "2cde8589ab89cd9e18a38a1df18c3f94407c3ddde107215f7d2c44332b30135c",
+        "mode": 420,
+        "source": "runtime/adapters/__init__.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/adapters/ispd2009_cts.py": {
+        "sha256": "64df3c631c1c2bca56c52ee79e4ea12cb6770825077506b09e285b55cff613e3",
+        "mode": 420,
+        "source": "tasks/ispd2009_cts/judge/ispd2009_cts.py"
+      },
+      "opt/eda-benchmark/evidence/benchmark/evaluation": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/benchmark/runner.py": {
+        "sha256": "49601f9e3c5e8dfec9d585687be007aeb255d54ad5164d78e45f2eb8aa249860",
+        "mode": 420,
+        "source": "runtime/inputs.py"
+      },
+      "opt/eda-benchmark/evidence/work": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/eval2009v10.pl": {
+        "sha256": "b7dcaf0746f6303e8d26e30890a19a54784d95b64850220c2cdff823d98dae61",
+        "mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f11": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f11/clkinv0.subckt": {
+        "sha256": "af2642eefcddca1bf35691bc097c71be931a02a968205d803eddcf0ec713decc",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f11/clkinv1.subckt": {
+        "sha256": "633be75f543ea7f4dffa2945fa5838bf68c86b8213d8577c2bd2cae14bbbd84f",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f11/ispd09f11": {
+        "link": "/case-data/evidence/work/bench/ispd2009/ispd09f11/ispd09f11"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f12": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f12/clkinv0.subckt": {
+        "sha256": "af2642eefcddca1bf35691bc097c71be931a02a968205d803eddcf0ec713decc",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f12/clkinv1.subckt": {
+        "sha256": "633be75f543ea7f4dffa2945fa5838bf68c86b8213d8577c2bd2cae14bbbd84f",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f12/ispd09f12": {
+        "link": "/case-data/evidence/work/bench/ispd2009/ispd09f12/ispd09f12"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f21": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f21/clkinv0.subckt": {
+        "sha256": "af2642eefcddca1bf35691bc097c71be931a02a968205d803eddcf0ec713decc",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f21/clkinv1.subckt": {
+        "sha256": "633be75f543ea7f4dffa2945fa5838bf68c86b8213d8577c2bd2cae14bbbd84f",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f21/ispd09f21": {
+        "link": "/case-data/evidence/work/bench/ispd2009/ispd09f21/ispd09f21"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f22": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f22/clkinv0.subckt": {
+        "sha256": "af2642eefcddca1bf35691bc097c71be931a02a968205d803eddcf0ec713decc",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f22/clkinv1.subckt": {
+        "sha256": "633be75f543ea7f4dffa2945fa5838bf68c86b8213d8577c2bd2cae14bbbd84f",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f22/ispd09f22": {
+        "link": "/case-data/evidence/work/bench/ispd2009/ispd09f22/ispd09f22"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f31": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f31/clkinv0.subckt": {
+        "sha256": "af2642eefcddca1bf35691bc097c71be931a02a968205d803eddcf0ec713decc",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f31/clkinv1.subckt": {
+        "sha256": "633be75f543ea7f4dffa2945fa5838bf68c86b8213d8577c2bd2cae14bbbd84f",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f31/ispd09f31": {
+        "link": "/case-data/evidence/work/bench/ispd2009/ispd09f31/ispd09f31"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f32": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f32/clkinv0.subckt": {
+        "sha256": "af2642eefcddca1bf35691bc097c71be931a02a968205d803eddcf0ec713decc",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f32/clkinv1.subckt": {
+        "sha256": "633be75f543ea7f4dffa2945fa5838bf68c86b8213d8577c2bd2cae14bbbd84f",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09f32/ispd09f32": {
+        "link": "/case-data/evidence/work/bench/ispd2009/ispd09f32/ispd09f32"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09fnb1": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09fnb1/clkinv0.subckt": {
+        "sha256": "af2642eefcddca1bf35691bc097c71be931a02a968205d803eddcf0ec713decc",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09fnb1/clkinv1.subckt": {
+        "sha256": "633be75f543ea7f4dffa2945fa5838bf68c86b8213d8577c2bd2cae14bbbd84f",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/ispd09fnb1/ispd09fnb1": {
+        "link": "/case-data/evidence/work/bench/ispd2009/ispd09fnb1/ispd09fnb1"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/s1r1": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/s1r1/clkinv0.subckt": {
+        "sha256": "af2642eefcddca1bf35691bc097c71be931a02a968205d803eddcf0ec713decc",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/s1r1/clkinv1.subckt": {
+        "sha256": "633be75f543ea7f4dffa2945fa5838bf68c86b8213d8577c2bd2cae14bbbd84f",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/s1r1/s1r1": {
+        "link": "/case-data/evidence/work/bench/ispd2009/s1r1/s1r1"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/s2r1": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/s2r1/clkinv0.subckt": {
+        "sha256": "af2642eefcddca1bf35691bc097c71be931a02a968205d803eddcf0ec713decc",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/s2r1/clkinv1.subckt": {
+        "sha256": "633be75f543ea7f4dffa2945fa5838bf68c86b8213d8577c2bd2cae14bbbd84f",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/s2r1/s2r1": {
+        "link": "/case-data/evidence/work/bench/ispd2009/s2r1/s2r1"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/s3r1": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/s3r1/clkinv0.subckt": {
+        "sha256": "af2642eefcddca1bf35691bc097c71be931a02a968205d803eddcf0ec713decc",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/s3r1/clkinv1.subckt": {
+        "sha256": "633be75f543ea7f4dffa2945fa5838bf68c86b8213d8577c2bd2cae14bbbd84f",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/s3r1/s3r1": {
+        "link": "/case-data/evidence/work/bench/ispd2009/s3r1/s3r1"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/s4r3": {
+        "directory_mode": 493
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/s4r3/clkinv0.subckt": {
+        "sha256": "af2642eefcddca1bf35691bc097c71be931a02a968205d803eddcf0ec713decc",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/s4r3/clkinv1.subckt": {
+        "sha256": "633be75f543ea7f4dffa2945fa5838bf68c86b8213d8577c2bd2cae14bbbd84f",
+        "mode": 420
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/s4r3/s4r3": {
+        "link": "/case-data/evidence/work/bench/ispd2009/s4r3/s4r3"
+      },
+      "opt/eda-benchmark/evidence/work/bench/ispd2009/tuned_45nm_HP.pm": {
+        "sha256": "bc5a813b02bda9ed0c6a6a6d3dac84226f3296d8819a8ad6efc9204248e3410e",
+        "mode": 420
+      },
+      "opt/ngspice": {
+        "directory_mode": 493
+      },
+      "opt/ngspice/lib": {
+        "directory_mode": 493
+      },
+      "opt/ngspice/lib/libICE.so.6": {
+        "sha256": "899ff245d50d4f1a7bb114d13b6200f42f93696ad93f38020c6ed7c84a5a943e",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libSM.so.6": {
+        "sha256": "c9301f0ff852c0edcfc766f91c5df4f73b1b300c0303ac188524154588892fd0",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libX11.so.6": {
+        "sha256": "edd2ddf6e00a81c40b8645f7dbb6d6603c6a0a78d583bdbe7491d8a84de6e3b6",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXau.so.6": {
+        "sha256": "8040da3f8516c1acfe39f04ff022480cdb273705ba5e7a4ca70bbdb1527cd67a",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXaw.so.7": {
+        "sha256": "18e0e839eb69d2abe4f025c288582f88e6cc8264efd3d66a9cd51e8350833ac9",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXdmcp.so.6": {
+        "sha256": "667d97d6da16016400ab10de9f83ef4ab209ceb6adf68ff9650225ec13e723b0",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXext.so.6": {
+        "sha256": "2907e6a996465de5b32a0dd10534d4416b87f1dee5670aaa7b19301a1fc93f44",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXmu.so.6": {
+        "sha256": "5dd17c27af809f60078aefd39bb89b763beeca5bbf30f204e6f1597f3cdf227f",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXpm.so.4": {
+        "sha256": "1aeac465f86985fbeb48f47aa77ed5024126d30acc1c279eb418df63d7090e3d",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libXt.so.6": {
+        "sha256": "267143b6258b866a522e9cff8db1e11ed95acb4fe23c56d9224e71afe617b0b8",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libbsd.so.0": {
+        "sha256": "e86cd4f0019f42c2ba5e60602e0edc8694d2948377d98c3654d0f6bddb5254bb",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libfftw3.so.3": {
+        "sha256": "b5cc02c4d360b5b20111cb0a251f8368af8c9ce3145357f5ba54c51ac4ca9b35",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libmd.so.0": {
+        "sha256": "423e18586b6ea740f4465afd64f7a9a4cb7264ed979c8e7256f9085af5345fef",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libreadline.so.8": {
+        "sha256": "0a079f958147699f7bb5bf228406a5d878dc2387fe9cdc5cce6f3e35e20380fc",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libtinfo.so.6": {
+        "sha256": "e6089d7bb95eee5b545f3770dd69095b0bca47d26701cad145af429561d16306",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libuuid.so.1": {
+        "sha256": "78d7f4d6f27b7dffc1c84dfe2f83e84aefa6f6ceeffc6ac4bc41f9fbc61cb84e",
+        "mode": 420
+      },
+      "opt/ngspice/lib/libxcb.so.1": {
+        "sha256": "7958a0136b121bdc4c708968569ad152a9ed208ab026e2537b1005dde64ca440",
+        "mode": 420
+      },
+      "opt/ngspice/ngspice": {
+        "sha256": "3d8d5860437471ce39c3e9086468b2d241bd86555a2d9615f7e3808041cc9c90",
+        "mode": 493
+      }
+    }
+  }
+}

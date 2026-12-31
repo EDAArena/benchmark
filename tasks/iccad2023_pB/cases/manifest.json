@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "task_id": "iccad2023_pB",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/iccad2023_pB/v1/public",
+      "manifest_sha256": "6ec180bc6ca3cf2271b7e0cfe0d334f52e4816e66bf8b0faa948063d1019d8e5",
+      "members": 4,
+      "uncompressed_bytes": 78453103,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 15855044,
+        "sha256": "94f6d2922ce7f73ed56d810a25269f95a4eb267dbb06c33d6b1152ae80cb99a0"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/iccad2023_pB/v1/hidden",
+      "manifest_sha256": "2b29b12c2c9fa547144568896895ac6c68d4a7686bfcadf527a5db3324df9aaf",
+      "members": 4,
+      "uncompressed_bytes": 79646412,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 15846306,
+        "sha256": "7fd052c68819fc4f035d0fbf0e4148e4a536a444f4baef8c8a3bdb66cb5245b2"
+      }
+    },
+    "judge": null
+  },
+  "public": [
+    "case1",
+    "case2",
+    "case3",
+    "case4"
+  ],
+  "hidden": [
+    "case2_hidden_v1",
+    "case2_hidden_v2",
+    "case3_hidden",
+    "case4_hidden"
+  ],
+  "scored_cases": [
+    "case1",
+    "case2",
+    "case3",
+    "case4",
+    "case2_hidden_v1",
+    "case2_hidden_v2",
+    "case3_hidden",
+    "case4_hidden"
+  ],
+  "case_assets": {
+    "case1": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023_pB/ProblemB_case1_0522.txt"
+      ],
+      "protected_sources": []
+    },
+    "case2": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023_pB/ProblemB_case2.txt"
+      ],
+      "protected_sources": []
+    },
+    "case3": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023_pB/ProblemB_case3_20230816.txt"
+      ],
+      "protected_sources": []
+    },
+    "case4": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023_pB/ProblemB_case4_20230816.txt"
+      ],
+      "protected_sources": []
+    },
+    "case2_hidden_v1": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023_pB/ProblemB_case2_h_v1.txt"
+      ],
+      "protected_sources": []
+    },
+    "case2_hidden_v2": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023_pB/ProblemB_case2_h_v2.txt"
+      ],
+      "protected_sources": []
+    },
+    "case3_hidden": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023_pB/ProblemB_case3_h.txt"
+      ],
+      "protected_sources": []
+    },
+    "case4_hidden": {
+      "input_sources": [
+        "contest-assets/work/bench/iccad2023_pB/ProblemB_case4_h.txt"
+      ],
+      "protected_sources": []
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/iccad2023_pB/ProblemB_case1_0522.txt": {
+      "group": "public",
+      "member": "dev/case1.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023_pB/ProblemB_case2.txt": {
+      "group": "public",
+      "member": "dev/case2.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023_pB/ProblemB_case2_h_v1.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023_pB/ProblemB_case2_h_v1.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023_pB/ProblemB_case2_h_v2.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023_pB/ProblemB_case2_h_v2.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023_pB/ProblemB_case3_20230816.txt": {
+      "group": "public",
+      "member": "dev/case3.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023_pB/ProblemB_case3_h.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023_pB/ProblemB_case3_h.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023_pB/ProblemB_case4_20230816.txt": {
+      "group": "public",
+      "member": "dev/case4.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/iccad2023_pB/ProblemB_case4_h.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/iccad2023_pB/ProblemB_case4_h.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2023_pB/dev/case1.txt": {
+      "group": "public",
+      "member": "dev/case1.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2023_pB/dev/case2.txt": {
+      "group": "public",
+      "member": "dev/case2.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2023_pB/dev/case3.txt": {
+      "group": "public",
+      "member": "dev/case3.txt",
+      "executable": false
+    },
+    "development/tasks/iccad2023_pB/dev/case4.txt": {
+      "group": "public",
+      "member": "dev/case4.txt",
+      "executable": false
+    }
+  }
+}

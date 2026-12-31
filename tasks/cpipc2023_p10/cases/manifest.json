@@ -1,0 +1,470 @@
+{
+  "schema_version": 1,
+  "task_id": "cpipc2023_p10",
+  "track": "cpu",
+  "version": "v1",
+  "groups": {
+    "public": {
+      "store": "edaarena-cases-public",
+      "prefix": "cpu/cpipc2023_p10/v1/public",
+      "manifest_sha256": "1f8a01b14b2855666604294025614b50cab4ff86f77785e135ec50751904d722",
+      "members": 19,
+      "uncompressed_bytes": 535862035,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 121237892,
+        "sha256": "51db88e7ebf8cd89a7fd87b202a801e302f7c2216ae927d0127e463857b88c9f"
+      }
+    },
+    "hidden": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/cpipc2023_p10/v1/hidden",
+      "manifest_sha256": "03107a218abe4595a91167db57b10c2c9bfa485d3442bbb66ae75f45a5cdff22",
+      "members": 4,
+      "uncompressed_bytes": 409873332,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 84530581,
+        "sha256": "44e78d61fea12792f230d02571fef94fb88dd34c19410e441bd265c1171873a4"
+      }
+    },
+    "judge": {
+      "store": "edaarena-cases-private",
+      "prefix": "cpu/cpipc2023_p10/v1/judge",
+      "manifest_sha256": "3fbaee1c1c261bd1768ca94ac031ad85ac0b6afe9ba9a875ed3cddbeeff8fc41",
+      "members": 6,
+      "uncompressed_bytes": 40858,
+      "archive": {
+        "name": "data.tar.zst",
+        "size": 10118,
+        "sha256": "d62175d13b472c9e88917088b0d30d0ca8e48fa45f61a6795f6b26c4bd1574ab"
+      }
+    }
+  },
+  "public": [
+    "small_lib1_exact",
+    "small_lib1_rot_mir",
+    "small_lib2_exact",
+    "small_lib2_rot_mir",
+    "small_lib3_exact",
+    "small_lib3_rot_mir",
+    "large_lib1_exact",
+    "large_lib1_rot_mir",
+    "large_lib2_exact",
+    "large_lib2_rot_mir",
+    "large_lib3_exact",
+    "large_lib3_rot_mir"
+  ],
+  "hidden": [
+    "hidden_lib1_exact",
+    "hidden_lib1_rot_mir",
+    "hidden_lib2_exact",
+    "hidden_lib2_rot_mir",
+    "hidden_lib3_exact",
+    "hidden_lib3_rot_mir"
+  ],
+  "scored_cases": [
+    "hidden_lib1_exact",
+    "hidden_lib1_rot_mir",
+    "hidden_lib2_exact",
+    "hidden_lib2_rot_mir",
+    "hidden_lib3_exact",
+    "hidden_lib3_rot_mir"
+  ],
+  "case_assets": {
+    "small_lib1_exact": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/layout/small.txt",
+        "contest-assets/work/bench/cpipc2023_p10/public/lib/lib1.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/answer/small/lib1_exact.txt"
+      ]
+    },
+    "small_lib1_rot_mir": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/layout/small.txt",
+        "contest-assets/work/bench/cpipc2023_p10/public/lib/lib1.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/answer/small/lib1_wi_rot_mir.txt"
+      ]
+    },
+    "small_lib2_exact": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/layout/small.txt",
+        "contest-assets/work/bench/cpipc2023_p10/public/lib/lib2.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/answer/small/lib2_exact.txt"
+      ]
+    },
+    "small_lib2_rot_mir": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/layout/small.txt",
+        "contest-assets/work/bench/cpipc2023_p10/public/lib/lib2.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/answer/small/lib2_wi_rot_mir.txt"
+      ]
+    },
+    "small_lib3_exact": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/layout/small.txt",
+        "contest-assets/work/bench/cpipc2023_p10/public/lib/lib3.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/answer/small/lib3_exact.txt"
+      ]
+    },
+    "small_lib3_rot_mir": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/layout/small.txt",
+        "contest-assets/work/bench/cpipc2023_p10/public/lib/lib3.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/answer/small/lib3_wi_rot_mir.txt"
+      ]
+    },
+    "large_lib1_exact": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/layout/large.txt",
+        "contest-assets/work/bench/cpipc2023_p10/public/lib/lib1.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/answer/large/lib1_exact.txt"
+      ]
+    },
+    "large_lib1_rot_mir": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/layout/large.txt",
+        "contest-assets/work/bench/cpipc2023_p10/public/lib/lib1.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/answer/large/lib1_wi_rot_mir.txt"
+      ]
+    },
+    "large_lib2_exact": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/layout/large.txt",
+        "contest-assets/work/bench/cpipc2023_p10/public/lib/lib2.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/answer/large/lib2_exact.txt"
+      ]
+    },
+    "large_lib2_rot_mir": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/layout/large.txt",
+        "contest-assets/work/bench/cpipc2023_p10/public/lib/lib2.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/answer/large/lib2_wi_rot_mir.txt"
+      ]
+    },
+    "large_lib3_exact": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/layout/large.txt",
+        "contest-assets/work/bench/cpipc2023_p10/public/lib/lib3.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/answer/large/lib3_exact.txt"
+      ]
+    },
+    "large_lib3_rot_mir": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/layout/large.txt",
+        "contest-assets/work/bench/cpipc2023_p10/public/lib/lib3.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/public/answer/large/lib3_wi_rot_mir.txt"
+      ]
+    },
+    "hidden_lib1_exact": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/hidden/layout/layout_fin.txt",
+        "contest-assets/work/bench/cpipc2023_p10/hidden/lib/lib1.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/hidden/answer/lib1_exact.txt"
+      ]
+    },
+    "hidden_lib1_rot_mir": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/hidden/layout/layout_fin.txt",
+        "contest-assets/work/bench/cpipc2023_p10/hidden/lib/lib1.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/hidden/answer/lib1_wi_rot_mir.txt"
+      ]
+    },
+    "hidden_lib2_exact": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/hidden/layout/layout_fin.txt",
+        "contest-assets/work/bench/cpipc2023_p10/hidden/lib/lib2.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/hidden/answer/lib2_exact.txt"
+      ]
+    },
+    "hidden_lib2_rot_mir": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/hidden/layout/layout_fin.txt",
+        "contest-assets/work/bench/cpipc2023_p10/hidden/lib/lib2.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/hidden/answer/lib2_wi_rot_mir.txt"
+      ]
+    },
+    "hidden_lib3_exact": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/hidden/layout/layout_fin.txt",
+        "contest-assets/work/bench/cpipc2023_p10/hidden/lib/lib3.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/hidden/answer/lib3_exact.txt"
+      ]
+    },
+    "hidden_lib3_rot_mir": {
+      "input_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/hidden/layout/layout_fin.txt",
+        "contest-assets/work/bench/cpipc2023_p10/hidden/lib/lib3.txt"
+      ],
+      "protected_sources": [
+        "contest-assets/work/bench/cpipc2023_p10/hidden/answer/lib3_wi_rot_mir.txt"
+      ]
+    }
+  },
+  "restore_asset_pack": {
+    "contest-assets/work/bench/cpipc2023_p10/hidden/answer/lib1_exact.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2023_p10/hidden/answer/lib1_exact.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/hidden/answer/lib1_wi_rot_mir.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2023_p10/hidden/answer/lib1_wi_rot_mir.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/hidden/answer/lib2_exact.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2023_p10/hidden/answer/lib2_exact.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/hidden/answer/lib2_wi_rot_mir.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2023_p10/hidden/answer/lib2_wi_rot_mir.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/hidden/answer/lib3_exact.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2023_p10/hidden/answer/lib3_exact.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/hidden/answer/lib3_wi_rot_mir.txt": {
+      "group": "judge",
+      "member": "contest-assets/work/bench/cpipc2023_p10/hidden/answer/lib3_wi_rot_mir.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/hidden/layout/layout_fin.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p10/hidden/layout/layout_fin.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/hidden/lib/lib1.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p10/hidden/lib/lib1.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/hidden/lib/lib2.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p10/hidden/lib/lib2.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/hidden/lib/lib3.txt": {
+      "group": "hidden",
+      "member": "contest-assets/work/bench/cpipc2023_p10/hidden/lib/lib3.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/public/answer/large/lib1_exact.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/large/lib1_exact.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/public/answer/large/lib1_wi_rot_mir.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/large/lib1_wi_rot_mir.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/public/answer/large/lib2_exact.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/large/lib2_exact.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/public/answer/large/lib2_wi_rot_mir.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/large/lib2_wi_rot_mir.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/public/answer/large/lib3_exact.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/large/lib3_exact.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/public/answer/large/lib3_wi_rot_mir.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/large/lib3_wi_rot_mir.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/public/answer/small/lib1_exact.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/small/lib1_exact.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/public/answer/small/lib1_wi_rot_mir.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/small/lib1_wi_rot_mir.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/public/answer/small/lib2_exact.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/small/lib2_exact.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/public/answer/small/lib2_wi_rot_mir.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/small/lib2_wi_rot_mir.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/public/answer/small/lib3_exact.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/small/lib3_exact.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/public/answer/small/lib3_wi_rot_mir.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/small/lib3_wi_rot_mir.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/public/layout/large.txt": {
+      "group": "public",
+      "member": "dev/public_case/layout/large.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/public/layout/small.txt": {
+      "group": "public",
+      "member": "dev/public_case/layout/small.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/public/lib/lib1.txt": {
+      "group": "public",
+      "member": "dev/public_case/lib/lib1.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/public/lib/lib2.txt": {
+      "group": "public",
+      "member": "dev/public_case/lib/lib2.txt",
+      "executable": false
+    },
+    "contest-assets/work/bench/cpipc2023_p10/public/lib/lib3.txt": {
+      "group": "public",
+      "member": "dev/public_case/lib/lib3.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p10/dev/judge/README.md": {
+      "group": "public",
+      "member": "dev/judge/README.md",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p10/dev/judge/pmJudge.py": {
+      "group": "public",
+      "member": "dev/judge/pmJudge.py",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p10/dev/public_case/answer/large/lib1_exact.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/large/lib1_exact.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p10/dev/public_case/answer/large/lib1_wi_rot_mir.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/large/lib1_wi_rot_mir.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p10/dev/public_case/answer/large/lib2_exact.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/large/lib2_exact.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p10/dev/public_case/answer/large/lib2_wi_rot_mir.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/large/lib2_wi_rot_mir.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p10/dev/public_case/answer/large/lib3_exact.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/large/lib3_exact.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p10/dev/public_case/answer/large/lib3_wi_rot_mir.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/large/lib3_wi_rot_mir.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p10/dev/public_case/answer/small/lib1_exact.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/small/lib1_exact.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p10/dev/public_case/answer/small/lib1_wi_rot_mir.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/small/lib1_wi_rot_mir.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p10/dev/public_case/answer/small/lib2_exact.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/small/lib2_exact.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p10/dev/public_case/answer/small/lib2_wi_rot_mir.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/small/lib2_wi_rot_mir.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p10/dev/public_case/answer/small/lib3_exact.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/small/lib3_exact.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p10/dev/public_case/answer/small/lib3_wi_rot_mir.txt": {
+      "group": "public",
+      "member": "dev/public_case/answer/small/lib3_wi_rot_mir.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p10/dev/public_case/layout/large.txt": {
+      "group": "public",
+      "member": "dev/public_case/layout/large.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p10/dev/public_case/layout/small.txt": {
+      "group": "public",
+      "member": "dev/public_case/layout/small.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p10/dev/public_case/lib/lib1.txt": {
+      "group": "public",
+      "member": "dev/public_case/lib/lib1.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p10/dev/public_case/lib/lib2.txt": {
+      "group": "public",
+      "member": "dev/public_case/lib/lib2.txt",
+      "executable": false
+    },
+    "development/tasks/cpipc2023_p10/dev/public_case/lib/lib3.txt": {
+      "group": "public",
+      "member": "dev/public_case/lib/lib3.txt",
+      "executable": false
+    }
+  }
+}

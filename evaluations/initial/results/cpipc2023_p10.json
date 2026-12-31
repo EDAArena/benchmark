@@ -1,0 +1,955 @@
+{
+  "metric": "正确性、速度与并行效率积分 / 100",
+  "direction": "max",
+  "fields": {
+    "diff_markers": "误报加漏报 ↓"
+  },
+  "reference": {
+    "value": 67.22222222222223,
+    "rank": 8,
+    "samples": [
+      {
+        "case": "hidden_lib1_exact",
+        "status": "VALID",
+        "values": [0],
+        "seconds": 1.275276,
+        "primary": 10.555555555555555,
+        "modes": [1.533064, 1.275276],
+        "metricRank": 9
+      },
+      {
+        "case": "hidden_lib1_rot_mir",
+        "status": "VALID",
+        "values": [0],
+        "seconds": 1.3812,
+        "primary": 12.222222222222221,
+        "modes": [1.596281, 1.3812],
+        "metricRank": 6
+      },
+      {
+        "case": "hidden_lib2_exact",
+        "status": "VALID",
+        "values": [0],
+        "seconds": 1.618652,
+        "primary": 10.555555555555555,
+        "modes": [2.222204, 1.618652],
+        "metricRank": 9
+      },
+      {
+        "case": "hidden_lib2_rot_mir",
+        "status": "VALID",
+        "values": [0],
+        "seconds": 1.857471,
+        "primary": 11.666666666666668,
+        "modes": [2.513778, 1.857471],
+        "metricRank": 7
+      },
+      {
+        "case": "hidden_lib3_exact",
+        "status": "VALID",
+        "values": [0],
+        "seconds": 1.494409,
+        "primary": 10.0,
+        "modes": [2.150529, 1.494409],
+        "metricRank": 10
+      },
+      {
+        "case": "hidden_lib3_rot_mir",
+        "status": "VALID",
+        "values": [0],
+        "seconds": 1.803452,
+        "primary": 12.222222222222221,
+        "modes": [2.355895, 1.803452],
+        "metricRank": 6
+      }
+    ]
+  },
+  "results": [
+    {
+      "task": "cpipc2023_p10",
+      "model": "claude-opus-5-5",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 0.0,
+      "tieBreak": {
+        "matched": 6,
+        "serialGain": 83.83324877420701,
+        "efficiency": 0.952295713408006
+      },
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": 60.0,
+        "pairedTimes": [
+          [0.166463, 0.032456],
+          [0.500997, 0.058829],
+          [0.316874, 0.034823],
+          [0.213529, 0.040576],
+          [0.182859, 0.038052],
+          [0.553642, 0.049172]
+        ]
+      },
+      "solver_seconds": 2.188272,
+      "development": {
+        "seconds": 14808.051250740886,
+        "usage": {
+          "requests": 445,
+          "input_tokens": 87370355,
+          "cached_input_tokens": 83875832,
+          "cache_write_tokens": 3472926,
+          "output_tokens": 1143301,
+          "cost_usd": 65.1187818
+        }
+      },
+      "rank": 1,
+      "contest": {
+        "value": 97.77777777777777,
+        "rank": 1
+      },
+      "samples": [
+        {
+          "case": "hidden_lib1_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.032456,
+          "primary": 15.0,
+          "modes": [0.166463, 0.032456],
+          "metricRank": 1
+        },
+        {
+          "case": "hidden_lib1_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.058829,
+          "primary": 14.444444444444445,
+          "modes": [0.500997, 0.058829],
+          "metricRank": 2
+        },
+        {
+          "case": "hidden_lib2_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.034823,
+          "primary": 15.0,
+          "modes": [0.316874, 0.034823],
+          "metricRank": 1
+        },
+        {
+          "case": "hidden_lib2_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.040576,
+          "primary": 15.0,
+          "modes": [0.213529, 0.040576],
+          "metricRank": 1
+        },
+        {
+          "case": "hidden_lib3_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.038052,
+          "primary": 15.0,
+          "modes": [0.182859, 0.038052],
+          "metricRank": 1
+        },
+        {
+          "case": "hidden_lib3_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.049172,
+          "primary": 13.333333333333334,
+          "modes": [0.553642, 0.049172],
+          "metricRank": 4
+        }
+      ]
+    },
+    {
+      "task": "cpipc2023_p10",
+      "model": "gpt-6.3-astra",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 0.0,
+      "tieBreak": {
+        "matched": 6,
+        "serialGain": 82.36234895549765
+      },
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": 60.0,
+        "pairedTimes": [
+          [0.284433, 0.145427],
+          [0.498251, 0.18843],
+          [0.453919, 0.036197],
+          [0.251339, 0.050692],
+          [0.185294, 0.1388],
+          [0.400932, 0.04168]
+        ]
+      },
+      "solver_seconds": 2.675394,
+      "development": {
+        "seconds": 3551.3157190456986,
+        "usage": {
+          "requests": 179,
+          "input_tokens": 23440095,
+          "cached_input_tokens": 22937173,
+          "cache_write_tokens": 500924,
+          "output_tokens": 104348,
+          "cost_usd": 18.3740132
+        }
+      },
+      "rank": 2,
+      "contest": {
+        "value": 87.77777777777777,
+        "rank": 2
+      },
+      "samples": [
+        {
+          "case": "hidden_lib1_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.145427,
+          "primary": 14.444444444444445,
+          "modes": [0.284433, 0.145427],
+          "metricRank": 2
+        },
+        {
+          "case": "hidden_lib1_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.18843,
+          "primary": 15.0,
+          "modes": [0.498251, 0.18843],
+          "metricRank": 1
+        },
+        {
+          "case": "hidden_lib2_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.036197,
+          "primary": 14.444444444444445,
+          "modes": [0.453919, 0.036197],
+          "metricRank": 2
+        },
+        {
+          "case": "hidden_lib2_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.050692,
+          "primary": 14.444444444444445,
+          "modes": [0.251339, 0.050692],
+          "metricRank": 2
+        },
+        {
+          "case": "hidden_lib3_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.1388,
+          "primary": 14.444444444444445,
+          "modes": [0.185294, 0.1388],
+          "metricRank": 2
+        },
+        {
+          "case": "hidden_lib3_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.04168,
+          "primary": 15.0,
+          "modes": [0.400932, 0.04168],
+          "metricRank": 1
+        }
+      ]
+    },
+    {
+      "task": "cpipc2023_p10",
+      "model": "deepseek-v4.1-flash-1214",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 0.0,
+      "tieBreak": {
+        "matched": 6,
+        "serialGain": 62.26950222568561,
+        "efficiency": 0.760228278717784
+      },
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": 60.0,
+        "pairedTimes": [
+          [0.381809, 0.067356],
+          [1.687237, 0.075754],
+          [0.929023, 0.277236],
+          [0.409939, 0.080891],
+          [0.376684, 0.067171],
+          [0.474715, 0.131942]
+        ]
+      },
+      "solver_seconds": 4.959757,
+      "development": {
+        "seconds": 4980.002979978919,
+        "usage": {
+          "requests": 157,
+          "input_tokens": 41112652,
+          "cached_input_tokens": 41012480,
+          "cache_write_tokens": 0,
+          "output_tokens": 384887,
+          "cost_usd": 0.36899544
+        }
+      },
+      "rank": 4,
+      "contest": {
+        "value": 82.77777777777777,
+        "rank": 3
+      },
+      "samples": [
+        {
+          "case": "hidden_lib1_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.067356,
+          "primary": 13.88888888888889,
+          "modes": [0.381809, 0.067356],
+          "metricRank": 3
+        },
+        {
+          "case": "hidden_lib1_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.075754,
+          "primary": 11.666666666666668,
+          "modes": [1.687237, 0.075754],
+          "metricRank": 7
+        },
+        {
+          "case": "hidden_lib2_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.277236,
+          "primary": 12.222222222222221,
+          "modes": [0.929023, 0.277236],
+          "metricRank": 6
+        },
+        {
+          "case": "hidden_lib2_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.080891,
+          "primary": 13.88888888888889,
+          "modes": [0.409939, 0.080891],
+          "metricRank": 3
+        },
+        {
+          "case": "hidden_lib3_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.067171,
+          "primary": 13.333333333333334,
+          "modes": [0.376684, 0.067171],
+          "metricRank": 4
+        },
+        {
+          "case": "hidden_lib3_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.131942,
+          "primary": 14.444444444444445,
+          "modes": [0.474715, 0.131942],
+          "metricRank": 2
+        }
+      ]
+    },
+    {
+      "task": "cpipc2023_p10",
+      "model": "gpt-6.2-sol",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 0.0,
+      "tieBreak": {
+        "matched": 6,
+        "serialGain": 67.79931753498589
+      },
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": 60.0,
+        "pairedTimes": [
+          [0.560706, 0.194026],
+          [0.522914, 0.147263],
+          [1.478071, 0.339618],
+          [0.503344, 1.19376],
+          [0.312297, 0.067823],
+          [0.537441, 0.232715]
+        ]
+      },
+      "solver_seconds": 6.0899779999999994,
+      "development": {
+        "seconds": 1809.5337926000357,
+        "usage": {
+          "requests": 79,
+          "input_tokens": 8691797,
+          "cached_input_tokens": 8523883,
+          "cache_write_tokens": 166378,
+          "output_tokens": 99238,
+          "cost_usd": 2.2637853
+        }
+      },
+      "rank": 3,
+      "contest": {
+        "value": 80.0,
+        "rank": 4
+      },
+      "samples": [
+        {
+          "case": "hidden_lib1_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.194026,
+          "primary": 13.333333333333334,
+          "modes": [0.560706, 0.194026],
+          "metricRank": 4
+        },
+        {
+          "case": "hidden_lib1_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.147263,
+          "primary": 13.88888888888889,
+          "modes": [0.522914, 0.147263],
+          "metricRank": 3
+        },
+        {
+          "case": "hidden_lib2_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.339618,
+          "primary": 11.666666666666668,
+          "modes": [1.478071, 0.339618],
+          "metricRank": 7
+        },
+        {
+          "case": "hidden_lib2_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 1.19376,
+          "primary": 13.333333333333334,
+          "modes": [0.503344, 1.19376],
+          "metricRank": 4
+        },
+        {
+          "case": "hidden_lib3_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.067823,
+          "primary": 13.88888888888889,
+          "modes": [0.312297, 0.067823],
+          "metricRank": 3
+        },
+        {
+          "case": "hidden_lib3_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.232715,
+          "primary": 13.88888888888889,
+          "modes": [0.537441, 0.232715],
+          "metricRank": 3
+        }
+      ]
+    },
+    {
+      "task": "cpipc2023_p10",
+      "model": "minimax-m4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 0.0,
+      "tieBreak": {
+        "matched": 6,
+        "serialGain": -54.268792306624825,
+        "efficiency": 0.7622531417379618
+      },
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": 60.0,
+        "pairedTimes": [
+          [0.653174, 0.165298],
+          [1.838433, 0.302433],
+          [0.755208, 0.166675],
+          [2.975007, 0.582715],
+          [1.91226, 0.448844],
+          [12.405768, 1.702314]
+        ]
+      },
+      "solver_seconds": 23.908129,
+      "development": {
+        "seconds": 15178.97306060791,
+        "usage": {
+          "requests": 290,
+          "input_tokens": 130074805,
+          "cached_input_tokens": 74296168,
+          "cache_write_tokens": 0,
+          "output_tokens": 631556,
+          "cost_usd": 50.2955416
+        }
+      },
+      "rank": 9,
+      "contest": {
+        "value": 76.11111111111111,
+        "rank": 5
+      },
+      "samples": [
+        {
+          "case": "hidden_lib1_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.165298,
+          "primary": 12.777777777777779,
+          "modes": [0.653174, 0.165298],
+          "metricRank": 5
+        },
+        {
+          "case": "hidden_lib1_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.302433,
+          "primary": 11.11111111111111,
+          "modes": [1.838433, 0.302433],
+          "metricRank": 8
+        },
+        {
+          "case": "hidden_lib2_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.166675,
+          "primary": 13.88888888888889,
+          "modes": [0.755208, 0.166675],
+          "metricRank": 3
+        },
+        {
+          "case": "hidden_lib2_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.582715,
+          "primary": 11.11111111111111,
+          "modes": [2.975007, 0.582715],
+          "metricRank": 8
+        },
+        {
+          "case": "hidden_lib3_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.448844,
+          "primary": 10.555555555555555,
+          "modes": [1.91226, 0.448844],
+          "metricRank": 9
+        },
+        {
+          "case": "hidden_lib3_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 1.702314,
+          "primary": 10.0,
+          "modes": [12.405768, 1.702314],
+          "metricRank": 10
+        }
+      ]
+    },
+    {
+      "task": "cpipc2023_p10",
+      "model": "kimi-k3.1-pro",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 0.0,
+      "tieBreak": {
+        "matched": 6,
+        "serialGain": 44.98813067733489
+      },
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": 60.0,
+        "pairedTimes": [
+          [1.038125, 0.17249],
+          [1.039705, 0.385485],
+          [0.788171, 0.168968],
+          [1.089215, 0.249579],
+          [0.786239, 0.182007],
+          [1.928642, 0.323458]
+        ]
+      },
+      "solver_seconds": 8.152084,
+      "development": {
+        "seconds": 4498.108014434576,
+        "usage": {
+          "requests": 189,
+          "input_tokens": 26450919,
+          "cached_input_tokens": 24612096,
+          "cache_write_tokens": 214528,
+          "output_tokens": 114890,
+          "cost_usd": 9.7489652
+        }
+      },
+      "rank": 5,
+      "contest": {
+        "value": 75.55555555555556,
+        "rank": 6
+      },
+      "samples": [
+        {
+          "case": "hidden_lib1_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.17249,
+          "primary": 12.222222222222221,
+          "modes": [1.038125, 0.17249],
+          "metricRank": 6
+        },
+        {
+          "case": "hidden_lib1_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.385485,
+          "primary": 12.777777777777779,
+          "modes": [1.039705, 0.385485],
+          "metricRank": 5
+        },
+        {
+          "case": "hidden_lib2_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.168968,
+          "primary": 13.333333333333334,
+          "modes": [0.788171, 0.168968],
+          "metricRank": 4
+        },
+        {
+          "case": "hidden_lib2_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.249579,
+          "primary": 12.222222222222221,
+          "modes": [1.089215, 0.249579],
+          "metricRank": 6
+        },
+        {
+          "case": "hidden_lib3_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.182007,
+          "primary": 12.222222222222221,
+          "modes": [0.786239, 0.182007],
+          "metricRank": 6
+        },
+        {
+          "case": "hidden_lib3_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.323458,
+          "primary": 12.777777777777779,
+          "modes": [1.928642, 0.323458],
+          "metricRank": 5
+        }
+      ]
+    },
+    {
+      "task": "cpipc2023_p10",
+      "model": "glm-5.4",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 0.0,
+      "tieBreak": {
+        "matched": 6,
+        "serialGain": 29.559770900996753
+      },
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": 60.0,
+        "pairedTimes": [
+          [1.492597, 0.179078],
+          [0.793004, 0.180137],
+          [1.518672, 0.066862],
+          [0.777922, 0.332592],
+          [0.616713, 0.14492],
+          [3.478205, 1.016181]
+        ]
+      },
+      "solver_seconds": 10.596883,
+      "development": {
+        "seconds": 26270.537278443575,
+        "usage": {
+          "requests": 674,
+          "input_tokens": 310744311,
+          "cached_input_tokens": 309003904,
+          "cache_write_tokens": 0,
+          "output_tokens": 1022998,
+          "cost_usd": 87.27877604
+        }
+      },
+      "rank": 6,
+      "contest": {
+        "value": 72.22222222222223,
+        "rank": 7
+      },
+      "samples": [
+        {
+          "case": "hidden_lib1_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.179078,
+          "primary": 11.11111111111111,
+          "modes": [1.492597, 0.179078],
+          "metricRank": 8
+        },
+        {
+          "case": "hidden_lib1_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.180137,
+          "primary": 13.333333333333334,
+          "modes": [0.793004, 0.180137],
+          "metricRank": 4
+        },
+        {
+          "case": "hidden_lib2_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.066862,
+          "primary": 11.11111111111111,
+          "modes": [1.518672, 0.066862],
+          "metricRank": 8
+        },
+        {
+          "case": "hidden_lib2_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.332592,
+          "primary": 12.777777777777779,
+          "modes": [0.777922, 0.332592],
+          "metricRank": 5
+        },
+        {
+          "case": "hidden_lib3_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.14492,
+          "primary": 12.777777777777779,
+          "modes": [0.616713, 0.14492],
+          "metricRank": 5
+        },
+        {
+          "case": "hidden_lib3_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 1.016181,
+          "primary": 11.11111111111111,
+          "modes": [3.478205, 1.016181],
+          "metricRank": 8
+        }
+      ]
+    },
+    {
+      "task": "cpipc2023_p10",
+      "model": "qwen4-max",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 0.0,
+      "tieBreak": {
+        "matched": 6,
+        "serialGain": -6.469802761774812,
+        "efficiency": 0.7532067042476626
+      },
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": 60.0,
+        "pairedTimes": [
+          [1.120563, 0.307798],
+          [2.322853, 0.379787],
+          [2.427837, 0.270204],
+          [3.450864, 0.60611],
+          [1.364773, 0.288399],
+          [2.596561, 0.352185]
+        ]
+      },
+      "solver_seconds": 15.487934,
+      "development": {
+        "seconds": 2355.6299225091934,
+        "usage": {
+          "requests": 69,
+          "input_tokens": 7957573,
+          "cached_input_tokens": 7784211,
+          "cache_write_tokens": 170452,
+          "output_tokens": 125578,
+          "cost_usd": 1.472879325
+        }
+      },
+      "rank": 8,
+      "contest": {
+        "value": 65.55555555555556,
+        "rank": 9
+      },
+      "samples": [
+        {
+          "case": "hidden_lib1_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.307798,
+          "primary": 11.666666666666668,
+          "modes": [1.120563, 0.307798],
+          "metricRank": 7
+        },
+        {
+          "case": "hidden_lib1_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.379787,
+          "primary": 10.555555555555555,
+          "modes": [2.322853, 0.379787],
+          "metricRank": 9
+        },
+        {
+          "case": "hidden_lib2_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.270204,
+          "primary": 10.0,
+          "modes": [2.427837, 0.270204],
+          "metricRank": 10
+        },
+        {
+          "case": "hidden_lib2_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.60611,
+          "primary": 10.0,
+          "modes": [3.450864, 0.60611],
+          "metricRank": 10
+        },
+        {
+          "case": "hidden_lib3_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.288399,
+          "primary": 11.666666666666668,
+          "modes": [1.364773, 0.288399],
+          "metricRank": 7
+        },
+        {
+          "case": "hidden_lib3_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.352185,
+          "primary": 11.666666666666668,
+          "modes": [2.596561, 0.352185],
+          "metricRank": 7
+        }
+      ]
+    },
+    {
+      "task": "cpipc2023_p10",
+      "model": "gemini-4-neon",
+      "version": "1.0",
+      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "complete": true,
+      "score": 0.0,
+      "tieBreak": {
+        "matched": 6,
+        "serialGain": -55.15444916057257
+      },
+      "valid": 6,
+      "cases": 6,
+      "measurements": {
+        "values": 60.0,
+        "pairedTimes": [
+          [1.652678, 0.367977],
+          [5.42587, 1.558004],
+          [0.859909, 0.146778],
+          [3.01399, 0.750792],
+          [1.474221, 0.409531],
+          [6.032761, 1.346026]
+        ]
+      },
+      "solver_seconds": 23.038536999999998,
+      "development": {
+        "seconds": 4634.318528026342,
+        "usage": {
+          "requests": 99,
+          "input_tokens": 27653740,
+          "cached_input_tokens": 26615970,
+          "cache_write_tokens": 0,
+          "output_tokens": 392535,
+          "cost_usd": 12.9937305
+        }
+      },
+      "rank": 10,
+      "contest": {
+        "value": 65.0,
+        "rank": 10
+      },
+      "samples": [
+        {
+          "case": "hidden_lib1_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.367977,
+          "primary": 10.0,
+          "modes": [1.652678, 0.367977],
+          "metricRank": 10
+        },
+        {
+          "case": "hidden_lib1_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 1.558004,
+          "primary": 10.0,
+          "modes": [5.42587, 1.558004],
+          "metricRank": 10
+        },
+        {
+          "case": "hidden_lib2_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.146778,
+          "primary": 12.777777777777779,
+          "modes": [0.859909, 0.146778],
+          "metricRank": 5
+        },
+        {
+          "case": "hidden_lib2_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.750792,
+          "primary": 10.555555555555555,
+          "modes": [3.01399, 0.750792],
+          "metricRank": 9
+        },
+        {
+          "case": "hidden_lib3_exact",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 0.409531,
+          "primary": 11.11111111111111,
+          "modes": [1.474221, 0.409531],
+          "metricRank": 8
+        },
+        {
+          "case": "hidden_lib3_rot_mir",
+          "status": "VALID",
+          "values": [0],
+          "seconds": 1.346026,
+          "primary": 10.555555555555555,
+          "modes": [6.032761, 1.346026],
+          "metricRank": 9
+        }
+      ]
+    }
+  ]
+}
