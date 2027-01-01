@@ -127,7 +127,9 @@ Use `edaarena list` to browse tasks. To add one, supply its statement, interface
 
 ## Contact
 
-Have a question, a task to suggest or a stronger public result for an existing task? [Open a GitHub issue](https://github.com/EDAArena/benchmark/issues). It is also the place to report an error. For anything else, email [contact@edaarena.ai](mailto:contact@edaarena.ai).
+[Suggest a new task](https://github.com/EDAArena/benchmark/issues/new?template=01-task.yml) · [Share a stronger public reference](https://github.com/EDAArena/benchmark/issues/new?template=02-reference.yml) · [Report a problem](https://github.com/EDAArena/benchmark/issues/new?template=03-report.yml)
+
+A link to a problem statement or a published result for one design is enough to start. For questions, [open an issue](https://github.com/EDAArena/benchmark/issues) or email [contact@edaarena.ai](mailto:contact@edaarena.ai).
 
 ## License and credits
 

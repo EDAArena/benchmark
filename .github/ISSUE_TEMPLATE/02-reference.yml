@@ -1,0 +1,38 @@
+name: Share a stronger public reference
+description: Point to a better result for one design, several designs or a whole task.
+title: "[Reference] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: task
+    attributes:
+      label: EDA Arena task
+      description: Enter the task name, ID or link. [Task catalog](https://github.com/EDAArena/benchmark/tree/main/tasks)
+    validations:
+      required: true
+
+  - type: textarea
+    id: result
+    attributes:
+      label: Result and source
+      description: >-
+        Identify the design or task total. Link to a contest result, cite a paper with the table and row,
+        or share your own solver output or tool report.
+    validations:
+      required: true
+
+  - type: textarea
+    id: measurements
+    attributes:
+      label: Engineering measurements
+      description: >-
+        Give raw values and units by design when available. For multiple objectives, group measurements
+        from the same solution together. [Scoring rules](https://github.com/EDAArena/benchmark/blob/main/SCORING.md)
+
+  - type: textarea
+    id: conditions
+    attributes:
+      label: Evaluation conditions
+      description: >-
+        Note any differences in inputs, constraints, checker, hardware or time limits.
+        For your own run, include the tool version and command if available.

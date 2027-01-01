@@ -1,0 +1,24 @@
+name: Suggest a new task
+description: Recommend a contest problem or propose an original EDA task.
+title: "[Task] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Task idea or source
+      description: Link to the problem statement, give the contest year and problem name, or describe your idea.
+    validations:
+      required: true
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: Solver objective
+      description: What should the solver produce for each input? Which constraints must it meet, and how should we compare valid solutions?
+
+  - type: textarea
+    id: resources
+    attributes:
+      label: Available resources
+      description: Link to test designs, a checker, scoring rules or reference results. Mention any access or reuse restrictions you know of.
