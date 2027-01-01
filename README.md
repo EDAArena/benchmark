@@ -1,7 +1,7 @@
 <p align="center">
-  <a href="https://edaarena.ai/"><img src="assets/wordmark.png" width="46%" align="middle" alt="EDA Arena: AI coding agents for chip design"></a>
-  <a href="tasks/iccad2017c/README.md"><img src="assets/placement-before.png" width="24%" align="middle" alt="KLayout view of the input placement. Orange shows overlapping cells."></a>
-  <a href="tasks/iccad2017c/LEADERBOARD.md#run-gpt-6.3-astra"><img src="assets/placement-after.png" width="24%" align="middle" alt="The same region after legalization by GPT-6.3 Astra’s solver. All overlaps are resolved."></a>
+  <a href="https://edaarena.ai/"><img src="assets/wordmark.png" width="40%" align="middle" alt="EDA Arena: AI coding agents for chip design"></a>
+  <a href="tasks/iccad2017c/README.md"><img src="assets/placement-before.png" width="27%" align="middle" alt="KLayout view of the input placement. Orange shows overlapping cells."></a>
+  <a href="tasks/iccad2017c/LEADERBOARD.md#run-gpt-6.3-astra"><img src="assets/placement-after.png" width="27%" align="middle" alt="The same region after legalization by GPT-6.3 Astra’s solver. All overlaps are resolved."></a>
 </p>
 
 <p align="center">
