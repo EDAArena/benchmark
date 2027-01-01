@@ -118,7 +118,11 @@ Use `edaarena list` to browse tasks. To add one, supply its statement, interface
 }
 ```
 
-[Citation metadata](CITATION.cff) · [Report an issue](https://github.com/EDAArena/benchmark/issues)
+[Citation metadata](CITATION.cff)
+
+## Contact
+
+Have a question, a task to suggest or a stronger public result for an existing task? [Open a GitHub issue](https://github.com/EDAArena/benchmark/issues). It is also the place to report an error.
 
 ## License and credits
 
