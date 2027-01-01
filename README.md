@@ -20,13 +20,13 @@
 
 <p align="center">
   <a href="https://edaarena.ai/"><img src="https://img.shields.io/badge/leaderboard-edaarena.ai-e5531a" alt="Leaderboard: edaarena.ai"></a>
-  <a href="https://huggingface.co/datasets/EDAArena/edaarena-results"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20datasets-378%20runs-2447d8" alt="Hugging Face: 378 runs"></a>
+  <a href="https://huggingface.co/datasets/EDAArena/edaarena-results"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20datasets-Hugging%20Face-2447d8" alt="Datasets on Hugging Face"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-16181d" alt="Code license: MIT"></a>
 </p>
 
 # Can AI coding agents write better chip design algorithms?
 
-**On 36 of 42 tasks, at least one agent beat the best public result we collected.** Passing the checks was not enough: of the 302 submissions that were valid on every design, 181 still scored below that reference.
+**In EDA Arena 1.0, at least one agent beat the best public result we collected on 36 of 42 tasks.** Passing the checks was not enough: of the 302 submissions that were valid on every design, 181 still scored below that reference.
 
 EDA Arena is an open benchmark for AI agents that build electronic design automation (EDA) software. It covers logic synthesis, placement, timing, routing and verification. Each task gives an agent up to **12 hours** to write and test a program in an offline workspace. We freeze the program at submission, run it on each design, check the constraints and measure the quality of the solutions.
 
@@ -45,7 +45,7 @@ EDA Arena is an open benchmark for AI agents that build electronic design automa
   </picture>
 </a>
 
-Across the 42 tasks, the highest score achieved by any model beat the reference on **36**, matched it on **1** and fell short on **5**. Each model faced 1,239 scored cases, including 421 held out during development. [Full table and costs](LEADERBOARD.md) · [Model settings](evaluations/initial/models.json) · [Results CSV](evaluations/initial/summary.csv)
+Across the 42 tasks in version 1.0, the highest score achieved by any model beat the reference on **36**, matched it on **1** and fell short on **5**. Each model faced 1,239 scored cases, including 421 held out during development. [Full table and costs](LEADERBOARD.md) · [Model settings](evaluations/initial/models.json) · [Results CSV](evaluations/initial/summary.csv)
 
 ## Quick start
 
