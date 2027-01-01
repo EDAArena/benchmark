@@ -3,7 +3,7 @@
   "edition": "1.0",
   "platform": "linux/amd64",
   "images_sha256": "684ffc43f0a1baa51a02bb219b0d2fe727fe0482b4c0b59d829747b5ea4803e4",
-  "cases_sha256": "6090de18c9c2215c45abfda85360c05665dd3f63e478fbbb9d5aa21e8935c1ef",
+  "cases_sha256": "37a38f0fda37e9a9ba558d76554f89cbd0be79dde55d3be447884a6792d28cb0",
   "packages": {
     "runtime/agent": {
       "store": "edaarena-dependencies",
@@ -1078,7 +1078,7 @@
   "repositories": {
     "edaarena-dependencies": {
       "repo_type": "dataset",
-      "namespace": "tsbthu",
+      "namespace": "EDAArena",
       "name": "edaarena-dependencies-standard",
       "revision": "0a6424b0090e0403a2c94f109b87299fa0a117ce"
     }

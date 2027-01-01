@@ -95,7 +95,7 @@
       "task": "iccad24a",
       "model": "gpt-6.3-astra",
       "version": "1.0",
-      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "edition_sha256": "9d5770a068f50f7eccab8ff47d4c48044dbac3a8a81c244272d2924c00c8f245",
       "complete": true,
       "score": 40.909789306914504,
       "tieBreak": {
@@ -211,7 +211,7 @@
       "task": "iccad24a",
       "model": "claude-opus-5-5",
       "version": "1.0",
-      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "edition_sha256": "9d5770a068f50f7eccab8ff47d4c48044dbac3a8a81c244272d2924c00c8f245",
       "complete": true,
       "score": 38.20371048814377,
       "tieBreak": {
@@ -327,7 +327,7 @@
       "task": "iccad24a",
       "model": "gemini-4-neon",
       "version": "1.0",
-      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "edition_sha256": "9d5770a068f50f7eccab8ff47d4c48044dbac3a8a81c244272d2924c00c8f245",
       "complete": true,
       "score": 36.37290043205427,
       "tieBreak": {
@@ -443,7 +443,7 @@
       "task": "iccad24a",
       "model": "gpt-6.2-sol",
       "version": "1.0",
-      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "edition_sha256": "9d5770a068f50f7eccab8ff47d4c48044dbac3a8a81c244272d2924c00c8f245",
       "complete": true,
       "score": 32.243664562756045,
       "tieBreak": {
@@ -559,7 +559,7 @@
       "task": "iccad24a",
       "model": "deepseek-v4.1-flash-1214",
       "version": "1.0",
-      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "edition_sha256": "9d5770a068f50f7eccab8ff47d4c48044dbac3a8a81c244272d2924c00c8f245",
       "complete": true,
       "score": 20.550645754156008,
       "tieBreak": {
@@ -675,7 +675,7 @@
       "task": "iccad24a",
       "model": "glm-5.4",
       "version": "1.0",
-      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "edition_sha256": "9d5770a068f50f7eccab8ff47d4c48044dbac3a8a81c244272d2924c00c8f245",
       "complete": true,
       "score": 18.60069164960255,
       "tieBreak": {
@@ -791,7 +791,7 @@
       "task": "iccad24a",
       "model": "qwen4-max",
       "version": "1.0",
-      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "edition_sha256": "9d5770a068f50f7eccab8ff47d4c48044dbac3a8a81c244272d2924c00c8f245",
       "complete": true,
       "score": 9.365127052347473,
       "tieBreak": {
@@ -907,7 +907,7 @@
       "task": "iccad24a",
       "model": "minimax-m4",
       "version": "1.0",
-      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "edition_sha256": "9d5770a068f50f7eccab8ff47d4c48044dbac3a8a81c244272d2924c00c8f245",
       "complete": true,
       "score": 8.45758016863256,
       "tieBreak": {
@@ -1023,7 +1023,7 @@
       "task": "iccad24a",
       "model": "kimi-k3.1-pro",
       "version": "1.0",
-      "edition_sha256": "9eef9741b37de9636492ae8fc77fedd13f4f61c1688cffd31ed3090ef600b6e6",
+      "edition_sha256": "9d5770a068f50f7eccab8ff47d4c48044dbac3a8a81c244272d2924c00c8f245",
       "complete": true,
       "score": -10.848795279444607,
       "tieBreak": {

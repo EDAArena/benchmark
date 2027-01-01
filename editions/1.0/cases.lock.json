@@ -6,13 +6,13 @@
   "repositories": {
     "edaarena-cases-public": {
       "repo_type": "dataset",
-      "namespace": "tsbthu",
+      "namespace": "EDAArena",
       "name": "edaarena-cases-public",
       "revision": "1dd3fe5b9c32590ea097196d85f0722ad834a741"
     },
     "edaarena-cases-private": {
       "repo_type": "dataset",
-      "namespace": "tsbthu",
+      "namespace": "EDAArena",
       "name": "edaarena-cases-private",
       "revision": "57fafb8fbf38962927e2475263d9267677a0475f"
     }
