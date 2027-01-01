@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this edition when using EDA Arena, its evaluation framework or its results."
+type: software
+title: "EDA Arena: Evaluating reusable EDA solvers written by coding agents"
+authors:
+  - name: EDA Arena contributors
+version: "1.0"
+repository-code: "https://github.com/EDAArena/benchmark"
+url: "https://edaarena.ai/"
+license: MIT
+keywords:
+  - electronic design automation
+  - chip design
+  - coding agents
+  - optimization
+  - benchmarking
