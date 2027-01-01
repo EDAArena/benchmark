@@ -14,7 +14,7 @@ Input tokens include cached reads and writes. Request counts cover successful re
 
 ## Reproduce a run
 
-The index gives each ZIP's dataset path, byte count and SHA-256. Use `--download` to fetch one ZIP at the indexed revision, place a local copy of `edaarena-results` under `ARTIFACTS_DIR`, or pass a ZIP with `--archive`. In the framework checkout, these commands extract one delivery and recompute the leaderboard. [Dataset](https://huggingface.co/datasets/tsbthu/edaarena-results) · [Framework setup](https://github.com/EDAArena/framework#install)
+The index gives each ZIP's dataset path, byte count and SHA-256. Use `--download` to fetch one ZIP at the indexed revision, place a local copy of `edaarena-results` under `ARTIFACTS_DIR`, or pass a ZIP with `--archive`. In the framework checkout, these commands extract one delivery and recompute the leaderboard. [Dataset](https://huggingface.co/datasets/EDAArena/edaarena-results) · [Framework setup](https://github.com/EDAArena/framework#install)
 
 ```sh
 edaarena delivery iccad24a gpt-6.3-astra --download --extract runs/astra-cost

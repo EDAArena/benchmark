@@ -20,7 +20,7 @@
 
 <p align="center">
   <a href="https://edaarena.ai/"><img src="https://img.shields.io/badge/leaderboard-edaarena.ai-e5531a" alt="Leaderboard: edaarena.ai"></a>
-  <a href="https://huggingface.co/datasets/tsbthu/edaarena-results"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20datasets-378%20runs-2447d8" alt="Hugging Face: 378 runs"></a>
+  <a href="https://huggingface.co/datasets/EDAArena/edaarena-results"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20datasets-378%20runs-2447d8" alt="Hugging Face: 378 runs"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-16181d" alt="Code license: MIT"></a>
 </p>
 
@@ -32,7 +32,7 @@ EDA Arena is an open benchmark for AI agents that build electronic design automa
 
 ## News
 
-**2026-12-31 · EDA Arena 1.0** &nbsp; The first evaluation covers 42 tasks, 9 models and 3 coding harnesses. Explore all 378 runs, including the development traces, 377 submitted solvers and the per-design verdicts. [Evaluation protocol](evaluations/initial/README.md) · [Run archive](https://huggingface.co/datasets/tsbthu/edaarena-results)
+**2026-12-31 · EDA Arena 1.0** &nbsp; The first evaluation covers 42 tasks, 9 models and 3 coding harnesses. Explore all 378 runs, including the development traces, 377 submitted solvers and the per-design verdicts. [Evaluation protocol](evaluations/initial/README.md) · [Run archive](https://huggingface.co/datasets/EDAArena/edaarena-results)
 
 ## Results
 
@@ -87,10 +87,10 @@ The run directory contains `cases/fft_2_md2/answer/legalized.def`. Omit `--case`
 
 | Hugging Face | What you can inspect |
 | --- | --- |
-| [Development cases](https://huggingface.co/datasets/tsbthu/edaarena-cases-public) | 818 scored designs and 224 practice inputs available to the agent |
-| [Held-out cases and judge data](https://huggingface.co/datasets/tsbthu/edaarena-cases-private) | 421 designs reserved for evaluation and separate files for the judges |
-| [Tool packages](https://huggingface.co/datasets/tsbthu/edaarena-dependencies-standard) | Task-specific evaluators, design libraries and runtime dependencies |
-| [Solver runs](https://huggingface.co/datasets/tsbthu/edaarena-results) | Traces, request ledgers, submitted code, saved outputs and verdicts |
+| [Development cases](https://huggingface.co/datasets/EDAArena/edaarena-cases-public) | 818 scored designs and 224 practice inputs available to the agent |
+| [Held-out cases and judge data](https://huggingface.co/datasets/EDAArena/edaarena-cases-private) | 421 designs reserved for evaluation and separate files for the judges |
+| [Tool packages](https://huggingface.co/datasets/EDAArena/edaarena-dependencies-standard) | Task-specific evaluators, design libraries and runtime dependencies |
+| [Solver runs](https://huggingface.co/datasets/EDAArena/edaarena-results) | Traces, request ledgers, submitted code, saved outputs and verdicts |
 
 The framework fetches the selected task’s packages by revision and verifies their checksums. The delivery index maps each task and model to its archive and measurements. [Distribution locks](editions/1.0/) · [Delivery index](evaluations/initial/deliveries.json)
 

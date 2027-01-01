@@ -3,7 +3,7 @@
   "evaluation": "initial",
   "dataset": {
     "name": "edaarena-results",
-    "namespace": "tsbthu",
+    "namespace": "EDAArena",
     "repo_type": "dataset",
     "revision": "9f496f804096ed19b6e8264baf9d60ad225c08b4"
   },
