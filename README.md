@@ -1,11 +1,5 @@
 <p align="center">
-  <a href="https://edaarena.ai/"><img src="assets/wordmark.png" width="40%" align="middle" alt="EDA Arena: AI coding agents for chip design"></a>
-  <a href="tasks/iccad2017c/README.md"><img src="assets/placement-before.png" width="27%" align="middle" alt="KLayout view of the input placement. Orange shows overlapping cells."></a>
-  <a href="tasks/iccad2017c/LEADERBOARD.md#run-gpt-6.3-astra"><img src="assets/placement-after.png" width="27%" align="middle" alt="The same region after legalization by GPT-6.3 Astra’s solver. All overlaps are resolved."></a>
-</p>
-
-<p align="center">
-  KLayout views · <strong>GPT-6.3 Astra</strong>’s solver removed all 44,074 cell overlaps · <a href="#reproduce-the-placement">Reproduce</a>
+  <a href="https://edaarena.ai/"><img src="assets/wordmark.png" width="300" alt="EDA Arena: AI coding agents for chip design"></a>
 </p>
 
 <p align="center">
@@ -29,6 +23,17 @@
 **In EDA Arena 1.0, at least one agent beat the best public result we collected on 36 of 42 tasks.** Passing the checks was not enough: of the 302 submissions that were valid on every design, 181 still scored below that reference.
 
 EDA Arena is an open benchmark for AI agents that build electronic design automation (EDA) software. It covers logic synthesis, placement, timing, routing and verification. Each task gives an agent up to **12 hours** to write and test a program in an offline workspace. We freeze the program at submission, run it on each design, check the constraints and measure the quality of the solutions.
+
+<table align="center">
+  <tr>
+    <td align="center"><a href="tasks/iccad2017c/README.md"><img src="assets/placement-before.png" width="320" alt="KLayout view of the input placement. Orange shows overlapping cells."></a></td>
+    <td align="center"><a href="tasks/iccad2017c/LEADERBOARD.md#run-gpt-6.3-astra"><img src="assets/placement-after.png" width="320" alt="The same region after legalization by GPT-6.3 Astra’s solver. All overlaps are resolved."></a></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Input placement</strong><br>44,074 cell overlaps, in orange</td>
+    <td align="center"><strong>After GPT-6.3 Astra’s solver</strong><br>No overlaps · <a href="#reproduce-the-placement">Reproduce</a></td>
+  </tr>
+</table>
 
 ## News
 
