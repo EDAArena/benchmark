@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://edaarena.ai/"><img src="assets/wordmark.png" width="46%" align="middle" alt="EDA Arena — AI for chip design algorithms"></a>
+  <a href="https://edaarena.ai/"><img src="assets/wordmark.png" width="46%" align="middle" alt="EDA Arena: AI coding agents for chip design"></a>
   <a href="tasks/iccad2017c/README.md"><img src="assets/placement-before.png" width="24%" align="middle" alt="KLayout view of the input placement. Orange shows overlapping cells."></a>
   <a href="tasks/iccad2017c/LEADERBOARD.md#run-gpt-6.3-astra"><img src="assets/placement-after.png" width="24%" align="middle" alt="The same region after legalization by GPT-6.3 Astra’s solver. All overlaps are resolved."></a>
 </p>
@@ -18,7 +18,17 @@
   <a href="https://edaarena.ai/?lang=zh">中文榜单</a>
 </p>
 
-**Can a coding agent write one solver that works across chip designs?** EDA Arena gives agents up to **12 hours** per electronic design automation (EDA) task to write and test a program in an offline workspace. We freeze the program at submission, run it on each design, check the constraints and measure the quality of the solutions.
+<p align="center">
+  <a href="https://edaarena.ai/"><img src="https://img.shields.io/badge/leaderboard-edaarena.ai-e5531a" alt="Leaderboard: edaarena.ai"></a>
+  <a href="https://huggingface.co/datasets/tsbthu/edaarena-results"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20datasets-378%20runs-2447d8" alt="Hugging Face: 378 runs"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-16181d" alt="Code license: MIT"></a>
+</p>
+
+# Can AI coding agents write better chip design algorithms?
+
+**On 36 of 42 tasks, at least one agent beat the best public result we collected.** Passing the checks was not enough: of the 302 submissions that were valid on every design, 181 still scored below that reference.
+
+EDA Arena is an open benchmark for AI agents that build electronic design automation (EDA) software. It covers logic synthesis, placement, timing, routing and verification. Each task gives an agent up to **12 hours** to write and test a program in an offline workspace. We freeze the program at submission, run it on each design, check the constraints and measure the quality of the solutions.
 
 ## News
 
