@@ -89,6 +89,8 @@ edaarena evaluate iccad2017c runs/astra-placement/submission --case fft_2_md2
 
 The run directory contains `cases/fft_2_md2/answer/legalized.def`. Omit `--case` to evaluate the three scored designs. Supply your own submission directory to test another solver. To develop a new solver with Mini-SWE-Agent, configure the model and provider key in `.env` and run `edaarena run iccad2017c`. [Framework commands](https://github.com/EDAArena/framework#run-a-task)
 
+Several tasks, including this one, count solver runtime. A rerun on another machine can therefore score differently even when the layouts match. Recomputing from the recorded measurements gives the published score. [Scoring rules](SCORING.md)
+
 ## Datasets
 
 | Hugging Face | What you can inspect |

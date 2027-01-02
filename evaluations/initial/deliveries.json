@@ -5,7 +5,7 @@
     "name": "edaarena-results",
     "namespace": "EDAArena",
     "repo_type": "dataset",
-    "revision": "38a9a68b4a303c207ba3fd6c6cb8a11ae9919944"
+    "revision": "a0249815a4db27cdf7bbe64a2d3dfc9695839bcd"
   },
   "runs": [
     {
@@ -290,8 +290,8 @@
       "result_sha256": "d803217c15131289521a54cce2fd36fbde24e1cccb45fbbd01cff54d349250ba",
       "archive": {
         "path": "1.0/initial/cpipc2025_p04/glm-5.4/1/delivery.zip",
-        "bytes": 142347994,
-        "sha256": "56c1362eb23a355885a1cc0f20c9e7fc64d7799f8733ea9490bdf344d9c5317b"
+        "bytes": 142347962,
+        "sha256": "5e691f8374c476550e7c98496f05febd3d0f761e90b399f33e607133464d9ed0"
       }
     },
     {
@@ -1239,8 +1239,8 @@
       "result_sha256": "91416df977c09fcc2ba5aa69f4f84fcee0e80d0e6a21b86fcedb55c428827af9",
       "archive": {
         "path": "1.0/initial/iwls2024_xaig/gpt-6.2-sol/1/delivery.zip",
-        "bytes": 800865,
-        "sha256": "6445fdc870d8afd0abbf9ca19fb3555086e4bc65d8f492d0fdf72c26b612f118"
+        "bytes": 800843,
+        "sha256": "6ea30efbb20575961aa5f257f1615318bbb0fb8170e4bb0e5f81f5bf66528b7b"
       }
     },
     {
@@ -4203,8 +4203,8 @@
       "result_sha256": "d772fc19077f043eb16e512ec92ca8731d42ecc710e74e3cf43806eb1b66c45b",
       "archive": {
         "path": "1.0/initial/cpipc2025_p03/minimax-m4/1/delivery.zip",
-        "bytes": 1425325688,
-        "sha256": "d76bf3a755269b1b304836830dc14baaba1f694b0d2db9355f892f651453e193"
+        "bytes": 1425325662,
+        "sha256": "59591cc71d608de97013bfd543c47ebcf98d44cbc0cb10b4f71f836331a385b8"
       }
     },
     {
@@ -4294,8 +4294,8 @@
       "result_sha256": "aec786ec2a16fcfc96a0ec4ac7c918a48ce49092b12c84beaa8f9208626a9518",
       "archive": {
         "path": "1.0/initial/cpipc2023_p10/gpt-6.3-astra/1/delivery.zip",
-        "bytes": 427980,
-        "sha256": "8ed2aad3cea488a1cd47d6cd1131632e2deb5c1b3c5c6ba62680175b1c483757"
+        "bytes": 427981,
+        "sha256": "be6c42d84ad61157a9acc73dccb19aeaf5a21fd28ceae002374a95b15cc34321"
       }
     },
     {
@@ -4762,8 +4762,8 @@
       "result_sha256": "c10a721c214511f0f7eca579da2ea3bb6ac5e4d202a502b25dcdd9ec426516a6",
       "archive": {
         "path": "1.0/initial/hwmcc24_safety/gpt-6.3-astra/1/delivery.zip",
-        "bytes": 2121034,
-        "sha256": "7094cdf00e19026475e15e4c6d21dcf7705a43d71e3a15c98a263ba9c9b63129"
+        "bytes": 2121003,
+        "sha256": "4db771bb4e3d8e8cda2a8e41ac454c7efd41b72fc6caf19a9472feb4c0149e5c"
       }
     },
     {
