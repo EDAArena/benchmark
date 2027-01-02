@@ -2,13 +2,13 @@
 
 [Leaderboard](../../LEADERBOARD.md) · [Per-task tables](../../tasks/README.md) · [Model IDs and harness versions](models.json) · [CSV](summary.csv) · [Delivery index](deliveries.json)
 
-Each model had a 12-hour development budget per task. The development workspace and solver ran offline. The model could use the task's public designs and development feedback. Held-out designs first reached the submitted program at evaluation time. One selected run represents each model and task.
+Each model had a 12-hour development budget per task. The development workspace and solver ran offline. The model could use the task's public designs and development feedback. Held-out designs first reached the submitted program at evaluation time. Each model has one run per task.
 
 ## Read the results
 
 The task tables rank the models and the public reference by the contest metric. The overall leaderboard averages the relative scores with equal weight per domain. Each relative score compares engineering measurements against a fixed reference. A model's contest rank can change when the field changes. [Scoring](../../SCORING.md) · [Measurements by task](results/) · [Overall scores](leaderboard.json)
 
-The CSV gives one row per selected run. `rank` is the overall model rank. `relative_rank` and `contest_rank` include the public reference for that task. A blank contest rank indicates that the solver did not qualify under the contest rules.
+The CSV gives one row per run. `rank` is the overall model rank. `relative_rank` and `contest_rank` include the public reference for that task. A blank contest rank indicates that the solver did not qualify under the contest rules.
 
 Input tokens include cached reads and writes. Request counts cover successful responses. Charges in USD use reported usage and the pricing tier of the model that served each request, including fallback responses. Development time includes tools and feedback. The reported time excludes waits between failed attempts and successful retries when a completion time was observed. The original elapsed time is in the delivery receipt.
 
@@ -38,7 +38,7 @@ Each `runtime.json` identifies the output ZIP for each mode with a recorded answ
 
 ## Historical execution and replay
 
-The selected solvers for [global routing](../../tasks/ispd2024_gr/README.md), [dual-output LUT mapping](../../tasks/cpipc2025_p04/README.md) and [SoC floorplanning](../../tasks/iccad2026c/README.md) were developed under the revised rules. The other runs predate clarifications to timing and, where applicable, memory limits. The release adds a 43,200-second solver limit on tasks that previously had no hard solver limit. All measured completion times on those tasks fit that limit. Runs stopped before completion retain their original status and a missing duration. [Task-by-task changes](plan.json)
+The solvers for [global routing](../../tasks/ispd2024_gr/README.md), [dual-output LUT mapping](../../tasks/cpipc2025_p04/README.md) and [SoC floorplanning](../../tasks/iccad2026c/README.md) were developed under the revised rules. The other runs predate clarifications to timing and, where applicable, memory limits. The release adds a 43,200-second solver limit on tasks that previously had no hard solver limit. All measured completion times on those tasks fit that limit. Runs stopped before completion retain their original status and a missing duration. [Task-by-task changes](plan.json)
 
 The [incremental timing](../../tasks/tau2015_sta/README.md) solver now receives an input directory named for the design. The historical directory was named for the case and contained the same files. Distribution copies of [placement](../../tasks/iccad2025_pc/README.md) metadata use portable paths. The archives preserve the development instructions and original measurements with private environment and account details redacted.
 
