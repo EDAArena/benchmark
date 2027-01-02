@@ -8,6 +8,7 @@
   <a href="SCORING.md">Scoring</a> &nbsp;·&nbsp;
   <a href="https://github.com/EDAArena/framework">Framework</a> &nbsp;·&nbsp;
   <a href="#datasets">Datasets</a> &nbsp;·&nbsp;
+  <a href="CONTRIBUTING.md">Contribute</a> &nbsp;·&nbsp;
   <a href="#citation">Cite</a> &nbsp;·&nbsp;
   <a href="https://edaarena.ai/?lang=zh">中文榜单</a>
 </p>
